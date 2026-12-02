@@ -1,0 +1,140 @@
+---
+layout: default
+title: İngilizJam – İngilizceyi bu kavanoza sığdırdık
+---
+<main id="top">
+<section class="hero"><div class="wrap grid">
+<div>
+<h1>İngilizceyi bu kavanoza sığdırdık</h1>
+<p>Öğrenmek hiç bu kadar tatlı olmamıştı. Gel, tat, öğren: kural ezberlemeden, konuşarak.</p>
+<div class="cta"><a class="btn" href="#iletisim">Bize ulaşın</a><a class="btn ghost" href="#flower">Flower Method nedir?</a></div>
+</div>
+<div class="jar" aria-labelledby="demo-t">
+<small id="demo-t">Kavanozu dene: bir kalıp seç, cümlenin nasıl çiçeklendiğini gör.</small>
+<p class="sentence" aria-live="polite">I’d like to <em id="out">order a coffee</em>.</p>
+<div class="petals" id="petals"></div>
+</div>
+</div></section>
+
+<section id="dene" class="quiz"><div class="wrap">
+<h2>Kendini dene</h2>
+<p class="lead">10 kısa soru, yaklaşık 2 dakika. Verdiğin cevaplara göre sorular kolaylaşır ya da zorlaşır.</p>
+<div class="qbox" id="qbox" aria-live="polite"><button class="btn" id="qstart" type="button">Teste başla</button></div>
+</div></section>
+
+<section id="tarifimiz"><div class="wrap">
+<h2>Üç adımlık bir tarif</h2>
+<p class="lead">Eğitimlerimiz üç aşamada ilerler. Her aşamada konuşmak merkezde kalır.</p>
+<div class="steps">
+<div class="step"><h3>Coming Together</h3><p>İlk dersteyiz. Yöntemi anlatır, endişelerinizi konuşur, birlikte başlarız.</p></div>
+<div class="step"><h3>Keeping Together</h3><p>Triatlon gibi: üç aşama, yoğun kondisyon, zor ama bir o kadar eğlenceli.</p></div>
+<div class="step"><h3>Working Together</h3><p>Dil canlıdır. Öğrenmek hayatın akışında sürekli devam etmelidir.</p></div>
+</div></div></section>
+
+<section id="flower" class="method"><div class="wrap cols">
+<div>
+<h2>Flower Method</h2>
+<p class="lead">Öğrenmeyi hem hızlandırdık hem neşeli hale getirdik. 45 saniye içinde birçok cümle kalıbını farklı kelime ve kelime grupları ile kullanacak ve en doğal haliyle öğreneceksiniz.</p>
+</div>
+<div><div class="video" style="border:0;padding:0;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/ECpGY0hQcwQ" title="Flower Method tanıtım videosu" style="width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p style="margin:12px 0 0;font-size:.95rem"><a href="https://www.youtube.com/watch?v=ECpGY0hQcwQ" target="_blank" rel="noopener">Video açılmazsa YouTube’da izleyin</a></p></div>
+</div></section>
+
+<section id="programlar"><div class="wrap">
+<h2>Mutfaktakiler ve masadakiler</h2>
+<p class="lead">Ne için öğrendiğinize ve nasıl öğrenmek istediğinize göre seçin.</p>
+<div class="group"><h3>Mutfaktakiler</h3><p>Amaca göre programlar</p><div class="cards">
+<div class="card"><h4>İş İngilizjam</h4><p>Let’s continue in English. Toplantı, e-posta ve sunum İngilizcesi.</p></div>
+<div class="card"><h4>Günlük İngilizjam</h4><p>Konuşa konuşa. Gündelik hayatta rahatça konuşmak için.</p></div>
+<div class="card"><h4>Sınav İngilizjam</h4><p>TOEFL, IELTS ve Proficiency hazırlığı.</p></div>
+</div></div>
+<div class="group"><h3>Masadakiler</h3><p>Ders formatları</p><div class="cards">
+<div class="card"><h4>Birebir İngilizJam</h4><p>Herkesin öğrenme hızı ve nedeni farklıdır. İhtiyacınıza en iyi cevap veren yöntem.</p></div>
+<div class="card"><h4>Grup İngilizJam</h4><p>Aynı şirket çalışanları veya aynı hedefi paylaşan arkadaş grupları için.</p></div>
+<div class="card"><h4>Uzaktan İngilizJam</h4><p>Yoğunluk ya da mesafe yüzünden bir araya gelmek zor olduğunda.</p></div>
+</div></div>
+</div></section>
+
+<section id="hakkimizda"><div class="wrap about">
+<p class="quote">“Coming together is a beginning; keeping together is progress; working together is success.”<br><small style="font:400 .9rem Figtree;color:var(--muted)">Henry Ford</small></p>
+<div>
+<h2>Kurumlara İngilizce, konuşarak</h2>
+<p class="lead">İngilizJam ailesi olarak Türkiye’nin önde gelen birçok firmasına yabancı dil eğitimi veriyoruz. İlk dakikadan itibaren dilin nasıl kullanılacağını öğretir, katılımcıyı en kısa sürede konuşturmayı amaçlarız. Bizi farklı kılan nokta bu yöntemdir: eğitim sonunda farklı olacak şey “konuşmak” olacaktır.</p>
+<p class="lead"><b>Mustafa Cem Pehlivan</b><br>Kurucu</p>
+</div></div></section>
+
+{% if site.posts.size > 0 %}
+<section id="blog"><div class="wrap">
+<h2>Blogdan</h2>
+<p class="lead">Kelimeler, kalıplar ve ipuçları.</p>
+<div class="cards" style="margin-top:32px">
+{% for post in site.posts limit:3 %}
+<a class="card" href="{{ post.url }}" style="text-decoration:none"><span class="tag">{{ post.category }}</span><h4 style="margin-top:10px">{{ post.title }}</h4><p>{{ post.excerpt | strip_html | truncate: 110 }}</p></a>
+{% endfor %}
+</div>
+<p style="margin-top:22px"><a class="btn ghost" href="/blog/">Tüm yazılar</a></p>
+</div></section>
+{% endif %}
+
+<section id="iletisim" class="contact"><div class="wrap">
+<h2>İlk ders bir tadımlık</h2>
+<p>Hedefinizi yazın, size uygun programı birlikte seçelim.</p>
+<div class="row">
+<a class="btn" href="https://wa.me/447828796574?text=Merhaba%2C%20%C4%B0ngilizJam%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp’tan yazın</a>
+<a class="btn o" href="mailto:info@ingilizjam.com">info@ingilizjam.com</a>
+</div>
+</div></section>
+</main>
+<script>
+(function(){
+var items=["order a coffee","book a table","change my flight","meet you tomorrow","practice with you"];
+var box=document.getElementById('petals'),out=document.getElementById('out');
+items.forEach(function(t,i){
+var b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed',i===0);
+b.onclick=function(){out.textContent=t;[].forEach.call(box.children,function(x){x.setAttribute('aria-pressed',x===b)})};
+box.appendChild(b);});
+})();
+</script>
+<script>
+(function(){
+var Q=[
+[0,"“house” ne demek?",["ev","araba","okul","kapı"]],
+[0,"She ___ a teacher.",["is","are","am","be"]],
+[0,"How ___ are you?",["old","age","years","aged"]],
+[1,"I ___ to the cinema yesterday.",["went","go","gone","going"]],
+[1,"“borrow” ne demek?",["ödünç almak","ödünç vermek","satın almak","çalmak"]],
+[1,"There isn’t ___ milk in the fridge.",["any","some","many","a"]],
+[2,"If it rains tomorrow, we ___ at home.",["will stay","would stay","stayed","stay"]],
+[2,"She has lived here ___ 2015.",["since","for","from","during"]],
+[2,"“achieve” ne demek?",["başarmak","vazgeçmek","reddetmek","ertelemek"]],
+[3,"I wish I ___ more time yesterday.",["had had","had","have had","would have"]],
+[3,"He suggested ___ the meeting.",["postponing","to postpone","postpone","to postponing"]],
+[3,"“reluctant” ne demek?",["isteksiz","hevesli","cömert","sakin"]],
+[4,"Not only ___ late, but he also forgot the documents.",["was he","he was","he is","is he"]],
+[4,"The new policy was met with widespread ___ among staff.",["scepticism","sceptic","sceptical","sceptically"]],
+[4,"“ubiquitous” ne demek?",["her yerde bulunan","nadir bulunan","tehlikeli","eski"]]];
+var LV=["A1","A2","B1","B2","C1"];
+var MSG=["Başlangıç seviyesindesin. Temelden, konuşarak ve eğlenerek başlamak için doğru yerdesin.","Temel kalıpları biliyorsun. Şimdi onları rahatça konuşmaya dönüştürme zamanı.","Orta seviyedesin. Kendini ifade edebiliyorsun, sıradaki hedef akıcılık ve doğallık.","İyi seviyedesin. İş ve günlük hayatta rahat iletişim kurabilirsin, inceliklere odaklanabiliriz.","İleri seviyedesin. Sınav hazırlığı ve ileri düzey iş İngilizcesi için güçlü bir temelin var."];
+var box=document.getElementById('qbox'),used,L,hist,marks;
+function start(){used=[];L=1;hist=[];marks=[];render()}
+function pick(){var best=null,bd=9;Q.forEach(function(q,i){if(used.indexOf(i)<0){var d=Math.abs(q[0]-L);if(d<bd||(d===bd&&Math.random()<.5)){bd=d;best=i}}});return best}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function render(){
+if(hist.length>=10)return done();
+var i=pick();used.push(i);var q=Q[i],bar='';
+for(var k=0;k<10;k++){bar+='<i class="'+(marks[k]===1?'ok':marks[k]===0?'no':'')+'"></i>'}
+box.innerHTML='<div class="qbar" aria-hidden="true">'+bar+'</div><div class="qmeta">Soru '+(hist.length+1)+' / 10</div><p class="qtext"></p><div class="opts"></div>';
+box.querySelector('.qtext').textContent=q[1];
+var o=box.querySelector('.opts');
+shuffle(q[2]).forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=function(){answer(q,t===q[2][0])};o.appendChild(b)});
+}
+function answer(q,ok){hist.push(q[0]);marks.push(ok?1:0);L=Math.max(0,Math.min(4,L+(ok?1:-1)));render()}
+function done(){
+var h=hist.slice(-6),avg=h.reduce(function(a,b){return a+b},0)/h.length,idx=Math.max(0,Math.min(4,Math.round(avg))),c=marks.filter(Boolean).length;
+var txt=encodeURIComponent('Merhaba, İngilizJam seviye testini çözdüm. Sonucum: '+LV[idx]+' ('+c+'/10 doğru). Bana uygun programı konuşabilir miyiz?');
+box.innerHTML='<div class="res"><div class="qmeta">Tahmini seviyen</div><b>'+LV[idx]+'</b><p class="lead" style="margin-top:8px">'+MSG[idx]+'</p><p class="qmeta">'+c+' / 10 doğru. Bu kısa bir tahmindir, resmi bir seviye belgesi değildir.</p><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px"><a class="btn" href="https://wa.me/447828796574?text='+txt+'" target="_blank" rel="noopener">Sonucumu WhatsApp’tan gönder</a><button class="btn ghost" type="button" id="qagain">Tekrar dene</button></div></div>';
+document.getElementById('qagain').onclick=start;
+}
+document.getElementById('qstart').onclick=start;
+})();
+</script>
+
