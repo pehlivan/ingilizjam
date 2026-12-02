@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>İngilizJam – İngilizceyi bu kavanoza sığdırdık</title>
+<meta name="description" content="Flower Method ile konuşarak öğrenin. Birebir, grup ve uzaktan İngilizce eğitimi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f4;--surface:#fff;--ink:#23201f;--muted:#6a605d;--jam:#a3203a;--jam-ink:#fff;--leaf:#2f4a3a;--honey:#e9a93a;--line:#eadcd8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161211;--surface:#211a19;--ink:#f4ebe8;--muted:#b3a5a1;--jam:#e0566f;--jam-ink:#1a0d10;--leaf:#9bc7ad;--honey:#f0b84e;--line:#362b29;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161211;--surface:#211a19;--ink:#f4ebe8;--muted:#b3a5a1;--jam:#e0566f;--jam-ink:#1a0d10;--leaf:#9bc7ad;--honey:#f0b84e;--line:#362b29;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:800;max-width:18ch}
+.lead{color:var(--muted);max-width:56ch;margin:14px 0 0}
+:focus-visible{outline:3px solid var(--honey);outline-offset:3px}
+.btn{display:inline-block;background:var(--jam);color:var(--jam-ink);padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:800 1.3rem 'Bricolage Grotesque',sans-serif;text-decoration:none}
+.logo{display:flex;align-items:center;gap:10px}.logo img{height:44px;width:auto;border-radius:6px}.logo span{color:var(--jam)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-weight:500;font-size:.96rem}
+nav ul a{text-decoration:none;color:var(--muted)}nav ul a:hover{color:var(--ink)}
+@media(max-width:760px){nav ul{display:none}}
+/* hero */
+.hero{padding:56px 0 72px}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}}
+h1{font-size:clamp(2.5rem,7vw,4.6rem);font-weight:800}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:44ch;margin:18px 0 26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+/* jar demo */
+.jar{background:var(--surface);border:2px solid var(--line);border-radius:28px 28px 40px 40px;padding:0 24px 26px;position:relative;margin-top:26px}
+.jar::before{content:"";position:absolute;left:14%;right:14%;top:-26px;height:26px;background:repeating-linear-gradient(135deg,var(--jam) 0 12px,var(--surface) 12px 24px);border-radius:12px 12px 0 0;border:2px solid var(--line);border-bottom:0}
+.jar small{display:block;padding-top:26px;color:var(--muted);font-size:.9rem}
+.sentence{font:700 clamp(1.4rem,3.2vw,1.9rem)/1.25 'Bricolage Grotesque',sans-serif;min-height:3.6em;margin:8px 0 14px}
+.sentence em{font-style:normal;color:var(--jam);border-bottom:3px solid var(--honey)}
+.petals{display:flex;flex-wrap:wrap;gap:8px}
+.petals button{font:500 .95rem Figtree,sans-serif;border:2px solid var(--line);background:transparent;color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer}
+.petals button[aria-pressed="true"]{background:var(--honey);border-color:var(--honey);color:#2a1d05}
+/* recipe */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;counter-reset:s}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+.step{border-top:4px solid var(--jam);padding-top:16px;counter-increment:s}
+.step:nth-child(2){border-color:var(--honey)}.step:nth-child(3){border-color:var(--leaf)}
+.step h3{font-size:1.4rem}.step h3::before{content:counter(s) ". ";color:var(--muted)}
+.step p{color:var(--muted);margin:8px 0 0}
+/* method */
+.method{background:var(--leaf);color:#f5efe9}
+:root[data-theme="dark"] .method{color:#10201a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .method{color:#10201a}}
+.method .lead{color:inherit;opacity:.85}
+.method .cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+@media(max-width:860px){.method .cols{grid-template-columns:1fr}}
+.video{aspect-ratio:16/9;border-radius:20px;background:rgba(255,255,255,.12);display:grid;place-items:center;text-align:center;padding:20px;border:2px dashed currentColor}
+.video b{font:800 1.4rem 'Bricolage Grotesque',sans-serif;display:block}
+/* programs */
+.group{margin-top:44px}
+.group h3{font-size:1.5rem;margin-bottom:4px}
+.group>p{color:var(--muted);margin:0 0 16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h4{font:700 1.2rem 'Bricolage Grotesque',sans-serif;margin:0 0 6px}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+/* about + contact */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+.quote{font:700 1.5rem/1.3 'Bricolage Grotesque',sans-serif;border-left:5px solid var(--honey);padding-left:18px}
+.contact{background:var(--jam);color:var(--jam-ink);text-align:center}
+.contact h2{margin:0 auto}.contact p{margin:14px auto 26px;max-width:46ch;opacity:.92}
+.contact .btn{background:var(--jam-ink);color:var(--jam)}
+footer{padding:26px 0;color:var(--muted);font-size:.9rem;text-align:center}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top"><img src="data:image/jpeg;base64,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" alt="" width="40" height="44">İngiliz<span>Jam</span></a>
+<ul><li><a href="#tarifimiz">Tarifimiz</a></li><li><a href="#flower">Flower Method</a></li><li><a href="#programlar">Programlar</a></li><li><a href="#hakkimizda">Hakkımızda</a></li></ul>
+<a class="btn" href="#iletisim">Bize ulaşın</a>
+</nav></div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap grid">
+<div>
+<h1>İngilizceyi bu kavanoza sığdırdık</h1>
+<p>Öğrenmek hiç bu kadar tatlı olmamıştı. Gel, tat, öğren: kural ezberlemeden, konuşarak.</p>
+<div class="cta"><a class="btn" href="#iletisim">Bize ulaşın</a><a class="btn ghost" href="#flower">Flower Method nedir?</a></div>
+</div>
+<div class="jar" aria-labelledby="demo-t">
+<small id="demo-t">Kavanozu dene: bir kalıp seç, cümlenin nasıl çiçeklendiğini gör.</small>
+<p class="sentence" aria-live="polite">I’d like to <em id="out">order a coffee</em>.</p>
+<div class="petals" id="petals"></div>
+</div>
+</div></section>
+
+<section id="tarifimiz"><div class="wrap">
+<h2>Üç adımlık bir tarif</h2>
+<p class="lead">Eğitimlerimiz üç aşamada ilerler. Her aşamada konuşmak merkezde kalır.</p>
+<div class="steps">
+<div class="step"><h3>Coming Together</h3><p>İlk dersteyiz. Yöntemi anlatır, endişelerinizi konuşur, birlikte başlarız.</p></div>
+<div class="step"><h3>Keeping Together</h3><p>Triatlon gibi: üç aşama, yoğun kondisyon, zor ama bir o kadar eğlenceli.</p></div>
+<div class="step"><h3>Working Together</h3><p>Dil canlıdır. Öğrenmek hayatın akışında sürekli devam etmelidir.</p></div>
+</div></div></section>
+
+<section id="flower" class="method"><div class="wrap cols">
+<div>
+<h2>Flower Method</h2>
+<p class="lead">Öğrenmeyi hem hızlandırdık hem neşeli hale getirdik. 45 saniye içinde birçok cümle kalıbını farklı kelime ve kelime grupları ile kullanacak ve en doğal haliyle öğreneceksiniz.</p>
+</div>
+<div><div class="video" style="border:0;padding:0;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/ECpGY0hQcwQ" title="Flower Method tanıtım videosu" style="width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p style="margin:12px 0 0;font-size:.95rem"><a href="https://www.youtube.com/watch?v=ECpGY0hQcwQ" target="_blank" rel="noopener">Video açılmazsa YouTube’da izleyin</a></p></div>
+</div></section>
+
+<section id="programlar"><div class="wrap">
+<h2>Mutfaktakiler ve masadakiler</h2>
+<p class="lead">Ne için öğrendiğinize ve nasıl öğrenmek istediğinize göre seçin.</p>
+<div class="group"><h3>Mutfaktakiler</h3><p>Amaca göre programlar</p><div class="cards">
+<div class="card"><h4>İş İngilizjam</h4><p>Let’s continue in English. Toplantı, e-posta ve sunum İngilizcesi.</p></div>
+<div class="card"><h4>Günlük İngilizjam</h4><p>Konuşa konuşa. Gündelik hayatta rahatça konuşmak için.</p></div>
+<div class="card"><h4>Sınav İngilizjam</h4><p>TOEFL, IELTS ve Proficiency hazırlığı.</p></div>
+</div></div>
+<div class="group"><h3>Masadakiler</h3><p>Ders formatları</p><div class="cards">
+<div class="card"><h4>Birebir İngilizJam</h4><p>Herkesin öğrenme hızı ve nedeni farklıdır. İhtiyacınıza en iyi cevap veren yöntem.</p></div>
+<div class="card"><h4>Grup İngilizJam</h4><p>Aynı şirket çalışanları veya aynı hedefi paylaşan arkadaş grupları için.</p></div>
+<div class="card"><h4>Uzaktan İngilizJam</h4><p>Yoğunluk ya da mesafe yüzünden bir araya gelmek zor olduğunda.</p></div>
+</div></div>
+</div></section>
+
+<section id="hakkimizda"><div class="wrap about">
+<p class="quote">“Coming together is a beginning; keeping together is progress; working together is success.”<br><small style="font:400 .9rem Figtree;color:var(--muted)">Henry Ford</small></p>
+<div>
+<h2>Kurumlara İngilizce, konuşarak</h2>
+<p class="lead">İngilizJam ailesi olarak Türkiye’nin önde gelen birçok firmasına yabancı dil eğitimi veriyoruz. İlk dakikadan itibaren dilin nasıl kullanılacağını öğretir, katılımcıyı en kısa sürede konuşturmayı amaçlarız. Bizi farklı kılan nokta bu yöntemdir: eğitim sonunda farklı olacak şey “konuşmak” olacaktır.</p>
+<p class="lead"><b>Mustafa Cem Pehlivan</b><br>Kurucu</p>
+</div></div></section>
+
+<section id="iletisim" class="contact"><div class="wrap">
+<h2>İlk ders bir tadımlık</h2>
+<p>Hedefinizi yazın, size uygun programı birlikte seçelim.</p>
+<a class="btn" href="mailto:info@ingilizjam.com">E-posta gönderin</a>
+</div></section>
+</main>
+<footer>© 2026 İngilizJam · ingilizjam.com</footer>
+
+<script>
+(function(){
+var items=["order a coffee","book a table","change my flight","meet you tomorrow","practice with you"];
+var box=document.getElementById('petals'),out=document.getElementById('out');
+items.forEach(function(t,i){
+var b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed',i===0);
+b.onclick=function(){out.textContent=t;[].forEach.call(box.children,function(x){x.setAttribute('aria-pressed',x===b)})};
+box.appendChild(b);});
+})();
+</script>
+</body>
+</html>
