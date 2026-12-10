@@ -6,5 +6,16 @@ layout: default
 <span class="tag">{{ page.category }}</span><time>{{ page.date | date: "%d.%m.%Y" }}</time>
 <h1>{{ page.title }}</h1>
 {{ content }}
+{%- assign related = site.posts | where: "category", page.category -%}
+{%- if related.size > 1 %}
+<aside class="related" aria-label="Diğer yazılar"><h2>Diğer {{ page.category | downcase }} yazıları</h2><ul>
+{%- assign idx = 0 -%}
+{%- for p in related -%}{%- if p.url == page.url -%}{%- assign idx = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- assign total = related.size -%}{%- assign count = total | minus: 1 -%}{%- if count > 6 -%}{%- assign count = 6 -%}{%- endif -%}
+{%- for i in (1..count) -%}{%- assign j = idx | plus: i | modulo: total -%}{%- assign p = related[j] -%}
+<li><a href="{{ p.url }}">{{ p.title }}</a></li>
+{%- endfor %}
+</ul><p><a href="/blog/">Tüm yazılar →</a></p></aside>
+{%- endif %}
 <div class="postcta"><b>Seviyen nerede?</b><p style="margin:6px 0 14px">10 soruluk kısa testi çöz, sonucunu bize gönder.</p><a class="btn" href="/#dene">Kendini dene</a></div>
 </article>
