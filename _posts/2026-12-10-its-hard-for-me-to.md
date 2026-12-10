@@ -2,6 +2,7 @@
 layout: post
 title: "It's hard for me to ne demek? Zorlandığını anlatan kalıp ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 18:50:00 +0300
 description: "It's hard for me to ne demek? Bir şeyi yapmakta zorlandığınızı anlatan It's hard for me to kalıbı: kural, 8 örnek cümle ve It's easy for me to."
 ---

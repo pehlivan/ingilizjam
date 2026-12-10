@@ -2,6 +2,7 @@
 layout: post
 title: "I want you to ne demek? Birinden bir şey isteme kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 09:50:00 +0300
 description: "I want you to ne demek? Birinin bir şey yapmasını istediğinizi anlatan I want you to kalıbı: kural, 8 örnek cümle ve daha kibar alternatifi."
 ---

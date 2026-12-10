@@ -2,6 +2,7 @@
 layout: post
 title: "I don't have time to ne demek? 'Vaktim yok' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 11:00:00 +0300
 description: "I don't have time to ne demek? Bir şeye vaktiniz olmadığını İngilizce söylemek için kalıp: kural, 8 örnek cümle ve time for farkı."
 ---

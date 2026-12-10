@@ -2,6 +2,7 @@
 layout: post
 title: "There's nothing I can do ne demek? 'Yapabileceğim bir şey yok' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:02:00 +0300
 description: "There's nothing I can do ne demek? Elinizden bir şey gelmediğini anlatan There's nothing + özne + can kalıbı: kural ve 8 örnek cümle."
 ---

@@ -2,6 +2,7 @@
 layout: post
 title: "I promise not to ne demek? Söz verme kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 10:50:00 +0300
 description: "I promise not to ne demek? Bir şeyi yapmayacağınıza söz vermek için I promise not to kalıbı: kural, 8 örnek cümle ve I promise to kullanımı."
 ---

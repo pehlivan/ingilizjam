@@ -2,6 +2,7 @@
 layout: post
 title: "Why don't we ne demek? Öneri yapma kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:27:00 +0300
 description: "Why don't we ne demek? Birlikte bir şey yapmayı önermek için Why don't we kalıbı: kural, 8 örnek cümle ve Let's, How about ile farkı."
 ---

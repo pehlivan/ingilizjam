@@ -2,6 +2,7 @@
 layout: post
 title: "I'm having a hard time ne demek? 'Zorlanıyorum' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 18:40:00 +0300
 description: "I'm having a hard time + -ing ne demek? Bir şeyde zorlandığınızı anlatan kalıp: kural, 8 örnek cümle ve It's hard for me to farkı."
 ---

@@ -2,6 +2,7 @@
 layout: post
 title: "How much does it cost to ne demek? Fiyat sorma kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:15:00 +0300
 description: "How much does it cost to ne demek? Bir hizmetin ya da işin fiyatını sormak için How much does it cost to kalıbı: kural, 8 örnek cümle ve fiyat cevapları."
 ---

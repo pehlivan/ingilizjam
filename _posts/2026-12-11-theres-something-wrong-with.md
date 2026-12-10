@@ -2,6 +2,7 @@
 layout: post
 title: "There's something wrong with ne demek? Sorun bildirme kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:12:00 +0300
 description: "There's something wrong with ne demek? Bir arızayı ya da sorunu İngilizce anlatmak için There's something wrong with kalıbı: kural ve 8 örnek cümle."
 ---

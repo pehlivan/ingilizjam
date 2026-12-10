@@ -2,6 +2,7 @@
 layout: post
 title: "The point is that ne demek? 'Mesele şu ki' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:19:00 +0300
 description: "The point is that ne demek? Konuşmada asıl söylemek istediğinizi vurgulamak için The point is that kalıbı: kural, 8 örnek cümle ve What's the point?"
 ---

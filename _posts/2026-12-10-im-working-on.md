@@ -2,6 +2,7 @@
 layout: post
 title: "I'm working on ne demek? Üzerinde çalıştığın işi anlatan kalıp ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 19:50:00 +0300
 description: "I'm working on ne demek? Üzerinde çalıştığınız işleri, projeleri ve geliştirdiğiniz becerileri anlatan I'm working on kalıbı: kural ve 8 örnek cümle."
 ---

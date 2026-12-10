@@ -2,6 +2,7 @@
 layout: post
 title: "get used to ve I'm not used to ne demek? Alışmak kalıpları ve örnek cümleler"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10
 description: "get used to ve I'm not used to ne demek? Alışmayı ve alışkın olmamayı anlatan kalıplar: kural, Flower Method ile 16 örnek cümle ve used to farkı."
 ---

@@ -2,6 +2,7 @@
 layout: post
 title: "It looks like ne demek? 'Görünüşe göre' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:22:00 +0300
 description: "It looks like ne demek? Gördüklerinize dayanarak tahmin yapmak için It looks like kalıbı: isim ve cümle ile kullanımı, 8 örnek cümle."
 ---

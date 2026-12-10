@@ -2,6 +2,7 @@
 layout: post
 title: "I wish I could ne demek? 'Keşke …-abilsem' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 16:40:00 +0300
 description: "I wish I could ne demek? Yapamadığınız şeyler için 'keşke' demenin yolu: I wish I could kalıbı, kural, 8 örnek cümle ve kibar ret olarak kullanımı."
 ---

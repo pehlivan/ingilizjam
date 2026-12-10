@@ -2,6 +2,7 @@
 layout: post
 title: "You could have ne demek? '…-abilirdin' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:25:00 +0300
 description: "You could have + V3 ne demek? Geçmişte mümkün olan ama yapılmayan şeyleri anlatan You could have kalıbı: kural, 8 örnek cümle ve sitem olarak kullanımı."
 ---

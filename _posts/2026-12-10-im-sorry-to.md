@@ -2,6 +2,7 @@
 layout: post
 title: "I'm sorry to ne demek? Üzüntü ve özür kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 19:40:00 +0300
 description: "I'm sorry to hear that ne demek? Üzüntünüzü ya da özrünüzü anlatan I'm sorry to kalıbı: kural, 8 örnek cümle ve sorry for farkı."
 ---

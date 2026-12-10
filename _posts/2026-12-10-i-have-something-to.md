@@ -2,6 +2,7 @@
 layout: post
 title: "I have something to ne demek? 'Söyleyecek bir şeyim var' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 09:30:00 +0300
 description: "I have something to tell you ne demek? I have something to + fiil kalıbı: kural, 8 örnek cümle ve I have nothing to / anything to kullanımı."
 ---

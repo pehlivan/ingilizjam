@@ -2,6 +2,7 @@
 layout: post
 title: "I have done ne demek? Present perfect'i kalıpla öğren: 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 12:40:00 +0300
 description: "I have finished, I have seen, I have been... I have + V3 kalıbı (present perfect) ne demek, nasıl kullanılır? Kural ve 8 örnek cümle."
 ---

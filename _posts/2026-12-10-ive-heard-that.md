@@ -2,6 +2,7 @@
 layout: post
 title: "I've heard that ne demek? 'Duydum ki' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 18:20:00 +0300
 description: "I've heard that ne demek? Başkasından duyduğunuz bir bilgiyi aktarmak için I've heard that kalıbı: kural, 8 örnek cümle ve I heard that farkı."
 ---

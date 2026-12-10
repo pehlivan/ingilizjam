@@ -2,6 +2,7 @@
 layout: post
 title: "There's no need to ne demek? 'Gerek yok' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:09:00 +0300
 description: "There's no need to ne demek? Bir şeyi yapmaya gerek olmadığını söylemek için There's no need to kalıbı: kural, 8 örnek cümle ve don't have to ile farkı."
 ---

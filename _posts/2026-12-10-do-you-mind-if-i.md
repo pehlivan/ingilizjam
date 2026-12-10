@@ -2,6 +2,7 @@
 layout: post
 title: "Do you mind if I ne demek? Kibar izin isteme kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 17:10:00 +0300
 description: "Do you mind if I ne demek, nasıl cevap verilir? Kibarca izin istemek için Do you mind if I kalıbı: kural, 8 örnek cümle ve kafa karıştıran cevaplar."
 ---

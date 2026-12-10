@@ -2,6 +2,7 @@
 layout: post
 title: "There's no way ne demek? 'İmkânı yok' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:04:00 +0300
 description: "There's no way ne demek? Bir şeyin imkânsız olduğunu ya da asla yapmayacağınızı söylemek için There's no way kalıbı: kural, 8 örnek cümle ve No way!"
 ---

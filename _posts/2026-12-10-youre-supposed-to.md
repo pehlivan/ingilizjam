@@ -2,6 +2,7 @@
 layout: post
 title: "You're supposed to ne demek? Kural ve beklenti kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 16:20:00 +0300
 description: "You're supposed to ne demek? Kurallar ve beklentiler hakkında konuşmak için You're supposed to kalıbı: kural, 8 örnek cümle ve You're not supposed to."
 ---

@@ -2,6 +2,7 @@
 layout: post
 title: "I'm dying to ne demek? 'Can atıyorum' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 19:10:00 +0300
 description: "I'm dying to ne demek? Bir şeyi çok istediğinizi anlatan I'm dying to kalıbı: kural, 8 örnek cümle ve I'm dying for kullanımı."
 ---

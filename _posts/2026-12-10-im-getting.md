@@ -2,6 +2,7 @@
 layout: post
 title: "I'm getting ne demek? Değişimi anlatan kalıp ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 13:20:00 +0300
 description: "I'm getting tired, I'm getting better... I'm getting ne demek, nasıl kullanılır? Bir durumun değiştiğini anlatan kalıp ve 8 örnek cümle."
 ---

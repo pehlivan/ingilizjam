@@ -2,6 +2,7 @@
 layout: post
 title: "I was about to ne demek? 'Tam … üzereydim' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 11:20:00 +0300
 description: "I was about to ne demek? Tam bir şeyi yapmak üzereyken olanları anlatan I was about to kalıbı: kural ve 8 örnek cümle."
 ---

@@ -2,6 +2,7 @@
 layout: post
 title: "Do you want me to ne demek? Yardım teklif etme kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:29:00 +0300
 description: "Do you want me to ne demek? Birine bir şey yapmayı teklif etmek için Do you want me to kalıbı: kural, 8 örnek cümle ve daha kibar hali Would you like me to."
 ---

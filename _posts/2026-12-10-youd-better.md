@@ -2,6 +2,7 @@
 layout: post
 title: "You'd better ne demek? Uyarı kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 16:00:00 +0300
 description: "You'd better ne demek? Birini uyarmak ve güçlü tavsiye vermek için You'd better kalıbı: kural, 8 örnek cümle ve You'd better not kullanımı."
 ---

@@ -2,6 +2,7 @@
 layout: post
 title: "I'm trying to ve Are you trying to ne demek? Kullanımı ve 16 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 13:10:00 +0300
 description: "I'm trying to ve Are you trying to ne demek? Bir şeyi yapmaya çalıştığınızı anlatan ve soran kalıplar: kural, 16 örnek cümle ve try to / try -ing farkı."
 ---

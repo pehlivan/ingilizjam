@@ -2,6 +2,7 @@
 layout: post
 title: "Do you like ne demek? Sevip sevmediğini sorma kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 15:10:00 +0300
 description: "Do you like ne demek, Would you like ile farkı ne? Birinin neyi sevdiğini sormak için Do you like kalıbı: kural, 8 örnek cümle ve cevap verme yolları."
 ---

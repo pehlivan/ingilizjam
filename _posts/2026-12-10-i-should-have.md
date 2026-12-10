@@ -2,6 +2,7 @@
 layout: post
 title: "I should have ne demek? Pişmanlık kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 16:50:00 +0300
 description: "I should have + V3 ne demek? Geçmişteki pişmanlıkları anlatan I should have kalıbı: kural, 8 örnek cümle ve I shouldn't have kullanımı."
 ---
