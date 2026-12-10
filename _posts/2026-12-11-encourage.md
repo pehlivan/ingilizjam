@@ -2,6 +2,7 @@
 layout: post
 title: "encourage ne demek? Anlamı, kelime ortakları ve örnek cümleler"
 category: Kelime
+tur: Fiil
 date: 2026-12-11 01:14:24 +0300
 description: "encourage ne demek, nasıl kullanılır? encourage anlamı (teşvik etmek, cesaretlendirmek), okunuşu, en sık kullanılan 8 kelime ortağı (encourage someone to do something, encourage growth…) ve iş İngilizcesinden örnekler."
 ---

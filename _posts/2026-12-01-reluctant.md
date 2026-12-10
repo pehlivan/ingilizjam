@@ -2,6 +2,7 @@
 layout: post
 title: "reluctant: isteksiz olmak"
 category: Kelime
+tur: Sıfat
 date: 2026-12-01
 ---
 **reluctant** (sıfat): isteksiz, gönülsüz.

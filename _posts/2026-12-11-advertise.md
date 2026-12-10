@@ -2,6 +2,7 @@
 layout: post
 title: "advertise ne demek? Anlamı, kelime ortakları ve örnek cümleler"
 category: Kelime
+tur: Fiil
 date: 2026-12-11 01:14:57 +0300
 description: "advertise ne demek, nasıl kullanılır? advertise anlamı (reklam yapmak, ilan vermek), okunuşu, en sık kullanılan 8 kelime ortağı (advertise a product, advertise a job / a position…) ve iş İngilizcesinden örnekler."
 ---

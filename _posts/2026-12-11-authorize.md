@@ -2,6 +2,7 @@
 layout: post
 title: "authorize ne demek? Anlamı, kelime ortakları ve örnek cümleler"
 category: Kelime
+tur: Fiil
 date: 2026-12-11 01:14:53 +0300
 description: "authorize ne demek, nasıl kullanılır? authorize anlamı (yetki vermek, izin vermek), okunuşu, en sık kullanılan 8 kelime ortağı (authorize a payment, authorize someone to do something…) ve iş İngilizcesinden örnekler."
 ---

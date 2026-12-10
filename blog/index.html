@@ -8,14 +8,18 @@ permalink: /blog/
 <h1 style="font-size:clamp(2.2rem,6vw,3.4rem);font-weight:800">Blog</h1>
 <p class="lead">Kelimeler, kalıplar ve ipuçları.</p>
 <div class="filters" id="filters"></div>
+<div class="filters sub" id="subfilters" hidden></div>
 <div>
 {% for post in site.posts %}
-<a class="post-item" href="{{ post.url }}" data-cat="{{ post.category }}"><span class="tag">{{ post.category }}</span><time>{{ post.date | date: "%d.%m.%Y" }}</time><h3>{{ post.title }}</h3><p>{{ post.excerpt | strip_html | truncate: 140 }}</p></a>
+<a class="post-item" href="{{ post.url }}" data-cat="{{ post.category }}" data-tur="{{ post.tur }}"><span class="tag">{{ post.category }}{% if post.tur %} · {{ post.tur }}{% endif %}</span><time>{{ post.date | date: "%d.%m.%Y" }}</time><h3>{{ post.title }}</h3><p>{{ post.excerpt | strip_html | truncate: 140 }}</p></a>
 {% endfor %}
 </div>
 </div></section>
 <script>
-(function(){var items=[].slice.call(document.querySelectorAll('.post-item')),box=document.getElementById('filters'),cats=[];
-items.forEach(function(i){var c=i.dataset.cat;if(c&&cats.indexOf(c)<0)cats.push(c)});
-['Tümü'].concat(cats).forEach(function(c,n){var b=document.createElement('button');b.type='button';b.textContent=c;b.setAttribute('aria-pressed',n===0);b.onclick=function(){[].forEach.call(box.children,function(x){x.setAttribute('aria-pressed',x===b)});items.forEach(function(i){i.hidden=!(n===0||i.dataset.cat===c)})};box.appendChild(b)});})();
+(function(){var items=[].slice.call(document.querySelectorAll('.post-item')),box=document.getElementById('filters'),sub=document.getElementById('subfilters'),cats=[],turs=[],cat=null,tur=null;
+var names={'Fiil':'Fiiller','Sıfat':'Sıfatlar'};
+items.forEach(function(i){var c=i.dataset.cat,t=i.dataset.tur;if(c&&cats.indexOf(c)<0)cats.push(c);if(t&&turs.indexOf(t)<0)turs.push(t)});
+function apply(){items.forEach(function(i){i.hidden=!((!cat||i.dataset.cat===cat)&&(!tur||i.dataset.tur===tur))})}
+function row(el,list,labels,onpick){el.innerHTML='';list.forEach(function(v,n){var b=document.createElement('button');b.type='button';b.textContent=labels[n];b.setAttribute('aria-pressed',n===0);b.onclick=function(){[].forEach.call(el.children,function(x){x.setAttribute('aria-pressed',x===b)});onpick(v)};el.appendChild(b)})}
+row(box,[null].concat(cats),['Tümü'].concat(cats),function(v){cat=v;tur=null;sub.hidden=!(v==='Kelime'&&turs.length);row(sub,[null].concat(turs),['Tüm kelimeler'].concat(turs.map(function(t){return names[t]||t})),function(t){tur=t;apply()});apply()});})();
 </script>

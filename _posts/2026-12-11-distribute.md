@@ -2,6 +2,7 @@
 layout: post
 title: "distribute ne demek? Anlamı, kelime ortakları ve örnek cümleler"
 category: Kelime
+tur: Fiil
 date: 2026-12-11 01:14:28 +0300
 description: "distribute ne demek, nasıl kullanılır? distribute anlamı (dağıtmak), okunuşu, en sık kullanılan 8 kelime ortağı (distribute products, distribute leaflets…) ve iş İngilizcesinden örnekler."
 ---
