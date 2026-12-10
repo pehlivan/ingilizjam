@@ -32,7 +32,7 @@
 {%- elsif page.url == '/' %}
 {"@context":"https://schema.org","@graph":[{"@type":"EducationalOrganization","@id":"{{ '/' | absolute_url }}#org","name":"İngilizJam","url":"{{ '/' | absolute_url }}","description":{{ site.description | jsonify }},"telephone":"+447828796574"},{"@type":"WebSite","@id":"{{ '/' | absolute_url }}#website","name":"İngilizJam","url":"{{ '/' | absolute_url }}","inLanguage":"tr","publisher":{"@id":"{{ '/' | absolute_url }}#org"}}]}
 {%- else %}
-{"@context":"https://schema.org","@type":"{% if page.url == '/blog/' %}Blog{% else %}WebPage{% endif %}","name":{{ seo_title | jsonify }},"description":{{ seo_desc | jsonify }},"url":"{{ seo_url }}","inLanguage":"tr","publisher":{"@type":"Organization","name":"İngilizJam","url":"{{ '/' | absolute_url }}"}}
+{"@context":"https://schema.org","@type":"{% if page.url == '/blog/' %}CollectionPage{% else %}WebPage{% endif %}","name":{{ seo_title | jsonify }},"description":{{ seo_desc | jsonify }},"url":"{{ seo_url }}","inLanguage":"tr","publisher":{"@type":"Organization","name":"İngilizJam","url":"{{ '/' | absolute_url }}"}}
 {%- endif %}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -61,7 +61,10 @@ nav{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{display:flex;align-items:center;gap:10px}.logo img{height:44px;width:auto;border-radius:6px}.logo span{color:var(--jam)}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-weight:500;font-size:.96rem}
 nav ul a{text-decoration:none;color:var(--muted)}nav ul a:hover{color:var(--ink)}
-@media(max-width:760px){nav ul{display:none}}
+nav ul a,.nav-r .btn,.sbtn{white-space:nowrap}
+nav ul{gap:15px;font-size:.92rem;margin:0 14px}.nav-r .btn{padding:11px 18px}
+@media(max-width:1180px){.sbtn span{display:none}.sbtn{padding:9px 11px}}
+@media(max-width:1000px){nav ul{display:none}}
 /* hero */
 .hero{padding:56px 0 72px}
 .hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
@@ -145,20 +148,20 @@ details.answers{margin:12px 0 0;padding:10px 14px;border:1px solid #ddd;border-r
 .in-dlg{max-width:none}.in-dlg .sres{position:static;box-shadow:none;border:0;padding:0;margin-top:10px;max-height:55vh}
 .sclose{position:absolute;top:-46px;right:0;background:transparent;border:0;color:#fff;font-size:2.2rem;line-height:1;cursor:pointer}
 @media(max-width:560px){.nav-r{gap:6px}.sbtn{padding:9px 11px}.sbtn span{display:none}.nav-r .btn{white-space:nowrap;padding:10px 14px;font-size:.9rem}#sdlg{margin-top:150px}}
-footer{padding:26px 0;color:var(--muted);font-size:.9rem;text-align:center}
+footer{padding:26px 0;color:var(--muted);font-size:.9rem;text-align:center;line-height:1.8}footer .proj a{color:var(--jam)}nav a.ext span{font-size:.8em;margin-left:2px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><nav>
 <a class="logo" href="/"><img src="data:image/jpeg;base64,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" alt="" width="40" height="44"><b style="font-weight:inherit">İngiliz<span>Jam</span></b></a>
-<ul><li><a href="/#dene">Kendini dene</a></li><li><a href="/#tarifimiz">Tarifimiz</a></li><li><a href="/#flower">Flower Method</a></li><li><a href="/#programlar">Programlar</a></li><li><a href="/#hakkimizda">Hakkımızda</a></li><li><a href="/blog/">Blog</a></li></ul>
+<ul><li><a href="/#dene">Kendini dene</a></li><li><a href="/#tarifimiz">Tarifimiz</a></li><li><a href="/#flower">Flower Method</a></li><li><a href="/#programlar">Programlar</a></li><li><a href="/#hakkimizda">Hakkımızda</a></li><li><a href="/blog/">Kiler</a></li><li><a class="ext" href="https://pollangu.com" target="_blank" rel="noopener" title="Pollangu, bir İngilizJam projesi">Pollangu<span aria-hidden="true">↗</span></a></li></ul>
 <div class="nav-r"><button class="sbtn" type="button" data-search-open aria-label="Sitede ara" title="Sitede ara (/)"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m20 20-4.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button><a class="btn" href="/#iletisim">Bize ulaşın</a></div>
 </nav></div></header>
 
 {{ content }}
 <dialog id="sdlg" aria-label="Sitede ara"><div class="sdlg-in"><button class="sclose" type="button" aria-label="Kapat">×</button>{% include search.html class="in-dlg" %}</div></dialog>
-<footer>© 2026 İngilizJam · ingilizjam.com</footer>
+<footer>© 2026 İngilizJam · ingilizjam.com<br><span class="proj"><a href="https://pollangu.com" target="_blank" rel="noopener"><b>Pollangu</b></a> bir İngilizJam projesidir.</span></footer>
 <a class="wa" href="https://wa.me/447828796574?text=Merhaba%2C%20%C4%B0ngilizJam%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile yazın">WhatsApp</a>
 <script src="/assets/js/search.js" defer></script>
 </body>
