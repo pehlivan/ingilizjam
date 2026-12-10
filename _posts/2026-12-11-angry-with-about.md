@@ -3,7 +3,7 @@ layout: post
 title: "Angry with mı, angry about mu? Anlamı, edatları ve örnek cümleler"
 category: Kelime
 tur: Sıfat
-date: 2026-12-11 01:25:00 +0300
+date: 2026-12-11 01:39:55 +0300
 description: "angry with ne demek, angry about ne zaman kullanılır? Kişiye kızgınsanız angry with, bir duruma kızgınsanız angry about. 8 örnek cümle, sık yapılan hatalar ve mini test."
 ---
 **angry** (sıfat): kızgın, sinirli
@@ -54,10 +54,10 @@ Kalıp sabit kalır, cümlenin geri kalanı değişir:
 
 ## Benzer kalıplar
 
-- **mad at / about**: kızgın (günlük dil, Amerikan İngilizcesi). *He's mad at me.*
-- **annoyed with / about**: sinirli, canı sıkkın. *I'm annoyed about the noise.*
-- **furious about**: öfkeden deliye dönmüş. *She was furious about the mistake.*
-- **upset about**: üzgün, morali bozuk. *He's upset about the news.*
+- **[mad at / about](/blog/mad-at-about/)**: kızgın (günlük dil, Amerikan İngilizcesi). *He's mad at me.*
+- **[annoyed with / about](/blog/annoyed-with-about-at/)**: sinirli, canı sıkkın. *I'm annoyed about the noise.*
+- **[furious about](/blog/furious-about/)**: öfkeden deliye dönmüş. *She was furious about the mistake.*
+- **[upset about](/blog/upset-about/)**: üzgün, morali bozuk. *He's upset about the news.*
 
 ## İş İngilizcesinde angry
 
