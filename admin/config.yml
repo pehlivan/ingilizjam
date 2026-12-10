@@ -26,7 +26,11 @@ collections:
     format: frontmatter
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     preview_path: "blog/{{filename}}/"
-    sortable_fields: [date, title, category]
+    sortable_fields:
+      fields: [date, title, category]
+      default:
+        field: date
+        direction: descending
     summary: "{{title}} · {{category}} · {{date}}"
     fields:
       - { name: layout, widget: hidden, default: post }
