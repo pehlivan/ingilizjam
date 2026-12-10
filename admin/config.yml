@@ -41,9 +41,9 @@ collections:
         options: [Duyuru, Kelime, Kalıp, İpucu]
         default: Kelime
       - name: tur
-        label: "Alt tür (Kelime: Fiil / Sıfat · Kalıp: Konuşma kalıbı / Phrasal verb)"
+        label: "Alt tür (Kelime: Fiil / Sıfat · Kalıp: Konuşma kalıbı / Phrasal verb / Deyim)"
         widget: select
-        options: [Fiil, Sıfat, Konuşma kalıbı, Phrasal verb]
+        options: [Fiil, Sıfat, Konuşma kalıbı, Phrasal verb, Deyim]
         required: false
       - { name: date, label: Tarih, widget: datetime, format: "YYYY-MM-DD", time_format: false, picker_utc: true }
       - { name: description, label: "Kısa açıklama (Google ve paylaşımlar için, isteğe bağlı)", widget: text, required: false }
