@@ -3,8 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{{ page.title | default: site.title }}</title>
-<meta name="description" content="{{ page.description | default: site.description }}">
+{%- assign seo_title = page.title | default: site.title -%}
+{%- if page.description -%}{%- assign seo_desc = page.description -%}{%- elsif page.excerpt -%}{%- assign seo_desc = page.excerpt | strip_html | normalize_whitespace | truncate: 160 -%}{%- else -%}{%- assign seo_desc = site.description -%}{%- endif -%}
+{%- assign seo_url = page.url | replace: "index.html", "" | absolute_url -%}
+<title>{{ seo_title }}</title>
+<meta name="description" content="{{ seo_desc | escape }}">
+<link rel="canonical" href="{{ seo_url }}">
+<meta name="robots" content="index,follow">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="İngilizJam">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ seo_title | escape }}">
+<meta property="og:description" content="{{ seo_desc | escape }}">
+<meta property="og:url" content="{{ seo_url }}">
+{%- if page.image %}
+<meta property="og:image" content="{{ page.image | absolute_url }}">
+{%- endif %}
+{%- if page.layout == 'post' %}
+<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+{%- if page.category %}<meta property="article:section" content="{{ page.category | escape }}">{% endif %}
+{%- endif %}
+<meta name="twitter:card" content="{% if page.image %}summary_large_image{% else %}summary{% endif %}">
+<meta name="twitter:title" content="{{ seo_title | escape }}">
+<meta name="twitter:description" content="{{ seo_desc | escape }}">
+<script type="application/ld+json">
+{%- if page.layout == 'post' %}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ seo_desc | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}","inLanguage":"tr","url":"{{ seo_url }}","mainEntityOfPage":"{{ seo_url }}",{% if page.category %}"articleSection":{{ page.category | jsonify }},{% endif %}"author":{"@type":"Organization","name":"İngilizJam","url":"{{ '/' | absolute_url }}"},"publisher":{"@type":"Organization","name":"İngilizJam","url":"{{ '/' | absolute_url }}"}}
+{%- elsif page.url == '/' %}
+{"@context":"https://schema.org","@graph":[{"@type":"EducationalOrganization","@id":"{{ '/' | absolute_url }}#org","name":"İngilizJam","url":"{{ '/' | absolute_url }}","description":{{ site.description | jsonify }},"telephone":"+447828796574"},{"@type":"WebSite","@id":"{{ '/' | absolute_url }}#website","name":"İngilizJam","url":"{{ '/' | absolute_url }}","inLanguage":"tr","publisher":{"@id":"{{ '/' | absolute_url }}#org"}}]}
+{%- else %}
+{"@context":"https://schema.org","@type":"{% if page.url == '/blog/' %}Blog{% else %}WebPage{% endif %}","name":{{ seo_title | jsonify }},"description":{{ seo_desc | jsonify }},"url":"{{ seo_url }}","inLanguage":"tr","publisher":{"@type":"Organization","name":"İngilizJam","url":"{{ '/' | absolute_url }}"}}
+{%- endif %}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">

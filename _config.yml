@@ -3,3 +3,8 @@ description: Flower Method ile konuşarak öğrenin. Birebir, grup ve uzaktan İ
 lang: tr
 timezone: Europe/Istanbul
 permalink: /blog/:title/
+url: https://www.ingilizjam.com
+baseurl: ""
+author: İngilizJam
+plugins:
+  - jekyll-sitemap
