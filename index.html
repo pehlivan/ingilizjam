@@ -65,14 +65,14 @@ title: İngilizJam – İngilizceyi bu kavanoza sığdırdık
 
 {% if site.posts.size > 0 %}
 <section id="blog"><div class="wrap">
-<h2>Blogdan</h2>
-<p class="lead">Kelimeler, kalıplar ve ipuçları.</p>
+<h2>Kilerden</h2>
+<p class="lead">İngilizce bilgi bankamız: kelimeler, kalıplar, phrasal verb'ler ve deyimler.</p>
 <div class="cards" style="margin-top:32px">
 {% for post in site.posts limit:3 %}
 <a class="card" href="{{ post.url }}" style="text-decoration:none"><span class="tag">{{ post.category }}</span><h4 style="margin-top:10px">{{ post.title }}</h4><p>{{ post.excerpt | strip_html | truncate: 110 }}</p></a>
 {% endfor %}
 </div>
-<p style="margin-top:22px"><a class="btn ghost" href="/blog/">Tüm yazılar</a></p>
+<p style="margin-top:22px"><a class="btn ghost" href="/blog/">Kilere git</a></p>
 </div></section>
 {% endif %}
 

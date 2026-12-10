@@ -17,8 +17,8 @@ slug:
 
 collections:
   - name: posts
-    label: Blog yazıları
-    label_singular: Blog yazısı
+    label: Kiler yazıları
+    label_singular: Kiler yazısı
     folder: _posts
     create: true
     delete: true
