@@ -2,6 +2,7 @@
 layout: post
 title: "participate ne demek? Anlamı, kelime ortakları ve örnek cümleler"
 category: Kelime
+tur: Fiil
 date: 2026-12-11 01:13:55 +0300
 description: "participate ne demek, nasıl kullanılır? participate anlamı (katılmak), okunuşu, en sık kullanılan 8 kelime ortağı (participate in a meeting, participate in a project…) ve iş İngilizcesinden örnekler."
 ---

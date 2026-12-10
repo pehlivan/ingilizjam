@@ -2,6 +2,7 @@
 layout: post
 title: "structure ne demek? Anlamı, kelime ortakları ve örnek cümleler"
 category: Kelime
+tur: Fiil
 date: 2026-12-11 01:13:25 +0300
 description: "structure ne demek, nasıl kullanılır? structure anlamı (yapılandırmak, düzenlemek), okunuşu, en sık kullanılan 8 kelime ortağı (structure a presentation, structure an essay…) ve iş İngilizcesinden örnekler."
 ---

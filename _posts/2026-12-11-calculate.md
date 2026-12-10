@@ -2,6 +2,7 @@
 layout: post
 title: "calculate ne demek? Anlamı, kelime ortakları ve örnek cümleler"
 category: Kelime
+tur: Fiil
 date: 2026-12-11 01:14:47 +0300
 description: "calculate ne demek, nasıl kullanılır? calculate anlamı (hesaplamak), okunuşu, en sık kullanılan 8 kelime ortağı (calculate the cost, calculate the price…) ve iş İngilizcesinden örnekler."
 ---

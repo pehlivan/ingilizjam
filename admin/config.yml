@@ -40,6 +40,11 @@ collections:
         widget: select
         options: [Duyuru, Kelime, Kalıp, İpucu]
         default: Kelime
+      - name: tur
+        label: "Kelime türü (yalnızca Kelime kategorisi için)"
+        widget: select
+        options: [Fiil, Sıfat]
+        required: false
       - { name: date, label: Tarih, widget: datetime, format: "YYYY-MM-DD", time_format: false, picker_utc: true }
       - { name: description, label: "Kısa açıklama (Google ve paylaşımlar için, isteğe bağlı)", widget: text, required: false }
       - { name: image, label: "Paylaşım görseli (1200×630, isteğe bağlı)", widget: image, required: false }

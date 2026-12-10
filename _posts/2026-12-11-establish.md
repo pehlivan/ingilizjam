@@ -2,6 +2,7 @@
 layout: post
 title: "establish ne demek? Anlamı, kelime ortakları ve örnek cümleler"
 category: Kelime
+tur: Fiil
 date: 2026-12-11 01:14:23 +0300
 description: "establish ne demek, nasıl kullanılır? establish anlamı (kurmak, tesis etmek), okunuşu, en sık kullanılan 8 kelime ortağı (establish a company, establish a relationship…) ve iş İngilizcesinden örnekler."
 ---

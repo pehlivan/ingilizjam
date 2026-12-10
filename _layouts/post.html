@@ -3,12 +3,12 @@ layout: default
 ---
 <article class="wrap post">
 <p><a href="/blog/">← Blog</a></p>
-<span class="tag">{{ page.category }}</span><time>{{ page.date | date: "%d.%m.%Y" }}</time>
+<span class="tag">{{ page.category }}{% if page.tur %} · {{ page.tur }}{% endif %}</span><time>{{ page.date | date: "%d.%m.%Y" }}</time>
 <h1>{{ page.title }}</h1>
 {{ content }}
-{%- assign related = site.posts | where: "category", page.category -%}
+{%- if page.tur -%}{%- assign related = site.posts | where: "tur", page.tur -%}{%- assign rel_label = page.tur | downcase -%}{%- else -%}{%- assign related = site.posts | where: "category", page.category -%}{%- assign rel_label = page.category | downcase -%}{%- endif -%}
 {%- if related.size > 1 %}
-<aside class="related" aria-label="Diğer yazılar"><h2>Diğer {{ page.category | downcase }} yazıları</h2><ul>
+<aside class="related" aria-label="Diğer yazılar"><h2>Diğer {{ rel_label }} yazıları</h2><ul>
 {%- assign idx = 0 -%}
 {%- for p in related -%}{%- if p.url == page.url -%}{%- assign idx = forloop.index0 -%}{%- endif -%}{%- endfor -%}
 {%- assign total = related.size -%}{%- assign count = total | minus: 1 -%}{%- if count > 6 -%}{%- assign count = 6 -%}{%- endif -%}

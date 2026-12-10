@@ -2,6 +2,7 @@
 layout: post
 title: "charge for ne demek? Anlamı, kelime ortakları ve örnek cümleler"
 category: Kelime
+tur: Fiil
 date: 2026-12-11 01:14:43 +0300
 description: "charge for ne demek, nasıl kullanılır? charge for anlamı (ücret almak), okunuşu, en sık kullanılan 8 kelime ortağı (charge for delivery, charge a fee…) ve iş İngilizcesinden örnekler."
 ---
