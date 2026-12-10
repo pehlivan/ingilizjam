@@ -1,0 +1,7 @@
+---
+layout: null
+permalink: /search.json
+sitemap: false
+---
+[{% for p in site.posts %}{"t":{{ p.title | jsonify }},"k":{{ p.title | split: " ne demek" | first | jsonify }},"u":{{ p.url | jsonify }},"c":{{ p.category | jsonify }},"s":{{ p.tur | jsonify }},"d":{{ p.excerpt | strip_html | strip_newlines | truncate: 110 | jsonify }}}{% unless forloop.last %},
+{% endunless %}{% endfor %}]
