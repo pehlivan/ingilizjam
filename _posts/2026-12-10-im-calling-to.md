@@ -2,6 +2,7 @@
 layout: post
 title: "I'm calling to ne demek? Telefonda arama sebebini söyleme kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 20:00:00 +0300
 description: "I'm calling to ne demek? Telefonda neden aradığınızı İngilizce söylemek için I'm calling to kalıbı: kural, 8 örnek cümle ve telefonda işe yarayan cümleler."
 ---

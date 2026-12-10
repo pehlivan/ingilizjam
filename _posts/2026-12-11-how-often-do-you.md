@@ -2,6 +2,7 @@
 layout: post
 title: "How often do you ne demek? Sıklık sorma kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:30:00 +0300
 description: "How often do you ne demek? Bir şeyi ne sıklıkla yaptığını sormak için How often kalıbı: kural, 8 örnek cümle ve sıklık zarflarıyla cevap verme."
 ---

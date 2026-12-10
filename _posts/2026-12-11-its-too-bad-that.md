@@ -2,6 +2,7 @@
 layout: post
 title: "It's too bad that ne demek? 'Çok yazık' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:26:00 +0300
 description: "It's too bad that ne demek? Bir duruma üzüldüğünüzü anlatan It's too bad that kalıbı: kural, 8 örnek cümle ve Too bad! kullanımı."
 ---

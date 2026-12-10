@@ -2,6 +2,7 @@
 layout: post
 title: "I'm thinking of ne demek? '…-mayı düşünüyorum' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 19:30:00 +0300
 description: "I'm thinking of + -ing ne demek? Henüz kesinleşmemiş planlarınızı anlatan I'm thinking of kalıbı: kural, 8 örnek cümle ve thinking about farkı."
 ---

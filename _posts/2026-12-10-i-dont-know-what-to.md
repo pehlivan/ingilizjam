@@ -2,6 +2,7 @@
 layout: post
 title: "I don't know what to ne demek? 'Ne yapacağımı bilmiyorum' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 17:00:00 +0300
 description: "I don't know what to ne demek? Kararsızlığınızı anlatan I don't know what to + fiil kalıbı: kural, 8 örnek cümle ve how to / where to kullanımı."
 ---

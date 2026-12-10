@@ -2,6 +2,7 @@
 layout: post
 title: "Please make sure that ne demek? 'Emin olun' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:07:00 +0300
 description: "Please make sure that ne demek? Birinden bir şeyi kontrol etmesini ya da garanti etmesini istemek için Please make sure kalıbı: kural ve 8 örnek cümle."
 ---

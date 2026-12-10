@@ -2,6 +2,7 @@
 layout: post
 title: "I didn't mean to ne demek? Özür dilerken kullanılan kalıp ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 11:10:00 +0300
 description: "I didn't mean to ne demek? İstemeden yaptığınız bir şey için özür dilemenin en doğal yolu: I didn't mean to kalıbı, kural ve 8 örnek cümle."
 ---

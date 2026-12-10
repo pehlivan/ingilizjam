@@ -2,6 +2,7 @@
 layout: post
 title: "It occurred to me that ne demek? 'Aklıma geldi ki' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 18:10:00 +0300
 description: "It occurred to me that ne demek? Aniden aklınıza gelen bir düşünceyi anlatan kalıp: kural, 8 örnek cümle ve It never occurred to me kullanımı."
 ---

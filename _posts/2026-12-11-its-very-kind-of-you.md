@@ -2,6 +2,7 @@
 layout: post
 title: "It's very kind of you to ne demek? Nazik teşekkür kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:03:00 +0300
 description: "It's very kind of you to ne demek? Birinin inceliğine teşekkür etmek için It's very kind of you to kalıbı: kural, 8 örnek cümle ve That's very kind of you."
 ---

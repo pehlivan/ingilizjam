@@ -2,6 +2,7 @@
 layout: post
 title: "It's time to ne demek? '…-ma vakti' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:20:00 +0300
 description: "It's time to ne demek? Bir şeyi yapma zamanının geldiğini anlatan It's time to kalıbı: kural, 8 örnek cümle ve It's time for farkı."
 ---

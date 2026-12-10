@@ -2,6 +2,7 @@
 layout: post
 title: "I'm + fiil-ing: şu an ne yaptığını İngilizce anlat (8 örnek cümle)"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 13:30:00 +0300
 description: "I'm working, I'm eating gibi cümleler nasıl kurulur? Present continuous'un en pratik hali olan I'm + fiil-ing kalıbı: kural ve 8 örnek cümle."
 ---

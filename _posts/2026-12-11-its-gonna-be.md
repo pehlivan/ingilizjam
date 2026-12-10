@@ -2,6 +2,7 @@
 layout: post
 title: "It's gonna be ne demek? Tahmin kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:23:00 +0300
 description: "It's gonna be ne demek? Bir şeyin nasıl olacağını tahmin etmek için It's gonna be + sıfat kalıbı: kural, 8 örnek cümle ve It's gonna be OK kullanımı."
 ---

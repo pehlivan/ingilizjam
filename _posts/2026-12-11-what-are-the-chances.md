@@ -2,6 +2,7 @@
 layout: post
 title: "What are the chances of ne demek? Olasılık sorma kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:13:00 +0300
 description: "What are the chances of ne demek? Bir şeyin olma ihtimalini sormak için What are the chances of + -ing kalıbı: kural, 8 örnek cümle ve What are the chances!"
 ---

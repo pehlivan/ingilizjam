@@ -2,6 +2,7 @@
 layout: post
 title: "I can't help ne demek? 'Kendimi alamıyorum' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 10:20:00 +0300
 description: "I can't help + -ing ne demek? Kendinize engel olamadığınız durumları anlatan I can't help kalıbı: kural, 8 örnek cümle ve I can't help it."
 ---

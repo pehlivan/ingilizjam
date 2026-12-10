@@ -2,6 +2,7 @@
 layout: post
 title: "If I were you ne demek? 'Senin yerinde olsam' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:24:00 +0300
 description: "If I were you, I would ne demek? Tavsiye vermenin en yumuşak yolu: If I were you kalıbı, kural, 8 örnek cümle ve neden was değil were."
 ---

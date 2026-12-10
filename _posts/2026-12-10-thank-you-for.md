@@ -2,6 +2,7 @@
 layout: post
 title: "Thank you for ne demek? Teşekkür kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 17:50:00 +0300
 description: "Thank you for ne demek, arkasından ne gelir? Teşekkür etmek için Thank you for + isim / -ing kalıbı: kural, 8 örnek cümle ve cevap verme yolları."
 ---

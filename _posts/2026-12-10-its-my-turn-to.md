@@ -2,6 +2,7 @@
 layout: post
 title: "It's my turn to ne demek? 'Sıra bende' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 19:00:00 +0300
 description: "It's my turn to ne demek? Sıranın kimde olduğunu İngilizce söylemek için It's my turn to kalıbı: kural, 8 örnek cümle ve Whose turn is it? sorusu."
 ---

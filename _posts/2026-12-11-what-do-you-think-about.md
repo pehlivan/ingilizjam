@@ -2,6 +2,7 @@
 layout: post
 title: "What do you think about ne demek? Fikir sorma kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-11 00:28:00 +0300
 description: "What do you think about ne demek? Birinin fikrini sormak ve öneri yapmak için What do you think about kalıbı: kural, 8 örnek cümle ve cevap verme yolları."
 ---

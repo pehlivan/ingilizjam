@@ -2,6 +2,7 @@
 layout: post
 title: "You should ne demek? Tavsiye verme kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 16:30:00 +0300
 description: "You should ne demek? Birine tavsiye vermek için You should + fiil kalıbı: kural, 8 örnek cümle ve You shouldn't kullanımı."
 ---

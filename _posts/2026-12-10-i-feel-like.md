@@ -2,6 +2,7 @@
 layout: post
 title: "I feel like ne demek? 'Canım … istiyor' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 10:30:00 +0300
 description: "I feel like ne demek? Canınızın bir şey istediğini anlatan I feel like + -ing kalıbı: kural, 8 örnek cümle ve I feel like'ın diğer anlamı."
 ---

@@ -2,6 +2,7 @@
 layout: post
 title: "Are you into ne demek? İlgi alanını sorma kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 15:50:00 +0300
 description: "Are you into ne demek? Birinin neyle ilgilendiğini sormak için Are you into kalıbı: kural, 8 örnek cümle ve I'm into ile cevap verme."
 ---

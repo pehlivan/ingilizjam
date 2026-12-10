@@ -2,6 +2,7 @@
 layout: post
 title: "I'm not sure if ne demek? 'Emin değilim' kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 17:20:00 +0300
 description: "I'm not sure if ne demek? Emin olmadığınız şeyleri anlatan I'm not sure if kalıbı: kural, 8 örnek cümle ve I'm not sure what / when kullanımı."
 ---

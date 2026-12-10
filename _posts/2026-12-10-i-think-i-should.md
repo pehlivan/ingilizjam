@@ -2,6 +2,7 @@
 layout: post
 title: "I think I should ne demek? Kendine tavsiye kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 18:30:00 +0300
 description: "I think I should ne demek? Yapmanız gerektiğini düşündüğünüz şeyleri anlatan I think I should kalıbı: kural, 8 örnek cümle ve I don't think I should."
 ---

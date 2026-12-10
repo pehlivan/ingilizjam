@@ -2,6 +2,7 @@
 layout: post
 title: "I've decided to ne demek? Kararlarınızı anlatan kalıp ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 11:30:00 +0300
 description: "I've decided to ne demek? Verdiğiniz kararları İngilizce anlatmak için I've decided to kalıbı: kural, 8 örnek cümle ve olumsuz kullanımı."
 ---

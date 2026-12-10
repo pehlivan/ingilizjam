@@ -3,10 +3,10 @@ layout: default
 ---
 <article class="wrap post">
 <p><a href="/blog/">← Blog</a></p>
-<span class="tag">{{ page.category }}{% if page.tur %} · {{ page.tur }}{% endif %}</span><time>{{ page.date | date: "%d.%m.%Y" }}</time>
+<span class="tag">{{ page.category }}{% if page.tur and page.tur != "Konuşma kalıbı" %} · {{ page.tur }}{% endif %}</span><time>{{ page.date | date: "%d.%m.%Y" }}</time>
 <h1>{{ page.title }}</h1>
 {{ content }}
-{%- if page.tur -%}{%- assign related = site.posts | where: "tur", page.tur -%}{%- assign rel_label = page.tur | downcase -%}{%- else -%}{%- assign related = site.posts | where: "category", page.category -%}{%- assign rel_label = page.category | downcase -%}{%- endif -%}
+{%- if page.tur -%}{%- assign related = site.posts | where: "tur", page.tur -%}{%- if page.tur == "Konuşma kalıbı" -%}{%- assign rel_label = "kalıp" -%}{%- elsif page.tur == "Phrasal verb" -%}{%- assign rel_label = "phrasal verb" -%}{%- else -%}{%- assign rel_label = page.tur | downcase -%}{%- endif -%}{%- else -%}{%- assign related = site.posts | where: "category", page.category -%}{%- assign rel_label = page.category | downcase -%}{%- endif -%}
 {%- if related.size > 1 %}
 <aside class="related" aria-label="Diğer yazılar"><h2>Diğer {{ rel_label }} yazıları</h2><ul>
 {%- assign idx = 0 -%}

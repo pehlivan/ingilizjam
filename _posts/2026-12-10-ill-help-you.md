@@ -2,6 +2,7 @@
 layout: post
 title: "I'll help you ne demek? Yardım teklif etme kalıbı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 19:20:00 +0300
 description: "I'll help you ne demek? Birine yardım teklif etmek için I'll help you + fiil kalıbı: kural, 8 örnek cümle ve Can I help you? sorusu."
 ---

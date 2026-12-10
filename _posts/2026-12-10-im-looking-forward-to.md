@@ -2,6 +2,7 @@
 layout: post
 title: "I'm looking forward to ne demek? Kullanımı ve 8 örnek cümle"
 category: Kalıp
+tur: Konuşma kalıbı
 date: 2026-12-10 09:20:00 +0300
 description: "I'm looking forward to ne demek, arkasından ne gelir? Dört gözle beklediğiniz şeyleri anlatan kalıp: -ing kuralı, 8 örnek cümle ve e-postada kullanımı."
 ---
