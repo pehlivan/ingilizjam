@@ -1,5 +1,5 @@
 (function(){
-  var data=null,loading=null,labels={'Fiil':'Fiil','Sıfat':'Sıfat','Phrasal verb':'Phrasal verb','Konuşma kalıbı':'Kalıp'};
+  var data=null,loading=null,labels={'Fiil':'Fiil','Sıfat':'Sıfat','Phrasal verb':'Phrasal verb','Konuşma kalıbı':'Kalıp','Deyim':'Deyim'};
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ı/g,'i').replace(/['’`]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}
   function load(){if(data)return Promise.resolve(data);if(!loading)loading=fetch('/search.json').then(function(r){return r.json()}).then(function(j){data=j.map(function(p){p.nk=norm(p.k);p.nt=norm(p.t);p.nd=norm(p.d);return p});return data});return loading}
   function score(p,q,toks){
