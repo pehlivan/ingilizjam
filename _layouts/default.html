@@ -126,17 +126,11 @@ h1{font-size:clamp(2.5rem,7vw,4.6rem);font-weight:800}
 .quiz{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 /* level test highlight */
 nav ul a.nav-test{background:var(--honey);color:#2a1d05;padding:6px 13px;border-radius:999px;font-weight:700}nav ul a.nav-test:hover{color:#2a1d05;filter:brightness(1.05)}
-.qstrip{display:flex;align-items:center;gap:14px;margin:18px 0 0;max-width:520px;padding:12px 14px;border:2px solid var(--honey);border-radius:18px;background:color-mix(in srgb,var(--honey) 13%,transparent);color:var(--ink);text-decoration:none}
-.qstrip:hover{background:color-mix(in srgb,var(--honey) 24%,transparent)}
-.qs-ic{flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:14px;background:var(--honey);color:#2a1d05;font:800 .95rem/1.05 'Bricolage Grotesque',sans-serif;text-align:center}
-.qs-t{flex:1;min-width:0}.qs-t b{display:block;font-size:1.05rem}.qs-t small{color:var(--muted);font-size:.88rem}
-.qs-go{flex:none;font-weight:700;color:var(--jam);white-space:nowrap}
-@media(max-width:480px){.qs-go{display:none}}
 .quiz{background:var(--honey);color:#2a1d05;border:0;position:relative;overflow:hidden}
 .quiz .qwrap{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
 @media(max-width:860px){.quiz .qwrap{grid-template-columns:1fr;gap:28px}}
 .qtag{display:inline-block;background:#2a1d05;color:#f6d28e;font-weight:700;font-size:.85rem;padding:6px 13px;border-radius:999px;margin-bottom:14px}
-.quiz h2{max-width:14ch;color:#2a1d05}
+.quiz h2{max-width:none;color:#2a1d05}.quiz h2 span{display:inline-block}
 .qintro .lead{color:#4a3510}
 .qfacts{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .qfacts li{border:2px solid rgba(42,29,5,.28);border-radius:999px;padding:6px 13px;font-size:.92rem;font-weight:600}
