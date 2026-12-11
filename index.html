@@ -19,7 +19,7 @@ title: İngilizJam – İngilizceyi bu kavanoza sığdırdık
 
 <section id="dene" class="quiz"><div class="wrap">
 <h2>Kendini dene</h2>
-<p class="lead">10 kısa soru, yaklaşık 2 dakika. Verdiğin cevaplara göre sorular kolaylaşır ya da zorlaşır.</p>
+<p class="lead">15 kısa soru, yaklaşık 3 dakika. Verdiğin cevaplara göre sorular kolaylaşır ya da zorlaşır.</p>
 <div class="qbox" id="qbox" aria-live="polite"><button class="btn" id="qstart" type="button">Teste başla</button></div>
 </div></section>
 
@@ -105,44 +105,35 @@ b.onclick=function(){out.textContent=t;[].forEach.call(box.children,function(x){
 box.appendChild(b);});
 })();
 </script>
+<script src="/assets/js/quiz-data.js"></script>
 <script>
 (function(){
-var Q=[
-[0,"“house” ne demek?",["ev","araba","okul","kapı"]],
-[0,"She ___ a teacher.",["is","are","am","be"]],
-[0,"How ___ are you?",["old","age","years","aged"]],
-[1,"I ___ to the cinema yesterday.",["went","go","gone","going"]],
-[1,"“borrow” ne demek?",["ödünç almak","ödünç vermek","satın almak","çalmak"]],
-[1,"There isn’t ___ milk in the fridge.",["any","some","many","a"]],
-[2,"If it rains tomorrow, we ___ at home.",["will stay","would stay","stayed","stay"]],
-[2,"She has lived here ___ 2015.",["since","for","from","during"]],
-[2,"“achieve” ne demek?",["başarmak","vazgeçmek","reddetmek","ertelemek"]],
-[3,"I wish I ___ more time yesterday.",["had had","had","have had","would have"]],
-[3,"He suggested ___ the meeting.",["postponing","to postpone","postpone","to postponing"]],
-[3,"“reluctant” ne demek?",["isteksiz","hevesli","cömert","sakin"]],
-[4,"Not only ___ late, but he also forgot the documents.",["was he","he was","he is","is he"]],
-[4,"The new policy was met with widespread ___ among staff.",["scepticism","sceptic","sceptical","sceptically"]],
-[4,"“ubiquitous” ne demek?",["her yerde bulunan","nadir bulunan","tehlikeli","eski"]]];
+var D=window.IJ_QUIZ,Q=D.q,N=15;
 var LV=["A1","A2","B1","B2","C1"];
 var MSG=["Başlangıç seviyesindesin. Temelden, konuşarak ve eğlenerek başlamak için doğru yerdesin.","Temel kalıpları biliyorsun. Şimdi onları rahatça konuşmaya dönüştürme zamanı.","Orta seviyedesin. Kendini ifade edebiliyorsun, sıradaki hedef akıcılık ve doğallık.","İyi seviyedesin. İş ve günlük hayatta rahat iletişim kurabilirsin, inceliklere odaklanabiliriz.","İleri seviyedesin. Sınav hazırlığı ve ileri düzey iş İngilizcesi için güçlü bir temelin var."];
-var box=document.getElementById('qbox'),used,L,hist,marks;
-function start(){used=[];L=1;hist=[];marks=[];render()}
-function pick(){var best=null,bd=9;Q.forEach(function(q,i){if(used.indexOf(i)<0){var d=Math.abs(q[0]-L);if(d<bd||(d===bd&&Math.random()<.5)){bd=d;best=i}}});return best}
+var box=document.getElementById('qbox'),used,L,hist,marks,miss;
+function start(){used=[];L=1;hist=[];marks=[];miss=[];render()}
+function pick(){var c=[],bd=9;Q.forEach(function(q,i){if(used.indexOf(i)<0){var d=Math.abs(q[0]-L);if(d<bd){bd=d;c=[i]}else if(d===bd)c.push(i)}});return c[Math.floor(Math.random()*c.length)]}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function link(s,l){return '<a href="/blog/'+s+'/">'+esc(l)+'</a>'}
 function render(){
-if(hist.length>=10)return done();
+if(hist.length>=N)return done();
 var i=pick();used.push(i);var q=Q[i],bar='';
-for(var k=0;k<10;k++){bar+='<i class="'+(marks[k]===1?'ok':marks[k]===0?'no':'')+'"></i>'}
-box.innerHTML='<div class="qbar" aria-hidden="true">'+bar+'</div><div class="qmeta">Soru '+(hist.length+1)+' / 10</div><p class="qtext"></p><div class="opts"></div>';
+for(var k=0;k<N;k++){bar+='<i class="'+(marks[k]===1?'ok':marks[k]===0?'no':'')+'"></i>'}
+box.innerHTML='<div class="qbar" aria-hidden="true">'+bar+'</div><div class="qmeta">Soru '+(hist.length+1)+' / '+N+'</div><p class="qtext"></p><div class="opts"></div>';
 box.querySelector('.qtext').textContent=q[1];
 var o=box.querySelector('.opts');
 shuffle(q[2]).forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=function(){answer(q,t===q[2][0])};o.appendChild(b)});
 }
-function answer(q,ok){hist.push(q[0]);marks.push(ok?1:0);L=Math.max(0,Math.min(4,L+(ok?1:-1)));render()}
+function answer(q,ok){hist.push(q[0]);marks.push(ok?1:0);if(!ok)miss.push(q);L=Math.max(0,Math.min(4,L+(ok?1:-1)));render()}
 function done(){
-var h=hist.slice(-6),avg=h.reduce(function(a,b){return a+b},0)/h.length,idx=Math.max(0,Math.min(4,Math.round(avg))),c=marks.filter(Boolean).length;
-var txt=encodeURIComponent('Merhaba, İngilizJam seviye testini çözdüm. Sonucum: '+LV[idx]+' ('+c+'/10 doğru). Bana uygun programı konuşabilir miyiz?');
-box.innerHTML='<div class="res"><div class="qmeta">Tahmini seviyen</div><b>'+LV[idx]+'</b><p class="lead" style="margin-top:8px">'+MSG[idx]+'</p><p class="qmeta">'+c+' / 10 doğru. Bu kısa bir tahmindir, resmi bir seviye belgesi değildir.</p><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px"><a class="btn" href="https://wa.me/447828796574?text='+txt+'" target="_blank" rel="noopener">Sonucumu WhatsApp’tan gönder</a><button class="btn ghost" type="button" id="qagain">Tekrar dene</button></div></div>';
+var h=hist.slice(-8),avg=h.reduce(function(a,b){return a+b},0)/h.length,idx=Math.max(0,Math.min(4,Math.round(avg))),c=marks.filter(Boolean).length;
+var txt=encodeURIComponent('Merhaba, İngilizJam seviye testini çözdüm. Sonucum: '+LV[idx]+' ('+c+'/'+N+' doğru). Bana uygun programı konuşabilir miyiz?');
+var rec=D.rec[idx].map(function(r){return '<li>'+link(r[0],r[1])+'</li>'}).join('');
+var rev=miss.length?'<details class="qrev"><summary>Yanlış cevapladığın sorular ('+miss.length+')</summary><ol>'+miss.map(function(q){return '<li><span>'+esc(q[1])+'</span> <b>'+esc(q[2][0])+'</b>'+(q[3]?' · '+link(q[3],q[4]+' yazısını oku'):'')+'</li>'}).join('')+'</ol></details>':'';
+box.innerHTML='<div class="res"><div class="qmeta">Tahmini seviyen</div><b>'+LV[idx]+'</b><p class="lead" style="margin-top:8px">'+MSG[idx]+'</p><p class="qmeta">'+c+' / '+N+' doğru. Bu kısa bir tahmindir, resmi bir seviye belgesi değildir.</p><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px"><a class="btn" href="https://wa.me/447828796574?text='+txt+'" target="_blank" rel="noopener">Sonucumu WhatsApp’tan gönder</a><button class="btn ghost" type="button" id="qagain">Tekrar dene</button></div>'
++'<div class="qrec"><h3>'+LV[idx]+' seviyesi için Kavanoz’dan</h3><ul>'+rec+'</ul><a href="/blog/">Kavanozu aç →</a></div>'+rev+'</div>';
 document.getElementById('qagain').onclick=start;
 }
 document.getElementById('qstart').onclick=start;
