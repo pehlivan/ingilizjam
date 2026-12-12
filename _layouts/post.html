@@ -2,10 +2,21 @@
 layout: default
 ---
 <article class="wrap post">
-<p><a href="/blog/">← Kavanoz</a></p>
-<span class="tag">{{ page.category }}{% if page.tur and page.tur != "Konuşma kalıbı" %} · {{ page.tur }}{% endif %}</span><time>{{ page.date | date: "%d.%m.%Y" }}</time>
+<p><a href="/blog/">← Kavanoz</a>{% if page.ders %} · <a href="/gramer/">Gramer dersleri</a>{% endif %}</p>
+<span class="tag">{{ page.category }}{% if page.ders %} · Ders {{ page.ders }}{% endif %}{% if page.tur and page.tur != "Konuşma kalıbı" %} · {{ page.tur }}{% endif %}</span><time>{{ page.date | date: "%d.%m.%Y" }}</time>
 <h1>{{ page.title }}</h1>
 {{ content }}
+{%- if page.ders -%}
+{%- assign lessons = site.posts | where: "category", "Gramer" | sort: "ders" -%}
+{%- assign prevn = page.ders | minus: 1 -%}{%- assign nextn = page.ders | plus: 1 -%}
+{%- assign prev = lessons | where: "ders", prevn | first -%}{%- assign next = lessons | where: "ders", nextn | first -%}
+<div class="lnav" role="navigation" aria-label="Ders gezinme">{% if prev %}<a class="prev" href="{{ prev.url }}"><small>← Önceki ders</small><b>{{ prev.ders }}. {{ prev.kisa }}</b></a>{% else %}<span></span>{% endif %}{% if next %}<a class="next" href="{{ next.url }}"><small>Sonraki ders →</small><b>{{ next.ders }}. {{ next.kisa }}</b></a>{% endif %}</div>
+<aside class="related" aria-label="Bu bölümdeki dersler"><h2>{{ page.bolum }}</h2><ol>
+{%- for p in lessons -%}{%- if p.bolum == page.bolum %}
+<li value="{{ p.ders }}">{% if p.url == page.url %}<b>{{ p.kisa }}</b>{% else %}<a href="{{ p.url }}">{{ p.kisa }}</a>{% endif %}</li>
+{%- endif -%}{%- endfor %}
+</ol><p><a href="/gramer/">Tüm gramer dersleri →</a></p></aside>
+{%- else -%}
 {%- if page.tur -%}{%- assign related = site.posts | where: "tur", page.tur -%}{%- if page.tur == "Konuşma kalıbı" -%}{%- assign rel_label = "kalıp" -%}{%- elsif page.tur == "Phrasal verb" -%}{%- assign rel_label = "phrasal verb" -%}{%- else -%}{%- assign rel_label = page.tur | downcase -%}{%- endif -%}{%- else -%}{%- assign related = site.posts | where: "category", page.category -%}{%- assign rel_label = page.category | downcase -%}{%- endif -%}
 {%- if related.size > 1 %}
 <aside class="related" aria-label="Diğer yazılar"><h2>Diğer {{ rel_label }} yazıları</h2><ul>
@@ -16,6 +27,7 @@ layout: default
 <li><a href="{{ p.url }}">{{ p.title }}</a></li>
 {%- endfor %}
 </ul><p><a href="/blog/">Tüm yazılar →</a></p></aside>
+{%- endif %}
 {%- endif %}
 <div class="postcta"><b>Seviyen nerede?</b><p style="margin:6px 0 14px">15 soruluk kısa testi çöz, sonucunu bize gönder.</p><a class="btn" href="/#dene">Kendini dene</a></div>
 </article>

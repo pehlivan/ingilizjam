@@ -1,0 +1,23 @@
+---
+layout: default
+title: İngilizce gramer dersleri – 55 ders, kolaydan zora | İngilizJam
+description: İngilizJam Kavanoz gramer dersleri. İsimlerden zamanlara, modallardan if cümlelerine 55 İngilizce gramer konusu; Türkçe anlatım, tablolar, Türklerin sık yaptığı hatalar ve alıştırmalarla.
+permalink: /gramer/
+---
+{%- assign lessons = site.posts | where: "category", "Gramer" | sort: "ders" -%}
+{%- assign groups = lessons | group_by: "bolum" -%}
+<section><div class="wrap">
+<p><a href="/blog/">← Kavanoz</a></p>
+<h1 style="font-size:clamp(2.2rem,6vw,3.4rem);font-weight:800">Gramer dersleri</h1>
+<p class="lead">İngilizce grameri kolaydan zora, {{ lessons.size }} derste. Her derste Türkçe anlatım, tablolar, Türklerin en sık yaptığı hatalar, Flower Method ile çiçeklendirilmiş örnek cümleler ve kısa bir alıştırma var.</p>
+{%- for g in groups %}
+<div class="gr-sec">
+<h2>{{ forloop.index }}. {{ g.name }}</h2>
+<ol class="gr-list">
+{%- for p in g.items %}
+<li><a href="{{ p.url }}"><span>{{ p.ders }}</span>{{ p.kisa }}</a></li>
+{%- endfor %}
+</ol>
+</div>
+{%- endfor %}
+</div></section>

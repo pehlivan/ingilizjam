@@ -124,6 +124,12 @@ h1{font-size:clamp(2.5rem,7vw,4.6rem);font-weight:800}
 .contact .btn{background:var(--jam-ink);color:var(--jam)}
 .contact .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.contact .btn.o{background:transparent;color:var(--jam-ink);box-shadow:inset 0 0 0 2px currentColor}.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:#25d366;color:#08331a;font-weight:600;text-decoration:none;padding:12px 18px;border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .quiz{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* grammar lessons */
+.lnav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:36px 0 0}.lnav a{display:block;border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-decoration:none;color:var(--ink);background:var(--surface)}.lnav a:hover{border-color:var(--honey)}.lnav small{display:block;color:var(--muted)}.lnav .next{text-align:right;grid-column:2}.lnav b{display:block;line-height:1.35;margin-top:2px}.lnav small{line-height:1.4}
+@media(max-width:600px){.lnav{grid-template-columns:1fr}.lnav .next{grid-column:1}.lnav>span{display:none}}
+.gr-sec{margin-top:40px}.gr-sec h2{font-size:1.4rem;max-width:none;margin:0 0 12px}.gr-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.gr-list a{display:flex;gap:12px;align-items:baseline;border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-decoration:none;color:var(--ink);background:var(--surface)}.gr-list a:hover{border-color:var(--honey)}.gr-list span{font:800 .95rem 'Bricolage Grotesque',sans-serif;color:var(--jam);min-width:1.6em}
+.gr-banner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px;padding:16px 20px;border:2px solid var(--honey);border-radius:18px;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--honey) 12%,transparent)}.gr-banner b{font-size:1.05rem}.gr-banner span{color:var(--muted)}.gr-banner i{font-style:normal;font-weight:700;color:var(--jam)}
 /* level test highlight */
 nav ul a.nav-test{background:var(--honey);color:#2a1d05;padding:6px 13px;border-radius:999px;font-weight:700}nav ul a.nav-test:hover{color:#2a1d05;filter:brightness(1.05)}
 .quiz{background:var(--honey);color:#2a1d05;border:0;position:relative;overflow:hidden}
