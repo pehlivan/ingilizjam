@@ -38,13 +38,20 @@ collections:
       - name: category
         label: Kategori
         widget: select
-        options: [Duyuru, Kelime, Kalıp, İpucu]
+        options: [Duyuru, Kelime, Kalıp, Gramer, İpucu]
         default: Kelime
       - name: tur
         label: "Alt tür (Kelime: Fiil / Sıfat · Kalıp: Konuşma kalıbı / Phrasal verb / Deyim)"
         widget: select
         options: [Fiil, Sıfat, Konuşma kalıbı, Phrasal verb, Deyim]
         required: false
+      - { name: ders, label: "Ders no (sadece Gramer)", widget: number, value_type: int, required: false }
+      - { name: kisa, label: "Kısa ders adı (sadece Gramer)", widget: string, required: false }
+      - name: bolum
+        label: "Bölüm (sadece Gramer)"
+        widget: select
+        required: false
+        options: ["İsimler, zamirler ve tanımlıklar", "Fiiller ve zamanlar", "Yardımcı fiiller ve modallar", "Fiil yapıları", "Sıfatlar ve zarflar", "Cümle yapıları", "Edatlar ve bağlaçlar", "Yazım ve noktalama"]
       - { name: date, label: Tarih, widget: datetime, format: "YYYY-MM-DD", time_format: false, picker_utc: true }
       - { name: description, label: "Kısa açıklama (Google ve paylaşımlar için, isteğe bağlı)", widget: text, required: false }
       - { name: image, label: "Paylaşım görseli (1200×630, isteğe bağlı)", widget: image, required: false }
