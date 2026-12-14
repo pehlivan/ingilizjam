@@ -1,0 +1,48 @@
+---
+layout: program
+sira: 2
+grup: Mutfaktakiler
+grup_alt: Günlük İngilizce
+kisa: Günlük İngilizjam
+baslik: "Günlük İngilizjam: konuşa konuşa İngilizce"
+title: "Günlük konuşma İngilizcesi kursu: konuşa konuşa öğrenin | İngilizJam"
+description: "Günlük İngilizjam ile seyahatte, alışverişte, restoranda ve sohbette rahatça İngilizce konuşun. Flower Method ile kural ezberlemeden, günlük hayattan kalıplarla."
+permalink: /mutfaktakiler/gunluk-ingilizjam
+ozet: "Konuşa konuşa. Kafede sipariş vermekten yeni biriyle tanışmaya, seyahatte yol sormaktan arkadaşlarla sohbete kadar günlük hayatta İngilizceyi rahatça kullanmak için."
+kavanoz: [id-like-to, can-i-get, how-about, do-you-mind-if-i, im-here-to, get-along, catch-up, sorry-for-about]
+---
+## Günlük İngilizjam kimler için?
+
+Okulda yıllarca İngilizce gördüğü hâlde konuşmaya gelince donup kalanlar, yurt dışına seyahat edecek ya da taşınacak olanlar, dizileri altyazısız izlemek ve yabancı arkadaşlarıyla rahatça sohbet etmek isteyenler için. Kısacası: **İngilizceyi bilmekten çok kullanmak** isteyen herkes için.
+
+## Neler çalışıyoruz?
+
+- **Kendini anlatmak:** Tanışma, iş ve hobiler, gün nasıl geçti, planlar.
+- **Seyahat İngilizcesi:** Havalimanı, otel, yol sorma, ulaşım, sorun çözme.
+- **Restoran, kafe ve alışveriş:** Sipariş vermek, istekte bulunmak, şikâyet etmek, pazarlık.
+- **Sohbet akışı:** Soru sormak, öneri yapmak, katılmak ya da katılmamak, sohbeti sürdürmek.
+- **Duygu ve fikirler:** Sevdiğini, istemediğini, emin olmadığını doğal biçimde söylemek.
+
+## Flower Method ile günlük İngilizce
+
+Günlük hayatta sık kullanılan bir kalıp seçer, onu farklı kelime ve kelime gruplarıyla çiçeklendiririz:
+
+> *I’d like to* … order a coffee · book a table · change my flight · try this on
+
+> *How about* … going for a walk · meeting on Sunday · ordering pizza tonight
+
+Birkaç dakika içinde aynı kalıpla düzinelerce gerçek cümle kurarsınız. Kalıp ağızda yerleştikçe konuşma hızlanır, “acaba doğru mu” kaygısı azalır.
+
+## Ders akışı
+
+İlk derste (**Coming Together**) nerede, kiminle ve ne konuşmak istediğinizi belirleriz. Ardından (**Keeping Together**) her derste konuşma oranı yüksek, oyun gibi akan pratiklerle ilerleriz. Son aşamada (**Working Together**) öğrendiklerinizi kendi hayatınıza taşırsınız; çünkü dil canlıdır ve öğrenmek hayatın akışında devam etmelidir.
+
+## Hangi formatta?
+
+Günlük İngilizjam’i [birebir](/masadakiler/birebir-ingilizjam), arkadaşlarınızla bir [grup](/masadakiler/grup-ingilizjam) kurarak ya da [uzaktan](/masadakiler/uzaktan-ingilizjam) alabilirsiniz. Konuşma pratiği için küçük gruplar çok keyifli ve etkilidir.
+
+## Sık sorulan sorular
+
+<details><summary>Hiç konuşamıyorum, yine de başlayabilir miyim?</summary><p>Evet. Günlük İngilizjam ilk dakikadan konuşturmayı hedefler; seviyenize uygun, kısa ve kolay kalıplarla başlarız.</p></details>
+<details><summary>Gramer de çalışacak mıyız?</summary><p>Gramer, kalıpların içinde ve kullanırken öğrenilir. Merak ettiğiniz konular için Kavanoz’daki <a href="/gramer/">gramer derslerine</a> de göz atabilirsiniz.</p></details>
+<details><summary>Seviyemi nasıl öğrenebilirim?</summary><p>Ana sayfadaki <a href="/#dene">ücretsiz seviye testini</a> 3 dakikada çözebilirsiniz.</p></details>
