@@ -39,7 +39,7 @@ Böylece sınav anında cümle kurmak için düşünmek yerine, fikrinize odakla
 
 ## Hangi formatta?
 
-Sınav hazırlığı kişiye özel ilerlediği için çoğunlukla [birebir](/masadakiler/birebir-ingilizjam) ya da [uzaktan](/masadakiler/uzaktan-ingilizjam) yapılır. Aynı sınava hazırlanan arkadaşlar için [grup](/masadakiler/grup-ingilizjam) dersleri de planlanabilir.
+Sınav hazırlığı kişiye özel ilerlediği için çoğunlukla [online birebir](/masadakiler/birebir-ingilizjam) dersle yapılır. Aynı sınava hazırlanan arkadaşlar için [online grup](/masadakiler/grup-ingilizjam) dersleri, sınav tarihi yaklaşanlar için de bir haftalık yoğun [Kamp İngilizJam](/masadakiler/kamp-ingilizjam) planlanabilir.
 
 ## Sık sorulan sorular
 

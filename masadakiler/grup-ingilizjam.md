@@ -2,13 +2,13 @@
 layout: program
 sira: 5
 grup: Masadakiler
-grup_alt: Grup dersi
+grup_alt: Online grup dersi
 kisa: Grup İngilizJam
-baslik: "Grup İngilizJam: şirketler ve arkadaş grupları için İngilizce"
-title: "Grup İngilizce dersi ve kurumsal İngilizce eğitimi | İngilizJam"
-description: "Grup İngilizJam: aynı şirket çalışanları ve aynı hedefi paylaşan arkadaş grupları için konuşma odaklı İngilizce. Kurumsal İngilizce eğitimi, Flower Method ile."
+baslik: "Grup İngilizJam: şirketler ve arkadaş grupları için online İngilizce"
+title: "Online grup İngilizce dersi ve kurumsal eğitim | İngilizJam"
+description: "Grup İngilizJam: aynı şirket çalışanları ve aynı hedefi paylaşan arkadaş grupları için canlı, online ve konuşma odaklı İngilizce. Flower Method ile kurumsal eğitim."
 permalink: /masadakiler/grup-ingilizjam
-ozet: "Aynı şirket çalışanları veya aynı hedefi paylaşan arkadaş grupları için. Birlikte öğrenmek motivasyonu artırır; grup içinde konuşmak gerçek hayattaki iletişime en yakın pratiktir."
+ozet: "Aynı şirket çalışanları veya aynı hedefi paylaşan arkadaş grupları için. Canlı ve online grup derslerinde birlikte öğrenmek motivasyonu artırır; grup içinde konuşmak gerçek hayattaki iletişime en yakın pratiktir."
 kavanoz: [how-about, follow-up, get-along, join, meet, catch-up, go-over, set-up]
 ---
 ## Grup İngilizJam kimler için?
@@ -23,17 +23,23 @@ kavanoz: [how-about, follow-up, get-along, join, meet, catch-up, go-over, set-up
 - **Motivasyon:** Birlikte başlayan, birlikte devam eder. Grup, düzenli katılımı ve keyfi artırır.
 - **Ortak hedef ve ortak dil:** Şirket gruplarında ekibin kendi sektörü, terminolojisi ve iş senaryoları üzerinde çalışırız.
 
+## Online, canlı ve konuşarak
+
+Grup derslerimiz tamamen online yapılır. Katılımcılar farklı ofislerde, farklı şehirlerde, hatta farklı ülkelerde olsa da aynı derste buluşur; kimse yolda zaman kaybetmez. Ders canlıdır ve konuşma oranı yüksektir. Ekibin online toplantılarda kullandığı dil, doğrudan derste çalışılır:
+
+> *Sorry, could you* … repeat that · share your screen · speak a bit louder · send the link again
+
 ## Kurumlara İngilizce, konuşarak
 
 İngilizJam ailesi olarak Türkiye’nin önde gelen birçok firmasına yabancı dil eğitimi veriyoruz. Şirket gruplarında eğitim öncesinde ekibin ihtiyacını belirler, seviyelere göre grupları oluşturur ve programı şirketin gerçek iş akışına göre kurarız. Amaç, eğitim sonunda değişecek şeyin “**konuşmak**” olmasıdır.
 
 ## Hangi programla?
 
-Grup dersleri, ihtiyaca göre [İş İngilizjam](/mutfaktakiler/is-ingilizjam), [Günlük İngilizjam](/mutfaktakiler/gunluk-ingilizjam) ya da [Sınav İngilizjam](/mutfaktakiler/sinav-ingilizjam) içeriğiyle planlanır. Ekip farklı şehirlerdeyse dersler [uzaktan](/masadakiler/uzaktan-ingilizjam) da yapılabilir.
+Grup dersleri, ihtiyaca göre [İş İngilizjam](/mutfaktakiler/is-ingilizjam), [Günlük İngilizjam](/mutfaktakiler/gunluk-ingilizjam) ya da [Sınav İngilizjam](/mutfaktakiler/sinav-ingilizjam) içeriğiyle planlanır. Ekibin zamanı kısıtlıysa bir haftalık yoğun [Kamp İngilizJam](/masadakiler/kamp-ingilizjam) da bir seçenektir.
 
 ## Flower Method grupta nasıl işler?
 
-Flower Method grup dersinde bir oyuna dönüşür. Ortaya bir kalıp konur, her katılımcı bir yaprak ekler ve 45 saniye içinde masada onlarca farklı cümle dolaşır:
+Flower Method grup dersinde bir oyuna dönüşür. Ortaya bir kalıp konur, her katılımcı bir yaprak ekler ve 45 saniye içinde onlarca farklı cümle dolaşır:
 
 > *Could we* … move the meeting to Friday · go over the numbers again · take a short break · start with the agenda
 
@@ -45,6 +51,6 @@ Herkes hem konuşur hem dinler; kalıp, grubun ortak dili hâline gelir.
 
 ## Sık sorulan sorular
 
+<details><summary>Grup dersleri yüz yüze mi, online mı?</summary><p>Grup derslerimiz tamamen online ve canlı yapılır. Katılımcılar bilgisayar, tablet ya da telefonla, bulundukları yerden derse katılır.</p></details>
 <details><summary>Şirketimiz için grup eğitimi nasıl başlar?</summary><p>İhtiyacınızı ve katılımcı sayısını WhatsApp ya da e-posta ile iletin. Ekibin seviyesini ve hedeflerini belirleyerek size özel bir program öneririz.</p></details>
 <details><summary>Gruptakilerin seviyeleri farklıysa ne olur?</summary><p>Seviye belirleme sonrasında grupları mümkün olduğunca yakın seviyelerden oluşturur, içeriği grubun ortak ihtiyacına göre ayarlarız. Katılımcılar <a href="/#dene">ücretsiz seviye testini</a> önceden çözebilir.</p></details>
-<details><summary>Grup dersleri online da yapılabilir mi?</summary><p>Evet. Ayrıntılar için <a href="/masadakiler/uzaktan-ingilizjam">Uzaktan İngilizJam</a> sayfasına bakabilirsiniz.</p></details>

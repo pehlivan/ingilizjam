@@ -109,8 +109,8 @@ h1{font-size:clamp(2.5rem,7vw,4.6rem);font-weight:800}
 .pl-c{fill:var(--jam);font:800 56px 'Bricolage Grotesque',sans-serif;text-anchor:middle}
 .pl-cap{margin:8px 0 0}.pl-cap b{display:block;font:800 1.6rem 'Bricolage Grotesque',sans-serif}.pl-cap span{color:var(--honey);font-weight:600}
 /* programs */
-.group{margin-top:44px}
-.group h3{font-size:1.5rem;margin-bottom:4px}
+.group{margin-top:44px}.group:first-child{margin-top:0}
+.group h3,.group h2{font-size:1.5rem;margin-bottom:4px;max-width:none}
 .group>p{color:var(--muted);margin:0 0 16px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.cards{grid-template-columns:1fr}}

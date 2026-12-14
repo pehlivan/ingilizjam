@@ -2,13 +2,13 @@
 layout: program
 sira: 4
 grup: Masadakiler
-grup_alt: Birebir ders
+grup_alt: Online birebir ders
 kisa: Birebir İngilizJam
-baslik: "Birebir İngilizJam: size özel İngilizce dersi"
-title: "Birebir İngilizce dersi: size özel program | İngilizJam"
-description: "Birebir İngilizJam: öğrenme hızınıza, hedefinize ve programınıza göre planlanan özel İngilizce dersi. Flower Method ile konuşarak, kural ezberlemeden öğrenin."
+baslik: "Birebir İngilizJam: size özel online İngilizce dersi"
+title: "Online birebir İngilizce dersi: size özel program | İngilizJam"
+description: "Birebir İngilizJam: hedefinize ve temponuza göre planlanan canlı, online özel İngilizce dersi. Flower Method ile konuşarak, kural ezberlemeden öğrenin."
 permalink: /masadakiler/birebir-ingilizjam
-ozet: "Herkesin öğrenme hızı ve nedeni farklıdır. Birebir derslerde program tamamen size göre kurulur: hedefiniz, temponuz, saatleriniz ve ilgi alanlarınız."
+ozet: "Herkesin öğrenme hızı ve nedeni farklıdır. Canlı ve online birebir derslerde program tamamen size göre kurulur: hedefiniz, temponuz, saatleriniz ve ilgi alanlarınız."
 kavanoz: [id-like-to, i-have-done, let-me, how-about, present-simple, will-be-going-to]
 ---
 ## Birebir İngilizJam kimler için?
@@ -22,6 +22,14 @@ Belirli bir hedefi olan ve ona en kısa yoldan ulaşmak isteyenler; grup içinde
 - **En yüksek konuşma süresi:** Derste konuşan kişi sizsiniz; her dakika pratiktir.
 - **Anında geri bildirim:** Hatalarınızı fark eder, doğru kalıbı hemen çiçeklendirerek yerleştiririz.
 - **Esnek planlama:** Ders gün ve saatleri programınıza göre belirlenir.
+
+## Online, canlı ve konuşarak
+
+Birebir derslerimiz tamamen online yapılır. Kayıtlı video değil, eğitmenle gerçek zamanlı bir derstir; yöntem ve konuşma oranı hiç değişmez. Üstelik:
+
+- **Zaman kazanırsınız:** Yol yok; ders bittiğinde zaten evinizde ya da ofisinizdesiniz.
+- **Her yerden katılırsınız:** Seyahatte, farklı bir şehirde ya da yurt dışında derse devam edebilirsiniz.
+- **Gerçek hayata yakın pratik yaparsınız:** Online toplantılar artık iş hayatının parçası; derste kullandığınız dil doğrudan Zoom ve Teams görüşmelerinize taşınır.
 
 ## Hangi programla?
 
@@ -41,6 +49,7 @@ Yapraklar sizin cümleleriniz olduğu için kalıp hem daha hızlı öğrenilir 
 
 ## Sık sorulan sorular
 
-<details><summary>Birebir dersler yüz yüze mi, online mı?</summary><p>İkisi de mümkün. Online tercih ediyorsanız <a href="/masadakiler/uzaktan-ingilizjam">Uzaktan İngilizJam</a> sayfasına göz atabilirsiniz.</p></details>
+<details><summary>Dersler yüz yüze mi, online mı?</summary><p>Birebir derslerimiz tamamen online ve canlı yapılır. Bilgisayar, tablet ya da telefonla katılabilirsiniz.</p></details>
 <details><summary>Ders saatlerini ben mi belirlerim?</summary><p>Evet, birebir derslerde gün ve saat programınıza göre birlikte belirlenir.</p></details>
+<details><summary>Kısa sürede yoğun bir eğitim alabilir miyim?</summary><p>Zamanınız kısıtlıysa bir haftada 40 saatlik <a href="/masadakiler/kamp-ingilizjam">Kamp İngilizJam</a> programına göz atabilirsiniz.</p></details>
 <details><summary>İlk derse nasıl başlarım?</summary><p>WhatsApp ya da e-posta ile hedefinizi yazın; isterseniz önce <a href="/#dene">seviye testini</a> çözüp sonucunuzu da gönderin.</p></details>

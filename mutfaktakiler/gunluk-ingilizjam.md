@@ -39,7 +39,7 @@ Birkaç dakika içinde aynı kalıpla düzinelerce gerçek cümle kurarsınız. 
 
 ## Hangi formatta?
 
-Günlük İngilizjam’i [birebir](/masadakiler/birebir-ingilizjam), arkadaşlarınızla bir [grup](/masadakiler/grup-ingilizjam) kurarak ya da [uzaktan](/masadakiler/uzaktan-ingilizjam) alabilirsiniz. Konuşma pratiği için küçük gruplar çok keyifli ve etkilidir.
+Günlük İngilizjam’i [online birebir](/masadakiler/birebir-ingilizjam) dersle ya da arkadaşlarınızla bir [online grup](/masadakiler/grup-ingilizjam) kurarak alabilirsiniz. Konuşma pratiği için küçük gruplar çok keyifli ve etkilidir. Kısa sürede yoğun pratik isterseniz [Kamp İngilizJam](/masadakiler/kamp-ingilizjam) de bir seçenek.
 
 ## Sık sorulan sorular
 

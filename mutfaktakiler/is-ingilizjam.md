@@ -39,7 +39,7 @@ Eğitim, İngilizJam’in üç adımlık tarifiyle ilerler: **Coming Together** 
 
 ## Hangi formatta?
 
-İş İngilizjam’i [birebir](/masadakiler/birebir-ingilizjam), şirket içi [grup](/masadakiler/grup-ingilizjam) ya da [uzaktan](/masadakiler/uzaktan-ingilizjam) alabilirsiniz. Aynı ekipte çalışanlar için grup dersleri, ortak terminoloji ve ortak toplantı pratiği açısından özellikle verimlidir.
+İş İngilizjam’i [online birebir](/masadakiler/birebir-ingilizjam) ya da şirket içi [online grup](/masadakiler/grup-ingilizjam) dersleriyle alabilirsiniz. Aynı ekipte çalışanlar için grup dersleri, ortak terminoloji ve ortak toplantı pratiği açısından özellikle verimlidir. Zamanınız kısıtlıysa bir haftalık, 40 saatlik [Kamp İngilizJam](/masadakiler/kamp-ingilizjam) ile yoğun bir başlangıç yapabilirsiniz.
 
 ## Sık sorulan sorular
 
