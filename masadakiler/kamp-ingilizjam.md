@@ -37,13 +37,15 @@ Kampın her günü belirli kalıplar ve temalar etrafında kurulur. Bir kalıp o
 
 Gün içinde aynı kalıp sunumda, sohbette, rol çalışmasında ve oyunlarda karşınıza çıkar. Akşam olduğunda artık sizin kalıbınızdır.
 
+
+Yöntemin nasıl uygulandığını ve üç adımlık tarifimizi [Flower Method](/flower-method/) sayfasında ayrıntılı olarak bulabilirsiniz.
 ## Kampta neler çalışıyoruz?
 
 İçerik, katılımcıların hedefine göre belirlenir:
 
-- [İş İngilizjam](/mutfaktakiler/is-ingilizjam) içeriğiyle toplantı, e-posta, sunum ve müzakere,
-- [Günlük İngilizjam](/mutfaktakiler/gunluk-ingilizjam) içeriğiyle seyahat, sohbet ve günlük hayat,
-- [Sınav İngilizjam](/mutfaktakiler/sinav-ingilizjam) içeriğiyle yoğun sınav hazırlığı.
+- [İş İngilizJam](/mutfaktakiler/is-ingilizjam) içeriğiyle toplantı, e-posta, sunum ve müzakere,
+- [Günlük İngilizJam](/mutfaktakiler/gunluk-ingilizjam) içeriğiyle seyahat, sohbet ve günlük hayat,
+- [Sınav İngilizJam](/mutfaktakiler/sinav-ingilizjam) içeriğiyle yoğun sınav hazırlığı.
 
 ## Kamp akışı
 

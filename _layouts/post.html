@@ -29,5 +29,7 @@ layout: default
 </ul><p><a href="/blog/">Tüm yazılar →</a></p></aside>
 {%- endif %}
 {%- endif %}
-<div class="postcta"><b>Seviyen nerede?</b><p style="margin:6px 0 14px">15 soruluk kısa testi çöz, sonucunu bize gönder.</p><a class="btn" href="/#dene">Kendini dene</a></div>
+<div class="postcta"><b>Seviyen nerede?</b><p style="margin:6px 0 14px">15 soruluk kısa testi çöz, sonucunu bize gönder.</p><a class="btn" href="/#dene">Kendini dene</a>
+{%- if page.category == "Gramer" -%}{%- assign pl = "/mutfaktakiler/sinav-ingilizjam" -%}{%- assign pt = "TOEFL ve IELTS hazırlığı" -%}{%- elsif page.category == "Kelime" -%}{%- assign pl = "/mutfaktakiler/is-ingilizjam" -%}{%- assign pt = "İş İngilizcesi" -%}{%- else -%}{%- assign pl = "/mutfaktakiler/gunluk-ingilizjam" -%}{%- assign pt = "Günlük konuşma İngilizcesi" -%}{%- endif %}
+<p class="more-prog">Konuşarak öğrenmek için: <a href="{{ pl }}">{{ pt }}</a> · <a href="/masadakiler/birebir-ingilizjam">Online birebir ders</a> · <a href="/masadakiler/grup-ingilizjam">Online grup dersi</a> · <a href="/masadakiler/kamp-ingilizjam">İngilizce kampı</a></p></div>
 </article>

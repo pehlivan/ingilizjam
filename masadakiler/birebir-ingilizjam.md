@@ -13,7 +13,7 @@ kavanoz: [id-like-to, i-have-done, let-me, how-about, present-simple, will-be-go
 ---
 ## Birebir İngilizJam kimler için?
 
-Belirli bir hedefi olan ve ona en kısa yoldan ulaşmak isteyenler; grup içinde konuşmaya çekinenler; yoğun ve değişken bir programı olanlar; iş, seyahat ya da sınav gibi çok özel bir ihtiyaca odaklanmak isteyenler için. **İhtiyacınıza en iyi cevap veren yöntem** birebir derstir.
+Belirli bir hedefi olan ve ona en kısa yoldan ulaşmak isteyenler; grup içinde konuşmaya çekinenler; yoğun ve değişken bir programı olanlar; iş, seyahat ya da sınav gibi çok özel bir ihtiyaca odaklanmak isteyenler için. **İhtiyacınıza en iyi cevap veren yöntem** birebir derstir. Eğitime geçmeden önce ihtiyacınızı tam olarak anlar, bu ihtiyaca yönelik bir program çıkarır ve dersleri bu programa göre uygularız.
 
 ## Birebir dersin avantajları
 
@@ -33,7 +33,7 @@ Birebir derslerimiz tamamen online yapılır. Kayıtlı video değil, eğitmenle
 
 ## Hangi programla?
 
-Birebir derslerde tüm mutfak açıktır: [İş İngilizjam](/mutfaktakiler/is-ingilizjam), [Günlük İngilizjam](/mutfaktakiler/gunluk-ingilizjam) ya da [Sınav İngilizjam](/mutfaktakiler/sinav-ingilizjam). İsterseniz bunları birleştirip size özel bir tarif de hazırlayabiliriz.
+Birebir derslerde tüm mutfak açıktır: [İş İngilizJam](/mutfaktakiler/is-ingilizjam), [Günlük İngilizJam](/mutfaktakiler/gunluk-ingilizjam) ya da [Sınav İngilizJam](/mutfaktakiler/sinav-ingilizjam). İsterseniz bunları birleştirip size özel bir tarif de hazırlayabiliriz.
 
 ## Flower Method birebir derste nasıl işler?
 
@@ -43,6 +43,8 @@ Size en çok lazım olan kalıplarla başlarız. Bir kalıbı ortaya koyar, yapr
 
 Yapraklar sizin cümleleriniz olduğu için kalıp hem daha hızlı öğrenilir hem de daha uzun süre akılda kalır.
 
+
+Yöntemin nasıl uygulandığını ve üç adımlık tarifimizi [Flower Method](/flower-method/) sayfasında ayrıntılı olarak bulabilirsiniz.
 ## Ders akışı
 
 **Coming Together:** İlk derste yöntemi anlatır, hedeflerinizi ve endişelerinizi konuşuruz. **Keeping Together:** Düzenli derslerle yoğun bir pratik dönemine gireriz. **Working Together:** İngilizceyi kendi hayatınızda kullanmaya başlarsınız; biz de yol arkadaşınız olarak yanınızda kalırız.

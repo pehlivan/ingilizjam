@@ -3,17 +3,19 @@ layout: program
 sira: 1
 grup: Mutfaktakiler
 grup_alt: İş İngilizcesi
-kisa: İş İngilizjam
-baslik: "İş İngilizjam: toplantı, e-posta ve sunum İngilizcesi"
+kisa: İş İngilizJam
+baslik: "İş İngilizJam: toplantı, e-posta ve sunum İngilizcesi"
 title: "İş İngilizcesi kursu: toplantı, e-posta ve sunum | İngilizJam"
-description: "İş İngilizjam ile toplantıda konuşun, e-postayı rahat yazın, sunumu İngilizce yapın. Flower Method ile kural ezberlemeden, iş hayatından kalıplarla İş İngilizcesi."
+description: "İş İngilizJam ile toplantıda konuşun, e-postayı rahat yazın, sunumu İngilizce yapın. Flower Method ile kural ezberlemeden, iş hayatından kalıplarla İş İngilizcesi."
 permalink: /mutfaktakiler/is-ingilizjam
 ozet: "“Let’s continue in English.” cümlesi toplantıda söylendiğinde susmak yerine konuşmaya devam edebilmeniz için. Toplantı, e-posta, telefon ve sunum İngilizcesini gerçek iş durumlarıyla, konuşarak çalışıyoruz."
 kavanoz: [follow-up, im-calling-to, im-looking-forward-to, let-me, reach-out, set-up, go-over, point-out]
 ---
-## İş İngilizjam kimler için?
+## İş İngilizJam kimler için?
 
-İngilizceyi okuyup anlayan ama toplantıda söz almakta zorlanan, e-postayı yazmadan önce defalarca çeviriye bakan, yabancı bir müşteriyle telefonda konuşmak gerektiğinde gerilen herkes için. Gramer bilginiz olabilir; eksik olan çoğu zaman o bilgiyi **iş anında, hızlıca kullanmak**tır. İş İngilizjam tam olarak bu boşluğu kapatır.
+İngilizceyi okuyup anlayan ama toplantıda söz almakta zorlanan, e-postayı yazmadan önce defalarca çeviriye bakan, yabancı bir müşteriyle telefonda konuşmak gerektiğinde gerilen herkes için. Gramer bilginiz olabilir; eksik olan çoğu zaman o bilgiyi **iş anında, hızlıca kullanmak**tır. İş İngilizJam tam olarak bu boşluğu kapatır.
+
+Bir mülakatın en gergin anını düşünün: kitaplar dolusu gramer ve kelime bilginiz var, ama ağzınızdan basit bir “Okay” bile çıkmıyor. Sadece heyecandan mı? Küçük bir payı var, ama asıl sebep bu değil. Konuşamıyorsunuz, çünkü daha önce hiç gerçekten denemediniz. İngilizce okul sıralarında bir alışkanlık hâline gelmediği için yazarken ya da okurken zorlanmasanız bile konuşurken kelimeler dilinizin ucuna gelmiyor. **Artık gelecek.**
 
 ## Neler çalışıyoruz?
 
@@ -33,13 +35,15 @@ Bir kalıbı ortaya koyar, etrafını iş hayatından yapraklarla doldururuz. Te
 
 Böylece kalıp ezberlenmez, kullanıla kullanıla yerleşir. Toplantıda aklınıza ilk gelen cümle Türkçesinden çevrilmiş değil, doğrudan İngilizce olur.
 
+
+Yöntemin nasıl uygulandığını ve üç adımlık tarifimizi [Flower Method](/flower-method/) sayfasında ayrıntılı olarak bulabilirsiniz.
 ## Ders akışı
 
 Eğitim, İngilizJam’in üç adımlık tarifiyle ilerler: **Coming Together** ile ihtiyaçlarınızı ve hedefinizi konuşuruz, **Keeping Together** ile yoğun pratik yaparız, **Working Together** ile öğrendiklerinizi gerçek işinize taşırız. Dersler sizin sektörünüze, rolünüze ve sık yaşadığınız durumlara göre şekillenir: kendi e-postalarınız, kendi sunumlarınız ve kendi toplantı senaryolarınız üzerinden çalışırız.
 
 ## Hangi formatta?
 
-İş İngilizjam’i [online birebir](/masadakiler/birebir-ingilizjam) ya da şirket içi [online grup](/masadakiler/grup-ingilizjam) dersleriyle alabilirsiniz. Aynı ekipte çalışanlar için grup dersleri, ortak terminoloji ve ortak toplantı pratiği açısından özellikle verimlidir. Zamanınız kısıtlıysa bir haftalık, 40 saatlik [Kamp İngilizJam](/masadakiler/kamp-ingilizjam) ile yoğun bir başlangıç yapabilirsiniz.
+İş İngilizJam’i [online birebir](/masadakiler/birebir-ingilizjam) ya da şirket içi [online grup](/masadakiler/grup-ingilizjam) dersleriyle alabilirsiniz. Aynı ekipte çalışanlar için grup dersleri, ortak terminoloji ve ortak toplantı pratiği açısından özellikle verimlidir. Zamanınız kısıtlıysa bir haftalık, 40 saatlik [Kamp İngilizJam](/masadakiler/kamp-ingilizjam) ile yoğun bir başlangıç yapabilirsiniz.
 
 ## Sık sorulan sorular
 
