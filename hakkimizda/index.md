@@ -54,7 +54,7 @@ Kurumsal eğitimlerde ders materyalleri, ödevler ve değerlendirme sistemleri e
 
 <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLPJRdOcYu4xmVuNsXxIXOgZG4euZpgfSr" title="90 Saniyede İngilizce video serisi" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[90 Saniyede İngilizce oynatma listesini YouTube’da izleyin](https://www.youtube.com/playlist?list=PLPJRdOcYu4xmVuNsXxIXOgZG4euZpgfSr)
+[90 Saniyede İngilizce oynatma listesini YouTube’da izleyin](https://www.youtube.com/playlist?list=PLPJRdOcYu4xmVuNsXxIXOgZG4euZpgfSr) · [YouTube kanalımız: @İngilizJam](https://www.youtube.com/@%C4%B0ngilizJam)
 
 ## Eğitim
 
