@@ -21,6 +21,8 @@ kavanoz: [how-about, follow-up, get-along, join, meet, catch-up, go-over, set-up
 
 - **Gerçek iletişim:** Grup içinde konuşmak; söz almak, dinlemek, katılmak ve tartışmak demektir. Tıpkı toplantılarda ve sohbetlerde olduğu gibi.
 - **Motivasyon:** Birlikte başlayan, birlikte devam eder. Grup, düzenli katılımı ve keyfi artırır.
+- **Küçük gruplar:** Gruplarımız en fazla 6 kişiden oluşur. Yöntemimiz konuşmaya ve karşılıklı soru-cevaba dayandığı için, her katılımcının derste yeterince cümle kurması gerekir.
+- **Seviyeye göre sınıflar:** Eğitim öncesinde seviye belirleme yapar, sınıfları buna göre oluştururuz. Böylece dersin uyumu ve akışı bozulmaz.
 - **Ortak hedef ve ortak dil:** Şirket gruplarında ekibin kendi sektörü, terminolojisi ve iş senaryoları üzerinde çalışırız.
 
 ## Online, canlı ve konuşarak
@@ -31,11 +33,11 @@ Grup derslerimiz tamamen online yapılır. Katılımcılar farklı ofislerde, fa
 
 ## Kurumlara İngilizce, konuşarak
 
-İngilizJam ailesi olarak Türkiye’nin önde gelen birçok firmasına yabancı dil eğitimi veriyoruz. Şirket gruplarında eğitim öncesinde ekibin ihtiyacını belirler, seviyelere göre grupları oluşturur ve programı şirketin gerçek iş akışına göre kurarız. Amaç, eğitim sonunda değişecek şeyin “**konuşmak**” olmasıdır.
+İngilizJam ailesi olarak Türkiye’nin önde gelen birçok firmasına yabancı dil eğitimi veriyoruz; Vodafone, Eti, GroupM, Renault, Volkswagen Finans ve Opet bunlardan bazıları ([tüm referanslarımız](/hakkimizda/#referanslar)). Şirket gruplarında eğitim öncesinde ekibin ihtiyacını belirler, seviyelere göre grupları oluşturur ve programı şirketin gerçek iş akışına göre kurarız. Amaç, eğitim sonunda değişecek şeyin “**konuşmak**” olmasıdır.
 
 ## Hangi programla?
 
-Grup dersleri, ihtiyaca göre [İş İngilizjam](/mutfaktakiler/is-ingilizjam), [Günlük İngilizjam](/mutfaktakiler/gunluk-ingilizjam) ya da [Sınav İngilizjam](/mutfaktakiler/sinav-ingilizjam) içeriğiyle planlanır. Ekibin zamanı kısıtlıysa bir haftalık yoğun [Kamp İngilizJam](/masadakiler/kamp-ingilizjam) da bir seçenektir.
+Grup dersleri, ihtiyaca göre [İş İngilizJam](/mutfaktakiler/is-ingilizjam), [Günlük İngilizJam](/mutfaktakiler/gunluk-ingilizjam) ya da [Sınav İngilizJam](/mutfaktakiler/sinav-ingilizjam) içeriğiyle planlanır. Ekibin zamanı kısıtlıysa bir haftalık yoğun [Kamp İngilizJam](/masadakiler/kamp-ingilizjam) da bir seçenektir.
 
 ## Flower Method grupta nasıl işler?
 
@@ -45,6 +47,8 @@ Flower Method grup dersinde bir oyuna dönüşür. Ortaya bir kalıp konur, her 
 
 Herkes hem konuşur hem dinler; kalıp, grubun ortak dili hâline gelir.
 
+
+Yöntemin nasıl uygulandığını ve üç adımlık tarifimizi [Flower Method](/flower-method/) sayfasında ayrıntılı olarak bulabilirsiniz.
 ## Ders akışı
 
 **Coming Together:** Grupla tanışır, yöntemi anlatır, hedefleri ve seviyeleri belirleriz. **Keeping Together:** Düzenli, konuşma oranı yüksek derslerle grup olarak ilerleriz. **Working Together:** Ekip, öğrendiklerini işte ve hayatta birlikte kullanmaya başlar. Henry Ford’un dediği gibi: *“Coming together is a beginning; keeping together is progress; working together is success.”*

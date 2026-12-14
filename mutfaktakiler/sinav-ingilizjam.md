@@ -3,17 +3,19 @@ layout: program
 sira: 3
 grup: Mutfaktakiler
 grup_alt: Sınav İngilizcesi
-kisa: Sınav İngilizjam
-baslik: "Sınav İngilizjam: TOEFL, IELTS ve Proficiency hazırlığı"
+kisa: Sınav İngilizJam
+baslik: "Sınav İngilizJam: TOEFL, IELTS ve Proficiency hazırlığı"
 title: "TOEFL, IELTS ve Proficiency hazırlık kursu | İngilizJam"
-description: "Sınav İngilizjam ile TOEFL, IELTS ve Proficiency sınavlarına hazırlanın. Speaking ve writing odaklı, hedef puana göre planlanan hazırlık."
+description: "Sınav İngilizJam ile TOEFL, IELTS ve Proficiency sınavlarına hazırlanın. Speaking ve writing odaklı, hedef puana göre planlanan hazırlık."
 permalink: /mutfaktakiler/sinav-ingilizjam
 ozet: "TOEFL, IELTS ve Proficiency hazırlığı. Sınav formatını tanıyarak, en çok zorlanılan speaking ve writing bölümlerinde konuşarak ve yazarak hedef puanınıza çalışıyoruz."
 kavanoz: [present-perfect-vs-past-simple, conditionals-second-third, passive-voice, relative-clauses, reported-speech, conjunctive-adverbs, subordinating-conjunctions, gerund-or-infinitive]
 ---
-## Sınav İngilizjam kimler için?
+## Sınav İngilizJam kimler için?
 
 Yurt dışında okumak ya da çalışmak için **IELTS** veya **TOEFL** puanına ihtiyaç duyanlar, üniversitede hazırlık atlamak için **Proficiency** sınavına girecek olanlar ve belirli bir hedef puana belirli bir tarihe kadar ulaşması gerekenler için.
+
+Sınavlar, hele ki ana dilimizde olmayanlar, insanın canını sıkabilir. Ama buna gerek yok: her sınavın bir yöntemi vardır ve doğru destekle bu yöntemler kolayca öğrenilir.
 
 ## Neler çalışıyoruz?
 
@@ -33,6 +35,8 @@ Sınavda en çok puan kaybettiren şey, bilinen yapıların baskı altında kull
 
 Böylece sınav anında cümle kurmak için düşünmek yerine, fikrinize odaklanabilirsiniz.
 
+
+Yöntemin nasıl uygulandığını ve üç adımlık tarifimizi [Flower Method](/flower-method/) sayfasında ayrıntılı olarak bulabilirsiniz.
 ## Ders akışı
 
 **Coming Together** aşamasında hedef sınavınızı, hedef puanınızı ve sınav tarihinizi konuşur, mevcut seviyenizi belirleriz. **Keeping Together** aşaması triatlon gibidir: düzenli deneme, geri bildirim ve tekrar. **Working Together** aşamasında sınav koşullarına yakın pratiklerle son hazırlığı yaparız.
