@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{%- assign programs = site.pages | where: "layout", "program" | sort: "sira" -%}
+{%- assign wa = "Merhaba, " | append: page.kisa | append: " hakkında bilgi almak istiyorum." | url_encode | replace: "+", "%20" -%}
+<main class="prog">
+<section class="prog-hero"><div class="wrap">
+<nav class="crumb" aria-label="Sayfa yolu"><a href="/">Ana sayfa</a> <span aria-hidden="true">›</span> <a href="/#programlar">Programlar</a> <span aria-hidden="true">›</span> <span>{{ page.grup }}</span></nav>
+<span class="tag">{{ page.grup }} · {{ page.grup_alt }}</span>
+<h1>{{ page.baslik }}</h1>
+<p class="lead">{{ page.ozet }}</p>
+<div class="cta"><a class="btn" href="https://wa.me/447828796574?text={{ wa }}" target="_blank" rel="noopener">WhatsApp’tan bilgi alın</a><a class="btn ghost" href="/#dene">Seviyeni test et</a></div>
+</div></section>
+<section class="prog-body"><div class="wrap prog-grid">
+<article class="prog-text">
+{{ content }}
+</article>
+<aside class="prog-side">
+{%- if page.kavanoz %}
+<div class="prog-box"><h2>Kavanoz’dan başlayın</h2><ul>
+{%- for s in page.kavanoz -%}{%- assign u = "/blog/" | append: s | append: "/" -%}{%- assign p = site.posts | where: "url", u | first -%}{%- if p %}
+<li><a href="{{ p.url }}">{% if p.kisa %}{{ p.kisa }}{% else %}{{ p.title | split: " ne demek" | first }}{% endif %}</a></li>
+{%- endif -%}{%- endfor %}
+</ul><p><a href="/blog/">Tüm Kavanoz →</a></p></div>
+{%- endif %}
+<div class="prog-box"><h2>Diğer programlar</h2>
+{%- assign gruplar = programs | group_by: "grup" -%}
+{%- for g in gruplar %}
+<h3>{{ g.name }}</h3><ul>
+{%- for p in g.items %}
+<li>{% if p.url == page.url %}<b>{{ p.kisa }}</b>{% else %}<a href="{{ p.url }}">{{ p.kisa }}</a>{% endif %}</li>
+{%- endfor %}
+</ul>
+{%- endfor %}
+</div>
+</aside>
+</div></section>
+<section class="contact"><div class="wrap">
+<h2>İlk ders bir tadımlık</h2>
+<p>Hedefinizi yazın, {{ page.kisa }} programını size göre birlikte planlayalım.</p>
+<div class="row">
+<a class="btn" href="https://wa.me/447828796574?text={{ wa }}" target="_blank" rel="noopener">WhatsApp’tan yazın</a>
+<a class="btn o" href="mailto:info@ingilizjam.com">info@ingilizjam.com</a>
+</div>
+</div></section>
+</main>

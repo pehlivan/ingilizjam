@@ -1,0 +1,48 @@
+---
+layout: program
+sira: 3
+grup: Mutfaktakiler
+grup_alt: Sınav İngilizcesi
+kisa: Sınav İngilizjam
+baslik: "Sınav İngilizjam: TOEFL, IELTS ve Proficiency hazırlığı"
+title: "TOEFL, IELTS ve Proficiency hazırlık kursu | İngilizJam"
+description: "Sınav İngilizjam ile TOEFL, IELTS ve Proficiency sınavlarına hazırlanın. Speaking ve writing odaklı, hedef puana göre planlanan hazırlık."
+permalink: /mutfaktakiler/sinav-ingilizjam
+ozet: "TOEFL, IELTS ve Proficiency hazırlığı. Sınav formatını tanıyarak, en çok zorlanılan speaking ve writing bölümlerinde konuşarak ve yazarak hedef puanınıza çalışıyoruz."
+kavanoz: [present-perfect-vs-past-simple, conditionals-second-third, passive-voice, relative-clauses, reported-speech, conjunctive-adverbs, subordinating-conjunctions, gerund-or-infinitive]
+---
+## Sınav İngilizjam kimler için?
+
+Yurt dışında okumak ya da çalışmak için **IELTS** veya **TOEFL** puanına ihtiyaç duyanlar, üniversitede hazırlık atlamak için **Proficiency** sınavına girecek olanlar ve belirli bir hedef puana belirli bir tarihe kadar ulaşması gerekenler için.
+
+## Neler çalışıyoruz?
+
+- **Sınav formatı ve strateji:** Bölümlerin yapısı, süre yönetimi, soru tipleri.
+- **Speaking:** Kendinden bahsetmek, bir konuyu açıklamak, fikir savunmak ve karşılaştırmak; akıcılık, doğruluk ve kelime çeşitliliği.
+- **Writing:** Görev tipleri, paragraf düzeni, bağlaçlar ve geçiş ifadeleriyle akıcı, tutarlı metinler.
+- **Reading ve listening:** Hızlı okuma, ana fikri bulma, not alma ve ayrıntı yakalama.
+- **Akademik dil:** Sınavlarda sık çıkan gramer yapıları ve akademik kelimeler.
+
+## Flower Method ile sınava hazırlık
+
+Sınavda en çok puan kaybettiren şey, bilinen yapıların baskı altında kullanılamamasıdır. Speaking ve writing’de işe yarayan kalıpları çiçeklendirerek otomatik hâle getiririz:
+
+> *One of the main reasons why* … people move to cities · students study abroad · remote work is popular
+
+> *On the other hand,* … it can be expensive · it takes more time · many people disagree
+
+Böylece sınav anında cümle kurmak için düşünmek yerine, fikrinize odaklanabilirsiniz.
+
+## Ders akışı
+
+**Coming Together** aşamasında hedef sınavınızı, hedef puanınızı ve sınav tarihinizi konuşur, mevcut seviyenizi belirleriz. **Keeping Together** aşaması triatlon gibidir: düzenli deneme, geri bildirim ve tekrar. **Working Together** aşamasında sınav koşullarına yakın pratiklerle son hazırlığı yaparız.
+
+## Hangi formatta?
+
+Sınav hazırlığı kişiye özel ilerlediği için çoğunlukla [online birebir](/masadakiler/birebir-ingilizjam) dersle yapılır. Aynı sınava hazırlanan arkadaşlar için [online grup](/masadakiler/grup-ingilizjam) dersleri, sınav tarihi yaklaşanlar için de bir haftalık yoğun [Kamp İngilizJam](/masadakiler/kamp-ingilizjam) planlanabilir.
+
+## Sık sorulan sorular
+
+<details><summary>IELTS mi TOEFL mi, hangisine girmeliyim?</summary><p>Bu, başvuracağınız okul ya da kurumun kabul ettiği sınava bağlıdır. Hedefinizi paylaşın, doğru sınavı ve hazırlık planını birlikte belirleyelim.</p></details>
+<details><summary>Ne kadar sürede hazırlanırım?</summary><p>Süre; mevcut seviyenize, hedef puanınıza ve sınav tarihinize göre değişir. İlk görüşmede size özel bir plan çıkarırız.</p></details>
+<details><summary>Başlamadan önce seviyemi görebilir miyim?</summary><p>Evet, <a href="/#dene">ücretsiz seviye testi</a> size A1–C1 arasında tahmini bir seviye verir.</p></details>
