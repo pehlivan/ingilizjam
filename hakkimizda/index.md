@@ -42,6 +42,20 @@ hukuk · muhasebe · pazarlama · insan kaynakları · yönetim · sekreterlik �
 
 Kurumsal eğitimlerde ders materyalleri, ödevler ve değerlendirme sistemleri ekibe göre hazırlanır; katılımcıların gelişimi düzenli olarak şirketlerin insan kaynakları departmanlarıyla paylaşılır. Ayrıntılar için [Grup İngilizJam](/masadakiler/grup-ingilizjam) sayfasına göz atabilirsiniz.
 
+## Referanslarımız {#referanslar}
+
+İngilizJam’in eğitim ve danışmanlık verdiği kurumlardan bazıları:
+
+**Vodafone · Eti · GroupM · Renault · Volkswagen · Volkswagen Finans · Skoda · Opet · Lactalis (İçim Süt) · Mars Entertainment Group · Onur Air · Simit Sarayı**
+
+## 90 Saniyede İngilizce
+
+**90 Saniyede İngilizce**, İngilizcede bir kelimeyi ya da kalıbı 90 saniye içinde, keyifli bir biçimde öğretmeyi amaçlayan video serimizdir. Kısa, pratik ve konuşmaya dönük; tıpkı derslerimiz gibi.
+
+<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLPJRdOcYu4xmVuNsXxIXOgZG4euZpgfSr" title="90 Saniyede İngilizce video serisi" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+
+[90 Saniyede İngilizce oynatma listesini YouTube’da izleyin](https://www.youtube.com/playlist?list=PLPJRdOcYu4xmVuNsXxIXOgZG4euZpgfSr)
+
 ## Eğitim
 
 - **Yıldız Teknik Üniversitesi:** Eğitim Programları ve Öğretim Yöntemleri (program geliştirme ve değerlendirme)

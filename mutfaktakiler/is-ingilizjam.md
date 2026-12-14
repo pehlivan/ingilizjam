@@ -49,4 +49,4 @@ Eğitim, İngilizJam’in üç adımlık tarifiyle ilerler: **Coming Together** 
 
 <details><summary>İş İngilizcesine başlamak için hangi seviyede olmalıyım?</summary><p>Belirli bir seviye şartı yok. Başlamadan önce <a href="/#dene">ücretsiz seviye testini</a> çözebilir, ardından içeriği seviyenize göre birlikte planlayabiliriz.</p></details>
 <details><summary>Sadece e-posta ya da sadece sunum çalışabilir miyim?</summary><p>Evet. Program ihtiyaca göre kurulur; tek bir beceriye odaklanan kısa bir çalışma da yapılabilir.</p></details>
-<details><summary>Şirketimiz için kurumsal eğitim düzenleyebilir misiniz?</summary><p>Evet. İngilizJam, Türkiye’nin önde gelen birçok firmasına yabancı dil eğitimi veriyor. İhtiyacınızı WhatsApp ya da e-posta ile iletin, birlikte planlayalım.</p></details>
+<details><summary>Şirketimiz için kurumsal eğitim düzenleyebilir misiniz?</summary><p>Evet. İngilizJam; Vodafone, Eti, GroupM, Renault ve Volkswagen Finans gibi Türkiye’nin önde gelen birçok firmasına yabancı dil eğitimi verdi. İhtiyacınızı WhatsApp ya da e-posta ile iletin, birlikte planlayalım.</p></details>

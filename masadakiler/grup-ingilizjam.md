@@ -33,7 +33,7 @@ Grup derslerimiz tamamen online yapılır. Katılımcılar farklı ofislerde, fa
 
 ## Kurumlara İngilizce, konuşarak
 
-İngilizJam ailesi olarak Türkiye’nin önde gelen birçok firmasına yabancı dil eğitimi veriyoruz. Şirket gruplarında eğitim öncesinde ekibin ihtiyacını belirler, seviyelere göre grupları oluşturur ve programı şirketin gerçek iş akışına göre kurarız. Amaç, eğitim sonunda değişecek şeyin “**konuşmak**” olmasıdır.
+İngilizJam ailesi olarak Türkiye’nin önde gelen birçok firmasına yabancı dil eğitimi veriyoruz; Vodafone, Eti, GroupM, Renault, Volkswagen Finans ve Opet bunlardan bazıları ([tüm referanslarımız](/hakkimizda/#referanslar)). Şirket gruplarında eğitim öncesinde ekibin ihtiyacını belirler, seviyelere göre grupları oluşturur ve programı şirketin gerçek iş akışına göre kurarız. Amaç, eğitim sonunda değişecek şeyin “**konuşmak**” olmasıdır.
 
 ## Hangi programla?
 
