@@ -8,3 +8,13 @@ baseurl: ""
 author: İngilizJam
 plugins:
   - jekyll-sitemap
+collections:
+  yds:
+    output: true
+    permalink: /yds/:name/
+defaults:
+  - scope:
+      path: ""
+      type: yds
+    values:
+      layout: yds

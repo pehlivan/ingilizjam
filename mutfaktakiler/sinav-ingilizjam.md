@@ -4,16 +4,16 @@ sira: 3
 grup: Mutfaktakiler
 grup_alt: Sınav İngilizcesi
 kisa: Sınav İngilizJam
-baslik: "Sınav İngilizJam: TOEFL, IELTS ve Proficiency hazırlığı"
-title: "TOEFL, IELTS ve Proficiency hazırlık kursu | İngilizJam"
-description: "Sınav İngilizJam ile TOEFL, IELTS ve Proficiency sınavlarına hazırlanın. Speaking ve writing odaklı, hedef puana göre planlanan hazırlık."
+baslik: "Sınav İngilizJam: TOEFL, IELTS, YDS ve Proficiency hazırlığı"
+title: "TOEFL, IELTS, YDS ve Proficiency hazırlık kursu | İngilizJam"
+description: "Sınav İngilizJam ile TOEFL, IELTS, YDS ve Proficiency sınavlarına hazırlanın. Hedef puana göre planlanan, konuşarak ve yazarak ilerleyen hazırlık."
 permalink: /mutfaktakiler/sinav-ingilizjam
-ozet: "TOEFL, IELTS ve Proficiency hazırlığı. Sınav formatını tanıyarak, en çok zorlanılan speaking ve writing bölümlerinde konuşarak ve yazarak hedef puanınıza çalışıyoruz."
+ozet: "TOEFL, IELTS, YDS ve Proficiency hazırlığı. Sınav formatını tanıyarak, en çok zorlanılan speaking ve writing bölümlerinde konuşarak ve yazarak hedef puanınıza çalışıyoruz."
 kavanoz: [present-perfect-vs-past-simple, conditionals-second-third, passive-voice, relative-clauses, reported-speech, conjunctive-adverbs, subordinating-conjunctions, gerund-or-infinitive]
 ---
 ## Sınav İngilizJam kimler için?
 
-Yurt dışında okumak ya da çalışmak için **IELTS** veya **TOEFL** puanına ihtiyaç duyanlar, üniversitede hazırlık atlamak için **Proficiency** sınavına girecek olanlar ve belirli bir hedef puana belirli bir tarihe kadar ulaşması gerekenler için.
+Yurt dışında okumak ya da çalışmak için **IELTS** veya **TOEFL** puanına ihtiyaç duyanlar, üniversitede hazırlık atlamak için **Proficiency** sınavına girecek olanlar, akademik ya da kamu kariyeri için **YDS** veya **YÖKDİL** puanı hedefleyenler ve belirli bir hedef puana belirli bir tarihe kadar ulaşması gerekenler için.
 
 Sınavlar, hele ki ana dilimizde olmayanlar, insanın canını sıkabilir. Ama buna gerek yok: her sınavın bir yöntemi vardır ve doğru destekle bu yöntemler kolayca öğrenilir.
 
@@ -37,6 +37,10 @@ Böylece sınav anında cümle kurmak için düşünmek yerine, fikrinize odakla
 
 
 Yöntemin nasıl uygulandığını ve üç adımlık tarifimizi [Flower Method](/flower-method/) sayfasında ayrıntılı olarak bulabilirsiniz.
+## YDS hazırlığı
+
+YDS'de puanı belirleyen şey, bağlaçları ve kalıpları soruda hızlıca tanıyabilmektir. [YDS kalıpları](/yds/) sayfalarımızda although, unless, no sooner … than gibi en sık çıkan kalıpları kuralları, Türkçe çevirili örnek cümleleri ve açıklamalı sorularıyla ücretsiz çalışabilirsiniz.
+
 ## Ders akışı
 
 **Coming Together** aşamasında hedef sınavınızı, hedef puanınızı ve sınav tarihinizi konuşur, mevcut seviyenizi belirleriz. **Keeping Together** aşaması triatlon gibidir: düzenli deneme, geri bildirim ve tekrar. **Working Together** aşamasında sınav koşullarına yakın pratiklerle son hazırlığı yaparız.
