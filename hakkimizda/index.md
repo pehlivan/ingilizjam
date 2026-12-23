@@ -70,7 +70,7 @@ Kurumsal eğitimlerde ders materyalleri, ödevler ve değerlendirme sistemleri e
 
 İngilizJam’de dersler ilk dakikadan konuşarak ilerler. [Flower Method](/flower-method/) ile bir kalıp ortaya konur, etrafı yeni kelimelerle çiçeklendirilir ve kısa sürede onlarca gerçek cümle kurulur. Derslerimiz [online birebir](/masadakiler/birebir-ingilizjam) ve [online grup](/masadakiler/grup-ingilizjam) olarak, zamanı kısıtlı olanlar için de bir haftalık [Kamp İngilizJam](/masadakiler/kamp-ingilizjam) olarak yapılır.
 
-Ücretsiz, kayıt gerektirmeyen İngilizce içeriklerimiz için [Kavanoz](/blog/)’a ve [gramer derslerine](/gramer/), cepte Flower Method için de [Pollangu](https://pollangu.com)’ya göz atabilirsiniz.
+Ücretsiz, kayıt gerektirmeyen İngilizce içeriklerimiz için [Kavanoz](/blog/)’a ve [gramer derslerine](/gramer/), cepte Flower Method için de [Pollangu](https://pollangu.com/?utm_source=ingilizjam&utm_medium=site&utm_campaign=hakkimizda)’ya göz atabilirsiniz.
 
 </article>
 <aside class="prog-side">
