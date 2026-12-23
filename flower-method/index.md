@@ -52,7 +52,7 @@ Flower Method’la amacımız kesinlikle bir şeyler ezberletmek değil; farklı
 
 - **Derslerimizde:** [Online birebir](/masadakiler/birebir-ingilizjam), [online grup](/masadakiler/grup-ingilizjam) ve bir haftalık [Kamp İngilizJam](/masadakiler/kamp-ingilizjam).
 - **Ana sayfada:** [Kavanozu dene](/#top) kutusunda bir kalıp seçip cümlenin nasıl çiçeklendiğini görebilirsiniz.
-- **Cebinizde:** [Pollangu](https://pollangu.com), Flower Method’u ücretsiz bir uygulamaya taşır: 450 çiçek, 3.600 cümle.
+- **Cebinizde:** [Pollangu](https://pollangu.com/?utm_source=ingilizjam&utm_medium=site&utm_campaign=flower_method), Flower Method’u ücretsiz bir uygulamaya taşır: 450 çiçek, 3.600 cümle.
 - **Kavanoz’da:** Konuşma kalıbı yazılarımızın her biri bir çiçektir. Örneğin [I’d like to](/blog/id-like-to/), [How about](/blog/how-about/) ve [Let me](/blog/let-me/).
 
 </article>
