@@ -1,7 +1,7 @@
 ---
 layout: konusma
 title: "İngilizce konuşma soruları: konu konu, Türkçe çevirili"
-description: "Yemek, tanışma, hobiler, seyahat, iş hayatı ve What if: konulara göre İngilizce konuşma soruları. Türkçe çevirili, örnek cevaplı, derste ve evde kullanıma hazır."
+description: "12 konuda 144 İngilizce konuşma sorusu: yemek, seyahat, iş görüşmesi, small talk ve dahası. Türkçe çevirili, örnek cevaplı, derste ve evde kullanıma hazır."
 permalink: /konusma-sorulari/
 ---
 ## Nasıl çalışılır?
