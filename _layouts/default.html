@@ -173,6 +173,28 @@ a.card{display:block;text-decoration:none;color:inherit}.group a.card{transition
 @media(max-width:600px){.lnav{grid-template-columns:1fr}.lnav .next{grid-column:1}.lnav>span{display:none}}
 .gr-sec{margin-top:40px}.gr-sec h2{font-size:1.4rem;max-width:none;margin:0 0 12px}.gr-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
 .gr-list a{display:flex;gap:12px;align-items:baseline;border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-decoration:none;color:var(--ink);background:var(--surface)}.gr-list a:hover{border-color:var(--honey)}.gr-list span{font:800 .95rem 'Bricolage Grotesque',sans-serif;color:var(--jam);min-width:1.6em}
+/* irregular verbs table */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.df-info{max-width:72ch;margin-top:22px}.df-info h2{font-size:1.4rem;margin:30px 0 8px}.df-info li{margin:6px 0}
+.df-pats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:22px 0 16px}
+.df-pats button{font:inherit;text-align:left;cursor:pointer;padding:12px 14px;border:2px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);display:flex;flex-direction:column;gap:2px;font-weight:600}
+.df-pats button b{font-family:'Bricolage Grotesque',sans-serif;font-size:1.6rem;line-height:1.1;color:var(--jam)}.df-pats button small{color:var(--muted);font-weight:400;font-style:italic}
+.df-pats button.on{border-color:var(--honey);background:color-mix(in srgb,var(--honey) 16%,var(--surface))}
+.df-tools{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.df-search{flex:1 1 280px}.df-search input{width:100%;box-sizing:border-box;font:inherit;padding:11px 14px;border:2px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink)}
+.df-search input:focus{border-color:var(--honey);outline:none}
+.df-test{cursor:pointer;font-weight:600}.df-test input{accent-color:var(--jam);width:18px;height:18px;vertical-align:-3px;margin-right:6px}.df-test small{color:var(--muted);font-weight:400}
+.df-count{color:var(--muted);font-size:.92rem;margin:10px 0 6px}
+.df-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.df-table{border-collapse:collapse;width:100%;font-size:.98rem}
+.df-table th,.df-table td{border:0;border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+.df-table thead th{position:sticky;top:0;background:color-mix(in srgb,var(--honey) 18%,var(--surface));font-size:.9rem}.df-table thead small{font-weight:400;color:var(--muted)}.df-table .trm{display:none}
+.df-table tbody tr:hover{background:color-mix(in srgb,var(--honey) 7%,transparent)}
+.df-table .n{color:var(--muted);width:2.5em;font-size:.85rem}.df-table .v1 a{font-weight:700;color:var(--jam);text-decoration:none}.df-table .v1 a:hover{text-decoration:underline}
+.df-table .tr{color:var(--muted)}
+.df-table.testing td.h{cursor:pointer;color:transparent;background:repeating-linear-gradient(-45deg,color-mix(in srgb,var(--honey) 22%,transparent) 0 6px,transparent 6px 12px);user-select:none}
+.df-table.testing td.h.shown{color:inherit;background:none}
+@media(max-width:600px){.df-pats{grid-template-columns:repeat(2,1fr);gap:8px}.df-pats button{padding:8px 11px;border-radius:12px;font-size:.92rem}.df-pats button b{font-size:1.2rem}.df-pats button small{font-size:.78rem}.df-pats button:first-child small{display:none}.df-test small{display:block;margin-left:26px}.df-table .n{display:none}.df-table th,.df-table td{padding:8px 8px;font-size:.92rem}.df-table .tr{display:none}.df-table .trm{display:block;color:var(--muted);font-size:.8rem;line-height:1.35;margin-top:2px}.df-table thead small{display:block}}
 .gr-banner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px;padding:16px 20px;border:2px solid var(--honey);border-radius:18px;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--honey) 12%,transparent)}.gr-banner b{font-size:1.05rem}.gr-banner span{color:var(--muted)}.gr-banner i{font-style:normal;font-weight:700;color:var(--jam)}
 /* level test highlight */
 nav ul a.nav-test{background:var(--honey);color:#2a1d05;padding:6px 13px;border-radius:999px;font-weight:700}nav ul a.nav-test:hover{color:#2a1d05;filter:brightness(1.05)}

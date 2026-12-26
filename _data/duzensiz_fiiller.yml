@@ -1,0 +1,1001 @@
+# Düzensiz fiiller tablosu (/duzensiz-fiiller/). k: kalıp (aaa: üçü aynı, abb: V2=V3, aba: V1=V3, abc: üçü farklı)
+- v: abide
+  v2: "abided / abode"
+  v3: "abided / abode"
+  tr: "katlanmak, dayanmak; (by) uymak"
+  k: abb
+- v: alight
+  v2: "alighted / alit"
+  v3: "alighted / alit"
+  tr: "(araçtan) inmek; konmak"
+  k: abb
+- v: arise
+  v2: "arose"
+  v3: "arisen"
+  tr: "ortaya çıkmak, doğmak"
+  k: abc
+- v: awake
+  v2: "awoke"
+  v3: "awoken"
+  tr: "uyanmak; uyandırmak"
+  k: abc
+- v: be
+  v2: "was / were"
+  v3: "been"
+  tr: "olmak; bulunmak"
+  k: abc
+- v: bear
+  v2: "bore"
+  v3: "borne"
+  tr: "katlanmak; taşımak"
+  k: abc
+- v: beat
+  v2: "beat"
+  v3: "beaten"
+  tr: "yenmek; dövmek, vurmak"
+  k: abc
+- v: become
+  v2: "became"
+  v3: "become"
+  tr: "olmak (dönüşmek)"
+  k: aba
+- v: begin
+  v2: "began"
+  v3: "begun"
+  tr: "başlamak"
+  k: abc
+- v: behold
+  v2: "beheld"
+  v3: "beheld"
+  tr: "görmek, seyretmek (edebi)"
+  k: abb
+- v: bend
+  v2: "bent"
+  v3: "bent"
+  tr: "eğilmek; bükmek"
+  k: abb
+- v: bet
+  v2: "bet"
+  v3: "bet"
+  tr: "bahse girmek, iddiaya girmek"
+  k: aaa
+- v: bid
+  v2: "bid"
+  v3: "bid"
+  tr: "teklif vermek (fiyat); (veda) etmek"
+  k: aaa
+- v: bind
+  v2: "bound"
+  v3: "bound"
+  tr: "bağlamak; (yükümlülük) bağlamak"
+  k: abb
+- v: bite
+  v2: "bit"
+  v3: "bitten"
+  tr: "ısırmak; (böcek) sokmak"
+  k: abc
+- v: bleed
+  v2: "bled"
+  v3: "bled"
+  tr: "kanamak"
+  k: abb
+- v: blow
+  v2: "blew"
+  v3: "blown"
+  tr: "esmek; üflemek"
+  k: abc
+- v: break
+  v2: "broke"
+  v3: "broken"
+  tr: "kırmak, bozmak"
+  k: abc
+- v: breed
+  v2: "bred"
+  v3: "bred"
+  tr: "yetiştirmek (hayvan); (hayvan) üremek"
+  k: abb
+- v: bring
+  v2: "brought"
+  v3: "brought"
+  tr: "getirmek"
+  k: abb
+- v: build
+  v2: "built"
+  v3: "built"
+  tr: "inşa etmek, kurmak"
+  k: abb
+- v: burn
+  v2: "burnt / burned"
+  v3: "burnt / burned"
+  tr: "yanmak; yakmak"
+  k: abb
+- v: burst
+  v2: "burst"
+  v3: "burst"
+  tr: "patlamak; aniden ... -e başlamak"
+  k: aaa
+- v: bust
+  v2: "bust / busted"
+  v3: "bust / busted"
+  tr: "kırmak, bozmak (gündelik); baskın yapmak"
+  k: aaa
+- v: buy
+  v2: "bought"
+  v3: "bought"
+  tr: "satın almak"
+  k: abb
+- v: cast
+  v2: "cast"
+  v3: "cast"
+  tr: "atmak, fırlatmak; (oyuncu) seçmek"
+  k: aaa
+- v: catch
+  v2: "caught"
+  v3: "caught"
+  tr: "yakalamak; (otobüs vb.) yetişmek"
+  k: abb
+- v: choose
+  v2: "chose"
+  v3: "chosen"
+  tr: "seçmek"
+  k: abc
+- v: cling
+  v2: "clung"
+  v3: "clung"
+  tr: "sıkıca tutunmak, yapışmak"
+  k: abb
+- v: clothe
+  v2: "clothed / clad"
+  v3: "clothed / clad"
+  tr: "giydirmek; giydirip kuşatmak"
+  k: abb
+- v: come
+  v2: "came"
+  v3: "come"
+  tr: "gelmek"
+  k: aba
+- v: cost
+  v2: "cost"
+  v3: "cost"
+  tr: "(fiyatı) tutmak, mal olmak"
+  k: aaa
+- v: creep
+  v2: "crept"
+  v3: "crept"
+  tr: "sinsice/sessizce ilerlemek, sürünmek"
+  k: abb
+- v: cut
+  v2: "cut"
+  v3: "cut"
+  tr: "kesmek; azaltmak"
+  k: aaa
+- v: deal
+  v2: "dealt"
+  v3: "dealt"
+  tr: "ilgilenmek, uğraşmak; (kart) dağıtmak"
+  k: abb
+- v: dig
+  v2: "dug"
+  v3: "dug"
+  tr: "kazmak"
+  k: abb
+- v: dive
+  v2: "dived / dove"
+  v3: "dived"
+  tr: "dalmak"
+  k: abb
+- v: do
+  v2: "did"
+  v3: "done"
+  tr: "yapmak"
+  k: abc
+- v: draw
+  v2: "drew"
+  v3: "drawn"
+  tr: "çizmek; çekmek"
+  k: abc
+- v: dream
+  v2: "dreamt / dreamed"
+  v3: "dreamt / dreamed"
+  tr: "rüya görmek; hayal etmek"
+  k: abb
+- v: drink
+  v2: "drank"
+  v3: "drunk"
+  tr: "içmek"
+  k: abc
+- v: drive
+  v2: "drove"
+  v3: "driven"
+  tr: "araba sürmek; (birini) arabayla götürmek"
+  k: abc
+- v: dwell
+  v2: "dwelt / dwelled"
+  v3: "dwelt / dwelled"
+  tr: "(on) üzerinde durmak, takılmak; ikamet etmek (edebi)"
+  k: abb
+- v: eat
+  v2: "ate"
+  v3: "eaten"
+  tr: "yemek"
+  k: abc
+- v: fall
+  v2: "fell"
+  v3: "fallen"
+  tr: "düşmek"
+  k: abc
+- v: feed
+  v2: "fed"
+  v3: "fed"
+  tr: "beslemek, yemek vermek"
+  k: abb
+- v: feel
+  v2: "felt"
+  v3: "felt"
+  tr: "hissetmek"
+  k: abb
+- v: fight
+  v2: "fought"
+  v3: "fought"
+  tr: "kavga etmek; savaşmak"
+  k: abb
+- v: find
+  v2: "found"
+  v3: "found"
+  tr: "bulmak"
+  k: abb
+- v: fit
+  v2: "fitted / fit"
+  v3: "fitted / fit"
+  tr: "(beden) uymak, olmak; sığmak"
+  k: aaa
+- v: flee
+  v2: "fled"
+  v3: "fled"
+  tr: "kaçmak"
+  k: abb
+- v: fling
+  v2: "flung"
+  v3: "flung"
+  tr: "savurmak, fırlatmak"
+  k: abb
+- v: fly
+  v2: "flew"
+  v3: "flown"
+  tr: "uçmak; uçakla gitmek"
+  k: abc
+- v: forbid
+  v2: "forbade"
+  v3: "forbidden"
+  tr: "yasaklamak"
+  k: abc
+- v: foresee
+  v2: "foresaw"
+  v3: "foreseen"
+  tr: "önceden görmek, öngörmek"
+  k: abc
+- v: forget
+  v2: "forgot"
+  v3: "forgotten"
+  tr: "unutmak"
+  k: abc
+- v: forgive
+  v2: "forgave"
+  v3: "forgiven"
+  tr: "affetmek, bağışlamak"
+  k: abc
+- v: forsake
+  v2: "forsook"
+  v3: "forsaken"
+  tr: "terk etmek, vazgeçmek (edebi)"
+  k: abc
+- v: freeze
+  v2: "froze"
+  v3: "frozen"
+  tr: "donmak; dondurmak"
+  k: abc
+- v: frostbite
+  v2: "frostbit"
+  v3: "frostbitten"
+  tr: "soğuk ısırmak, donmaya uğramak"
+  k: abc
+- v: get
+  v2: "got"
+  v3: "got (AmE: gotten)"
+  tr: "almak; olmak"
+  k: abb
+- v: give
+  v2: "gave"
+  v3: "given"
+  tr: "vermek"
+  k: abc
+- v: go
+  v2: "went"
+  v3: "gone"
+  tr: "gitmek"
+  k: abc
+- v: grind
+  v2: "ground"
+  v3: "ground"
+  tr: "öğütmek; (diş) gıcırdatmak"
+  k: abb
+- v: grow
+  v2: "grew"
+  v3: "grown"
+  tr: "büyümek; yetiştirmek"
+  k: abc
+- v: handwrite
+  v2: "handwrote"
+  v3: "handwritten"
+  tr: "elle yazmak"
+  k: abc
+- v: hang
+  v2: "hung"
+  v3: "hung"
+  tr: "asmak; asılı durmak"
+  k: abb
+- v: have
+  v2: "had"
+  v3: "had"
+  tr: "sahip olmak; (yemek) yemek"
+  k: abb
+- v: hear
+  v2: "heard"
+  v3: "heard"
+  tr: "duymak"
+  k: abb
+- v: hide
+  v2: "hid"
+  v3: "hidden"
+  tr: "saklamak; saklanmak"
+  k: abc
+- v: hit
+  v2: "hit"
+  v3: "hit"
+  tr: "vurmak, çarpmak"
+  k: aaa
+- v: hold
+  v2: "held"
+  v3: "held"
+  tr: "tutmak; düzenlemek"
+  k: abb
+- v: hurt
+  v2: "hurt"
+  v3: "hurt"
+  tr: "acıtmak; yaralamak"
+  k: aaa
+- v: inlay
+  v2: "inlaid"
+  v3: "inlaid"
+  tr: "kakmak, kakma işi yapmak"
+  k: abb
+- v: keep
+  v2: "kept"
+  v3: "kept"
+  tr: "tutmak, saklamak; devam etmek"
+  k: abb
+- v: kneel
+  v2: "knelt / kneeled"
+  v3: "knelt / kneeled"
+  tr: "diz çökmek"
+  k: abb
+- v: knit
+  v2: "knitted / knit"
+  v3: "knitted / knit"
+  tr: "örmek (şiş ile)"
+  k: aaa
+- v: know
+  v2: "knew"
+  v3: "known"
+  tr: "bilmek; tanımak"
+  k: abc
+- v: lay
+  v2: "laid"
+  v3: "laid"
+  tr: "(yatırarak) koymak, sermek; (yumurta) yumurtlamak"
+  k: abb
+- v: lead
+  v2: "led"
+  v3: "led"
+  tr: "yönetmek, liderlik etmek; yol açmak"
+  k: abb
+- v: lean
+  v2: "leant / leaned"
+  v3: "leant / leaned"
+  tr: "yaslanmak; eğilmek"
+  k: abb
+- v: leap
+  v2: "leapt / leaped"
+  v3: "leapt / leaped"
+  tr: "sıçramak, atlamak"
+  k: abb
+- v: learn
+  v2: "learnt / learned"
+  v3: "learnt / learned"
+  tr: "öğrenmek"
+  k: abb
+- v: leave
+  v2: "left"
+  v3: "left"
+  tr: "ayrılmak, çıkmak; bırakmak"
+  k: abb
+- v: lend
+  v2: "lent"
+  v3: "lent"
+  tr: "ödünç vermek"
+  k: abb
+- v: let
+  v2: "let"
+  v3: "let"
+  tr: "izin vermek, bırakmak"
+  k: aaa
+- v: lie
+  v2: "lay"
+  v3: "lain"
+  tr: "uzanmak, yatmak; bulunmak"
+  k: abc
+- v: light
+  v2: "lit / lighted"
+  v3: "lit / lighted"
+  tr: "yakmak (ateş, mum); aydınlatmak"
+  k: abb
+- v: lose
+  v2: "lost"
+  v3: "lost"
+  tr: "kaybetmek"
+  k: abb
+- v: make
+  v2: "made"
+  v3: "made"
+  tr: "yapmak, üretmek; -tırmak"
+  k: abb
+- v: mean
+  v2: "meant"
+  v3: "meant"
+  tr: "anlamına gelmek; kastetmek"
+  k: abb
+- v: meet
+  v2: "met"
+  v3: "met"
+  tr: "tanışmak; buluşmak"
+  k: abb
+- v: melt
+  v2: "melted"
+  v3: "melted (molten: sıfat)"
+  tr: "erimek; eritmek"
+  k: abb
+- v: mislead
+  v2: "misled"
+  v3: "misled"
+  tr: "yanıltmak, yanlış yönlendirmek"
+  k: abb
+- v: mistake
+  v2: "mistook"
+  v3: "mistaken"
+  tr: "(for) -i -e benzetmek, karıştırmak; yanlış anlamak"
+  k: abc
+- v: misunderstand
+  v2: "misunderstood"
+  v3: "misunderstood"
+  tr: "yanlış anlamak"
+  k: abb
+- v: mow
+  v2: "mowed"
+  v3: "mown / mowed"
+  tr: "(çim) biçmek"
+  k: abb
+- v: overdraw
+  v2: "overdrew"
+  v3: "overdrawn"
+  tr: "(hesaptan) bakiyeden fazla para çekmek"
+  k: abc
+- v: overhear
+  v2: "overheard"
+  v3: "overheard"
+  tr: "kulak misafiri olmak"
+  k: abb
+- v: overtake
+  v2: "overtook"
+  v3: "overtaken"
+  tr: "sollamak, geçmek; (duygu) ele geçirmek"
+  k: abc
+- v: pay
+  v2: "paid"
+  v3: "paid"
+  tr: "ödemek"
+  k: abb
+- v: preset
+  v2: "preset"
+  v3: "preset"
+  tr: "önceden ayarlamak"
+  k: aaa
+- v: prove
+  v2: "proved"
+  v3: "proven / proved"
+  tr: "kanıtlamak; (sonunda) ... olduğu ortaya çıkmak"
+  k: abb
+- v: put
+  v2: "put"
+  v3: "put"
+  tr: "koymak"
+  k: aaa
+- v: quit
+  v2: "quit"
+  v3: "quit"
+  tr: "bırakmak (iş, alışkanlık); vazgeçmek"
+  k: aaa
+- v: read
+  v2: "read"
+  v3: "read"
+  tr: "okumak"
+  k: aaa
+- v: rid
+  v2: "rid"
+  v3: "rid"
+  tr: "(of) -den kurtarmak, temizlemek"
+  k: aaa
+- v: ride
+  v2: "rode"
+  v3: "ridden"
+  tr: "(bisiklet, at, motosiklet) sürmek; (araçla) gitmek"
+  k: abc
+- v: ring
+  v2: "rang"
+  v3: "rung"
+  tr: "(zil, telefon) çalmak; (telefonla) aramak"
+  k: abc
+- v: rise
+  v2: "rose"
+  v3: "risen"
+  tr: "yükselmek, artmak"
+  k: abc
+- v: rive
+  v2: "rived"
+  v3: "riven"
+  tr: "yarmak, parçalamak (edebi)"
+  k: abc
+- v: run
+  v2: "ran"
+  v3: "run"
+  tr: "koşmak; yönetmek"
+  k: aba
+- v: saw
+  v2: "sawed"
+  v3: "sawn / sawed"
+  tr: "testereyle kesmek"
+  k: abb
+- v: say
+  v2: "said"
+  v3: "said"
+  tr: "söylemek, demek"
+  k: abb
+- v: see
+  v2: "saw"
+  v3: "seen"
+  tr: "görmek; anlamak"
+  k: abc
+- v: seek
+  v2: "sought"
+  v3: "sought"
+  tr: "aramak; (yardım, tavsiye) istemek"
+  k: abb
+- v: sell
+  v2: "sold"
+  v3: "sold"
+  tr: "satmak"
+  k: abb
+- v: send
+  v2: "sent"
+  v3: "sent"
+  tr: "göndermek"
+  k: abb
+- v: set
+  v2: "set"
+  v3: "set"
+  tr: "kurmak, ayarlamak; koymak"
+  k: aaa
+- v: sew
+  v2: "sewed"
+  v3: "sewn / sewed"
+  tr: "dikmek (dikiş)"
+  k: abb
+- v: shake
+  v2: "shook"
+  v3: "shaken"
+  tr: "sallamak; titremek"
+  k: abc
+- v: shave
+  v2: "shaved"
+  v3: "shaved / shaven"
+  tr: "tıraş olmak; tıraş etmek"
+  k: abb
+- v: shear
+  v2: "sheared"
+  v3: "shorn / sheared"
+  tr: "(koyun) kırkmak"
+  k: abb
+- v: shed
+  v2: "shed"
+  v3: "shed"
+  tr: "dökmek (yaprak, tüy, gözyaşı); atmak, kurtulmak"
+  k: aaa
+- v: shine
+  v2: "shone"
+  v3: "shone"
+  tr: "parlamak; (ışık) tutmak"
+  k: abb
+- v: shoe
+  v2: "shod"
+  v3: "shod"
+  tr: "(at) nallamak"
+  k: abb
+- v: shoot
+  v2: "shot"
+  v3: "shot"
+  tr: "ateş etmek, vurmak; (film, fotoğraf) çekmek"
+  k: abb
+- v: show
+  v2: "showed"
+  v3: "shown"
+  tr: "göstermek"
+  k: abc
+- v: shrink
+  v2: "shrank"
+  v3: "shrunk"
+  tr: "küçülmek, çekmek (kumaş); azalmak"
+  k: abc
+- v: shut
+  v2: "shut"
+  v3: "shut"
+  tr: "kapatmak; kapanmak"
+  k: aaa
+- v: sing
+  v2: "sang"
+  v3: "sung"
+  tr: "şarkı söylemek; (kuş) ötmek"
+  k: abc
+- v: sink
+  v2: "sank"
+  v3: "sunk"
+  tr: "batmak; batırmak"
+  k: abc
+- v: sit
+  v2: "sat"
+  v3: "sat"
+  tr: "oturmak"
+  k: abb
+- v: slay
+  v2: "slew"
+  v3: "slain"
+  tr: "öldürmek, katletmek (edebi); (argo) harika olmak"
+  k: abc
+- v: sleep
+  v2: "slept"
+  v3: "slept"
+  tr: "uyumak"
+  k: abb
+- v: slide
+  v2: "slid"
+  v3: "slid"
+  tr: "kaymak; kaydırmak"
+  k: abb
+- v: sling
+  v2: "slung"
+  v3: "slung"
+  tr: "(gelişigüzel) fırlatmak, atmak; omza asmak"
+  k: abb
+- v: slink
+  v2: "slunk"
+  v3: "slunk"
+  tr: "sinsice/utanarak sıvışmak"
+  k: abb
+- v: slit
+  v2: "slit"
+  v3: "slit"
+  tr: "(ince ve uzun) yarmak, kesmek"
+  k: aaa
+- v: smell
+  v2: "smelt / smelled"
+  v3: "smelt / smelled"
+  tr: "kokmak; koklamak"
+  k: abb
+- v: sneak
+  v2: "sneaked / snuck"
+  v3: "sneaked / snuck"
+  tr: "gizlice gitmek; gizlice sokmak/almak"
+  k: abb
+- v: sow
+  v2: "sowed"
+  v3: "sown / sowed"
+  tr: "(tohum) ekmek"
+  k: abb
+- v: speak
+  v2: "spoke"
+  v3: "spoken"
+  tr: "konuşmak"
+  k: abc
+- v: speed
+  v2: "sped / speeded"
+  v3: "sped / speeded"
+  tr: "hızla gitmek; hız yapmak"
+  k: abb
+- v: spell
+  v2: "spelt / spelled"
+  v3: "spelt / spelled"
+  tr: "hecelemek, harf harf söylemek; doğru yazmak"
+  k: abb
+- v: spend
+  v2: "spent"
+  v3: "spent"
+  tr: "harcamak; geçirmek (zaman)"
+  k: abb
+- v: spill
+  v2: "spilt / spilled"
+  v3: "spilt / spilled"
+  tr: "dökmek (sıvı); dökülmek"
+  k: abb
+- v: spin
+  v2: "spun"
+  v3: "spun"
+  tr: "dönmek; döndürmek"
+  k: abb
+- v: spit
+  v2: "spat / spit"
+  v3: "spat / spit"
+  tr: "tükürmek"
+  k: aaa
+- v: split
+  v2: "split"
+  v3: "split"
+  tr: "bölmek, paylaşmak"
+  k: aaa
+- v: spoil
+  v2: "spoilt / spoiled"
+  v3: "spoilt / spoiled"
+  tr: "bozmak, mahvetmek; şımartmak"
+  k: abb
+- v: spread
+  v2: "spread"
+  v3: "spread"
+  tr: "yaymak; yayılmak"
+  k: aaa
+- v: spring
+  v2: "sprang"
+  v3: "sprung"
+  tr: "sıçramak, fırlamak; aniden ortaya çıkmak"
+  k: abc
+- v: stand
+  v2: "stood"
+  v3: "stood"
+  tr: "ayakta durmak; dayanmak"
+  k: abb
+- v: steal
+  v2: "stole"
+  v3: "stolen"
+  tr: "çalmak"
+  k: abc
+- v: stick
+  v2: "stuck"
+  v3: "stuck"
+  tr: "yapıştırmak; yapışmak"
+  k: abb
+- v: sting
+  v2: "stung"
+  v3: "stung"
+  tr: "(arı vb.) sokmak; yakmak, sızlamak"
+  k: abb
+- v: stink
+  v2: "stank"
+  v3: "stunk"
+  tr: "kötü kokmak, leş gibi kokmak"
+  k: abc
+- v: stride
+  v2: "strode"
+  v3: "stridden"
+  tr: "uzun adımlarla yürümek"
+  k: abc
+- v: strike
+  v2: "struck"
+  v3: "struck"
+  tr: "vurmak, çarpmak; grev yapmak"
+  k: abb
+- v: string
+  v2: "strung"
+  v3: "strung"
+  tr: "(ipe) dizmek; ip/tel geçirmek"
+  k: abb
+- v: strip
+  v2: "stripped"
+  v3: "stripped"
+  tr: "soymak, sıyırmak; soyunmak"
+  k: abb
+- v: strive
+  v2: "strove / strived"
+  v3: "striven / strived"
+  tr: "çabalamak, uğraşmak"
+  k: abb
+- v: sublet
+  v2: "sublet"
+  v3: "sublet"
+  tr: "(kiraladığı yeri) başkasına kiraya vermek"
+  k: aaa
+- v: sunburn
+  v2: "sunburnt / sunburned"
+  v3: "sunburnt / sunburned"
+  tr: "güneşte yanmak"
+  k: abb
+- v: swear
+  v2: "swore"
+  v3: "sworn"
+  tr: "yemin etmek; küfretmek"
+  k: abc
+- v: sweat
+  v2: "sweated / sweat"
+  v3: "sweated / sweat"
+  tr: "terlemek"
+  k: aaa
+- v: sweep
+  v2: "swept"
+  v3: "swept"
+  tr: "süpürmek; silip süpürmek"
+  k: abb
+- v: swell
+  v2: "swelled"
+  v3: "swollen / swelled"
+  tr: "şişmek; artmak"
+  k: abb
+- v: swim
+  v2: "swam"
+  v3: "swum"
+  tr: "yüzmek"
+  k: abc
+- v: swing
+  v2: "swung"
+  v3: "swung"
+  tr: "sallanmak; sallamak"
+  k: abb
+- v: take
+  v2: "took"
+  v3: "taken"
+  tr: "almak; götürmek"
+  k: abc
+- v: teach
+  v2: "taught"
+  v3: "taught"
+  tr: "öğretmek"
+  k: abb
+- v: tear
+  v2: "tore"
+  v3: "torn"
+  tr: "yırtmak; yırtılmak"
+  k: abc
+- v: tell
+  v2: "told"
+  v3: "told"
+  tr: "söylemek, anlatmak"
+  k: abb
+- v: think
+  v2: "thought"
+  v3: "thought"
+  tr: "düşünmek; sanmak"
+  k: abb
+- v: thrive
+  v2: "thrived / throve"
+  v3: "thrived / thriven"
+  tr: "gelişmek, büyümek, serpilmek"
+  k: abb
+- v: throw
+  v2: "threw"
+  v3: "thrown"
+  tr: "atmak, fırlatmak"
+  k: abc
+- v: thrust
+  v2: "thrust"
+  v3: "thrust"
+  tr: "itmek, saplamak"
+  k: aaa
+- v: tread
+  v2: "trod"
+  v3: "trodden"
+  tr: "basmak, adım atmak; çiğnemek"
+  k: abc
+- v: undergo
+  v2: "underwent"
+  v3: "undergone"
+  tr: "geçirmek (ameliyat, değişim), maruz kalmak"
+  k: abc
+- v: understand
+  v2: "understood"
+  v3: "understood"
+  tr: "anlamak"
+  k: abb
+- v: undertake
+  v2: "undertook"
+  v3: "undertaken"
+  tr: "üstlenmek, girişmek"
+  k: abc
+- v: upset
+  v2: "upset"
+  v3: "upset"
+  tr: "üzmek; (plan) bozmak"
+  k: aaa
+- v: vex
+  v2: "vexed"
+  v3: "vexed"
+  tr: "canını sıkmak, sinirlendirmek (resmî)"
+  k: abb
+- v: wake
+  v2: "woke"
+  v3: "woken"
+  tr: "uyanmak; uyandırmak"
+  k: abc
+- v: wear
+  v2: "wore"
+  v3: "worn"
+  tr: "giymek, takmak (üzerinde olmak); aşınmak"
+  k: abc
+- v: weave
+  v2: "wove"
+  v3: "woven"
+  tr: "dokumak; (arasından) zikzak çizerek geçmek"
+  k: abc
+- v: wed
+  v2: "wed / wedded"
+  v3: "wed / wedded"
+  tr: "evlenmek (resmî, gazete dili)"
+  k: aaa
+- v: weep
+  v2: "wept"
+  v3: "wept"
+  tr: "ağlamak, gözyaşı dökmek (edebi)"
+  k: abb
+- v: wend
+  v2: "wended"
+  v3: "wended"
+  tr: "yavaşça yol almak (edebi)"
+  k: abb
+- v: wet
+  v2: "wet / wetted"
+  v3: "wet / wetted"
+  tr: "ıslatmak"
+  k: aaa
+- v: win
+  v2: "won"
+  v3: "won"
+  tr: "kazanmak"
+  k: abb
+- v: wind
+  v2: "wound"
+  v3: "wound"
+  tr: "(saat, ip) kurmak, sarmak; (yol, nehir) kıvrılmak"
+  k: abb
+- v: withdraw
+  v2: "withdrew"
+  v3: "withdrawn"
+  tr: "(para) çekmek; geri çekmek"
+  k: abc
+- v: withhold
+  v2: "withheld"
+  v3: "withheld"
+  tr: "vermemek, alıkoymak, saklamak"
+  k: abb
+- v: withstand
+  v2: "withstood"
+  v3: "withstood"
+  tr: "dayanmak, karşı koymak"
+  k: abb
+- v: wring
+  v2: "wrung"
+  v3: "wrung"
+  tr: "sıkmak (çamaşır); burmak"
+  k: abb
+- v: write
+  v2: "wrote"
+  v3: "written"
+  tr: "yazmak"
+  k: abc
+- v: zinc
+  v2: "zinced"
+  v3: "zinced"
+  tr: "çinkoyla kaplamak, galvanizlemek"
+  k: abb
