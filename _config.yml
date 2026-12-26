@@ -18,3 +18,8 @@ defaults:
       type: yds
     values:
       layout: yds
+# Telegram kanalı: bağlantı değişirse yalnızca bu satırı güncelle
+telegram_url: https://t.me/ingilizjam
+exclude:
+  - telegram
+  - README.md

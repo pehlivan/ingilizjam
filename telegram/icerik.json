@@ -1,0 +1,889 @@
+{
+ "aciklama": "İngilizJam Telegram kanalı günlük içerikleri. Gün 1 = baslangic tarihi. Bir gün = bir kayıt.",
+ "baslangic": "2026-12-28",
+ "pollangu_url": "https://pollangu.com/?utm_source=telegram&utm_medium=kanal&utm_campaign=gunun_cicegi",
+ "site_url": "https://www.ingilizjam.com",
+ "gunler": [
+  {
+   "tur": "kalip",
+   "kalip": "I'm …",
+   "anlam": "Ben …(y)im",
+   "tohum": "I'm = I am. Kim olduğunu, nerede olduğunu ya da nasıl hissettiğini söyler.",
+   "ornekler": [
+    [
+     "I'm tired.",
+     "Yorgunum."
+    ],
+    [
+     "I'm at home.",
+     "Evdeyim."
+    ],
+    [
+     "I'm a teacher.",
+     "Öğretmenim."
+    ],
+    [
+     "I'm ready.",
+     "Hazırım."
+    ],
+    [
+     "I'm from Izmir.",
+     "İzmirliyim."
+    ]
+   ],
+   "gorev": "Kendini üç cümleyle anlat: I'm …, I'm …, I'm …"
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I have …",
+   "anlam": "…(m) var",
+   "tohum": "Sahip olduğun şeyler için. He ve she ile have yerine has gelir.",
+   "ornekler": [
+    [
+     "I have a question.",
+     "Bir sorum var."
+    ],
+    [
+     "I have two kids.",
+     "İki çocuğum var."
+    ],
+    [
+     "I have a meeting at ten.",
+     "Saat onda toplantım var."
+    ],
+    [
+     "I have an idea.",
+     "Bir fikrim var."
+    ],
+    [
+     "I have a headache.",
+     "Başım ağrıyor."
+    ]
+   ],
+   "gorev": "Çantanda neler var? I have … ile üç şey say."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I like …",
+   "anlam": "… severim / … hoşuma gider",
+   "tohum": "Sevdiğin şeyler. Arkasına isim ya da fiil+ing gelir: I like coffee, I like reading.",
+   "ornekler": [
+    [
+     "I like coffee.",
+     "Kahveyi severim."
+    ],
+    [
+     "I like reading at night.",
+     "Gece kitap okumayı severim."
+    ],
+    [
+     "I like your idea.",
+     "Fikrin hoşuma gitti."
+    ],
+    [
+     "I like this song.",
+     "Bu şarkıyı seviyorum."
+    ],
+    [
+     "I like walking by the sea.",
+     "Deniz kenarında yürümeyi severim."
+    ]
+   ],
+   "gorev": "Sevdiğin iki şeyi ve sevdiğin bir aktiviteyi söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I want to …",
+   "anlam": "… yapmak istiyorum",
+   "tohum": "İsteğini söyle: want to + fiilin yalın hali.",
+   "ornekler": [
+    [
+     "I want to learn English.",
+     "İngilizce öğrenmek istiyorum."
+    ],
+    [
+     "I want to go home.",
+     "Eve gitmek istiyorum."
+    ],
+    [
+     "I want to try this.",
+     "Bunu denemek istiyorum."
+    ],
+    [
+     "I want to see you.",
+     "Seni görmek istiyorum."
+    ],
+    [
+     "I want to travel next year.",
+     "Seneye seyahat etmek istiyorum."
+    ]
+   ],
+   "gorev": "Bu yıl yapmak istediğin bir şeyi I want to … ile söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I need to …",
+   "anlam": "… yapmam lazım",
+   "tohum": "Yapman gereken işler: need to + fiilin yalın hali.",
+   "ornekler": [
+    [
+     "I need to sleep.",
+     "Uyumam lazım."
+    ],
+    [
+     "I need to call my boss.",
+     "Patronumu aramam lazım."
+    ],
+    [
+     "I need to buy some bread.",
+     "Biraz ekmek almam lazım."
+    ],
+    [
+     "I need to finish this today.",
+     "Bunu bugün bitirmem lazım."
+    ],
+    [
+     "I need to think about it.",
+     "Bunu düşünmem lazım."
+    ]
+   ],
+   "gorev": "Bugünkü yapılacaklar listenden üç işi I need to … ile söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "Can I …?",
+   "anlam": "… yapabilir miyim?",
+   "tohum": "Kibarca izin istemek için: Can I + fiil?",
+   "ornekler": [
+    [
+     "Can I sit here?",
+     "Buraya oturabilir miyim?"
+    ],
+    [
+     "Can I ask a question?",
+     "Bir soru sorabilir miyim?"
+    ],
+    [
+     "Can I have the bill, please?",
+     "Hesabı alabilir miyim lütfen?"
+    ],
+    [
+     "Can I call you later?",
+     "Seni sonra arayabilir miyim?"
+    ],
+    [
+     "Can I try this on?",
+     "Bunu üzerimde deneyebilir miyim?"
+    ]
+   ],
+   "gorev": "Bir kafede kullanacağın iki Can I …? cümlesi kur."
+  },
+  {
+   "tur": "tekrar",
+   "baslik": "Haftanın tekrarı: kendin ve günlük hayat",
+   "sorular": [
+    [
+     "I ___ a question. (Bir sorum var.)",
+     "have"
+    ],
+    [
+     "I ___ to sleep. (Uyumam lazım.)",
+     "need"
+    ],
+    [
+     "___ I sit here? (Buraya oturabilir miyim?)",
+     "Can"
+    ],
+    [
+     "I like ___ by the sea. (Deniz kenarında yürümeyi severim.)",
+     "walking"
+    ],
+    [
+     "I ___ to learn English. (İngilizce öğrenmek istiyorum.)",
+     "want"
+    ]
+   ],
+   "pollangu": "Bu hafta topladığın çiçekleri Pollangu'da konuşarak tekrar et. Pollangu, Flower Method'un uygulaması: kalıbı seçiyorsun, yaprakları dolduruyorsun, yazıp sesli söylüyorsun. Ücretsiz ve kayıt gerekmeden başlayabilirsin."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I went …",
+   "anlam": "… gittim",
+   "tohum": "go fiilinin geçmişi went. Bir yere: I went to …; eve: I went home (to gelmez).",
+   "ornekler": [
+    [
+     "I went to the gym.",
+     "Spor salonuna gittim."
+    ],
+    [
+     "I went home early.",
+     "Eve erken gittim."
+    ],
+    [
+     "I went to Ankara last week.",
+     "Geçen hafta Ankara'ya gittim."
+    ],
+    [
+     "I went shopping.",
+     "Alışverişe gittim."
+    ],
+    [
+     "I went to bed at midnight.",
+     "Gece yarısı yattım."
+    ]
+   ],
+   "gorev": "Dün nereye gittin? I went … ile anlat."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I didn't …",
+   "anlam": "…medim / …madım",
+   "tohum": "Olumsuz geçmiş: didn't + fiilin yalın hali. I didn't went değil, I didn't go.",
+   "ornekler": [
+    [
+     "I didn't sleep well.",
+     "İyi uyumadım."
+    ],
+    [
+     "I didn't see your message.",
+     "Mesajını görmedim."
+    ],
+    [
+     "I didn't have breakfast.",
+     "Kahvaltı yapmadım."
+    ],
+    [
+     "I didn't know that.",
+     "Bunu bilmiyordum."
+    ],
+    [
+     "I didn't go to work.",
+     "İşe gitmedim."
+    ]
+   ],
+   "gorev": "Dün yapmadığın iki şeyi I didn't … ile söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I forgot to …",
+   "anlam": "… yapmayı unuttum",
+   "tohum": "forgot to + fiil: yapmayı unuttuğun şey.",
+   "ornekler": [
+    [
+     "I forgot to call you.",
+     "Seni aramayı unuttum."
+    ],
+    [
+     "I forgot to lock the door.",
+     "Kapıyı kilitlemeyi unuttum."
+    ],
+    [
+     "I forgot to bring my keys.",
+     "Anahtarlarımı getirmeyi unuttum."
+    ],
+    [
+     "I forgot to send the email.",
+     "E-postayı göndermeyi unuttum."
+    ],
+    [
+     "I forgot to tell you.",
+     "Sana söylemeyi unuttum."
+    ]
+   ],
+   "gorev": "En son neyi unuttun? I forgot to … ile söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I used to …",
+   "anlam": "Eskiden …rdım",
+   "tohum": "Artık yapmadığın eski alışkanlıklar: used to + fiilin yalın hali.",
+   "ornekler": [
+    [
+     "I used to smoke.",
+     "Eskiden sigara içerdim."
+    ],
+    [
+     "I used to live in Bursa.",
+     "Eskiden Bursa'da yaşardım."
+    ],
+    [
+     "I used to play football.",
+     "Eskiden futbol oynardım."
+    ],
+    [
+     "I used to hate vegetables.",
+     "Eskiden sebzelerden nefret ederdim."
+    ],
+    [
+     "I used to work at a bank.",
+     "Eskiden bir bankada çalışırdım."
+    ]
+   ],
+   "gorev": "Çocukken yaptığın ama artık yapmadığın bir şeyi söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I've never …",
+   "anlam": "Hiç …medim",
+   "tohum": "I've never + fiilin üçüncü hali: hayatında hiç yapmadığın şey.",
+   "ornekler": [
+    [
+     "I've never been to London.",
+     "Londra'ya hiç gitmedim."
+    ],
+    [
+     "I've never seen snow.",
+     "Hiç kar görmedim."
+    ],
+    [
+     "I've never tried sushi.",
+     "Hiç suşi denemedim."
+    ],
+    [
+     "I've never met him.",
+     "Onunla hiç tanışmadım."
+    ],
+    [
+     "I've never driven a car.",
+     "Hiç araba kullanmadım."
+    ]
+   ],
+   "gorev": "Hiç yapmadığın ama denemek istediğin bir şeyi söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "Have you ever …?",
+   "anlam": "Hiç …dın mı?",
+   "tohum": "Deneyim sorusu: Have you ever + fiilin üçüncü hali?",
+   "ornekler": [
+    [
+     "Have you ever been to Italy?",
+     "Hiç İtalya'ya gittin mi?"
+    ],
+    [
+     "Have you ever eaten snails?",
+     "Hiç salyangoz yedin mi?"
+    ],
+    [
+     "Have you ever lost your phone?",
+     "Hiç telefonunu kaybettin mi?"
+    ],
+    [
+     "Have you ever seen this film?",
+     "Bu filmi hiç izledin mi?"
+    ],
+    [
+     "Have you ever met a famous person?",
+     "Hiç ünlü biriyle tanıştın mı?"
+    ]
+   ],
+   "gorev": "Bir arkadaşına soracağın iki Have you ever …? sorusu yaz."
+  },
+  {
+   "tur": "tekrar",
+   "baslik": "Haftanın tekrarı: geçmiş ve deneyim",
+   "sorular": [
+    [
+     "I ___ to call you. (Seni aramayı unuttum.)",
+     "forgot"
+    ],
+    [
+     "I ___ sleep well. (İyi uyumadım.)",
+     "didn't"
+    ],
+    [
+     "I ___ to live in Bursa. (Eskiden Bursa'da yaşardım.)",
+     "used"
+    ],
+    [
+     "I've never ___ snow. (Hiç kar görmedim.)",
+     "seen"
+    ],
+    [
+     "Have you ever ___ to Italy? (Hiç İtalya'ya gittin mi?)",
+     "been"
+    ]
+   ],
+   "pollangu": "Bu hafta topladığın çiçekleri Pollangu'da konuşarak tekrar et. Pollangu, Flower Method'un uygulaması: kalıbı seçiyorsun, yaprakları dolduruyorsun, yazıp sesli söylüyorsun. Ücretsiz ve kayıt gerekmeden başlayabilirsin."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I'm going to …",
+   "anlam": "… yapacağım",
+   "tohum": "Önceden planladığın işler için: be going to + fiil.",
+   "ornekler": [
+    [
+     "I'm going to call my mom tonight.",
+     "Bu akşam annemi arayacağım."
+    ],
+    [
+     "I'm going to learn Spanish.",
+     "İspanyolca öğreneceğim."
+    ],
+    [
+     "I'm going to stay at home this weekend.",
+     "Bu hafta sonu evde kalacağım."
+    ],
+    [
+     "I'm going to start a new job.",
+     "Yeni bir işe başlayacağım."
+    ],
+    [
+     "I'm going to cook pasta.",
+     "Makarna yapacağım."
+    ]
+   ],
+   "gorev": "Bu kalıpla yarınki planını tek cümleyle söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I'll …",
+   "anlam": "…rım / …(y)eceğim",
+   "tohum": "O an verdiğin kararlar ve sözler için: I'll = I will.",
+   "ornekler": [
+    [
+     "I'll call you back.",
+     "Seni geri ararım."
+    ],
+    [
+     "I'll help you.",
+     "Sana yardım ederim."
+    ],
+    [
+     "I'll have a tea, please.",
+     "Bir çay alayım lütfen."
+    ],
+    [
+     "I'll be there in ten minutes.",
+     "On dakikaya oradayım."
+    ],
+    [
+     "I'll think about it.",
+     "Düşüneceğim."
+    ]
+   ],
+   "gorev": "Bir arkadaşına verdiğin bir sözü I'll … ile söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I'm planning to …",
+   "anlam": "… yapmayı planlıyorum",
+   "tohum": "Planların için: planning to + fiilin yalın hali.",
+   "ornekler": [
+    [
+     "I'm planning to move to Izmir.",
+     "İzmir'e taşınmayı planlıyorum."
+    ],
+    [
+     "I'm planning to buy a car.",
+     "Araba almayı planlıyorum."
+    ],
+    [
+     "I'm planning to take a course.",
+     "Bir kursa gitmeyi planlıyorum."
+    ],
+    [
+     "I'm planning to visit my parents.",
+     "Ailemi ziyaret etmeyi planlıyorum."
+    ],
+    [
+     "I'm planning to run a marathon.",
+     "Bir maraton koşmayı planlıyorum."
+    ]
+   ],
+   "gorev": "Yeni yıl için bir planını I'm planning to … ile söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I'm thinking of …ing",
+   "anlam": "… yapmayı düşünüyorum",
+   "tohum": "Henüz kesinleşmemiş fikirler: thinking of + fiil-ing.",
+   "ornekler": [
+    [
+     "I'm thinking of changing my job.",
+     "İşimi değiştirmeyi düşünüyorum."
+    ],
+    [
+     "I'm thinking of getting a dog.",
+     "Köpek almayı düşünüyorum."
+    ],
+    [
+     "I'm thinking of going to bed early.",
+     "Erken yatmayı düşünüyorum."
+    ],
+    [
+     "I'm thinking of learning the guitar.",
+     "Gitar öğrenmeyi düşünüyorum."
+    ],
+    [
+     "I'm thinking of selling my car.",
+     "Arabamı satmayı düşünüyorum."
+    ]
+   ],
+   "gorev": "Aklından geçen ama karar vermediğin bir şeyi söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I can't wait to …",
+   "anlam": "… için sabırsızlanıyorum",
+   "tohum": "Heyecanla beklediğin şeyler: can't wait to + fiil.",
+   "ornekler": [
+    [
+     "I can't wait to see you.",
+     "Seni görmek için sabırsızlanıyorum."
+    ],
+    [
+     "I can't wait to go on holiday.",
+     "Tatile gitmek için sabırsızlanıyorum."
+    ],
+    [
+     "I can't wait to try it.",
+     "Denemek için sabırsızlanıyorum."
+    ],
+    [
+     "I can't wait to start.",
+     "Başlamak için sabırsızlanıyorum."
+    ],
+    [
+     "I can't wait to hear the news.",
+     "Haberi duymak için sabırsızlanıyorum."
+    ]
+   ],
+   "gorev": "Bu ay heyecanla beklediğin bir şeyi söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "What are you doing …?",
+   "anlam": "… ne yapıyorsun?",
+   "tohum": "Şu anı ya da yakın planları sorar: tonight, this weekend, tomorrow.",
+   "ornekler": [
+    [
+     "What are you doing tonight?",
+     "Bu akşam ne yapıyorsun?"
+    ],
+    [
+     "What are you doing this weekend?",
+     "Bu hafta sonu ne yapıyorsun?"
+    ],
+    [
+     "What are you doing now?",
+     "Şu an ne yapıyorsun?"
+    ],
+    [
+     "What are you doing tomorrow?",
+     "Yarın ne yapıyorsun?"
+    ],
+    [
+     "What are you doing on Sunday?",
+     "Pazar günü ne yapıyorsun?"
+    ]
+   ],
+   "gorev": "Bu soruyu bir arkadaşına sor, cevabını I'm going to … ile ver."
+  },
+  {
+   "tur": "tekrar",
+   "baslik": "Haftanın tekrarı: plan ve gelecek",
+   "sorular": [
+    [
+     "I'm ___ to call my mom tonight. (Bu akşam annemi arayacağım.)",
+     "going"
+    ],
+    [
+     "I'll ___ you back. (Seni geri ararım.)",
+     "call"
+    ],
+    [
+     "I'm thinking of ___ my job. (İşimi değiştirmeyi düşünüyorum.)",
+     "changing"
+    ],
+    [
+     "I can't ___ to see you. (Seni görmek için sabırsızlanıyorum.)",
+     "wait"
+    ],
+    [
+     "What ___ you doing tonight? (Bu akşam ne yapıyorsun?)",
+     "are"
+    ]
+   ],
+   "pollangu": "Bu hafta topladığın çiçekleri Pollangu'da konuşarak tekrar et. Pollangu, Flower Method'un uygulaması: kalıbı seçiyorsun, yaprakları dolduruyorsun, yazıp sesli söylüyorsun. Ücretsiz ve kayıt gerekmeden başlayabilirsin."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I think …",
+   "anlam": "Bence …",
+   "tohum": "Fikrini söylemenin en kolay yolu. Olumsuzda: I don't think …",
+   "ornekler": [
+    [
+     "I think it's a good idea.",
+     "Bence iyi bir fikir."
+    ],
+    [
+     "I think she's right.",
+     "Bence o haklı."
+    ],
+    [
+     "I think we're late.",
+     "Sanırım geç kaldık."
+    ],
+    [
+     "I don't think it's expensive.",
+     "Bence pahalı değil."
+    ],
+    [
+     "I think you'll love it.",
+     "Bence çok seveceksin."
+    ]
+   ],
+   "gorev": "Son izlediğin film hakkında I think … ile bir fikir söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I'd like to …",
+   "anlam": "… yapmak istiyorum (kibar)",
+   "tohum": "I want to'nun kibar hali: I'd like to + fiil. Restoranda, otelde, telefonda.",
+   "ornekler": [
+    [
+     "I'd like to order a coffee.",
+     "Bir kahve sipariş etmek istiyorum."
+    ],
+    [
+     "I'd like to book a table.",
+     "Bir masa ayırtmak istiyorum."
+    ],
+    [
+     "I'd like to change my flight.",
+     "Uçuşumu değiştirmek istiyorum."
+    ],
+    [
+     "I'd like to ask something.",
+     "Bir şey sormak istiyorum."
+    ],
+    [
+     "I'd like to pay by card.",
+     "Kartla ödemek istiyorum."
+    ]
+   ],
+   "gorev": "Bir otelde söyleyeceğin iki I'd like to … cümlesi kur."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "Could you …?",
+   "anlam": "… yapabilir misiniz?",
+   "tohum": "Kibar rica: Could you + fiil? Can you'dan daha naziktir.",
+   "ornekler": [
+    [
+     "Could you help me?",
+     "Bana yardım edebilir misiniz?"
+    ],
+    [
+     "Could you repeat that?",
+     "Tekrar edebilir misiniz?"
+    ],
+    [
+     "Could you speak more slowly?",
+     "Daha yavaş konuşabilir misiniz?"
+    ],
+    [
+     "Could you open the window?",
+     "Pencereyi açabilir misiniz?"
+    ],
+    [
+     "Could you send me the file?",
+     "Bana dosyayı gönderebilir misiniz?"
+    ]
+   ],
+   "gorev": "İş yerinde kullanacağın bir Could you …? ricası yaz."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "Do you mind if I …?",
+   "anlam": "… sakıncası var mı?",
+   "tohum": "İzin istemek için. Dikkat: No, not at all cevabı \"Hayır, sakıncası yok\" demektir, yani izin verir.",
+   "ornekler": [
+    [
+     "Do you mind if I sit here?",
+     "Buraya otursam sakıncası var mı?"
+    ],
+    [
+     "Do you mind if I open the window?",
+     "Pencereyi açsam sakıncası var mı?"
+    ],
+    [
+     "Do you mind if I call you later?",
+     "Seni sonra arasam olur mu?"
+    ],
+    [
+     "Do you mind if I bring a friend?",
+     "Bir arkadaşımı getirsem sakıncası var mı?"
+    ],
+    [
+     "Do you mind if I ask a question?",
+     "Bir soru sorsam sakıncası var mı?"
+    ]
+   ],
+   "gorev": "Bir toplantıda kullanacağın bir Do you mind if I …? sorusu kur."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I'm not sure if …",
+   "anlam": "… emin değilim",
+   "tohum": "Emin olmadığın şeyler: I'm not sure if + cümle.",
+   "ornekler": [
+    [
+     "I'm not sure if he's coming.",
+     "Onun gelip gelmeyeceğinden emin değilim."
+    ],
+    [
+     "I'm not sure if it's open today.",
+     "Bugün açık olup olmadığından emin değilim."
+    ],
+    [
+     "I'm not sure if I can come.",
+     "Gelebilir miyim, emin değilim."
+    ],
+    [
+     "I'm not sure if this is right.",
+     "Bunun doğru olup olmadığından emin değilim."
+    ],
+    [
+     "I'm not sure if she knows.",
+     "Onun bilip bilmediğinden emin değilim."
+    ]
+   ],
+   "gorev": "Bu hafta emin olmadığın bir şeyi I'm not sure if … ile söyle."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "I wish …",
+   "anlam": "Keşke …",
+   "tohum": "Gerçek olmayan bir dilek: I wish + geçmiş zaman. I wish I had … = Keşke … olsaydı.",
+   "ornekler": [
+    [
+     "I wish I had more time.",
+     "Keşke daha çok vaktim olsaydı."
+    ],
+    [
+     "I wish I could speak French.",
+     "Keşke Fransızca konuşabilseydim."
+    ],
+    [
+     "I wish you were here.",
+     "Keşke burada olsaydın."
+    ],
+    [
+     "I wish it was summer.",
+     "Keşke yaz olsaydı."
+    ],
+    [
+     "I wish I knew the answer.",
+     "Keşke cevabı bilseydim."
+    ]
+   ],
+   "gorev": "Bugün için bir dileğini I wish … ile söyle."
+  },
+  {
+   "tur": "tekrar",
+   "baslik": "Haftanın tekrarı: fikir ve rica",
+   "sorular": [
+    [
+     "I ___ it's a good idea. (Bence iyi bir fikir.)",
+     "think"
+    ],
+    [
+     "I'd ___ to book a table. (Bir masa ayırtmak istiyorum.)",
+     "like"
+    ],
+    [
+     "___ you repeat that? (Tekrar edebilir misiniz?)",
+     "Could"
+    ],
+    [
+     "Do you ___ if I sit here? (Buraya otursam sakıncası var mı?)",
+     "mind"
+    ],
+    [
+     "I wish I ___ more time. (Keşke daha çok vaktim olsaydı.)",
+     "had"
+    ]
+   ],
+   "pollangu": "Bu hafta topladığın çiçekleri Pollangu'da konuşarak tekrar et. Pollangu, Flower Method'un uygulaması: kalıbı seçiyorsun, yaprakları dolduruyorsun, yazıp sesli söylüyorsun. Ücretsiz ve kayıt gerekmeden başlayabilirsin."
+  },
+  {
+   "tur": "kalip",
+   "kalip": "Let's …",
+   "anlam": "Hadi … yapalım",
+   "tohum": "Öneri yapmak için: Let's + fiil. Olumsuz: Let's not …",
+   "ornekler": [
+    [
+     "Let's go out tonight.",
+     "Bu akşam dışarı çıkalım."
+    ],
+    [
+     "Let's take a break.",
+     "Bir mola verelim."
+    ],
+    [
+     "Let's meet at six.",
+     "Altıda buluşalım."
+    ],
+    [
+     "Let's try again.",
+     "Tekrar deneyelim."
+    ],
+    [
+     "Let's not wait.",
+     "Beklemeyelim."
+    ]
+   ],
+   "gorev": "Hafta sonu için bir arkadaşına Let's … ile öneri yap."
+  },
+  {
+   "tur": "ay_sonu",
+   "baslik": "Ayın sonu: 10 soruluk mini sınav",
+   "sorular": [
+    [
+     "I ___ a meeting at ten.",
+     "have"
+    ],
+    [
+     "I need ___ call my boss.",
+     "to"
+    ],
+    [
+     "I ___ to the gym yesterday.",
+     "went"
+    ],
+    [
+     "I didn't ___ your message.",
+     "see"
+    ],
+    [
+     "Have you ever ___ snails?",
+     "eaten"
+    ],
+    [
+     "I'm going ___ learn Spanish.",
+     "to"
+    ],
+    [
+     "I'm thinking of ___ a dog.",
+     "getting"
+    ],
+    [
+     "___ you speak more slowly?",
+     "Could"
+    ],
+    [
+     "Do you mind if I ___ the window?",
+     "open"
+    ],
+    [
+     "I wish I ___ the answer.",
+     "knew"
+    ]
+   ],
+   "pollangu": "Bu ay 25 kalıp topladın. Hepsini Pollangu'da konuşarak tekrar etmek için bahçene git; kalıpları yazıp sesli söylemek onları kalıcı yapar. Ücretsiz ve kayıt gerekmeden başlayabilirsin.",
+   "kapanis": "Doğru sayını kendine not et ve bir ay sonra bu testi yeniden çöz."
+  }
+ ]
+}

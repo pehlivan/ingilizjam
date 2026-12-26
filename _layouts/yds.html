@@ -110,6 +110,7 @@ layout: default
 <div class="yds">
 {{ content }}
 </div>
+<div class="wrap" style="padding-bottom:48px">{% include telegram.html %}</div>
 <script>
 {
 for(const c of document.querySelectorAll('.yds .stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}

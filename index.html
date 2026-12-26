@@ -32,6 +32,23 @@ title: İngilizJam – İngilizceyi bu kavanoza sığdırdık
 </div>
 </div></section>
 
+<section id="telegram" class="tgsec"><div class="wrap tgwrap">
+<div>
+<span class="tgtag">İngilizJam Telegram kanalı</span>
+<h2>Her sabah bir çiçek cebine gelsin</h2>
+<p class="lead">Kanala bir kez katıl, gerisini biz getirelim. Her sabah bir İngilizce kalıp, beş örnek cümle ve mini bir görev telefonuna düşer. Türkçeleri gizli gelir: önce sen çevir, sonra dokunup bak.</p>
+<div class="cta"><a class="btn tgbtn" href="{{ site.telegram_url }}" target="_blank" rel="noopener">Telegram kanalına katıl</a><small>Üyelik formu yok, istediğin an ayrılırsın.</small></div>
+</div>
+<div class="tgmsg" aria-hidden="true">
+<div class="h">Günün çiçeği · Gün 15</div>
+<p class="k">I’m going to …</p>
+<p class="tr">“… yapacağım” · Önceden planladığın işler için.</p>
+<ul><li>I’m going to call my mom tonight. <span class="sp">Bu akşam annemi arayacağım.</span></li><li>I’m going to learn Spanish. <span class="sp">İspanyolca öğreneceğim.</span></li><li>I’m going to stay at home this weekend. <span class="sp">Bu hafta sonu evde kalacağım.</span></li></ul>
+<p>Görev: bu kalıpla yarınki planını tek cümleyle söyle.</p>
+<div class="ft">08:00 ✓</div>
+</div>
+</div></section>
+
 <section id="tarifimiz"><div class="wrap">
 <h2>Üç adımlık bir tarif</h2>
 <p class="lead">Eğitimlerimiz üç aşamada ilerler. Her aşamada konuşmak merkezde kalır.</p>
@@ -132,7 +149,7 @@ var h=hist.slice(-8),avg=h.reduce(function(a,b){return a+b},0)/h.length,idx=Math
 var txt=encodeURIComponent('Merhaba, İngilizJam seviye testini çözdüm. Sonucum: '+LV[idx]+' ('+c+'/'+N+' doğru). Bana uygun programı konuşabilir miyiz?');
 var rec=D.rec[idx].map(function(r){return '<li>'+link(r[0],r[1])+'</li>'}).join('');
 var rev=miss.length?'<details class="qrev"><summary>Yanlış cevapladığın sorular ('+miss.length+')</summary><ol>'+miss.map(function(q){return '<li><span>'+esc(q[1])+'</span> <b>'+esc(q[2][0])+'</b>'+(q[3]?' · '+link(q[3],q[4]+' yazısını oku'):'')+'</li>'}).join('')+'</ol></details>':'';
-box.innerHTML='<div class="res"><div class="qmeta">Tahmini seviyen</div><b>'+LV[idx]+'</b><p class="lead" style="margin-top:8px">'+MSG[idx]+'</p><p class="qmeta">'+c+' / '+N+' doğru. Bu kısa bir tahmindir, resmi bir seviye belgesi değildir.</p><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px"><a class="btn" href="https://wa.me/447828796574?text='+txt+'" target="_blank" rel="noopener">Sonucumu WhatsApp’tan gönder</a><button class="btn ghost" type="button" id="qagain">Tekrar dene</button></div><p class="pl-note">Seviyeni öğrendin. Derslerle devam et ya da Flower Method’u <a href="https://pollangu.com/?utm_source=ingilizjam&amp;utm_medium=site&amp;utm_campaign=test_sonuc&amp;utm_content='+LV[idx].toLowerCase()+'" target="_blank" rel="noopener"><b>Pollangu’da ücretsiz dene</b> <span aria-hidden="true">↗</span></a>.</p>'
+box.innerHTML='<div class="res"><div class="qmeta">Tahmini seviyen</div><b>'+LV[idx]+'</b><p class="lead" style="margin-top:8px">'+MSG[idx]+'</p><p class="qmeta">'+c+' / '+N+' doğru. Bu kısa bir tahmindir, resmi bir seviye belgesi değildir.</p><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px"><a class="btn" href="https://wa.me/447828796574?text='+txt+'" target="_blank" rel="noopener">Sonucumu WhatsApp’tan gönder</a><button class="btn ghost" type="button" id="qagain">Tekrar dene</button></div><p class="pl-note">Her sabah yeni bir kalıp için <a href="{{ site.telegram_url }}" target="_blank" rel="noopener"><b>Telegram kanalımıza katıl</b> <span aria-hidden="true">↗</span></a>.</p><p class="pl-note">Seviyeni öğrendin. Derslerle devam et ya da Flower Method’u <a href="https://pollangu.com/?utm_source=ingilizjam&amp;utm_medium=site&amp;utm_campaign=test_sonuc&amp;utm_content='+LV[idx].toLowerCase()+'" target="_blank" rel="noopener"><b>Pollangu’da ücretsiz dene</b> <span aria-hidden="true">↗</span></a>.</p>'
 +'<div class="qrec"><h3>'+LV[idx]+' seviyesi için Kavanoz’dan</h3><ul>'+rec+'</ul><a href="/blog/">Kavanozu aç →</a></div>'+rev+'</div>';
 document.getElementById('qagain').onclick=start;
 }
