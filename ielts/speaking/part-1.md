@@ -8,7 +8,7 @@ arama: IELTS Speaking Part 1
 menu: Part 1
 bolum: speaking
 sira: 2
-yol: [[IELTS, /ielts/], [Speaking, /ielts/speaking/]]
+yol: [[Sınav İngilizJam, /mutfaktakiler/sinav-ingilizjam], [IELTS, /ielts/], [Speaking, /ielts/speaking/]]
 baslik: "IELTS Speaking Part 1: sorular ve örnek cevaplar"
 ozet: Günlük hayatınızla ilgili kısa sorular. Amaç sizi rahatlatmak; amacınız da ilk dakikadan akıcı görünmek.
 etiket: [4-5 dakika, 12 tema, 48 soru]

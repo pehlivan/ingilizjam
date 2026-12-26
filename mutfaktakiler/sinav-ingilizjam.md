@@ -9,6 +9,15 @@ title: "TOEFL, IELTS, YDS ve Proficiency hazırlık kursu | İngilizJam"
 description: "Sınav İngilizJam ile TOEFL, IELTS, YDS ve Proficiency sınavlarına hazırlanın. Hedef puana göre planlanan, konuşarak ve yazarak ilerleyen hazırlık."
 permalink: /mutfaktakiler/sinav-ingilizjam
 ozet: "TOEFL, IELTS, YDS ve Proficiency hazırlığı. Sınav formatını tanıyarak, en çok zorlanılan speaking ve writing bölümlerinde konuşarak ve yazarak hedef puanınıza çalışıyoruz."
+sinavlar:
+  - ad: IELTS
+    url: /ielts/
+    metin: Speaking ve Writing rehberleri, sorular ve örnek cevaplar.
+    git: IELTS'e git
+  - ad: YDS
+    url: /yds/
+    metin: En sık çıkan kalıplar, örnek cümleler ve açıklamalı sorular.
+    git: YDS'ye git
 kavanoz: [present-perfect-vs-past-simple, conditionals-second-third, passive-voice, relative-clauses, reported-speech, conjunctive-adverbs, subordinating-conjunctions, gerund-or-infinitive]
 ---
 ## Sınav İngilizJam kimler için?
@@ -39,7 +48,7 @@ Böylece sınav anında cümle kurmak için düşünmek yerine, fikrinize odakla
 Yöntemin nasıl uygulandığını ve üç adımlık tarifimizi [Flower Method](/flower-method/) sayfasında ayrıntılı olarak bulabilirsiniz.
 ## IELTS hazırlığı
 
-[IELTS bölümümüzde](/ielts/) sınavın yapısını, [IELTS Speaking rehberinde](/ielts/speaking/) ise Part 1, 2 ve 3'ü örnek cevaplarıyla ücretsiz çalışabilirsiniz. IELTS konuşma bölümünde günlük konular sorulur, ardından bir konu kartı üzerine 1-2 dakika kesintisiz konuşursunuz. [Konu konu İngilizce konuşma soruları](/konusma-sorulari/) sayfalarımızda her konu için Türkçe çevirili sorular, örnek cevaplar ve IELTS formatında bir konuşma kartı var.
+[IELTS bölümümüzde](/ielts/) sınavın yapısını, [IELTS Speaking rehberinde](/ielts/speaking/) ise Part 1, 2 ve 3'ü örnek cevaplarıyla ücretsiz çalışabilirsiniz. [IELTS Writing rehberinde](/ielts/writing/) Task 1 ve Task 2 için örnek yazılar var. IELTS konuşma bölümünde günlük konular sorulur, ardından bir konu kartı üzerine 1-2 dakika kesintisiz konuşursunuz. [Konu konu İngilizce konuşma soruları](/konusma-sorulari/) sayfalarımızda her konu için Türkçe çevirili sorular, örnek cevaplar ve IELTS formatında bir konuşma kartı var.
 
 ## YDS hazırlığı
 

@@ -10,6 +10,12 @@ layout: default
 <h1>{{ page.baslik }}</h1>
 <p class="lead">{{ page.ozet }}</p>
 <div class="cta"><a class="btn" href="https://wa.me/447828796574?text={{ wa }}" target="_blank" rel="noopener">WhatsApp’tan bilgi alın</a><a class="btn ghost" href="/#dene">Seviyeni test et</a></div>
+{%- if page.sinavlar %}
+<h2 style="font-size:1.35rem;max-width:none;margin:34px 0 12px">Ücretsiz çalışma sayfaları</h2>
+<div class="cards group" style="margin-top:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));max-width:760px">
+{%- for s in page.sinavlar %}<a class="card" href="{{ s.url }}"><h4>{{ s.ad }}</h4><p>{{ s.metin }}</p><span class="more">{{ s.git }} →</span></a>{% endfor %}
+</div>
+{%- endif %}
 </div></section>
 <section class="prog-body"><div class="wrap prog-grid">
 <article class="prog-text">

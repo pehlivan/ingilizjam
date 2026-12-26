@@ -8,7 +8,7 @@ arama: IELTS Speaking kalıpları
 menu: Kalıplar
 bolum: speaking
 sira: 5
-yol: [[IELTS, /ielts/], [Speaking, /ielts/speaking/]]
+yol: [[Sınav İngilizJam, /mutfaktakiler/sinav-ingilizjam], [IELTS, /ielts/], [Speaking, /ielts/speaking/]]
 baslik: IELTS Speaking için 30 kalıp
 ozet: Ezberlenecek cevap değil, cümleye başlamanızı sağlayan yapılar. Her kalıbı üç farklı sonla söyleyin.
 etiket: [6 işlev, 30 kalıp]

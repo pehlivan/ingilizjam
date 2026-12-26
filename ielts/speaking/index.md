@@ -8,7 +8,7 @@ arama: IELTS Speaking
 menu: Genel bakış
 bolum: speaking
 sira: 1
-yol: [[IELTS, /ielts/]]
+yol: [[Sınav İngilizJam, /mutfaktakiler/sinav-ingilizjam], [IELTS, /ielts/]]
 baslik: IELTS Speaking rehberi
 ozet: Bir sınav görevlisiyle yüz yüze ya da görüntülü yapılan, üç bölümlük bir konuşma. Yapıyı bilirseniz sürpriz kalmaz.
 etiket: [11-14 dakika, 3 bölüm, 4 puanlama ölçütü]
