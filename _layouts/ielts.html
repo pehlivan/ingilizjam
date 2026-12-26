@@ -10,8 +10,8 @@ layout: default
 {% if page.etiket %}<ul class="meta">{% for e in page.etiket %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}
 </div></div>
 <div class="wrap">
-{%- if page.url contains "/speaking/" %}
-{%- assign alt = site.pages | where: "layout", "ielts" | where: "bolum", "speaking" | sort: "sira" %}
+{%- if page.bolum %}
+{%- assign alt = site.pages | where: "layout", "ielts" | where: "bolum", page.bolum | sort: "sira" %}
 <ul class="subnav">{% for a in alt %}<li><a href="{{ a.url }}"{% if a.url == page.url %} aria-current="page"{% endif %}>{{ a.menu }}</a></li>{% endfor %}</ul>
 {%- endif %}
 <div class="body">

@@ -8,7 +8,7 @@ arama: IELTS Speaking Part 2 konu kartları
 menu: Part 2
 bolum: speaking
 sira: 3
-yol: [[IELTS, /ielts/], [Speaking, /ielts/speaking/]]
+yol: [[Sınav İngilizJam, /mutfaktakiler/sinav-ingilizjam], [IELTS, /ielts/], [Speaking, /ielts/speaking/]]
 baslik: "IELTS Speaking Part 2: konu kartları ve örnek cevaplar"
 ozet: Kartı alın, 1 dakika not tutun, 1-2 dakika kesintisiz konuşun. Aşağıda süreölçer ve 12 kart var.
 etiket: [3-4 dakika, 12 kart, Süreölçerli]

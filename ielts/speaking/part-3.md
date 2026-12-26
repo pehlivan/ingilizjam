@@ -8,7 +8,7 @@ arama: IELTS Speaking Part 3
 menu: Part 3
 bolum: speaking
 sira: 4
-yol: [[IELTS, /ielts/], [Speaking, /ielts/speaking/]]
+yol: [[Sınav İngilizJam, /mutfaktakiler/sinav-ingilizjam], [IELTS, /ielts/], [Speaking, /ielts/speaking/]]
 baslik: "IELTS Speaking Part 3: tartışma soruları"
 ozet: Sorular artık sizinle değil, toplumla ilgili. Doğru cevap yok; fikrinizi ne kadar iyi açıkladığınız önemli.
 etiket: [4-5 dakika, 12 konu, 24 soru]
