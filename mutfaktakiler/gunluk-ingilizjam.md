@@ -25,6 +25,8 @@ Bir çocuğu düşünün: 6 yaşına kadar okuma yazma bilmeden kendini ifade et
 - **Sohbet akışı:** Soru sormak, öneri yapmak, katılmak ya da katılmamak, sohbeti sürdürmek.
 - **Duygu ve fikirler:** Sevdiğini, istemediğini, emin olmadığını doğal biçimde söylemek.
 
+Hemen denemek isterseniz: [konu konu İngilizce konuşma soruları](/konusma-sorulari/).
+
 ## Flower Method ile günlük İngilizce
 
 Günlük hayatta sık kullanılan bir kalıp seçer, onu farklı kelime ve kelime gruplarıyla çiçeklendiririz:

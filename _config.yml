@@ -12,12 +12,20 @@ collections:
   yds:
     output: true
     permalink: /yds/:name/
+  konusma:
+    output: true
+    permalink: /konusma-sorulari/:name/
 defaults:
   - scope:
       path: ""
       type: yds
     values:
       layout: yds
+  - scope:
+      path: ""
+      type: konusma
+    values:
+      layout: konusma
 # Telegram kanalı: bağlantı değişirse yalnızca bu satırı güncelle
 telegram_url: https://t.me/ingilizjam
 exclude:
