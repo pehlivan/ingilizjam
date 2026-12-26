@@ -1,13 +1,13 @@
 ---
 layout: ielts
 title: "IELTS hazırlık: sınav yapısı ve ücretsiz çalışma sayfaları"
-description: "IELTS nasıl bir sınav? Listening, Reading, Writing ve Speaking bölümlerinin süresi ve yapısı, Academic ve General farkı, ücretsiz Speaking ve Writing rehberleri."
+description: "IELTS nasıl bir sınav? Listening, Reading, Writing ve Speaking bölümlerinin süresi ve yapısı, Academic ve General farkı, ücretsiz çalışma rehberleri."
 permalink: /ielts/
 kisa: IELTS
 yol: [[Sınav İngilizJam, /mutfaktakiler/sinav-ingilizjam]]
 arama: IELTS
 baslik: IELTS'e bölüm bölüm hazırlanın
-ozet: Önce sınavı tanıyın, sonra bir bölüm seçip çalışmaya başlayın. Speaking ve Writing rehberleri hazır.
+ozet: Önce sınavı tanıyın, sonra bir bölüm seçip çalışmaya başlayın. Speaking, Writing ve Reading rehberleri hazır.
 faq:
   - q: Academic mi General Training mi almalıyım?
     a: Üniversite başvurularında genelde Academic, iş ve göçmenlik başvurularında genelde General Training istenir. Kesin bilgi için başvurduğunuz kurumun şartlarına bakın.
@@ -18,7 +18,7 @@ faq:
 <div class="grid">
 <a class="kcard" href="/ielts/speaking/"><b>Speaking</b><span>Part 1, 2 ve 3, konu kartları, örnek cevaplar ve kalıplar.</span><small>11-14 dakika</small></a>
 <a class="kcard" href="/ielts/writing/"><b>Writing</b><span>Task 1 ve Task 2, örnek yazılar ve bağlaç kalıpları.</span><small>60 dakika</small></a>
-<div class="kcard soon"><b>Reading</b><span>Metinler üzerinden 40 soru.</span><small>60 dakika · Rehber hazırlanıyor</small></div>
+<a class="kcard" href="/ielts/reading/"><b>Reading</b><span>Soru tipleri, cevap kontrollü metinler ve mini deneme.</span><small>60 dakika</small></a>
 <div class="kcard soon"><b>Listening</b><span>Dört kayıt üzerinden 40 soru.</span><small>Yaklaşık 30 dakika · Rehber hazırlanıyor</small></div>
 </div>
 
@@ -41,3 +41,4 @@ Her bölümden 0-9 arası bir puan alırsınız. Genel puan, dört bölümün or
 - **Her gün konuşun:** [Konuşma sorularından](/konusma-sorulari/) bir konu seçin.
 - **Speaking formatına geçin:** [IELTS Speaking rehberi](/ielts/speaking/) ile süre tutarak çalışın.
 - **Yazmaya başlayın:** [IELTS Writing rehberinde](/ielts/writing/) örnek yazıları inceleyin.
+- **Okuma hızınızı ölçün:** [Reading mini denemesini](/ielts/reading/deneme/) 20 dakikada çözün.
