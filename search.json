@@ -7,4 +7,5 @@ sitemap: false
 {% endunless %}{% endfor %}{% for p in site.yds %},
 {"t":{{ p.title | jsonify }},"k":{{ p.kalip | jsonify }},"u":{{ p.url | jsonify }},"c":"YDS","s":"YDS kalıbı","d":{{ p.description | truncate: 110 | jsonify }}}{% endfor %}{% for p in site.konusma %},
 {"t":{{ p.title | jsonify }},"k":{{ p.konu | jsonify }},"u":{{ p.url | jsonify }},"c":"Konuşma","s":"Konuşma soruları","d":{{ p.description | truncate: 110 | jsonify }}}{% endfor %}{% assign ip = site.pages | where: "layout", "ielts" %}{% for p in ip %},
-{"t":{{ p.title | jsonify }},"k":{{ p.arama | jsonify }},"u":{{ p.url | jsonify }},"c":"IELTS","s":"IELTS","d":{{ p.description | truncate: 110 | jsonify }}}{% endfor %}]
+{"t":{{ p.title | jsonify }},"k":{{ p.arama | jsonify }},"u":{{ p.url | jsonify }},"c":"IELTS","s":"IELTS","d":{{ p.description | truncate: 110 | jsonify }}}{% endfor %},
+{"t":"İngilizce düzensiz fiiller tablosu (200 fiil)","k":"Düzensiz fiiller tablosu","u":"/duzensiz-fiiller/","c":"Kelime","s":"Tablo","d":"200 düzensiz fiilin V1, V2, V3 hâlleri ve Türkçe anlamları; irregular verbs list."}]

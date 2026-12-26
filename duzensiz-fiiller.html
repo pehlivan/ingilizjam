@@ -1,0 +1,83 @@
+---
+layout: default
+title: İngilizce düzensiz fiiller tablosu – 200 fiil, V1 V2 V3 ve Türkçe anlamları | İngilizJam
+description: En sık kullanılan 200 İngilizce düzensiz fiil tek tabloda. V1, V2, V3 hâlleri, Türkçe anlamları, çekim kalıplarına göre gruplar, arama ve kendini test etme modu. Her fiilin örnek cümleli yazısına tek tıkla ulaşın.
+permalink: /duzensiz-fiiller/
+---
+{%- assign fiiller = site.data.duzensiz_fiiller -%}
+{%- assign aaa = fiiller | where: "k", "aaa" -%}{%- assign abb = fiiller | where: "k", "abb" -%}{%- assign aba = fiiller | where: "k", "aba" -%}{%- assign abc = fiiller | where: "k", "abc" -%}
+<section><div class="wrap">
+<p><a href="/blog/">← Kavanoz</a> · <a href="/gramer/">Gramer dersleri</a></p>
+<h1 style="font-size:clamp(2rem,6vw,3.2rem);font-weight:800">İngilizce düzensiz fiiller tablosu</h1>
+<p class="lead">En sık kullanılan {{ fiiller.size }} düzensiz fiil tek sayfada: V1, V2, V3 hâlleri ve Türkçe anlamları. Fiile tıklayınca okunuşunu, kelime ortaklarını ve örnek cümlelerini görebilirsin.</p>
+
+<div class="df-info">
+<p><b>V1</b> fiilin yalın hâlidir (<i>go</i>). <b>V2</b> geçmiş zamanda kullanılır (<i>I went</i>). <b>V3</b> ise present perfect ve edilgen cümlelerde kullanılır (<i>I have gone</i>, <i>It was written</i>). Düzenli fiiller <i>-ed</i> alır (<i>work – worked – worked</i>). Düzensiz fiillerin kendi biçimleri vardır ve ezberlenmesi gerekir.</p>
+<p>Ezberlemenin en kolay yolu fiilleri <b>çekim kalıplarına göre</b> çalışmak. Aşağıdaki kartlardan birine dokun, tablo sadece o grubu göstersin.</p>
+</div>
+
+<div class="df-pats" role="group" aria-label="Çekim kalıpları">
+<button type="button" class="on" data-k="">Hepsi<b>{{ fiiller.size }}</b><small>200 fiilin tamamı</small></button>
+<button type="button" data-k="aaa">Üçü aynı<b>{{ aaa.size }}</b><small>cut – cut – cut</small></button>
+<button type="button" data-k="abb">V2 ve V3 aynı<b>{{ abb.size }}</b><small>buy – bought – bought</small></button>
+<button type="button" data-k="abc">Üçü farklı<b>{{ abc.size }}</b><small>go – went – gone</small></button>
+<button type="button" data-k="aba">V1 ve V3 aynı<b>{{ aba.size }}</b><small>come – came – come</small></button>
+</div>
+
+<div class="df-tools">
+<label class="df-search"><span class="vh">Fiil ara</span><input id="dfq" type="search" placeholder="Fiil ya da Türkçe anlam ara: went, yüzmek…" autocomplete="off"></label>
+<label class="df-test"><input id="dft" type="checkbox"> Test modu <small>(V2 ve V3 gizlenir, görmek için dokun)</small></label>
+</div>
+<p id="dfc" class="df-count" aria-live="polite"></p>
+
+<div class="df-wrap">
+<table class="df-table">
+<thead><tr><th class="n">#</th><th>V1</th><th>V2 <small>geçmiş</small></th><th>V3 <small>participle</small></th><th>Türkçe anlamı</th></tr></thead>
+<tbody>
+{%- for f in fiiller %}
+<tr data-k="{{ f.k }}"><td class="n">{{ forloop.index }}</td><td class="v1"><a href="/blog/{{ f.v }}/">{{ f.v }}</a><small class="trm">{{ f.tr }}</small></td><td class="h">{{ f.v2 }}</td><td class="h">{{ f.v3 }}</td><td class="tr">{{ f.tr }}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+</div>
+<p id="dfe" class="df-count" hidden>Bu aramaya uyan fiil yok. Başka bir kelime dene.</p>
+
+<div class="df-info">
+<h2>Düzensiz fiilleri nasıl ezberlerim?</h2>
+<ul>
+<li><b>Kalıplarla çalış.</b> Önce "üçü aynı" gruptaki {{ aaa.size }} fiili öğren (<i>put, cut, hit, let</i>…). Sonra en kalabalık grup olan "V2 ve V3 aynı"ya geç (<i>buy – bought – bought</i>). En son "üçü farklı" grubu çalış (<i>write – wrote – written</i>).</li>
+<li><b>Ses gruplarını fark et.</b> <i>sing – sang – sung</i>, <i>ring – rang – rung</i>, <i>drink – drank – drunk</i>, <i>swim – swam – swum</i> aynı şekilde değişir. <i>buy – bought</i>, <i>think – thought</i>, <i>bring – brought</i>, <i>fight – fought</i> ise <i>-ought</i> ile biter.</li>
+<li><b>Cümle içinde öğren.</b> Tek tek kelime yerine <i>I went home, I have gone home</i> gibi kısa cümleler kur. Flower Method ile her fiilin yazısında 8 kelime ortağı bulabilirsin.</li>
+<li><b>Test modunu kullan.</b> V2 ve V3'ü gizle, aklından söyle, sonra dokunup kontrol et.</li>
+</ul>
+<h2>Dikkat: sık karıştırılanlar</h2>
+<ul>
+<li><a href="/blog/lie/">lie – lay – lain</a> (uzanmak) · <a href="/blog/lay/">lay – laid – laid</a> (bir şeyi yatırmak) · <i>lie – lied – lied</i> (yalan söylemek, düzenli).</li>
+<li><a href="/blog/read/">read – read – read</a>: yazılışı aynı ama V2 ve V3 "red" diye okunur.</li>
+<li><a href="/blog/rise/">rise – rose – risen</a> (yükselmek, nesnesiz) · <a href="/blog/raise/">raise – raised – raised</a> (yükseltmek, düzenli).</li>
+<li><a href="/blog/fall/">fall – fell – fallen</a> (düşmek) · <a href="/blog/feel/">feel – felt – felt</a> (hissetmek).</li>
+<li><a href="/blog/wind/">wind – wound – wound</a> (sarmak, kurmak) · <i>wound</i> ("vuund") isim olarak "yara" demektir.</li>
+</ul>
+<p>Bazı fiillerin hem düzenli hem düzensiz biçimi vardır (<i>learnt / learned</i>, <i>burnt / burned</i>). İngiliz İngilizcesinde <i>-t</i>, Amerikan İngilizcesinde <i>-ed</i> biçimi daha yaygındır. İkisi de doğrudur.</p>
+</div>
+<a class="gr-banner" href="/gramer/"><span><b>Zamanları da öğren</b><br><span>V2 ve V3'ü nerede kullanacağını gramer derslerimizde adım adım anlatıyoruz.</span></span><i>Gramer dersleri →</i></a>
+</div></section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Düzensiz fiil nedir?","acceptedAnswer":{"@type":"Answer","text":"Geçmiş zaman (V2) ve participle (V3) hâllerinde -ed eki almayan, kendine özgü biçimleri olan fiillerdir. Örnek: go – went – gone, buy – bought – bought."}},
+{"@type":"Question","name":"V1, V2 ve V3 ne demek?","acceptedAnswer":{"@type":"Answer","text":"V1 fiilin yalın hâli, V2 geçmiş zaman hâli (I went), V3 ise present perfect ve edilgen cümlelerde kullanılan hâlidir (I have gone, It was written)."}},
+{"@type":"Question","name":"Düzensiz fiiller nasıl ezberlenir?","acceptedAnswer":{"@type":"Answer","text":"Fiilleri çekim kalıplarına göre gruplayarak çalışmak en kolay yoldur: üçü aynı olanlar (cut – cut – cut), V2 ve V3'ü aynı olanlar (buy – bought – bought) ve üçü farklı olanlar (go – went – gone). Ardından fiilleri kısa cümleler içinde kullanmak kalıcılığı artırır."}}]}
+</script>
+<script>
+(function(){
+var rows=[].slice.call(document.querySelectorAll('.df-table tbody tr')),k='',q=document.getElementById('dfq'),c=document.getElementById('dfc'),e=document.getElementById('dfe'),t=document.getElementById('dft'),tb=document.querySelector('.df-table');
+function norm(s){return s.toLocaleLowerCase('tr').replace(/[^a-zçğıöşü0-9 ]/g,' ')}
+rows.forEach(function(r){r._s=norm(r.textContent)});
+function run(){var s=norm(q.value).trim(),n=0;rows.forEach(function(r){var ok=(!k||r.dataset.k===k)&&(!s||r._s.indexOf(s)>-1);r.hidden=!ok;if(ok)n++});c.textContent=n+' fiil gösteriliyor';e.hidden=n>0}
+[].forEach.call(document.querySelectorAll('.df-pats button'),function(b){b.addEventListener('click',function(){k=b.dataset.k;[].forEach.call(document.querySelectorAll('.df-pats button'),function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});run()})});
+q.addEventListener('input',run);
+t.addEventListener('change',function(){tb.classList.toggle('testing',t.checked);[].forEach.call(document.querySelectorAll('.df-table td.h'),function(d){d.classList.remove('shown')})});
+tb.addEventListener('click',function(ev){var d=ev.target.closest('td.h');if(d&&tb.classList.contains('testing'))d.classList.toggle('shown')});
+run();
+})();
+</script>

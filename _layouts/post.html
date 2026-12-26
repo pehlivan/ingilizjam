@@ -6,6 +6,9 @@ layout: default
 <span class="tag">{{ page.category }}{% if page.ders %} · Ders {{ page.ders }}{% endif %}{% if page.tur and page.tur != "Konuşma kalıbı" %} · {{ page.tur }}{% endif %}</span><time>{{ page.date | date: "%d.%m.%Y" }}</time>
 <h1>{{ page.title }}</h1>
 {{ content }}
+{%- if page.tur == "Fiil" -%}{%- assign dfv = site.data.duzensiz_fiiller | where: "v", page.slug | first -%}{%- if dfv %}
+<a class="gr-banner" href="/duzensiz-fiiller/"><span><b>Düzensiz fiil: {{ dfv.v }} – {{ dfv.v2 }} – {{ dfv.v3 }}</b><br><span>200 düzensiz fiilin V1, V2, V3 hâlleri tek tabloda.</span></span><i>Tabloya git →</i></a>
+{%- endif -%}{%- endif %}
 {%- if page.ders -%}
 {%- assign lessons = site.posts | where: "category", "Gramer" | sort: "ders" -%}
 {%- assign prevn = page.ders | minus: 1 -%}{%- assign nextn = page.ders | plus: 1 -%}
