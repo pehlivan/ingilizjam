@@ -230,9 +230,7 @@ footer{padding:26px 0;color:var(--muted);font-size:.9rem;text-align:center;line-
 .tgicon{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#229ed9;color:#fff;flex:none}
 .tgtext{flex:1;min-width:220px}.tgtext b{display:block;font:700 1.15rem 'Bricolage Grotesque',sans-serif}.tgtext span{color:var(--muted);font-size:.96rem}
 .btn.tgbtn{background:#229ed9;color:#fff}.btn.tgbtn:hover{filter:brightness(1.06)}
-.tgbar{background:#229ed9;color:#fff;font-size:.95rem}.tgbar .wrap{display:flex;align-items:center;justify-content:center;gap:12px;min-height:42px;padding-top:6px;padding-bottom:6px;text-align:center}
-.tgbar a{color:#fff;font-weight:700;white-space:nowrap}.tgbar button{background:transparent;border:0;color:#fff;font-size:1.4rem;line-height:1;cursor:pointer;padding:0 4px;opacity:.85}.tgbar[hidden]{display:none}
-@media(max-width:560px){.tgbar .wrap{font-size:.88rem;gap:8px}}
+.tgbtn svg{vertical-align:-3px;margin-right:6px}.hero .tgline{margin-top:18px}
 .tgsec{padding:64px 0}.tgsec .tgwrap{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
 @media(max-width:860px){.tgsec .tgwrap{grid-template-columns:1fr;gap:28px}}
 .tgtag{display:inline-block;background:#229ed9;color:#fff;font-weight:700;font-size:.85rem;padding:6px 13px;border-radius:999px;margin-bottom:14px}
@@ -250,8 +248,6 @@ footer{padding:26px 0;color:var(--muted);font-size:.9rem;text-align:center;line-
 <ul><li><a class="nav-test" href="/#dene">Kendini dene</a></li><li><a href="/#tarifimiz">Tarifimiz</a></li><li><a href="/flower-method/">Flower Method</a></li><li><a href="/#programlar">Programlar</a></li><li><a href="/hakkimizda/">Hakkımızda</a></li><li><a href="/yds/">YDS</a></li><li><a href="/blog/">Kavanoz</a></li><li><a class="ext" href="https://pollangu.com/?utm_source=ingilizjam&amp;utm_medium=site&amp;utm_campaign=menu" target="_blank" rel="noopener" title="Pollangu, bir İngilizJam projesi">Pollangu<span aria-hidden="true">↗</span></a></li></ul>
 <div class="nav-r"><button class="sbtn" type="button" data-search-open aria-label="Sitede ara" title="Sitede ara (/)"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m20 20-4.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Ara</span></button><a class="btn" href="/#iletisim">Bize ulaşın</a></div>
 </nav></div></header>
-<div class="tgbar" id="tgbar"><div class="wrap"><span>Her sabah bir İngilizce çiçek, İngilizJam Telegram kanalında.</span><a href="{{ site.telegram_url }}" target="_blank" rel="noopener">Kanala katıl →</a><button type="button" aria-label="Kapat" id="tgbar-x">×</button></div></div>
-<script>(function(){try{if(localStorage.getItem('tgbar')==='x')document.getElementById('tgbar').hidden=true}catch(e){}document.getElementById('tgbar-x').onclick=function(){document.getElementById('tgbar').hidden=true;try{localStorage.setItem('tgbar','x')}catch(e){}}})();</script>
 
 {{ content }}
 <dialog id="sdlg" aria-label="Sitede ara"><div class="sdlg-in"><button class="sclose" type="button" aria-label="Kapat">×</button>{% include search.html class="in-dlg" %}</div></dialog>
