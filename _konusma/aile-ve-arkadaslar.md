@@ -14,6 +14,18 @@ ielts:
   kart: Describe a friend who has had an influence on you.
   maddeler: [who this friend is, how long you have known each other, what you usually do together]
   son: how this friend has influenced you
+  cevap:
+    - >-
+      I'd like to tell you about my friend Deniz. We've known each other for almost fifteen years, because we sat next to each other in our first year of high school.
+    - >-
+      These days we live in different cities, so we usually talk on the phone on Sunday evenings, and we go hiking together two or three times a year. When we meet, we don't do anything special. We walk, we cook something simple and we talk for hours.
+    - >-
+      Deniz has influenced me in one very important way. I used to be someone who gave up quickly. If I wasn't good at something immediately, I stopped. Deniz is the opposite. At the age of twenty-five, Deniz decided to learn the violin, played terribly for a year and didn't care at all. Watching that changed my attitude. I went back to learning English because of it, and I've finally accepted that being a beginner is nothing to be ashamed of.
+  part3:
+    - en: "Are friends more important than family for young people?"
+      tr: "Gençler için arkadaşlar aileden daha mı önemli?"
+    - en: "Has technology made friendships stronger or weaker?"
+      tr: "Teknoloji arkadaşlıkları güçlendirdi mi, zayıflattı mı?"
 yds:
   link: despite-in-spite-of
   kalip: "despite / in spite of"

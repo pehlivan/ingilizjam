@@ -37,9 +37,9 @@ Böylece sınav anında cümle kurmak için düşünmek yerine, fikrinize odakla
 
 
 Yöntemin nasıl uygulandığını ve üç adımlık tarifimizi [Flower Method](/flower-method/) sayfasında ayrıntılı olarak bulabilirsiniz.
-## IELTS Speaking pratiği
+## IELTS hazırlığı
 
-IELTS konuşma bölümünde günlük konular sorulur, ardından bir konu kartı üzerine 1-2 dakika kesintisiz konuşursunuz. [Konu konu İngilizce konuşma soruları](/konusma-sorulari/) sayfalarımızda her konu için Türkçe çevirili sorular, örnek cevaplar ve IELTS formatında bir konuşma kartı var.
+[IELTS bölümümüzde](/ielts/) sınavın yapısını, [IELTS Speaking rehberinde](/ielts/speaking/) ise Part 1, 2 ve 3'ü örnek cevaplarıyla ücretsiz çalışabilirsiniz. IELTS konuşma bölümünde günlük konular sorulur, ardından bir konu kartı üzerine 1-2 dakika kesintisiz konuşursunuz. [Konu konu İngilizce konuşma soruları](/konusma-sorulari/) sayfalarımızda her konu için Türkçe çevirili sorular, örnek cevaplar ve IELTS formatında bir konuşma kartı var.
 
 ## YDS hazırlığı
 

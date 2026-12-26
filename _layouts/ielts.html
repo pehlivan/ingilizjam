@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{% include ks-style.html %}
+<div class="ks">
+<div class="hero"><div class="wrap">
+<div class="crumb"><a href="/">Ana sayfa</a>{% for y in page.yol %} › <a href="{{ y[1] }}">{{ y[0] }}</a>{% endfor %} › {{ page.kisa }}</div>
+<h1>{{ page.baslik }}</h1>
+<p>{{ page.ozet }}</p>
+{% if page.etiket %}<ul class="meta">{% for e in page.etiket %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}
+</div></div>
+<div class="wrap">
+{%- if page.url contains "/speaking/" %}
+{%- assign alt = site.pages | where: "layout", "ielts" | where: "bolum", "speaking" | sort: "sira" %}
+<ul class="subnav">{% for a in alt %}<li><a href="{{ a.url }}"{% if a.url == page.url %} aria-current="page"{% endif %}>{{ a.menu }}</a></li>{% endfor %}</ul>
+{%- endif %}
+<div class="body">
+{{ content }}
+{%- if page.faq %}
+<h2>Sık sorulan sorular</h2><div class="cardlist">{% for f in page.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</div>
+{%- endif %}
+<p style="color:var(--muted);font-size:.9rem;margin-top:28px">Bu sayfadaki sorular, kartlar ve örnek cevaplar İngilizJam tarafından yazılmıştır; resmî IELTS sorusu değildir. IELTS, sahiplerinin tescilli markasıdır ve İngilizJam bu kurumlarla bağlantılı değildir.</p>
+</div>
+<div class="postcta"><b>IELTS'e konuşarak hazırlanalım mı?</b><p>Hedef puanınızı ve sınav tarihinizi yazın, planı birlikte yapalım.</p><a class="btn" href="/#iletisim">Bize ulaşın</a>
+<p class="more-prog"><a href="/mutfaktakiler/sinav-ingilizjam">Sınav İngilizJam</a> · <a href="/masadakiler/birebir-ingilizjam">Online birebir ders</a> · <a href="/konusma-sorulari/">Konuşma soruları</a></p></div>
+<div style="padding-bottom:48px">{% include telegram.html %}</div>
+</div>
+</div>

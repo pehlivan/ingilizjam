@@ -14,6 +14,18 @@ ielts:
   kart: Describe a film you would like to watch again.
   maddeler: [what the film is about, when you first watched it, who you watched it with]
   son: why you would like to watch it again
+  cevap:
+    - >-
+      The film I'd like to watch again is an animated film called Up. It's about an old man who ties thousands of balloons to his house and flies to South America, because that was the adventure he had always promised his wife.
+    - >-
+      I first watched it when I was a teenager, on a rainy Saturday, with my younger brother. We chose it because we thought it would be a simple comedy for children. Ten minutes later we were both trying to hide our tears.
+    - >-
+      I'd like to see it again for two reasons. Firstly, I think I would understand it differently now. As a teenager I loved the flying house and the talking dog, but these days I would probably notice what it says about loss and growing older. Secondly, it reminds me of my brother, who lives abroad now. In fact, it would be nice to watch it at the same time and call each other afterwards.
+  part3:
+    - en: "Why do people enjoy watching the same film more than once?"
+      tr: "İnsanlar neden aynı filmi birden çok kez izlemekten hoşlanır?"
+    - en: "Should governments support their national film industry?"
+      tr: "Devletler kendi ülkelerinin film sektörünü desteklemeli mi?"
 yds:
   link: no-sooner-than-hardly-when
   kalip: "no sooner … than"

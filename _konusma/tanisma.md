@@ -14,6 +14,18 @@ ielts:
   kart: Describe a person who made a strong first impression on you.
   maddeler: [who this person is, how you met, what you talked about]
   son: why you still remember that first meeting
+  cevap:
+    - >-
+      The person I'd like to describe is my first manager, Selin. I met her about five years ago, when I went to a job interview straight after university.
+    - >-
+      I was extremely nervous, and to make things worse, I spilled my water all over the table. I expected her to be annoyed, but she just laughed, helped me clean it up and said that she had done exactly the same thing at her own first interview. After that, we didn't talk much about my CV. Instead, she asked me what I was curious about and what kind of work made me lose track of time.
+    - >-
+      The reason I still remember that meeting is that she made me feel comfortable within a minute. She listened carefully and never looked at her phone. Since then, whenever I meet someone who seems nervous, I try to do what she did, which is to be kind first and professional second.
+  part3:
+    - en: "How important are first impressions?"
+      tr: "İlk izlenim ne kadar önemlidir?"
+    - en: "Do people behave differently online and face to face?"
+      tr: "İnsanlar internette ve yüz yüze farklı mı davranır?"
 yds:
   link: not-only-but-also
   kalip: "not only … but also"

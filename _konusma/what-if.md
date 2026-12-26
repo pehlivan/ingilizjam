@@ -14,6 +14,18 @@ ielts:
   kart: Describe a place you would live in if you could live anywhere.
   maddeler: [where the place is, how you know about it, what you would do there]
   son: why you would choose this place
+  cevap:
+    - >-
+      If I could live anywhere in the world, I would choose Porto, a city on the coast of northern Portugal. I've never lived there, but I visited it for four days last spring, and I've been reading about it ever since.
+    - >-
+      The city is built on hills above a wide river, and it's full of narrow streets and old houses covered with blue tiles. It's big enough to have good hospitals and theaters, but small enough to cross on foot.
+    - >-
+      If I moved there, I would rent a small flat near the river, take Portuguese lessons and work online in the mornings. In the afternoons I'd walk to the ocean, which is only a short tram ride away. The main reason I'd choose Porto is the pace of life. People seemed to have time for each other. I live in a very crowded city at the moment, so what I miss most is quiet, and I think I would find it there.
+  part3:
+    - en: "Why do so many people move to big cities?"
+      tr: "Neden bu kadar çok insan büyük şehirlere taşınıyor?"
+    - en: "What makes a city a good place to live?"
+      tr: "Bir şehri yaşanacak iyi bir yer yapan nedir?"
 yds:
   link: unless
   kalip: "unless"

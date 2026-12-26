@@ -14,6 +14,18 @@ ielts:
   kart: Describe a meal you will never forget.
   maddeler: [where and when you had it, who you were with, what you ate]
   son: why it was so memorable
+  cevap:
+    - >-
+      I'd like to talk about a dinner I had two summers ago in a small fishing village near Bodrum. I was there with my parents and my older sister, and it was the first holiday we had taken together in about ten years.
+    - >-
+      We found a family restaurant with only six tables, right next to the water. There was no menu. The owner simply told us what his brother had caught that morning. We had grilled sea bass, a tomato salad and warm bread, and we finished with watermelon and white cheese.
+    - >-
+      The food was excellent, but that isn't really why I remember it. Halfway through the meal the electricity went out, so the owner put candles on every table, and my father started telling stories about his childhood that we had never heard before. We stayed until midnight. Looking back, it wasn't an expensive dinner, but it brought us closer, and that's what made it so memorable.
+  part3:
+    - en: "Why do people enjoy eating together?"
+      tr: "İnsanlar neden birlikte yemek yemekten hoşlanır?"
+    - en: "How have eating habits changed in your country?"
+      tr: "Ülkende yeme alışkanlıkları nasıl değişti?"
 yds:
   link: so-that-such-that
   kalip: "so … that / such … that"

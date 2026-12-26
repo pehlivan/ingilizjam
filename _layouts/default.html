@@ -6,7 +6,7 @@
 {%- assign seo_title = page.title | default: site.title -%}
 {%- if page.description -%}{%- assign seo_desc = page.description -%}{%- elsif page.excerpt -%}{%- assign seo_desc = page.excerpt | strip_html | normalize_whitespace | truncate: 160 -%}{%- else -%}{%- assign seo_desc = site.description -%}{%- endif -%}
 {%- assign seo_url = page.url | replace: "index.html", "" | absolute_url -%}
-<title>{{ seo_title }}{% if page.layout == "post" or page.layout == "yds" or page.layout == "konusma" %} – İngilizJam{% endif %}</title>
+<title>{{ seo_title }}{% if page.layout == "post" or page.layout == "yds" or page.layout == "konusma" or page.layout == "ielts" %} – İngilizJam{% endif %}</title>
 <meta name="description" content="{{ seo_desc | escape }}">
 <link rel="canonical" href="{{ seo_url }}">
 <meta name="robots" content="index,follow">
@@ -38,6 +38,8 @@
 {"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"{{ seo_url }}#service","name":{{ page.kisa | jsonify }},"serviceType":{{ page.grup_alt | append: " – İngilizce eğitimi" | jsonify }},"description":{{ seo_desc | jsonify }},"url":"{{ seo_url }}","inLanguage":"tr","areaServed":"TR","availableLanguage":["tr","en"],"provider":{"@type":"EducationalOrganization","name":"İngilizJam","url":"{{ '/' | absolute_url }}","telephone":"+447828796574"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"{{ '/' | absolute_url }}"},{"@type":"ListItem","position":2,"name":{{ page.kisa | jsonify }},"item":"{{ seo_url }}"}]}]}
 {%- elsif page.collection == 'yds' %}
 {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"{{ '/' | absolute_url }}"},{"@type":"ListItem","position":2,"name":"YDS kalıpları","item":"{{ '/yds/' | absolute_url }}"},{"@type":"ListItem","position":3,"name":{{ page.kalip | jsonify }},"item":"{{ seo_url }}"}]},{"@type":"FAQPage","mainEntity":[{%- for f in page.faq -%}{"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]}]}
+{%- elsif page.layout == 'ielts' %}
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"{{ '/' | absolute_url }}"}{% for y in page.yol %},{"@type":"ListItem","position":{{ forloop.index | plus: 1 }},"name":{{ y[0] | jsonify }},"item":"{{ y[1] | absolute_url }}"}{% endfor %},{"@type":"ListItem","position":{{ page.yol.size | plus: 2 }},"name":{{ page.kisa | jsonify }},"item":"{{ seo_url }}"}]}{% if page.faq %},{"@type":"FAQPage","mainEntity":[{%- for f in page.faq -%}{"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]}{% endif %}]}
 {%- elsif page.collection == 'konusma' %}
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"{{ '/' | absolute_url }}"},{"@type":"ListItem","position":2,"name":"Kavanoz","item":"{{ '/blog/' | absolute_url }}"},{"@type":"ListItem","position":3,"name":"Konuşma soruları","item":"{{ '/konusma-sorulari/' | absolute_url }}"},{"@type":"ListItem","position":4,"name":{{ page.konu | jsonify }},"item":"{{ seo_url }}"}]}
 {%- elsif page.url == '/yds/' %}

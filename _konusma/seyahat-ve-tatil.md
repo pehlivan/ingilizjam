@@ -14,6 +14,18 @@ ielts:
   kart: Describe a journey that did not go as planned.
   maddeler: [where you were going, what went wrong, what you did about it]
   son: what you learned from the experience
+  cevap:
+    - >-
+      I'm going to tell you about a trip to Trabzon that went wrong almost from the beginning. Two friends and I were planning to drive there from Ankara to spend a long weekend in the mountains.
+    - >-
+      About three hours after we set off, the car started making a strange noise, and then it stopped completely. It was a Sunday, so every garage nearby was closed. We called for help, but we were told it would take several hours. In the end, a farmer who was passing by towed us to his village, and his cousin, who was a mechanic, repaired the car the next morning. We spent the night at the farmer's house, eating homemade soup and playing cards with his children.
+    - >-
+      We only had one day left for the mountains, but none of us complained. What I learned is that a plan is just a starting point. If everything had gone well, I probably wouldn't remember that trip at all.
+  part3:
+    - en: "Why do some people prefer to travel in groups?"
+      tr: "Bazı insanlar neden grupla seyahat etmeyi tercih eder?"
+    - en: "What problems can tourism cause for local people?"
+      tr: "Turizm yerel halk için hangi sorunlara yol açabilir?"
 yds:
   link: although
   kalip: "although"
