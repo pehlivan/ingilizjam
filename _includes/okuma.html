@@ -1,0 +1,26 @@
+{%- comment -%} Okuma alıştırması. Kullanım: assign t = page.testler[0], sonra include. c: seçmelide 1'den başlayan sıra, yazmalıda kabul edilen cevaplar ("a|b"). {%- endcomment -%}
+<div class="okuma" id="{{ t.id }}" markdown="0">
+{%- if t.sure %}<div class="rnd osure" hidden><p>Gerçek sınav temposu: {{ t.sure }} dakika</p><p class="clock" role="timer" data-dk="{{ t.sure }}">{{ t.sure }}:00</p><button class="btn" type="button">Süreyi başlat</button></div>{% endif %}
+{%- for m in t.metinler %}
+<article class="metin" lang="en"><h3>{{ m.ad }}</h3>
+{%- for p in m.p %}<p>{% if m.harf %}<b class="hf">{{ "ABCDEFGH" | slice: forloop.index0 }}</b> {% endif %}{{ p }}</p>{% endfor %}</article>
+{%- endfor %}
+{%- assign no = 0 %}
+<form class="oform" autocomplete="off">
+{%- for g in t.gruplar %}
+<div class="yonerge"><p lang="en"><b>{{ g.en }}</b></p><p class="tr">{{ g.tr }}</p>
+{%- if g.liste %}<ul class="hlist" lang="en">{% for s in g.secenek %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}</div>
+<ol>
+{%- for s in g.sorular %}{% assign no = no | plus: 1 %}{% assign sec = s.s | default: g.secenek %}{% assign ad = t.id | append: "-" | append: no %}
+<li class="soru" data-c="{{ s.c | escape }}"><span class="no">{{ no }}</span><div><p class="en" lang="en" id="{{ ad }}-q">{{ s.q }}</p>
+{%- if sec == nil %}<input type="text" class="gir" lang="en" name="{{ ad }}" aria-labelledby="{{ ad }}-q" placeholder="Cevabınız" autocapitalize="off" autocorrect="off" spellcheck="false">
+{%- elsif g.liste or g.kisa %}<select class="gir" name="{{ ad }}" aria-labelledby="{{ ad }}-q"><option value="">Seçin</option>{% for o in sec %}<option value="{{ forloop.index }}">{{ o }}</option>{% endfor %}</select>
+{%- else %}<div class="secs" role="radiogroup" aria-labelledby="{{ ad }}-q" lang="en">{% for o in sec %}<label><input type="radio" name="{{ ad }}" value="{{ forloop.index }}"> {{ o }}</label>{% endfor %}</div>{% endif %}
+<p class="sonuc" role="status"></p>
+<details><summary>Cevap ve açıklama</summary><div class="ans"><p><b lang="en">{% if sec == nil %}{{ s.c | split: "|" | first }}{% else %}{% assign i = s.c | minus: 1 %}{{ sec[i] }}{% endif %}</b></p><p>{{ s.a }}</p>{% if s.k %}<p class="tr" lang="en">“{{ s.k }}”</p>{% endif %}</div></details></div></li>
+{%- endfor %}
+</ol>
+{%- endfor %}
+<div class="tools okont" hidden><button class="btn" type="submit">Cevapları kontrol et</button><button type="reset">Baştan başla</button></div>
+<p class="puan" role="status"></p>
+</form></div>

@@ -1,0 +1,36 @@
+<style>
+.metin{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:0 0 14px}
+.ks .metin h3{margin:0 0 10px;font-size:1.25rem}.metin p{margin:0 0 12px;line-height:1.7;max-width:68ch}.metin p:last-child{margin:0}
+.metin .hf{color:var(--jam);margin-right:4px}
+.ks .osure{margin:20px 0 14px}
+.yonerge{margin:24px 0 4px}.yonerge p{margin:0}
+.ks .hlist{list-style:none;padding:14px 18px;margin:12px 0 0;border:1px solid var(--line);border-radius:14px;background:var(--surface)}.hlist li{padding:3px 0}
+.oform .gir{font:500 1rem Figtree,sans-serif;width:100%;max-width:420px;min-height:46px;margin-top:8px;padding:8px 12px;border:2px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
+.oform .secs{display:flex;flex-direction:column;margin-top:4px}.oform .secs label{display:flex;gap:10px;align-items:center;min-height:42px;cursor:pointer}
+.oform .secs input{width:20px;height:20px;flex:none;accent-color:var(--jam)}
+.ks .sonuc,.ks .puan{margin:6px 0 0;font-weight:600}.sonuc:empty,.puan:empty{display:none}
+.ks .soru.dogru .no{color:var(--leaf)}.puan{font-size:1.2rem}
+.oform .okont .btn{border-color:transparent;background:var(--jam);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ks .soru.dogru .no{color:#8fc7a4}}
+:root[data-theme="dark"] .ks .soru.dogru .no{color:#8fc7a4}
+[hidden]{display:none!important}
+</style>
+<script>
+(function(){
+function n(s){return s.toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/[.,;!?]+$/,'').replace(/\s+/g,' ').trim()}
+[].forEach.call(document.querySelectorAll('.okuma'),function(k){
+var f=k.querySelector('form'),qs=[].slice.call(k.querySelectorAll('.soru')),puan=k.querySelector('.puan');
+k.querySelector('.okont').hidden=false;
+f.addEventListener('submit',function(e){e.preventDefault();var d=0;
+qs.forEach(function(q){var r=q.querySelector('input[type=radio]'),v=r?(q.querySelector('input:checked')||{value:''}).value:q.querySelector('.gir').value,ok=v.trim()!==''&&q.dataset.c.split('|').some(function(c){return n(c)===n(v)});
+if(ok)d++;q.classList.toggle('dogru',ok);q.querySelector('.sonuc').textContent=ok?'✓ Doğru':v.trim()?'✗ Yanlış. Açıklamaya bakın.':'Boş bıraktınız.'});
+puan.textContent=qs.length+' soruda '+d+' doğru.'});
+f.addEventListener('reset',function(){puan.textContent='';qs.forEach(function(q){q.classList.remove('dogru');q.querySelector('.sonuc').textContent='';q.querySelector('details').open=false})});
+var s=k.querySelector('.osure');if(!s)return;s.hidden=false;
+var c=s.querySelector('.clock'),b=s.querySelector('button'),dk=+c.dataset.dk,t=null,end;
+function show(x){c.textContent=Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
+b.addEventListener('click',function(){if(t){clearInterval(t);t=null;show(dk*60);b.textContent='Süreyi başlat';return}
+end=Date.now()+dk*60000;b.textContent='Süreyi sıfırla';t=setInterval(function(){var x=Math.max(0,Math.ceil((end-Date.now())/1000));show(x);if(!x){clearInterval(t);t=null;b.textContent='Süre bitti, yeniden başlat'}},250)});
+});
+})();
+</script>
