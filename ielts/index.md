@@ -1,0 +1,41 @@
+---
+layout: ielts
+title: "IELTS hazırlık: sınav yapısı ve ücretsiz çalışma sayfaları"
+description: "IELTS nasıl bir sınav? Listening, Reading, Writing ve Speaking bölümlerinin süresi ve yapısı, Academic ve General farkı, ücretsiz Speaking rehberi."
+permalink: /ielts/
+kisa: IELTS
+arama: IELTS
+baslik: IELTS'e bölüm bölüm hazırlanın
+ozet: Önce sınavı tanıyın, sonra bir bölüm seçip çalışmaya başlayın. İlk rehberimiz Speaking.
+faq:
+  - q: Academic mi General Training mi almalıyım?
+    a: Üniversite başvurularında genelde Academic, iş ve göçmenlik başvurularında genelde General Training istenir. Kesin bilgi için başvurduğunuz kurumun şartlarına bakın.
+  - q: IELTS'te kalmak var mı?
+    a: Hayır. Sınavda geçti ya da kaldı sonucu yoktur; 0 ile 9 arasında bir puan alırsınız. Yeterli puanı başvurduğunuz kurum belirler.
+---
+<h2>Bölümler</h2>
+<div class="grid">
+<a class="kcard" href="/ielts/speaking/"><b>Speaking</b><span>Part 1, 2 ve 3, konu kartları, örnek cevaplar ve kalıplar.</span><small>11-14 dakika</small></a>
+<div class="kcard soon"><b>Writing</b><span>Task 1 ve Task 2 olmak üzere iki yazı.</span><small>60 dakika · Rehber hazırlanıyor</small></div>
+<div class="kcard soon"><b>Reading</b><span>Metinler üzerinden 40 soru.</span><small>60 dakika · Rehber hazırlanıyor</small></div>
+<div class="kcard soon"><b>Listening</b><span>Dört kayıt üzerinden 40 soru.</span><small>Yaklaşık 30 dakika · Rehber hazırlanıyor</small></div>
+</div>
+
+## Academic ve General Training farkı
+
+Listening ve Speaking iki sınavda da aynıdır. Fark, Reading ve Writing bölümlerindedir:
+
+<div class="tbl" markdown="0"><table><thead><tr><th>Bölüm</th><th>Academic</th><th>General Training</th></tr></thead><tbody>
+<tr><td>Reading</td><td>Akademik konularda uzun metinler</td><td>Günlük hayat ve iş hayatından metinler</td></tr>
+<tr><td>Writing Task 1</td><td>Grafik, tablo ya da süreç anlatımı</td><td>Mektup</td></tr>
+<tr><td>Writing Task 2</td><td>Kompozisyon</td><td>Kompozisyon</td></tr></tbody></table></div>
+
+## Puan nasıl hesaplanır?
+
+Her bölümden 0-9 arası bir puan alırsınız. Genel puan, dört bölümün ortalamasıdır ve en yakın yarım ya da tam puana yuvarlanır. Bu yüzden zayıf olduğunuz bölümü bir puan yükseltmek genel sonucu da etkiler.
+
+## Nereden başlamalı?
+
+- **Seviyenizi görün:** [Ücretsiz seviye testini](/#dene) çözün.
+- **Her gün konuşun:** [Konuşma sorularından](/konusma-sorulari/) bir konu seçin.
+- **Speaking formatına geçin:** [IELTS Speaking rehberi](/ielts/speaking/) ile süre tutarak çalışın.

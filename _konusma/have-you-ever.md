@@ -14,6 +14,18 @@ ielts:
   kart: Describe something you did for the first time recently.
   maddeler: [what you did, where you did it, who was with you]
   son: how you felt about doing it
+  cevap:
+    - >-
+      Something I did for the first time recently was swimming in the sea in winter. It was in January, at a small beach outside Izmir, and the water was about fifteen degrees.
+    - >-
+      I went with a colleague who does it every week with a group of about ten people. She had been inviting me for months, and I had always found an excuse. That morning I ran out of excuses. We did some exercises on the beach, and then everyone walked in slowly, talking and laughing as if it were August.
+    - >-
+      At first I felt a kind of shock, and I couldn't breathe properly. After about a minute, though, my body got used to it, and I actually started enjoying myself. We stayed in for five minutes, and then we drank hot tea. I felt proud, wide awake and surprisingly happy for the rest of the day. I'm not sure if I'll do it every week, but I've already been back twice.
+  part3:
+    - en: "Why are some people afraid of trying new things?"
+      tr: "Bazı insanlar neden yeni şeyler denemekten korkar?"
+    - en: "Do people become less adventurous as they get older?"
+      tr: "İnsanlar yaşlandıkça maceradan uzaklaşır mı?"
 yds:
   link: although
   kalip: "although"

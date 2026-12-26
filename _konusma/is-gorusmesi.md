@@ -14,6 +14,18 @@ ielts:
   kart: Describe a job you would like to do in the future.
   maddeler: [what the job is, what skills it requires, how you could get this job]
   son: why this job would suit you
+  cevap:
+    - >-
+      A job I would really like to do in the future is designing museum exhibitions. By that I mean deciding how objects are displayed, writing the short texts next to them and planning how visitors move through the rooms.
+    - >-
+      It requires quite a mix of skills. You need to be creative, of course, but you also have to be organized, because you work with builders, historians and a limited budget. Good writing is essential too, since you have to explain complicated ideas in two or three sentences.
+    - >-
+      To get this job, I would probably need a master's degree in museum studies, and I'd have to gain experience as a volunteer first. I've already contacted a small museum in my city. I think the job would suit me because I'm curious about history, but I'm even more interested in how people learn. I love the moment when someone suddenly understands something, and I'd be happy to create that moment every day.
+  part3:
+    - en: "What do young people look for in a job nowadays?"
+      tr: "Gençler bugünlerde bir işte ne arıyor?"
+    - en: "Is a high salary more important than job satisfaction?"
+      tr: "Yüksek maaş iş tatmininden daha mı önemli?"
 yds:
   link: not-only-but-also
   kalip: "not only … but also"

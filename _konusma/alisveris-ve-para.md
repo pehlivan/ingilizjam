@@ -14,6 +14,18 @@ ielts:
   kart: Describe something you bought that you were very happy with.
   maddeler: [what you bought, where you bought it, how much you had to pay for it]
   son: why you were so happy with it
+  cevap:
+    - >-
+      I want to talk about a second-hand bicycle that I bought about a year and a half ago. I found it on a website where people sell things they no longer need, and I picked it up from a retired teacher who lived on the other side of the city.
+    - >-
+      It cost me about a third of the price of a new one. It was dark green, a little scratched, and the bell didn't work, but everything else was in excellent condition because she had looked after it so well.
+    - >-
+      There are several reasons why I was so happy with it. To begin with, it saved me money, since I stopped taking the bus to work. It also made me fitter without going to a gym. But most of all, it changed the way I see my city. I've discovered small streets, cafes and parks that I had never noticed before. I've bought more expensive things in my life, but nothing has given me so much for so little.
+  part3:
+    - en: "Why do people buy things they don't need?"
+      tr: "İnsanlar neden ihtiyaç duymadıkları şeyleri satın alır?"
+    - en: "Will online shopping replace traditional shops completely?"
+      tr: "İnternet alışverişi geleneksel mağazaların yerini tamamen alacak mı?"
 yds:
   link: provided-that-as-long-as
   kalip: "provided that / as long as"

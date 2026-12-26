@@ -14,6 +14,18 @@ ielts:
   kart: Describe an interesting conversation you had with someone you did not know.
   maddeler: [who the person was, where you met, what you talked about]
   son: why the conversation was interesting
+  cevap:
+    - >-
+      I'm going to describe a conversation I had on a night train from Ankara to Izmir last winter. The person sitting opposite me was a man in his seventies, and it turned out that he had been a lighthouse keeper for most of his life.
+    - >-
+      It started with a very ordinary question. He asked me if I wanted some of his tea. Then I asked him what he did, and we ended up talking for about three hours. He told me about storms, about birds that hit the glass at night, and about how he taught himself French from the radio because he was bored.
+    - >-
+      What made it so interesting was that his life was completely different from mine. I spend my day surrounded by messages and noise, while he had spent weeks without speaking to anyone. He said something I'll never forget, which was that silence is only frightening for the first month. I never learned his surname, but I still think about him.
+  part3:
+    - en: "Why do some people find it hard to talk to strangers?"
+      tr: "Bazı insanlar neden yabancılarla konuşmakta zorlanır?"
+    - en: "Are people less willing to talk to each other in big cities?"
+      tr: "Büyük şehirlerde insanlar birbiriyle konuşmaya daha mı az istekli?"
 yds:
   link: it-is-believed-that
   kalip: "it is believed that"

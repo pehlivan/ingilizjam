@@ -14,6 +14,18 @@ ielts:
   kart: Describe a task at work or school that you found difficult.
   maddeler: [what the task was, why it was difficult, who helped you]
   son: how you felt when you finished it
+  cevap:
+    - >-
+      I'd like to describe a presentation I had to give in my second month at work. My manager was ill, so I was asked to present our sales results to the whole department, and I only had one day to prepare.
+    - >-
+      It was difficult for a couple of reasons. For one thing, I had never spoken in front of more than ten people before, and there were about fifty in that room. For another, I didn't fully understand some of the figures. Luckily, a colleague called Emre stayed late with me. He explained the numbers, listened to me practice three times and told me to speak more slowly.
+    - >-
+      The next day my hands were shaking for the first few minutes, but then I forgot about my nerves and just explained the story behind the numbers. When I finished, I felt relieved and, to be honest, quite proud. Since then, I've volunteered to present several times.
+  part3:
+    - en: "What skills will be most important in the workplace of the future?"
+      tr: "Geleceğin iş yerinde en önemli beceriler hangileri olacak?"
+    - en: "Is it better to have one job for life or to change jobs often?"
+      tr: "Ömür boyu tek işte çalışmak mı, sık sık iş değiştirmek mi daha iyi?"
 yds:
   link: so-that-in-order-to
   kalip: "so that / in order to"

@@ -14,6 +14,18 @@ ielts:
   kart: Describe an activity that helps you relax.
   maddeler: [what the activity is, how you started it, how often you do it]
   son: why it makes you feel relaxed
+  cevap:
+    - >-
+      The activity that helps me relax most is gardening. I don't have a real garden, just a small balcony, but at the moment I'm growing tomatoes, basil and a rather stubborn lemon tree.
+    - >-
+      I started about three years ago, when a neighbor who was moving away gave me her plants. To be honest, I killed half of them in the first month, but I watched a few videos, learned how much water they needed, and slowly things improved. Now I spend around twenty minutes with them every morning before work and a bit longer at weekends.
+    - >-
+      I find it relaxing for two reasons. First of all, it keeps my hands busy, so I can't check my phone. Secondly, plants grow at their own speed, and you simply can't rush them. After a day full of deadlines, that's a very good reminder. Even when I'm stressed, I feel calmer after a few minutes out there.
+  part3:
+    - en: "Do people today have more free time than in the past?"
+      tr: "Bugün insanların geçmişe göre daha fazla boş zamanı var mı?"
+    - en: "Should schools teach children how to use their free time?"
+      tr: "Okullar çocuklara boş zamanlarını nasıl kullanacaklarını öğretmeli mi?"
 yds:
   link: the-more-the-more
   kalip: "the more … the more"
