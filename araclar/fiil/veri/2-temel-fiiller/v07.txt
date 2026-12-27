@@ -1,0 +1,218 @@
+@lose|lose|kaybetmek|luːz|luuz|lose – lost – lost (düzensiz)|loss (kayıp) · loser (kaybeden) · lost (kayıp, kaybolmuş)
+D: Bir şeyi kaybetmek, bir yarışmada yenilmek ya da bir şeyin azalmasıdır (kilo, zaman, para). /luːz/ okunur; **loose** (/luːs/, bol, gevşek) ile karıştırılmamalı.
+A: kaybetmek (eşya) | I lost my wallet. | Cüzdanımı kaybettim.
+A: yenilmek | We lost the match. | Maçı kaybettik.
+A: azalmak, vermek | I want to lose weight. | Kilo vermek istiyorum.
+C: lose **weight** | kilo vermek | He lost 10 kilos. | 10 kilo verdi.
+C: lose **a game** | oyunu kaybetmek | They lost the game 2-1. | Maçı 2-1 kaybettiler.
+C: lose **your way** | yolunu kaybetmek | We lost our way in the forest. | Ormanda yolumuzu kaybettik.
+C: lose **your temper** | sinirlenmek | Don't lose your temper. | Sinirlenme.
+C: lose **time** | zaman kaybetmek | We can't lose any more time. | Daha fazla zaman kaybedemeyiz.
+C: lose **a job** | işini kaybetmek | She lost her job last year. | Geçen yıl işini kaybetti.
+C: lose **interest** | ilgisini kaybetmek | He lost interest in football. | Futbola ilgisini kaybetti.
+C: lose **touch** | bağlantıyı kaybetmek | We lost touch after school. | Okuldan sonra bağlantımız koptu.
+M: **lose** (kaybetmek) ile **loose** (gevşek) yazımı karıştırılır.
+M: Kaybolmak **get lost** ya da **be lost**: ~~I losed~~ yerine **I got lost**.
+B: We can't afford to lose this client. | Bu müşteriyi kaybetmeyi göze alamayız.
+B: The company lost money last quarter. | Şirket geçen çeyrekte para kaybetti.
+Q: I ______ my keys yesterday. (geçmiş) | lost
+Q: I want to lose ______. (kilo) | weight
+Q: Don't lose your ______. (sinir) | temper
+
+@meet|meet|tanışmak; buluşmak|miːt|miit|meet – met – met (düzensiz)|meeting (toplantı)
+D: Biriyle ilk kez tanışmak ya da önceden planlanmış bir şekilde buluşmaktır. Ayrıca bir ihtiyacı ya da hedefi karşılamak anlamında kullanılır: *meet a deadline*.
+A: tanışmak | Nice to meet you. | Tanıştığımıza memnun oldum.
+A: buluşmak | Let's meet at 6. | Saat 6'da buluşalım.
+A: karşılamak (ihtiyaç, hedef) | We met our sales target. | Satış hedefimize ulaştık.
+C: meet **for coffee** | kahve için buluşmak | Let's meet for coffee. | Kahve için buluşalım.
+C: meet **a deadline** | teslim tarihine yetişmek | We must meet the deadline. | Teslim tarihine yetişmeliyiz.
+C: meet **new people** | yeni insanlarla tanışmak | I love meeting new people. | Yeni insanlarla tanışmayı severim.
+C: meet **up** | buluşmak | Let's meet up this weekend. | Bu hafta sonu buluşalım.
+C: meet **the needs** | ihtiyaçları karşılamak | We meet the needs of our customers. | Müşterilerimizin ihtiyaçlarını karşılıyoruz.
+C: meet **someone halfway** | ortada buluşmak, uzlaşmak | Let's meet halfway on the price. | Fiyatta ortada buluşalım.
+C: meet **at the airport** | havalimanında karşılamak | I'll meet you at the airport. | Seni havalimanında karşılarım.
+C: meet **expectations** | beklentileri karşılamak | The results met our expectations. | Sonuçlar beklentilerimizi karşıladı.
+M: **meet** doğrudan kişi alır: ~~meet with him~~ (Amerikan İngilizcesinde resmî toplantı için olur) ama tanışmak için **meet him**.
+M: Geçmiş zamanı **met**'tir: ~~meeted~~ denmez.
+B: It was a pleasure to meet you. | Sizinle tanışmak bir zevkti.
+B: Can we meet on Tuesday to discuss the project? | Projeyi konuşmak için salı buluşabilir miyiz?
+Q: Nice to ______ you. | meet
+Q: We ______ at university. (geçmiş) | met
+Q: We must meet the ______. (teslim tarihi) | deadline
+
+@include|include|içermek, dahil etmek|ɪnˈkluːd|inkluud|include – included – included|inclusion (dahil etme) · inclusive (kapsayıcı) · including (dahil)
+D: Bir bütünün parçası olarak bir şeyi içermek ya da birini bir şeye dahil etmektir. **including** "…dahil" anlamında edat gibi kullanılır.
+C: include **breakfast** | kahvaltı dahil olmak | Does the price include breakfast? | Fiyata kahvaltı dahil mi?
+C: include **tax** | vergi dahil olmak | The price includes tax. | Fiyata vergi dahil.
+C: include **someone** | birini dahil etmek | Please include me in the email. | Lütfen beni de e-postaya ekle.
+C: include **details** | ayrıntıları eklemek | Include all the details. | Bütün ayrıntıları ekle.
+C: be **included** | dahil olmak | Service is not included. | Servis ücreti dahil değil.
+C: include **a link** | bağlantı eklemek | I included a link in the message. | Mesaja bir bağlantı ekledim.
+C: **including** | dahil | Ten people, including me. | Ben dahil on kişi.
+C: include **in the price** | fiyata dahil etmek | Delivery is included in the price. | Teslimat fiyata dahil.
+M: "Dahil değil" **not included**: ~~not include~~ değil.
+M: **include** -ing almaz isim alır: **include delivery**.
+B: The package includes training and support. | Paket eğitim ve destek içeriyor.
+B: Please include your order number in the email. | Lütfen e-postaya sipariş numaranızı ekleyin.
+Q: Does the price ______ breakfast? | include
+Q: Service is not ______. | included
+Q: Five people, ______ me. (dahil) | including
+
+@continue|continue|devam etmek|kənˈtɪnjuː|kıntinyu|continue – continued – continued|continuous (sürekli) · continuation (devam)
+D: Bir eyleme ara vermeden ya da aradan sonra devam etmektir. **continue + -ing** ya da **continue to + fiil** şeklinde kullanılır. [keep](/blog/keep/)'e göre daha resmîdir.
+C: continue **working** | çalışmaya devam etmek | We continued working until late. | Geç saate kadar çalışmaya devam ettik.
+C: continue **to grow** | büyümeye devam etmek | The city continues to grow. | Şehir büyümeye devam ediyor.
+C: continue **tomorrow** | yarın devam etmek | Let's continue tomorrow. | Yarın devam edelim.
+C: continue **with** | ile devam etmek | Continue with the next exercise. | Bir sonraki alıştırmayla devam et.
+C: continue **straight** | düz devam etmek | Continue straight for 200 metres. | 200 metre düz devam edin.
+C: continue **your studies** | eğitimine devam etmek | She wants to continue her studies abroad. | Eğitimine yurt dışında devam etmek istiyor.
+C: to be **continued** | devamı var | The story is to be continued. | Hikâyenin devamı var.
+C: continue **the conversation** | sohbete devam etmek | Let's continue the conversation later. | Sohbete sonra devam edelim.
+M: **continue**'den sonra **to** + fiil ya da **-ing**: ~~continue work~~ yerine **continue working**.
+M: Okunuşta vurgu ikinci hecededir: kın-**TİN**-yu.
+B: Sales continued to rise in the third quarter. | Satışlar üçüncü çeyrekte artmaya devam etti.
+B: We look forward to continuing our partnership. | Ortaklığımızı sürdürmeyi dört gözle bekliyoruz.
+Q: Let's continue ______. (yarın) | tomorrow
+Q: Prices continue ______ rise. | to
+Q: To be ______. (devamı var) | continued
+
+@set|set|kurmak, ayarlamak; koymak|set|set|set – set – set (düzensiz)|set (takım, set) · setting (ayar, ortam)
+D: Bir şeyi bir yere koymak, bir hedef ya da kural belirlemek, bir cihazı ayarlamak gibi anlamları vardır. Üç hali de aynıdır. Güneş için "batmak" anlamına gelir.
+A: ayarlamak | Set the alarm for 7. | Alarmı 7'ye kur.
+A: belirlemek | We set a new goal. | Yeni bir hedef belirledik.
+A: (güneş) batmak | The sun sets at 6 p.m. | Güneş akşam 6'da batıyor.
+C: set **an alarm** | alarm kurmak | Did you set an alarm? | Alarm kurdun mu?
+C: set **a goal** | hedef belirlemek | Set clear goals. | Net hedefler belirle.
+C: set **the table** | sofrayı kurmak | Can you set the table? | Sofrayı kurar mısın?
+C: set **a date** | tarih belirlemek | Have you set a date for the wedding? | Düğün için tarih belirlediniz mi?
+C: set **a record** | rekor kırmak | She set a new world record. | Yeni bir dünya rekoru kırdı.
+C: set **an example** | örnek olmak | Parents should set a good example. | Ebeveynler iyi örnek olmalı.
+C: set **free** | serbest bırakmak | They set the bird free. | Kuşu serbest bıraktılar.
+C: set **the price** | fiyatı belirlemek | Who sets the price? | Fiyatı kim belirliyor?
+M: Geçmiş zamanı da **set**'tir: ~~setted~~ denmez.
+M: **set** (koymak) ile **sit** (oturmak) karıştırılmamalı.
+B: Let's set a deadline for the first draft. | İlk taslak için bir teslim tarihi belirleyelim.
+B: We set ambitious targets for next year. | Gelecek yıl için iddialı hedefler belirledik.
+Q: Can you ______ the table? | set
+Q: I set an ______ for 6 a.m. | alarm
+Q: She ______ a new record last year. (geçmiş) | set
+
+@learn|learn|öğrenmek|lɜːrn|lörn|learn – learned / learnt – learned / learnt|learner (öğrenen) · learning (öğrenme)
+D: Bir bilgiyi ya da beceriyi edinmektir. Öğretmek ise **teach** fiilidir. **learn how to + fiil** "…-mayı öğrenmek" demektir.
+C: learn **English** | İngilizce öğrenmek | I'm learning English. | İngilizce öğreniyorum.
+C: learn **how to** | nasıl yapılacağını öğrenmek | I want to learn how to cook. | Yemek yapmayı öğrenmek istiyorum.
+C: learn **by heart** | ezberlemek | Learn these words by heart. | Bu kelimeleri ezberle.
+C: learn **from mistakes** | hatalardan ders almak | We learn from our mistakes. | Hatalarımızdan ders alırız.
+C: learn **a lesson** | ders almak | I learned my lesson. | Dersimi aldım.
+C: learn **fast** | hızlı öğrenmek | Children learn fast. | Çocuklar hızlı öğrenir.
+C: learn **about** | hakkında öğrenmek | We learned about history today. | Bugün tarih hakkında bir şeyler öğrendik.
+C: learn **a skill** | bir beceri öğrenmek | It's never too late to learn a new skill. | Yeni bir beceri öğrenmek için asla geç değil.
+M: Öğretmek **teach**'tir: ~~He learned me English~~ değil, **He taught me English**.
+M: **learnt** İngiliz, **learned** Amerikan İngilizcesinde daha yaygındır.
+B: We learned a lot from this project. | Bu projeden çok şey öğrendik.
+B: New employees learn the system in their first week. | Yeni çalışanlar sistemi ilk haftalarında öğreniyor.
+Q: I want to learn ______ to swim. | how
+Q: I learned my ______. (ders) | lesson
+Q: My teacher ______ me English. (öğretti) | taught
+
+@lead|lead|yönetmek, liderlik etmek; yol açmak|liːd|liid|lead – led – led (düzensiz)|leader (lider) · leadership (liderlik)
+D: Bir grubu yönetmek, öne geçmek ya da bir sonuca yol açmaktır. **lead to** "…-e yol açmak" anlamında çok kullanılır. İsim olarak /led/ okunursa "kurşun" demektir.
+A: yönetmek, liderlik etmek | She leads a team of ten. | On kişilik bir ekibi yönetiyor.
+A: yol açmak (lead to) | Stress can lead to illness. | Stres hastalığa yol açabilir.
+A: önde olmak | Our team is leading 2-0. | Takımımız 2-0 önde.
+C: lead **a team** | ekip yönetmek | He leads the sales team. | Satış ekibini yönetiyor.
+C: lead **to** | -e yol açmak | This road leads to the beach. | Bu yol sahile çıkıyor.
+C: lead **the way** | öncülük etmek | Our company leads the way in design. | Şirketimiz tasarımda öncülük ediyor.
+C: lead **a meeting** | toplantıyı yönetmek | Who's leading the meeting? | Toplantıyı kim yönetiyor?
+C: lead **a happy life** | mutlu bir hayat sürmek | They lead a quiet life. | Sakin bir hayat sürüyorlar.
+C: lead **by example** | örnek olarak yönetmek | Good managers lead by example. | İyi yöneticiler örnek olarak yönetir.
+C: lead **the market** | pazara liderlik etmek | They lead the market in Europe. | Avrupa'da pazar lideri onlar.
+C: lead **someone to believe** | birini inandırmak | He led me to believe it was free. | Beni ücretsiz olduğuna inandırdı.
+M: Geçmiş zamanı **led**'dir: ~~leaded~~ denmez.
+M: **lead to** + isim ya da -ing: **lead to problems / lead to losing**.
+B: Who will lead the project? | Projeyi kim yönetecek?
+B: Poor planning led to delays. | Kötü planlama gecikmelere yol açtı.
+Q: She ______ a team of ten. (geniş zaman) | leads
+Q: This can lead ______ problems. | to
+Q: He ______ the meeting yesterday. (geçmiş) | led
+
+@understand|understand|anlamak|ˌʌndərˈstænd|andırstend|understand – understood – understood (düzensiz)|understanding (anlayış) · misunderstand (yanlış anlamak)
+D: Bir şeyin anlamını kavramak ya da birinin duygularını ve durumunu anlamaktır. Durum fiili olduğu için genelde şimdiki zamanda kullanılmaz.
+C: understand **English** | İngilizce anlamak | Do you understand English? | İngilizce anlıyor musun?
+C: understand **the question** | soruyu anlamak | I didn't understand the question. | Soruyu anlamadım.
+C: understand **why** | nedenini anlamak | I don't understand why he left. | Neden gittiğini anlamıyorum.
+C: understand **completely** | tamamen anlamak | I completely understand. | Tamamen anlıyorum.
+C: understand **each other** | birbirini anlamak | We understand each other. | Birbirimizi anlıyoruz.
+C: make **yourself understood** | derdini anlatmak | I can make myself understood in English. | İngilizce derdimi anlatabiliyorum.
+C: understand **the risks** | riskleri anlamak | Do you understand the risks? | Riskleri anlıyor musun?
+C: easy to **understand** | anlaşılması kolay | The book is easy to understand. | Kitap kolay anlaşılıyor.
+M: Şimdiki zaman kullanılmaz: ~~I'm understanding~~ değil, **I understand**.
+M: Geçmiş zamanı **understood**'dur: ~~understanded~~ denmez.
+B: I understand your concerns. | Endişelerinizi anlıyorum.
+B: Please make sure everyone understands the new policy. | Lütfen herkesin yeni politikayı anladığından emin olun.
+Q: I don't ______ the question. | understand
+Q: She ______ everything. (geçmiş) | understood
+Q: I completely ______. | understand
+
+@watch|watch|izlemek, seyretmek|wɑːtʃ|vaç|watch – watched – watched|watch (kol saati) · watcher (izleyici)
+D: Hareket eden ya da değişen bir şeye belli bir süre dikkatle bakmaktır: televizyon, maç, film. Ayrıca **watch out** "dikkat et" anlamında uyarı olarak kullanılır.
+A: izlemek | I watch TV every evening. | Her akşam televizyon izlerim.
+A: dikkat etmek | Watch your step! | Adımına dikkat et!
+C: watch **TV** | televizyon izlemek | We watched TV all night. | Bütün gece televizyon izledik.
+C: watch **a film** | film izlemek | Let's watch a film. | Film izleyelim.
+C: watch **a match** | maç izlemek | Are you watching the match? | Maçı izliyor musun?
+C: watch **out** | dikkat etmek | Watch out! There's a car. | Dikkat et! Araba var.
+C: watch **your weight** | kilona dikkat etmek | I'm watching my weight. | Kiloma dikkat ediyorum.
+C: watch **the kids** | çocuklara göz kulak olmak | Can you watch the kids for an hour? | Bir saat çocuklara göz kulak olur musun?
+C: watch **closely** | yakından izlemek | Watch closely. | Dikkatle izle.
+C: watch **your language** | ağzından çıkana dikkat etmek | Watch your language! | Ağzından çıkana dikkat et!
+M: Televizyon **watch**, sinemada film **see** de denir: *We saw a film at the cinema.*
+M: **watch** ile **look** karıştırılır: hareket eden şey için **watch**.
+K: [see](/blog/see/) (görmek), [look](/blog/look/) (bakmak), **watch** (izlemek).
+B: We're watching the market closely. | Piyasayı yakından takip ediyoruz.
+B: Watch this short video to learn more. | Daha fazla bilgi için bu kısa videoyu izleyin.
+Q: Let's ______ a film tonight. | watch
+Q: Watch ______! (dikkat et) | out
+Q: We ______ the match yesterday. (geçmiş) | watched
+
+@follow|follow|takip etmek, izlemek|ˈfɑːloʊ|falou|follow – followed – followed|follower (takipçi) · following (sonraki)
+D: Birinin arkasından gitmek, kurallara uymak, bir konuyu anlamak ya da sosyal medyada birini takip etmektir.
+A: arkasından gitmek | Follow me, please. | Beni takip edin lütfen.
+A: uymak (kural, talimat) | Follow the instructions. | Talimatlara uyun.
+A: anlamak | Sorry, I don't follow. | Kusura bakma, anlayamadım.
+C: follow **the rules** | kurallara uymak | Everyone must follow the rules. | Herkes kurallara uymalı.
+C: follow **someone on Instagram** | Instagram'da takip etmek | Follow us on Instagram! | Bizi Instagram'da takip edin!
+C: follow **advice** | tavsiyeye uymak | I followed my doctor's advice. | Doktorumun tavsiyesine uydum.
+C: follow **the signs** | tabelaları takip etmek | Follow the signs to the exit. | Çıkış için tabelaları takip edin.
+C: follow **up** | takip etmek | I'll follow up next week. | Gelecek hafta takip edeceğim.
+C: follow **your dreams** | hayallerinin peşinden gitmek | Follow your dreams. | Hayallerinin peşinden git.
+C: follow **the news** | haberleri takip etmek | Do you follow the news? | Haberleri takip ediyor musun?
+C: as **follows** | aşağıdaki gibi | The steps are as follows. | Adımlar şu şekilde.
+M: **follow** doğrudan nesne alır: ~~follow to me~~ değil, **follow me**.
+M: **following** "aşağıdaki, sonraki" anlamında sıfattır: *the following day* (ertesi gün).
+B: Please follow the link to complete your registration. | Kaydınızı tamamlamak için lütfen bağlantıyı takip edin.
+B: I'm following up on my email from last week. | Geçen haftaki e-postamla ilgili dönüş bekliyorum.
+Q: ______ me, please. | Follow
+Q: Please follow the ______. (talimat) | instructions
+Q: Sorry, I don't ______. (anlamadım) | follow
+
+@stop|stop|durmak, durdurmak; bırakmak|stɑːp|stap|stop – stopped – stopped|stop (durak)
+D: Hareketi ya da bir eylemi sona erdirmektir. **stop + -ing** "…-mayı bırakmak", **stop to + fiil** "…-mak için durmak" anlamındadır.
+A: durmak, durdurmak | The bus stopped. | Otobüs durdu.
+A: bırakmak (stop + -ing) | I stopped smoking. | Sigarayı bıraktım.
+A: …-mak için durmak (stop to) | We stopped to eat. | Yemek yemek için durduk.
+C: stop **smoking** | sigarayı bırakmak | He stopped smoking last year. | Geçen yıl sigarayı bıraktı.
+C: stop **talking** | konuşmayı kesmek | Please stop talking. | Lütfen konuşmayı kesin.
+C: stop **the car** | arabayı durdurmak | Stop the car here. | Arabayı burada durdur.
+C: stop **at** | -de durmak | Does this train stop at Konya? | Bu tren Konya'da duruyor mu?
+C: stop **by** | uğramak | Stop by my office later. | Sonra ofisime uğra.
+C: stop **worrying** | endişelenmeyi bırakmak | Stop worrying! | Endişelenmeyi bırak!
+C: stop **someone from** | birini engellemek | Nothing can stop me from trying. | Hiçbir şey denememi engelleyemez.
+C: stop **raining** | yağmur dinmek | It stopped raining. | Yağmur dindi.
+M: **stop + -ing** ile **stop to** farklıdır: *I stopped smoking* (bıraktım) / *I stopped to smoke* (sigara içmek için durdum).
+M: Geçmiş zamanda **p** iki kez yazılır: **stopped**.
+B: Stop by my desk when you have a minute. | Bir dakikan olduğunda masama uğra.
+B: We stopped production for two days. | Üretimi iki gün durdurduk.
+Q: I stopped ______ last year. (smoke) | smoking
+Q: Please stop ______ my office later. (uğra) | by
+Q: It ______ raining. (geçmiş) | stopped

@@ -1,0 +1,214 @@
+@notorious-for|notorious|for|kötü şöhretli, adı çıkmış|nəʊˈtɔːriəs|noutooriıs|notoriety: kötü şöhret; notoriously: kötü bir şekilde bilinen
+K: be + notorious + for + isim / -ing
+D: Kötü bir özelliğiyle tanınmaktır. **famous** gibi ama olumsuz anlamdadır.
+S: This road is notorious **for** accidents. | Bu yol kazalarıyla kötü şöhretli.
+S: He's notorious **for** being late. | Geç kalmasıyla nam salmış.
+S: The city is notorious **for** its traffic. | Şehir trafiğiyle meşhur (kötü anlamda).
+S: That restaurant is notorious **for** slow service. | O restoranın yavaş servisi meşhurdur.
+S: She's notorious **for** changing her mind. | Fikrini değiştirmesiyle bilinir.
+S: The area was notorious **for** crime. | Bölge suçla anılırdı.
+S: Is this airline notorious **for** delays? | Bu havayolu gecikmeleriyle mi biliniyor?
+S: London is notorious **for** its rainy weather. | Londra yağmurlu havasıyla bilinir.
+M: **notorious** olumsuzdur; olumlu bir ün için **famous for** ya da **known for** kullanın.
+M: ~~notorious with~~ değil, **notorious for**.
+R: - | famous for | ile ünlü | Turkey is famous for its food.
+R: - | known for | ile bilinen | She's known for her kindness.
+R: popular-with | popular with | arasında sevilen | It's popular with tourists.
+B: The supplier is notorious for missing deadlines. | Tedarikçi son tarihleri kaçırmasıyla bilinir.
+B: This market is notorious for price wars. | Bu pazar fiyat savaşlarıyla bilinir.
+Q: He's notorious ______ telling lies. | for
+Q: Paris is ______ for the Eiffel Tower. (olumlu) | famous
+Q: The area is ______ for pickpockets. (olumsuz) | notorious
+
+@opposed-to|opposed|to|karşı, muhalif|əˈpəʊzd|ıpouzd|oppose: karşı çıkmak; opposition: muhalefet, karşı çıkma; opposite: zıt
+K: be + opposed + to + isim / -ing · as opposed to
+D: Bir şeye karşı olmak, onu desteklememektir.
+S: I'm opposed **to** the new law. | Yeni yasaya karşıyım.
+S: Many people are opposed **to** the plan. | Birçok kişi plana karşı.
+S: She's strongly opposed **to** violence. | Şiddete kesinlikle karşı.
+S: Are you opposed **to** working on weekends? | Hafta sonları çalışmaya karşı mısın?
+S: We're not opposed **to** change. | Değişime karşı değiliz.
+S: The workers are opposed **to** the job cuts. | İşçiler işten çıkarmalara karşı.
+S: He was opposed **to** selling the house. | Evin satılmasına karşıydı.
+S: I prefer tea, as opposed **to** coffee. | Kahvenin aksine çayı tercih ederim.
+M: **to** burada edattır: ~~opposed to sell~~ değil, **opposed to selling**.
+M: Fiil olarak **oppose** edat almaz: ~~We oppose to the plan~~ değil, **We oppose the plan**.
+R: - | against | -e karşı | I'm against the idea.
+R: - | in favour of | -den yana | I'm in favour of the plan.
+B: The board is opposed to any price increase this year. | Yönetim kurulu bu yıl herhangi bir zamma karşı.
+B: Some managers are opposed to remote working. | Bazı yöneticiler uzaktan çalışmaya karşı.
+Q: I'm opposed ______ the decision. | to
+Q: He's opposed to ______ (pay) more tax. | paying
+Q: She ______ the plan. (fiil, geniş zaman) | opposes
+
+@optimistic-about|optimistic|about|iyimser|ˌɒptɪˈmɪstɪk|optimistik|optimism: iyimserlik; optimist: iyimser kişi
+K: be + optimistic + about + isim / -ing
+D: Bir şeyin iyi sonuçlanacağına inanmak, iyimser olmaktır.
+S: I'm optimistic **about** the future. | Gelecek konusunda iyimserim.
+S: She's optimistic **about** her chances. | Şansı konusunda iyimser.
+S: We're optimistic **about** finding a solution. | Bir çözüm bulma konusunda iyimseriz.
+S: Are you optimistic **about** the economy? | Ekonomi konusunda iyimser misin?
+S: The doctors are cautiously optimistic. | Doktorlar temkinli bir şekilde iyimser.
+S: He's always optimistic **about** everything. | Her konuda hep iyimserdir.
+S: I'm not very optimistic **about** the weather. | Hava konusunda pek iyimser değilim.
+S: The team is optimistic **about** winning the cup. | Takım kupayı kazanma konusunda iyimser.
+M: ~~optimistic for~~ yerine **optimistic about**.
+M: Haberlerde sık geçen **cautiously optimistic** "temkinli iyimser" demektir.
+R: pessimistic-about | pessimistic about | -e karamsar | He's pessimistic about it.
+R: hopeful-of-about | hopeful about | -den umutlu | I'm hopeful about the results.
+R: sure-of-about | sure about | -den emin | Are you sure about it?
+B: We're optimistic about next year's sales. | Gelecek yılın satışları konusunda iyimseriz.
+B: Investors remain optimistic about the market. | Yatırımcılar piyasa konusunda iyimserliğini koruyor.
+Q: I'm optimistic ______ the results. | about
+Q: The opposite of "optimistic" is "______". | pessimistic
+Q: She's an ______; she always sees the good side. | optimist
+
+@patient-with|patient|with|sabırlı|ˈpeɪʃnt|peyşınt|patience: sabır; patiently: sabırla; impatient: sabırsız
+K: be + patient + with + kişi / şey
+D: Birine ya da bir şeye karşı sabırlı olmaktır. İsim olarak **patient** "hasta" demektir.
+S: Be patient **with** me. | Bana karşı sabırlı ol.
+S: She's very patient **with** children. | Çocuklara karşı çok sabırlı.
+S: Thank you for being so patient **with** us. | Bize karşı bu kadar sabırlı olduğunuz için teşekkürler.
+S: You need to be patient **with** beginners. | Yeni başlayanlara karşı sabırlı olmalısın.
+S: He's not very patient **with** slow computers. | Yavaş bilgisayarlara pek sabrı yok.
+S: Be patient **with** yourself while learning English. | İngilizce öğrenirken kendine karşı sabırlı ol.
+S: Are teachers patient **with** students here? | Burada öğretmenler öğrencilere sabırlı mı?
+S: Please be patient. The doctor will see you soon. | Lütfen sabırlı olun. Doktor sizi birazdan görecek.
+M: ~~patient to someone~~ değil, **patient with someone**.
+M: **patient** sıfat (sabırlı) ve isim (hasta) olabilir: *The patient was patient.*
+R: gentle-with | gentle with | -e yumuşak | Be gentle with the baby.
+R: kind-to | kind to | -e nazik | Be kind to others.
+B: Thank you for your patience. | Sabrınız için teşekkür ederiz.
+B: Good managers are patient with new employees. | İyi yöneticiler yeni çalışanlara karşı sabırlıdır.
+Q: Please be patient ______ him. He's new. | with
+Q: Thank you for your ______. (isim) | patience
+Q: Don't be so ______! (sabırsız) | impatient
+
+@pessimistic-about|pessimistic|about|karamsar, kötümser|ˌpesɪˈmɪstɪk|pesimistik|pessimism: karamsarlık; pessimist: karamsar kişi
+K: be + pessimistic + about + isim / -ing
+D: Bir şeyin kötü sonuçlanacağına inanmak, karamsar olmaktır.
+S: He's pessimistic **about** the future. | Gelecek konusunda karamsar.
+S: I'm a bit pessimistic **about** our chances. | Şansımız konusunda biraz karamsarım.
+S: Don't be so pessimistic! | Bu kadar karamsar olma!
+S: Many people are pessimistic **about** the economy. | Birçok kişi ekonomi konusunda karamsar.
+S: Why are you so pessimistic **about** it? | Bu konuda neden bu kadar karamsarsın?
+S: She's pessimistic **about** finding a job. | İş bulma konusunda karamsar.
+S: We were pessimistic **about** the weather, but it was sunny. | Hava konusunda karamsardık ama güneşliydi.
+S: Experts are pessimistic **about** the results. | Uzmanlar sonuçlar konusunda karamsar.
+M: ~~pessimistic for~~ yerine **pessimistic about**.
+M: Okunuşu **"pesimistik"**tir; vurgu **mis** hecesindedir.
+R: optimistic-about | optimistic about | -e iyimser | I'm optimistic about it.
+R: doubtful-about | doubtful about | -den şüpheli | I'm doubtful about the plan.
+R: hopeful-of-about | hopeful about | -den umutlu | She's hopeful about the result.
+B: Analysts are pessimistic about growth this year. | Analistler bu yılki büyüme konusunda karamsar.
+B: Don't be pessimistic about the project; we still have time. | Proje konusunda karamsar olmayın; hâlâ vaktimiz var.
+Q: He's pessimistic ______ the future. | about
+Q: The opposite of "pessimistic" is "______". | optimistic
+Q: A ______ always expects the worst. | pessimist
+
+@pleased-with|pleased|with|memnun|pliːzd|pliizd|please: memnun etmek; pleasant: hoş; pleasure: zevk, memnuniyet
+K: be + pleased + with + isim · be + pleased + to + fiil
+D: Bir şeyden memnun olmaktır. **happy**'den daha resmidir; iş dünyasında çok kullanılır.
+S: I'm pleased **with** your progress. | Gelişiminden memnunum.
+S: We're very pleased **with** the results. | Sonuçlardan çok memnunuz.
+S: She was pleased **with** her new haircut. | Yeni saç kesiminden memnundu.
+S: Pleased **to** meet you. | Tanıştığıma memnun oldum.
+S: Are you pleased **with** the hotel? | Otelden memnun musunuz?
+S: He didn't look very pleased. | Pek memnun görünmüyordu.
+S: I'm pleased **to** hear that. | Bunu duyduğuma sevindim.
+S: The teacher was pleased **with** the class. | Öğretmen sınıftan memnundu.
+M: ~~pleased from~~ ya da ~~pleased of~~ değil, **pleased with**.
+M: Resmi e-postalarda **We are pleased to inform you that …** kalıbı yaygındır.
+R: happy-about | happy with | -den memnun | Are you happy with it?
+R: delighted-at | delighted with | -den çok memnun | We're delighted with it.
+R: - | satisfied with | -den tatmin olmuş | Are you satisfied with the service?
+B: We are pleased to inform you that your application was successful. | Başvurunuzun olumlu sonuçlandığını bildirmekten memnuniyet duyarız.
+B: The client is pleased with the new design. | Müşteri yeni tasarımdan memnun.
+Q: I'm very pleased ______ your work. | with
+Q: ______ to meet you. | Pleased
+Q: We're pleased ______ announce our new product. | to
+
+@polite-to|polite|to|kibar, nazik|pəˈlaɪt|pılayt|politeness: kibarlık; politely: kibarca; impolite: kaba
+K: be + polite + to + kişi
+D: Birine karşı kibar ve saygılı davranmaktır.
+S: Be polite **to** your teachers. | Öğretmenlerine karşı kibar ol.
+S: She's always polite **to** customers. | Müşterilere her zaman kibardır.
+S: It's polite **to** say thank you. | Teşekkür etmek kibarlıktır.
+S: He wasn't very polite **to** me. | Bana karşı pek kibar değildi.
+S: The staff were polite **to** everyone. | Çalışanlar herkese karşı kibardı.
+S: Please be polite **to** our guests. | Lütfen misafirlerimize karşı kibar olun.
+S: Is it polite **to** ask someone's age? | Birinin yaşını sormak kibarlık mı?
+S: He politely refused. | Kibarca reddetti.
+M: ~~polite with someone~~ yerine **polite to someone**.
+M: Karşıtı **impolite** ya da **rude**'dur.
+R: kind-to | kind to | -e nazik | Be kind to animals.
+R: friendly-with | friendly to | -e sıcak | They were friendly to us.
+R: - | rude to | -e kaba | Don't be rude to the waiter.
+B: Always be polite to customers, even when they're angry. | Müşteriler kızgın olsa bile onlara her zaman kibar davranın.
+B: It's polite to reply to emails within 24 hours. | E-postalara 24 saat içinde cevap vermek nezakettir.
+Q: Be polite ______ your elders. | to
+Q: She ______ asked him to leave. (zarf) | politely
+Q: It's ______ to interrupt people. (kaba) | impolite
+
+@popular-with|popular|with / among|popüler, sevilen|ˈpɒpjələ|popyılır|popularity: popülerlik; population: nüfus
+K: be + popular + with / among + kişiler
+D: Bir grup insan tarafından sevilmek, tutulmaktır.
+S: This app is popular **with** teenagers. | Bu uygulama gençler arasında popüler.
+S: He's very popular **with** his students. | Öğrencileri onu çok seviyor.
+S: The beach is popular **with** tourists. | Plaj turistler arasında popüler.
+S: She was popular **at** school. | Okulda popülerdi.
+S: The new menu is popular **with** customers. | Yeni menü müşterilerin ilgisini çekiyor.
+S: Football is popular **among** young people. | Futbol gençler arasında popüler.
+S: Is this song popular **with** kids? | Bu şarkı çocuklar arasında popüler mi?
+S: The idea wasn't popular **with** the staff. | Fikir çalışanlar arasında tutulmadı.
+M: ~~popular between young people~~ değil, **popular with / among young people**.
+M: ~~popular for teenagers~~ yerine **popular with teenagers**.
+R: friendly-with | friendly with | ile arkadaş | She's friendly with everyone.
+R: notorious-for | notorious for | ile kötü şöhretli | It's notorious for crime.
+B: Our new product is especially popular with young professionals. | Yeni ürünümüz özellikle genç profesyoneller arasında popüler.
+B: Online courses are increasingly popular among adults. | Online kurslar yetişkinler arasında giderek popülerleşiyor.
+Q: This café is popular ______ students. | with
+Q: The singer's ______ is growing. (isim) | popularity
+Q: Tea is popular ______ people in Turkey. | among
+
+@presented-with|presented|with|-e sunulmuş, takdim edilmiş|prɪˈzentɪd|prizentıd|present: sunmak; presentation: sunum; present: hediye
+K: be + presented + with + isim
+D: Birine bir ödülün, hediyenin, fırsatın ya da seçeneğin verilmesidir.
+S: She was presented **with** an award. | Ona bir ödül verildi.
+S: We were presented **with** two options. | Bize iki seçenek sunuldu.
+S: He was presented **with** a gold watch when he retired. | Emekli olunca ona altın bir saat hediye edildi.
+S: The winners were presented **with** medals. | Kazananlara madalya verildi.
+S: I was presented **with** a great opportunity. | Önüme harika bir fırsat çıktı.
+S: The team was presented **with** a new challenge. | Ekip yeni bir zorlukla karşılaştı.
+S: Were you presented **with** a certificate? | Sana bir sertifika verildi mi?
+S: The prize was presented **to** her by the mayor. | Ödül ona belediye başkanı tarafından verildi.
+M: Kişi özne ise **presented with** + şey; şey özne ise **presented to** + kişi.
+M: ~~presented by an award~~ değil, **presented with an award**.
+R: confronted-with | confronted with | ile karşı karşıya | We were confronted with a problem.
+R: - | provided with | ile sağlanmış | Staff are provided with laptops.
+B: The client was presented with three design options. | Müşteriye üç tasarım seçeneği sunuldu.
+B: She was presented with the Employee of the Year award. | Ona Yılın Çalışanı ödülü verildi.
+Q: He was presented ______ a prize. | with
+Q: The award was presented ______ the winner. | to
+Q: She gave a great ______ at the meeting. (sunum) | presentation
+
+@proud-of|proud|of|gururlu, gurur duyan|praʊd|praud|pride: gurur; proudly: gururla
+K: be + proud + of + isim / -ing · be + proud + to + fiil
+D: Biriyle ya da bir şeyle gurur duymaktır.
+S: I'm so proud **of** you! | Seninle çok gurur duyuyorum!
+S: She's proud **of** her children. | Çocuklarıyla gurur duyuyor.
+S: We're proud **of** our work. | İşimizle gurur duyuyoruz.
+S: He's proud **of** being Turkish. | Türk olmaktan gurur duyuyor.
+S: Are you proud **of** yourself? | Kendinle gurur duyuyor musun?
+S: I'm not proud **of** what I did. | Yaptığımdan gurur duymuyorum.
+S: We're proud **to** announce our new school. | Yeni okulumuzu duyurmaktan gurur duyuyoruz.
+S: You should be proud **of** your English. | İngilizcenle gurur duymalısın.
+M: ~~proud with~~ ya da ~~proud from~~ değil, **proud of**.
+M: Fiil gelirse **proud of + -ing** ya da **proud to + fiil**.
+R: ashamed-of | ashamed of | -den utanan | I'm ashamed of it.
+R: pleased-with | pleased with | -den memnun | I'm pleased with you.
+B: We're proud of our 20 years of experience. | 20 yıllık deneyimimizle gurur duyuyoruz.
+B: We are proud to work with leading companies. | Lider şirketlerle çalışmaktan gurur duyuyoruz.
+Q: I'm very proud ______ my team. | of
+Q: We're proud ______ present our new product. | to
+Q: She spoke with ______ about her son. (isim) | pride

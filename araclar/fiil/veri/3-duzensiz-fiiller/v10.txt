@@ -1,0 +1,225 @@
+@spread|spread|yaymak; yayılmak; sürmek (ekmeğe)|spred|spred|spread – spread – spread (düzensiz)|spread (isim: yayılma; sürülecek şey: krem peynir vb.) · widespread (yaygın)
+D: Bir şeyi geniş bir alana açmak, sermek; ekmeğe tereyağı sürmek; haberin, hastalığın ya da ateşin yayılması için kullanılır. İş dünyasında **spread the cost** (maliyeti zamana yaymak) ve **spread the word** (haberi yaymak) yaygındır. Üç hâli de aynıdır.
+A: yaymak, sermek | She spread the map on the table. | Haritayı masaya yaydı.
+A: sürmek | Spread butter on the bread. | Ekmeğe tereyağı sür.
+A: yayılmak | The fire spread quickly. | Yangın hızla yayıldı.
+C: spread **the news** | haberi yaymak | Who spread the news? | Haberi kim yaydı?
+C: spread **the word** | duyurmak | Please spread the word about our event. | Lütfen etkinliğimizi duyurun.
+C: spread **rumours** | dedikodu yaymak | Don't spread rumours. | Dedikodu yayma.
+C: spread **butter** | tereyağı sürmek | Spread some butter on the toast. | Kızarmış ekmeğe biraz tereyağı sür.
+C: spread **quickly** | hızla yayılmak | The virus spread quickly. | Virüs hızla yayıldı.
+C: spread **the cost** | maliyeti yaymak | You can spread the cost over 12 months. | Maliyeti 12 aya yayabilirsiniz.
+C: spread **your wings** | kanatlarını açmak, bağımsızlaşmak | It's time to spread your wings. | Kanatlarını açma zamanı.
+C: **spread** yourself **too thin** | kendini çok fazla işe bölmek | Don't spread yourself too thin. | Kendini çok fazla işe bölme.
+M: Geçmiş hâli de **spread**'dir: ~~spreaded~~ yanlıştır.
+M: Ekmeğe sürmek için ~~put butter to bread~~ değil, **spread butter on bread** denir.
+B: News of the merger spread fast across the office. | Birleşme haberi ofiste hızla yayıldı.
+B: We can spread the payments over six months. | Ödemeleri altı aya yayabiliriz.
+Q: The rumour ______ quickly last week. | spread
+Q: Please spread the ______ about our new shop. | word
+Q: Spread some jam ______ the bread. | on
+
+@spring|spring|sıçramak, fırlamak; aniden ortaya çıkmak|sprɪŋ|spring|spring – sprang – sprung (düzensiz)|spring (isim: ilkbahar; yay; kaynak) · springy (esnek)
+D: Aniden ve hızla bir yere sıçramak, fırlamak demektir. **spring to mind** "akla gelmek", **spring up** "birden ortaya çıkmak, mantar gibi bitmek" anlamında çok yaygındır. İsim olarak **spring** "ilkbahar", "yay" (metal) ve "su kaynağı" demektir.
+A: sıçramak, fırlamak | He sprang to his feet. | Ayağa fırladı.
+A: (spring up) aniden ortaya çıkmak | New cafés are springing up everywhere. | Her yerde yeni kafeler mantar gibi bitiyor.
+C: spring **to mind** | akla gelmek | No ideas spring to mind. | Aklıma hiçbir fikir gelmiyor.
+C: spring **to your feet** | ayağa fırlamak | Everyone sprang to their feet. | Herkes ayağa fırladı.
+C: spring **up** | mantar gibi çoğalmak | Shopping centres have sprung up all over the city. | Şehrin her yerinde alışveriş merkezleri mantar gibi bitti.
+C: spring **into action** | harekete geçmek | The team sprang into action. | Ekip harekete geçti.
+C: spring **a surprise** | sürpriz yapmak | They sprang a surprise on us. | Bize sürpriz yaptılar.
+C: spring **open** | aniden açılmak | The door sprang open. | Kapı aniden açıldı.
+C: spring **from** | -den kaynaklanmak | Her success springs from hard work. | Başarısı sıkı çalışmadan kaynaklanıyor.
+C: **spring** cleaning | bahar temizliği | We do spring cleaning every April. | Her nisan bahar temizliği yaparız.
+M: V2 **sprang**, V3 **sprung**'dur: ~~springed~~ yanlıştır.
+M: "Akla gelmek" için ~~come to my head~~ yerine **spring to mind** ya da **come to mind** denir.
+B: When I think of Italy, pizza immediately springs to mind. | İtalya'yı düşününce aklıma hemen pizza geliyor.
+B: Many new start-ups have sprung up in the city. | Şehirde pek çok yeni girişim ortaya çıktı.
+Q: The cat ______ onto the table. (geçmiş) | sprang
+Q: New hotels have ______ up along the coast. | sprung
+Q: When I say "summer", what springs to ______? | mind
+
+@steal|steal|çalmak|stiːl|stiil|steal – stole – stolen (düzensiz)|stealing (hırsızlık) · stealth (gizlilik) · a steal (isim: kelepir)
+D: Başkasına ait bir şeyi izinsiz almak, çalmak demektir. **steal** nesne olarak çalınan şeyi alır; soyulan kişi ya da yer için **rob** kullanılır. Gündelik dilde **It's a steal!** "Kelepir!" demektir. **steal the show** "şovu çalmak, tüm ilgiyi toplamak"tır.
+A: çalmak | Someone stole my wallet. | Biri cüzdanımı çaldı.
+A: (steal the show) tüm ilgiyi toplamak | The little girl stole the show. | Küçük kız tüm ilgiyi topladı.
+C: steal **money** | para çalmak | He stole money from his employer. | İşvereninden para çaldı.
+C: steal **a car** | araba çalmak | My car was stolen last night. | Dün gece arabam çalındı.
+C: steal **someone's idea** | birinin fikrini çalmak | He stole my idea! | Benim fikrimi çaldı!
+C: steal **the show** | tüm ilgiyi toplamak | The dog stole the show at the wedding. | Düğünde köpek tüm ilgiyi topladı.
+C: steal **a glance** | gizlice bakmak | She stole a glance at him. | Ona gizlice baktı.
+C: steal **customers** | müşteri çalmak | Our competitor is stealing our customers. | Rakibimiz müşterilerimizi çalıyor.
+C: **stolen** goods | çalıntı mal | Police found stolen goods in the house. | Polis evde çalıntı mal buldu.
+C: **it's a** steal | kelepir | At this price, it's a steal! | Bu fiyata kelepir!
+M: Kişi/yer için **rob** kullanılır: ~~They stole the bank~~ değil, **They robbed the bank** (ama **They stole money from the bank**).
+M: V3 hâli **stolen**'dır: ~~My bike was stole~~ değil, **was stolen**.
+K: **steal** (bir şeyi çalmak) · **rob** (bir kişiyi/yeri soymak) · **burgle** (eve hırsız girmek).
+B: My phone was stolen on the metro. | Telefonum metroda çalındı.
+B: This laptop is only $300. It's a steal! | Bu dizüstü sadece 300 dolar. Kelepir!
+Q: Someone ______ my bike yesterday. | stole
+Q: My passport has been ______. | stolen
+Q: Two men ______ the bank last night. (soymak) | robbed
+
+@stick|stick|yapıştırmak; yapışmak; saplamak; takılıp kalmak|stɪk|stik|stick – stuck – stuck (düzensiz)|stick (isim: sopa, çubuk) · sticky (yapışkan) · sticker (çıkartma)
+D: Bir şeyi yapıştırmak, bir şeyin yapışması ya da sıkışıp kalması için kullanılır. **be stuck** "takılıp kalmak, sıkışmak" (trafikte, bir problemde) çok yaygındır. **stick to** "-e bağlı kalmak" (plana, kurala), **stick with** "-den ayrılmamak" demektir. İsim olarak **stick** "sopa, değnek"tir.
+A: yapıştırmak, yapışmak | Stick the label on the box. | Etiketi kutuya yapıştır.
+A: (be stuck) takılıp kalmak | I'm stuck in traffic. | Trafikte sıkıştım.
+A: (stick to) -e bağlı kalmak | Let's stick to the plan. | Plana bağlı kalalım.
+C: stick **a stamp** | pul yapıştırmak | Don't forget to stick a stamp on it. | Üzerine pul yapıştırmayı unutma.
+C: stick **to the plan** | plana sadık kalmak | We should stick to the plan. | Plana sadık kalmalıyız.
+C: stick **to the rules** | kurallara uymak | Please stick to the rules. | Lütfen kurallara uyun.
+C: **be** stuck **in traffic** | trafikte sıkışmak | Sorry I'm late; I was stuck in traffic. | Geç kaldığım için özür dilerim; trafikte sıkıştım.
+C: **get** stuck | takılıp kalmak | I got stuck on question 5. | 5. soruda takıldım.
+C: stick **together** | birbirine destek olmak | Friends should stick together. | Arkadaşlar birbirine destek olmalı.
+C: stick **out** | dışarı çıkmak, göze batmak | His ears stick out. | Kulakları kepçe.
+C: stick **with** | -den ayrılmamak | Stick with me and you'll be fine. | Benden ayrılma, sorun olmaz.
+M: Geçmiş hâli **stuck**'tır: ~~sticked~~ yanlıştır.
+M: "Takıldım" için ~~I'm sticking~~ değil, **I'm stuck** denir.
+B: The door is stuck; I can't open it. | Kapı sıkışmış; açamıyorum.
+B: Let's stick to the agenda so we finish on time. | Zamanında bitirmek için gündeme bağlı kalalım.
+Q: She ______ a photo on the fridge. (geçmiş) | stuck
+Q: I can't do this question. I'm ______. | stuck
+Q: Let's stick ______ the original plan. | to
+
+@sting|sting|(arı vb.) sokmak; yakmak, sızlamak|stɪŋ|sting|sting – stung – stung (düzensiz)|sting (isim: sokma; iğne) · stinging (yakıcı)
+D: Arı, eşek arısı, akrep gibi canlıların iğneleriyle sokması ve bir şeyin yanma, sızlama hissi vermesi için kullanılır (*The soap stung my eyes*). Mecazi olarak sözlerin birini incitmesi de **sting**'dir.
+A: sokmak | A bee stung me. | Beni arı soktu.
+A: yakmak, sızlamak | Smoke made my eyes sting. | Duman gözlerimi yaktı.
+C: **a bee** stings | arı sokar | I was stung by a bee. | Beni arı soktu.
+C: **a wasp** stings | eşek arısı sokar | Wasps can sting more than once. | Eşek arıları birden fazla sokabilir.
+C: **eyes** sting | gözler yanar | My eyes are stinging. | Gözlerim yanıyor.
+C: sting **badly** | çok fena sokmak | The jellyfish stung him badly. | Denizanası onu çok fena soktu.
+C: **bee** sting | arı sokması | Put ice on the bee sting. | Arı sokmasına buz koy.
+C: **criticism** stings | eleştiri incitir | His criticism really stung. | Eleştirisi gerçekten incitti.
+C: **take the** sting **out of** | -in acısını hafifletmek | A bonus would take the sting out of the long hours. | Bir prim uzun mesainin acısını hafifletir.
+C: **a** sting **in the tail** | sondaki sürpriz/tuzak | The deal had a sting in the tail. | Anlaşmanın sonunda bir tuzak vardı.
+M: Geçmiş hâli **stung**'dır: ~~stinged~~ yanlıştır.
+M: Köpek ve sivrisinek için **bite**, arı ve akrep için **sting** kullanılır.
+K: **sting** (sokmak: arı, akrep) · **bite** (ısırmak: köpek, sivrisinek, yılan).
+B: Ouch! Something stung me! | Ay! Bir şey soktu!
+B: Losing that client really stung. | O müşteriyi kaybetmek gerçekten canımızı yaktı.
+Q: A wasp ______ me on the arm. (geçmiş) | stung
+Q: The shampoo made my eyes ______. | sting
+Q: Put some cream on that bee ______. | sting
+
+@stink|stink|kötü kokmak, leş gibi kokmak|stɪŋk|stink|stink – stank – stunk (düzensiz)|stink (isim: pis koku) · stinky (pis kokulu)
+D: Çok kötü kokmak demektir; **smell bad**'in güçlü ve gündelik hâlidir. Mecazi olarak bir şeyin "çok kötü, berbat" olduğunu anlatır: *This plan stinks!* **kick up a stink** "olay çıkarmak, şikâyet etmek" anlamındadır.
+A: kötü kokmak | The rubbish stinks. | Çöp leş gibi kokuyor.
+A: (mecaz) berbat olmak | The service here stinks. | Buradaki hizmet berbat.
+C: stink **of** fish | balık kokmak | His hands stank of fish. | Elleri balık kokuyordu.
+C: stink **of** sweat | ter kokmak | The gym stinks of sweat. | Spor salonu ter kokuyor.
+C: stink **to high heaven** | leş gibi kokmak | That cheese stinks to high heaven! | O peynir leş gibi kokuyor!
+C: **the whole place** stinks | her yer kokuyor | The whole place stinks of smoke. | Her yer duman kokuyor.
+C: **kick up a** stink | olay çıkarmak | She kicked up a stink about the bill. | Hesap yüzünden olay çıkardı.
+C: **this idea** stinks | bu fikir berbat | Honestly, this idea stinks. | Açıkçası bu fikir berbat.
+C: stink **up** the room | odayı kokutmak | Your shoes are stinking up the room! | Ayakkabıların odayı kokuttu!
+C: **stinky** socks | kokmuş çoraplar | Put your stinky socks in the wash. | Kokmuş çoraplarını yıkamaya at.
+M: V2 **stank**, V3 **stunk**'tır: ~~stinked~~ yanlıştır.
+M: **stink** kabaca ve gündeliktir; kibar bir ortamda **It doesn't smell very nice** demek daha uygundur.
+B: Open the window; it stinks in here! | Pencereyi aç; burası leş gibi kokuyor!
+B: Customers kicked up a stink when the prices went up. | Fiyatlar artınca müşteriler olay çıkardı.
+Q: The bin ______ yesterday, so I emptied it. (geçmiş) | stank
+Q: His car stinks ______ cigarettes. | of
+Q: If they cancel the flight, I'll kick up a ______. | stink
+
+@stride|stride|uzun adımlarla yürümek|straɪd|strayd|stride – strode – stridden (düzensiz; stridden nadir)|stride (isim: uzun adım; ilerleme) · strides (ilerlemeler)
+D: Kendinden emin, hızlı ve uzun adımlarla yürümek demektir. İsim hâli daha yaygındır: **make great strides** (büyük ilerleme kaydetmek), **take something in your stride** (bir şeyi soğukkanlılıkla karşılamak), **get into your stride** (ritmini bulmak).
+A: uzun adımlarla yürümek | She strode into the room. | Odaya uzun adımlarla girdi.
+A: (isim, strides) ilerleme | We've made great strides this year. | Bu yıl büyük ilerleme kaydettik.
+C: stride **into the room** | odaya kendinden emin girmek | The CEO strode into the room. | CEO odaya kendinden emin adımlarla girdi.
+C: stride **across** | uzun adımlarla geçmek | He strode across the square. | Meydanı uzun adımlarla geçti.
+C: stride **towards** | -e doğru yürümek | She strode towards the exit. | Çıkışa doğru hızla yürüdü.
+C: **make great** strides | büyük ilerleme kaydetmek | Medicine has made great strides. | Tıp büyük ilerleme kaydetti.
+C: **take** something **in your** stride | soğukkanlılıkla karşılamak | She took the bad news in her stride. | Kötü haberi soğukkanlılıkla karşıladı.
+C: **get into your** stride | ritmini bulmak | Once I got into my stride, the work was easy. | Ritmimi bulunca iş kolaylaştı.
+C: **long** strides | uzun adımlar | He walked with long strides. | Uzun adımlarla yürüdü.
+C: **purposeful** stride | kararlı adım | She walked with a purposeful stride. | Kararlı adımlarla yürüdü.
+M: Geçmiş hâli **strode**'dur: ~~strided~~ yanlıştır.
+M: V3 hâli **stridden** çok nadirdir; günlük dilde perfect yapıda bu fiil pek kullanılmaz.
+B: He strode up to the counter and asked for the manager. | Kendinden emin adımlarla tezgâha gidip müdürü istedi.
+B: The company has made huge strides in reducing its emissions. | Şirket emisyonlarını azaltmada büyük ilerleme kaydetti.
+Q: She ______ confidently onto the stage. (geçmiş) | strode
+Q: We have made great ______ in customer service. | strides
+Q: He takes problems in his ______. | stride
+
+@strike|strike|vurmak, çarpmak; grev yapmak; aklına gelmek|straɪk|strayk|strike – struck – struck (düzensiz)|strike (isim: grev; saldırı) · striking (çarpıcı) · striker (forvet; grevci)
+D: Bir şeye sertçe vurmak, çarpmak; işçilerin grev yapması; şimşeğin çakması ve saatin çalması için kullanılır. **It strikes me that...** "Bana öyle geliyor ki..." anlamındadır. **strike a deal** iş İngilizcesinde "anlaşma yapmak"tır.
+A: vurmak, çarpmak | The car struck a tree. | Araba bir ağaca çarptı.
+A: grev yapmak | The workers are striking for higher pay. | İşçiler daha yüksek ücret için grev yapıyor.
+A: aklına gelmek, öyle gelmek | It struck me that he looked tired. | Yorgun göründüğü dikkatimi çekti.
+C: strike **a deal** | anlaşma yapmak | We struck a deal with a new supplier. | Yeni bir tedarikçiyle anlaşma yaptık.
+C: strike **a balance** | denge kurmak | It's hard to strike a balance between work and family. | İş ve aile arasında denge kurmak zor.
+C: **lightning** strikes | şimşek çakar | Lightning struck the tower. | Şimşek kuleye çarptı.
+C: **the clock** strikes | saat çalar | The clock struck midnight. | Saat gece yarısını vurdu.
+C: **go on** strike | greve gitmek | The nurses went on strike. | Hemşireler greve gitti.
+C: strike **a match** | kibrit çakmak | He struck a match to light the candle. | Mumu yakmak için kibrit çaktı.
+C: **be** struck **by** | -den etkilenmek | I was struck by her kindness. | Onun nezaketinden etkilendim.
+C: strike **gold** | büyük başarı yakalamak | With this product, we've struck gold. | Bu ürünle büyük başarı yakaladık.
+M: Geçmiş hâli **struck**'tır: ~~striked~~ yanlıştır.
+M: "Grev yapmak" için **go on strike** en yaygın kalıptır: ~~make a strike~~ denmez.
+B: It strikes me that we need a better plan. | Bana öyle geliyor ki daha iyi bir plana ihtiyacımız var.
+B: Train drivers will strike next Monday. | Makinistler önümüzdeki pazartesi grev yapacak.
+Q: Lightning ______ the old tree last night. | struck
+Q: The workers went ______ strike for better pay. | on
+Q: We finally struck a ______ with the client. | deal
+
+@string|string|(ipe) dizmek; ip/tel geçirmek|strɪŋ|string|string – strung – strung (düzensiz)|string (isim: ip, sicim; tel) · strings (koşullar; yaylı çalgılar)
+D: Boncuk gibi şeyleri ipe dizmek ya da bir şeyi iple bir yerden asmak demektir. İsim olarak **string** "ip, sicim" ve çalgılardaki "tel"dir. **no strings attached** "hiçbir şart olmadan" demektir. **string along** "birini oyalamak, kandırmak"tır.
+A: ipe dizmek | She strung the beads into a necklace. | Boncukları ipe dizip kolye yaptı.
+A: (iple) asmak | We strung lights across the garden. | Bahçe boyunca ışıklar astık.
+C: string **beads** | boncuk dizmek | The kids strung beads to make bracelets. | Çocuklar bilezik yapmak için boncuk dizdi.
+C: string **lights** | ışık asmak | They strung fairy lights on the tree. | Ağaca süs ışıkları astılar.
+C: string **together** | bir araya getirmek | He could barely string two words together. | İki kelimeyi zor bir araya getirebiliyordu.
+C: string **someone along** | birini oyalamak | Don't string her along if you don't love her. | Onu sevmiyorsan oyalama.
+C: string **a guitar** | gitara tel takmak | I need to string my guitar. | Gitarıma tel takmam lazım.
+C: **no strings attached** | hiçbir şart olmadan | The offer comes with no strings attached. | Teklif hiçbir şart olmadan geliyor.
+C: **pull** strings | torpil yaptırmak | His father pulled strings to get him the job. | Babası işi alması için torpil yaptırdı.
+C: **highly** strung | çok gergin, sinirli | She's quite highly strung. | Oldukça gergin biridir.
+M: Geçmiş hâli **strung**'dır: ~~stringed~~ yalnızca "telli" sıfatında kullanılır: **stringed instruments** (telli çalgılar).
+M: "Torpil" için ~~pull ropes~~ değil, **pull strings** denir.
+B: The free trial has no strings attached. | Ücretsiz denemede hiçbir şart yok.
+B: I was so nervous I couldn't string a sentence together. | O kadar gergindim ki bir cümleyi bile toparlayamadım.
+Q: We ______ lights across the balcony. (geçmiş) | strung
+Q: It's a free gift, no ______ attached. | strings
+Q: He got the job because his uncle pulled ______. | strings
+
+@strip|strip|soymak, sıyırmak; soyunmak|strɪp|strip|strip – stripped – stripped (bugün düzenli; stript eski)|strip (isim: şerit; çizgi roman: comic strip)
+D: Bir şeyin üstündeki kaplamayı, boyayı ya da kâğıdı sökmek, sıyırmak ve soyunmak demektir. **strip someone of something** "birini bir şeyden mahrum bırakmak" (unvan, hak) anlamındadır. İsim olarak **strip** "ince şerit"tir: **comic strip** (çizgi roman).
+A: soymak, sökmek | We stripped the old wallpaper. | Eski duvar kâğıdını söktük.
+A: soyunmak | The doctor asked him to strip to the waist. | Doktor ondan belden yukarısını soymasını istedi.
+A: (of) mahrum bırakmak | He was stripped of his title. | Unvanı elinden alındı.
+C: strip **wallpaper** | duvar kâğıdı sökmek | It took a day to strip the wallpaper. | Duvar kâğıdını sökmek bir gün sürdü.
+C: strip **paint** | boya sökmek | Strip the old paint before you repaint. | Yeniden boyamadan önce eski boyayı sök.
+C: strip **the bed** | çarşafları toplamak | Can you strip the beds before guests arrive? | Konuklar gelmeden yatak çarşaflarını toplar mısın?
+C: strip **off** | soyunmak | He stripped off and jumped into the sea. | Soyunup denize atladı.
+C: **be** stripped **of** | -den mahrum bırakılmak | The athlete was stripped of his medal. | Sporcunun madalyası elinden alındı.
+C: strip **down** | parçalarına ayırmak | The mechanic stripped down the engine. | Tamirci motoru parçalarına ayırdı.
+C: **comic** strip | çizgi roman | I read the comic strip every morning. | Her sabah çizgi romanı okurum.
+C: **a** strip **of** paper | bir şerit kâğıt | Write it on a strip of paper. | Bir şerit kâğıda yaz.
+M: Geçmiş hâli bugün **stripped**'dir; ~~stript~~ eskidir. **p** harfi ikilenir: **stripping, stripped**.
+M: **strip** (soymak) ile **stripe** (çizgi, yol) karıştırılmamalı: **striped shirt** (çizgili gömlek).
+B: We stripped the room and painted it white. | Odayı boşaltıp beyaza boyadık.
+B: The new rules strip managers of some of their powers. | Yeni kurallar yöneticilerin bazı yetkilerini elinden alıyor.
+Q: They ______ the old paint off the door. (geçmiş) | stripped
+Q: The cyclist was stripped ______ his title. | of
+Q: I love reading comic ______. | strips
+
+@strive|strive|çabalamak, uğraşmak|straɪv|strayv|strive – strove / strived – striven / strived (düzensiz)|striving (çaba)
+D: Bir hedefe ulaşmak için büyük çaba göstermek demektir; **try hard**'ın resmî hâlidir. Şirketlerin misyon cümlelerinde sık geçer: *We strive to provide the best service.* **strive for** (bir şey için çabalamak) ve **strive to do** (yapmaya çabalamak) kalıplarıyla kullanılır.
+A: çabalamak | We strive to give our customers the best service. | Müşterilerimize en iyi hizmeti vermek için çabalıyoruz.
+A: (for) -e ulaşmak için uğraşmak | She always strives for perfection. | Her zaman mükemmellik için uğraşır.
+C: strive **for perfection** | mükemmellik için çabalamak | He strives for perfection in everything. | Her şeyde mükemmellik için çabalar.
+C: strive **for excellence** | mükemmeliyet için çabalamak | Our team strives for excellence. | Ekibimiz mükemmeliyet için çabalar.
+C: strive **to improve** | gelişmek için çabalamak | We constantly strive to improve. | Sürekli gelişmek için çabalıyoruz.
+C: strive **to achieve** | başarmak için çabalamak | Everyone strives to achieve their goals. | Herkes hedeflerine ulaşmak için çabalar.
+C: **constantly** strive | sürekli çabalamak | We constantly strive to reduce costs. | Maliyetleri düşürmek için sürekli çabalıyoruz.
+C: strive **for success** | başarı için çabalamak | Young people strive for success. | Gençler başarı için çabalar.
+C: strive **for equality** | eşitlik için mücadele etmek | They strive for equality at work. | İş yerinde eşitlik için mücadele ediyorlar.
+C: strive **against** | -e karşı mücadele etmek | They strove against injustice. | Adaletsizliğe karşı mücadele ettiler.
+M: **strive** resmîdir; günlük konuşmada ~~I strive to wake up early~~ yerine **I try hard to wake up early** deyin.
+M: Edat olarak **for** (isim) ya da **to** (fiil) kullanılır: ~~strive at success~~ değil, **strive for success**.
+B: We strive to answer all emails within 24 hours. | Tüm e-postaları 24 saat içinde yanıtlamaya çalışıyoruz.
+B: As a company, we strive for long-term relationships with our clients. | Şirket olarak müşterilerimizle uzun vadeli ilişkiler kurmaya çabalıyoruz.
+Q: We ______ to deliver every order on time. | strive
+Q: She always strives ______ excellence. | for
+Q: They ______ hard to save the company, but failed. (geçmiş) | strove / strived

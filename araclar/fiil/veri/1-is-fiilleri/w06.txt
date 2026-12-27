@@ -1,0 +1,170 @@
+@invoice|invoice|fatura kesmek|ˈɪnvɔɪs|invoys|invoice – invoiced – invoiced|invoice: fatura (isim); invoicing: faturalama
+D: Bir ürün ya da hizmet için müşteriye resmî ödeme belgesi göndermektir. İsim olarak "fatura" anlamına gelir.
+C: invoice **a client** | müşteriye fatura kesmek | We invoice clients at the end of each month. | Müşterilere her ay sonunda fatura kesiyoruz.
+C: invoice **for something** | bir şey için fatura kesmek | They invoiced us for the extra hours. | Ek saatler için bize fatura kestiler.
+C: **send an invoice** | fatura göndermek | I'll send you the invoice today. | Faturayı size bugün göndereceğim.
+C: **pay an invoice** | faturayı ödemek | The invoice must be paid within 30 days. | Fatura 30 gün içinde ödenmelidir.
+C: **issue an invoice** | fatura düzenlemek | We issue an invoice for every order. | Her sipariş için fatura düzenliyoruz.
+C: **an unpaid invoice** | ödenmemiş fatura | We have three unpaid invoices. | Üç ödenmemiş faturamız var.
+C: **invoice number** | fatura numarası | Please include the invoice number. | Lütfen fatura numarasını ekleyin.
+C: **due date on the invoice** | faturadaki son ödeme tarihi | Check the due date on the invoice. | Faturadaki son ödeme tarihini kontrol edin.
+M: Restoran ve günlük harcamalarda **bill** denir; **invoice** daha çok şirketler arası resmî faturadır.
+B: Please find attached our invoice for March. | Mart ayı faturamız ekte yer almaktadır.
+B: The invoice is now overdue. | Faturanın ödeme süresi geçti.
+Q: Could you ______ us for the work? | invoice
+Q: Please pay the ______ by Friday. | invoice
+Q: Don't forget to include the invoice ______. | number
+
+@join|join|katılmak, üye olmak|dʒɔɪn|coyn|join – joined – joined|joint: ortak; joint venture: ortak girişim
+D: Bir gruba, şirkete ya da etkinliğe katılmak veya iki şeyi birleştirmektir.
+C: join **a company** | bir şirkete girmek | She joined the company in 2019. | Şirkete 2019'da katıldı.
+C: join **a team** | ekibe katılmak | Welcome! We're happy you joined our team. | Hoş geldin! Ekibimize katıldığın için mutluyuz.
+C: join **a club** | kulübe üye olmak | I joined a tennis club. | Bir tenis kulübüne üye oldum.
+C: join **a meeting** | toplantıya katılmak | Can you join the meeting at 3? | Saat 3'teki toplantıya katılabilir misin?
+C: join **someone for dinner** | birine yemekte eşlik etmek | Would you like to join us for dinner? | Akşam yemeğinde bize katılır mısın?
+C: join **forces** | güçlerini birleştirmek | The two companies joined forces. | İki şirket güçlerini birleştirdi.
+C: join **the queue** | sıraya girmek | Please join the queue. | Lütfen sıraya girin.
+C: join **in** | (etkinliğe) katılmak | Everyone joined in the singing. | Herkes şarkıya katıldı.
+M: **join**'den sonra **to** ya da **with** kullanılmaz: ~~join to the team~~ değil, **join the team**.
+B: Please join the call using this link. | Lütfen bu linkle görüşmeye katılın.
+B: We'd love you to join us at our annual event. | Yıllık etkinliğimize katılmanızdan mutluluk duyarız.
+Q: Would you like to ______ us for lunch? | join
+Q: The two firms joined ______. | forces
+Q: She ______ the company last year. | joined
+
+@lend|lend|ödünç vermek|lend|lend|lend – lent – lent (düzensiz)|lender: borç veren; lending: kredi verme
+D: Bir şeyi geri almak üzere birine vermektir. Bankalar için "kredi vermek" anlamına gelir. Tersi **borrow** (ödünç almak).
+C: lend **money** | borç para vermek | Can you lend me some money? | Bana biraz borç para verebilir misin?
+C: lend **someone something** | birine bir şey ödünç vermek | She lent me her car. | Arabasını bana ödünç verdi.
+C: lend **a hand** | yardım etmek | Can you lend me a hand with these boxes? | Bu kutular için bana yardım edebilir misin?
+C: **banks lend** | bankalar kredi verir | Banks are lending less this year. | Bankalar bu yıl daha az kredi veriyor.
+C: lend **support** | destek vermek | Many people lent their support to the campaign. | Birçok kişi kampanyaya destek verdi.
+C: lend **an ear** | kulak vermek, dinlemek | Thanks for lending an ear. | Beni dinlediğin için teşekkürler.
+C: lend **at a low interest rate** | düşük faizle kredi vermek | The bank lends at a low interest rate. | Banka düşük faizle kredi veriyor.
+C: lend **itself to** | …-a uygun olmak | This room lends itself to meetings. | Bu oda toplantılara uygun.
+M: **lend** vermek, **borrow** almaktır: *Can you lend me your pen?* = *Can I borrow your pen?*
+M: Geçmiş zamanı **lent**'tir: ~~lended~~ değil.
+B: The bank agreed to lend us 50,000 euros. | Banka bize 50.000 euro kredi vermeyi kabul etti.
+B: Could you lend us a hand with the event? | Etkinlikte bize yardım edebilir misiniz?
+Q: Can you ______ me your charger? | lend
+Q: She ______ me 20 euros last week. | lent
+Q: Can you lend me a ______ with the boxes? | hand
+
+@lengthen|lengthen|uzatmak, uzamak|ˈleŋθən|lenkθın|lengthen – lengthened – lengthened|length: uzunluk; long: uzun
+D: Bir şeyin boyunu ya da süresini uzatmak veya uzamasıdır. **extend**'e göre daha çok fiziksel uzunluk ve süre için kullanılır.
+C: lengthen **a skirt** | eteği uzatmak | Can you lengthen this skirt? | Bu eteği uzatabilir misiniz?
+C: lengthen **the day** | günü uzatmak | They lengthened the school day. | Okul gününü uzattılar.
+C: **days lengthen** | günler uzar | The days lengthen in spring. | İlkbaharda günler uzar.
+C: lengthen **the runway** | pisti uzatmak | The airport plans to lengthen the runway. | Havalimanı pisti uzatmayı planlıyor.
+C: lengthen **the process** | süreci uzatmak | Extra checks will lengthen the process. | Ek kontroller süreci uzatacak.
+C: lengthen **your stride** | adımlarını açmak | Lengthen your stride when you run. | Koşarken adımlarını aç.
+C: lengthen **the warranty** | garantiyi uzatmak | They lengthened the warranty to three years. | Garantiyi üç yıla uzattılar.
+C: lengthen **a queue** | kuyruğu uzatmak | The new rules lengthened the queues. | Yeni kurallar kuyrukları uzattı.
+M: İş dilinde süre uzatırken genellikle **extend** tercih edilir: *extend a deadline*. **lengthen** daha çok fiziksel uzunluk içindir.
+B: The new procedure may lengthen delivery times. | Yeni prosedür teslim sürelerini uzatabilir.
+B: We decided to lengthen the training from two to three days. | Eğitimi iki günden üç güne uzatmaya karar verdik.
+Q: The tailor ______ my trousers. | lengthened
+Q: In spring, the days ______. | lengthen
+Q: What's the ______ of the room? | length
+
+@lower|lower|düşürmek, indirmek|ˈləʊə|louır|lower – lowered – lowered|low: alçak, düşük
+D: Bir şeyi aşağı indirmek ya da fiyat, ses, sıcaklık gibi bir değeri düşürmektir.
+C: lower **prices** | fiyatları düşürmek | The shop lowered its prices. | Mağaza fiyatlarını düşürdü.
+C: lower **costs** | maliyetleri düşürmek | Automation helps lower costs. | Otomasyon maliyetleri düşürmeye yardım eder.
+C: lower **your voice** | sesini alçaltmak | Please lower your voice. | Lütfen sesini alçalt.
+C: lower **the risk** | riski azaltmak | Exercise lowers the risk of disease. | Egzersiz hastalık riskini azaltır.
+C: lower **interest rates** | faiz oranlarını düşürmek | The central bank lowered interest rates. | Merkez bankası faiz oranlarını düşürdü.
+C: lower **expectations** | beklentileri düşürmek | Maybe we should lower our expectations. | Belki de beklentilerimizi düşürmeliyiz.
+C: lower **the temperature** | sıcaklığı düşürmek | Lower the temperature to 20 degrees. | Sıcaklığı 20 dereceye düşür.
+C: lower **the flag** | bayrağı indirmek | They lowered the flag at sunset. | Gün batımında bayrağı indirdiler.
+M: Fiil olarak **lower** ile **reduce** çoğu zaman aynı anlamdadır; **lower** özellikle seviye, ses ve fiyat için doğal durur.
+B: We can lower the price if you order more than 100 units. | 100 adetten fazla sipariş verirseniz fiyatı düşürebiliriz.
+B: Our aim is to lower operating costs. | Amacımız işletme maliyetlerini düşürmek.
+Q: Could you ______ your voice, please? | lower
+Q: The bank lowered interest ______. | rates
+Q: They lowered the ______ to attract more customers. | prices
+
+@maintain|maintain|sürdürmek, bakımını yapmak|meɪnˈteɪn|meynteyn|maintain – maintained – maintained|maintenance: bakım
+D: Bir şeyi aynı seviyede tutmak, sürdürmek ya da bir makinenin, binanın bakımını yapmaktır.
+C: maintain **quality** | kaliteyi korumak | We work hard to maintain quality. | Kaliteyi korumak için çok çalışıyoruz.
+C: maintain **a relationship** | ilişkiyi sürdürmek | It's important to maintain good relationships with suppliers. | Tedarikçilerle iyi ilişkileri sürdürmek önemli.
+C: maintain **standards** | standartları korumak | All staff must maintain high standards. | Tüm personel yüksek standartları korumalı.
+C: maintain **a balance** | dengeyi korumak | Try to maintain a balance between work and life. | İş ve özel hayat arasında dengeyi korumaya çalış.
+C: maintain **equipment** | ekipmanın bakımını yapmak | The machines are maintained every month. | Makinelerin bakımı her ay yapılır.
+C: maintain **contact** | iletişimi sürdürmek | We maintain contact with former clients. | Eski müşterilerle iletişimi sürdürüyoruz.
+C: maintain **that …** | …-dığını iddia etmek | He maintains that he is innocent. | Masum olduğunu iddia ediyor.
+C: **regular maintenance** | düzenli bakım | Cars need regular maintenance. | Arabaların düzenli bakıma ihtiyacı vardır.
+M: İsim hali **maintenance**'tır ("meyntınıns"); ~~maintainance~~ diye yazılmaz.
+B: We must maintain our position in the market. | Pazardaki konumumuzu korumalıyız.
+B: The building is closed for maintenance. | Bina bakım nedeniyle kapalı.
+Q: It's hard to ______ quality when you grow fast. | maintain
+Q: The lift is closed for ______. | maintenance
+Q: He still maintains ______ he did nothing wrong. | that
+
+@manage|manage|yönetmek, başarmak|ˈmænɪdʒ|menic|manage – managed – managed|manager: müdür, yönetici; management: yönetim; manageable: yönetilebilir
+D: Bir ekibi, işi ya da kaynağı yönetmek veya zor bir şeyi başarabilmektir.
+C: manage **a team** | ekip yönetmek | She manages a team of ten people. | On kişilik bir ekibi yönetiyor.
+C: manage **a project** | proje yönetmek | Who is managing this project? | Bu projeyi kim yönetiyor?
+C: manage **a budget** | bütçe yönetmek | He manages a budget of two million euros. | İki milyon euroluk bir bütçe yönetiyor.
+C: manage **time** | zamanı yönetmek | You need to manage your time better. | Zamanını daha iyi yönetmelisin.
+C: manage **to do something** | bir şeyi yapmayı başarmak | We managed to finish on time. | Zamanında bitirmeyi başardık.
+C: manage **risk** | riski yönetmek | Banks must manage risk carefully. | Bankalar riski dikkatle yönetmelidir.
+C: manage **stress** | stresi yönetmek | Exercise helps me manage stress. | Egzersiz stresimi yönetmeme yardım ediyor.
+C: **senior management** | üst yönetim | Senior management approved the plan. | Üst yönetim planı onayladı.
+M: "Başarmak" anlamında **manage to do** kalıbı kullanılır: ~~I managed finishing~~ değil, **I managed to finish**.
+B: We managed to reduce costs by 10%. | Maliyetleri %10 düşürmeyi başardık.
+B: I'd like to speak to the manager, please. | Müdürle görüşmek istiyorum lütfen.
+Q: Did you manage ______ call him? | to
+Q: She ______ a team of 20 engineers. | manages
+Q: The decision was made by senior ______. | management
+
+@measure|measure|ölçmek|ˈmeʒə|mejır|measure – measured – measured|measurement: ölçüm, ölçü; measure: önlem (isim)
+D: Bir şeyin boyutunu, miktarını ya da başarısını ölçmektir. İsim olarak "önlem" anlamına da gelir.
+C: measure **the room** | odayı ölçmek | Let's measure the room first. | Önce odayı ölçelim.
+C: measure **success** | başarıyı ölçmek | How do you measure success? | Başarıyı nasıl ölçersiniz?
+C: measure **performance** | performansı ölçmek | We measure performance every quarter. | Performansı her çeyrekte ölçüyoruz.
+C: measure **results** | sonuçları ölçmek | It's important to measure results. | Sonuçları ölçmek önemli.
+C: measure **your temperature** | ateşini ölçmek | The nurse measured my temperature. | Hemşire ateşimi ölçtü.
+C: measure **customer satisfaction** | müşteri memnuniyetini ölçmek | We measure customer satisfaction with surveys. | Müşteri memnuniyetini anketlerle ölçüyoruz.
+C: **take measures** | önlem almak | The company took measures to reduce costs. | Şirket maliyetleri azaltmak için önlem aldı.
+C: **safety measures** | güvenlik önlemleri | New safety measures were introduced. | Yeni güvenlik önlemleri getirildi.
+M: "Önlem almak" için **take measures** denir; ~~make measures~~ değil.
+B: What KPIs do you use to measure progress? | İlerlemeyi ölçmek için hangi performans göstergelerini kullanıyorsunuz?
+B: We need to take measures to protect our data. | Verilerimizi korumak için önlem almamız gerekiyor.
+Q: How do you ______ success in your job? | measure
+Q: The government took ______ to stop the virus. | measures
+Q: Let me ______ the window before I buy curtains. | measure
+
+@mention|mention|bahsetmek, söz etmek|ˈmenʃn|menşın|mention – mentioned – mentioned|mention: anma, söz (isim)
+D: Bir konuyu kısaca, ayrıntıya girmeden söylemek, adını anmaktır.
+C: mention **something to someone** | birine bir şeyden bahsetmek | Did he mention the meeting to you? | Toplantıdan sana bahsetti mi?
+C: mention **a name** | isim vermek | She didn't mention any names. | Hiç isim vermedi.
+C: mention **that …** | …-dığından bahsetmek | He mentioned that he was leaving. | Ayrılacağından bahsetti.
+C: **as mentioned** | belirtildiği gibi | As mentioned in my last email, the price has changed. | Son e-postamda belirttiğim gibi fiyat değişti.
+C: **briefly mention** | kısaca değinmek | I'd like to briefly mention our new product. | Yeni ürünümüze kısaca değinmek isterim.
+C: **not to mention** | … bir yana, üstelik | It's expensive, not to mention slow. | Pahalı, üstelik yavaş da.
+C: **Don't mention it.** | Ne demek, rica ederim. | Thanks for your help! Don't mention it. | Yardımın için teşekkürler! Ne demek.
+C: **worth mentioning** | bahsetmeye değer | It's worth mentioning that delivery is free. | Teslimatın ücretsiz olduğunu belirtmekte fayda var.
+M: **mention**'dan sonra **about** gelmez: ~~mention about the problem~~ değil, **mention the problem**.
+B: As I mentioned earlier, the deadline is Friday. | Daha önce belirttiğim gibi son tarih cuma.
+B: Please mention our reference number in your reply. | Lütfen cevabınızda referans numaramızı belirtin.
+Q: As ______ before, the office will be closed. | mentioned
+Q: Did she mention the meeting ______ you? | to
+Q: Thanks! — Don't ______ it. | mention
+
+@obtain|obtain|elde etmek, edinmek|əbˈteɪn|ıbteyn|obtain – obtained – obtained|obtainable: elde edilebilir
+D: Bir şeyi çaba göstererek ya da resmî yoldan elde etmektir. **get**'in resmî karşılığıdır.
+C: obtain **a visa** | vize almak | You need to obtain a visa before you travel. | Seyahatten önce vize almanız gerekiyor.
+C: obtain **permission** | izin almak | We obtained permission to film here. | Burada çekim yapmak için izin aldık.
+C: obtain **information** | bilgi edinmek | Where did you obtain this information? | Bu bilgiyi nereden edindin?
+C: obtain **a licence** | lisans/ruhsat almak | The restaurant obtained a licence to sell alcohol. | Restoran alkol satış ruhsatı aldı.
+C: obtain **approval** | onay almak | The plan must obtain approval from the board. | Planın yönetim kurulundan onay alması gerekiyor.
+C: obtain **a degree** | diploma almak | She obtained a degree in law. | Hukuk diploması aldı.
+C: obtain **data** | veri elde etmek | We obtained the data from a survey. | Verileri bir anketten elde ettik.
+C: **difficult to obtain** | elde etmesi zor | These parts are difficult to obtain. | Bu parçaları bulmak zor.
+M: **obtain** resmîdir; günlük konuşmada **get** kullanmak daha doğal olur: *I got a visa.*
+B: Further details can be obtained from our website. | Daha fazla bilgiye web sitemizden ulaşabilirsiniz.
+B: You must obtain written consent from the client. | Müşteriden yazılı onay almanız gerekir.
+Q: You need to ______ a work permit. | obtain
+Q: We obtained ______ to use the photos. | permission
+Q: In everyday English, obtain = ______. | get

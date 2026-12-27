@@ -1,0 +1,248 @@
+@deal|deal|ilgilenmek, uğraşmak; (kart) dağıtmak; ticaret yapmak|diːl|diil|deal – dealt – dealt (düzensiz)|deal (isim: anlaşma; fırsat) · dealer (bayi, satıcı) · dealing (iş ilişkisi)
+D: En sık **deal with** biçiminde kullanılır: bir sorunla ilgilenmek, bir işi halletmek ya da zor bir durumla başa çıkmak. İsim olarak **a deal** "anlaşma" ya da "uygun fiyat"tır: **It's a deal!** (Anlaştık!), **a good deal** (iyi bir fırsat). Okunuşu "diil", geçmiş hâli "delt"tir.
+A: (with) ilgilenmek, halletmek | I'll deal with the problem. | Sorunla ben ilgileneceğim.
+A: (with) başa çıkmak | She deals with stress very well. | Stresle çok iyi başa çıkıyor.
+A: (kart) dağıtmak | It's your turn to deal. | Kartları dağıtma sırası sende.
+C: deal **with a problem** | bir sorunla ilgilenmek | We need to deal with this problem now. | Bu sorunla hemen ilgilenmemiz gerek.
+C: deal **with customers** | müşterilerle ilgilenmek | I deal with customers every day. | Her gün müşterilerle ilgileniyorum.
+C: deal **with complaints** | şikâyetleri halletmek | Who deals with complaints here? | Burada şikâyetlerle kim ilgileniyor?
+C: deal **with stress** | stresle başa çıkmak | Exercise helps me deal with stress. | Egzersiz stresle başa çıkmama yardım ediyor.
+C: deal **in** antiques | antika ticareti yapmak | The shop deals in antiques. | Dükkân antika ticareti yapıyor.
+C: deal **the cards** | kartları dağıtmak | Who's going to deal the cards? | Kartları kim dağıtacak?
+C: **make a** deal | anlaşma yapmak | Let's make a deal. | Bir anlaşma yapalım.
+C: **a great** deal **of** | çok miktarda | It takes a great deal of time. | Çok fazla zaman alıyor.
+M: Nesneden önce **with** gerekir: ~~I'll deal the problem~~ değil, **I'll deal with the problem**.
+M: Geçmiş hâli **dealt**'tir ("delt" okunur): ~~dealed~~ denmez.
+B: Don't worry, I've already dealt with it. | Merak etme, onu zaten hallettim.
+B: Our support team deals with over 500 emails a day. | Destek ekibimiz günde 500'den fazla e-postayla ilgileniyor.
+Q: Who is going to deal ______ this complaint? | with
+Q: She has ______ with difficult clients before. | dealt
+Q: "I'll pay for dinner if you drive." "It's a ______!" | deal
+
+@dig|dig|kazmak|dɪɡ|dig|dig – dug – dug (düzensiz)|digger (kazıcı, ekskavatör) · dig (isim: kazı)
+D: Toprağı kazmak, çukur açmak için kullanılır. Mecazi olarak bilgi araştırmak (**dig into**, **dig deeper**) ve "bir şeyi derinlemesine incelemek" anlamı da vardır. Gündelik Amerikan argosunda **I dig it** "beğendim" demektir.
+A: kazmak | The dog is digging a hole. | Köpek bir çukur kazıyor.
+A: (mecaz) araştırmak | We need to dig deeper into the data. | Verileri daha derinlemesine incelememiz lazım.
+C: dig **a hole** | çukur kazmak | They dug a hole for the tree. | Ağaç için bir çukur kazdılar.
+C: dig **the garden** | bahçeyi bellemek | He spent Sunday digging the garden. | Pazar gününü bahçeyi belleyerek geçirdi.
+C: dig **up** | kazıp çıkarmak | The dog dug up a bone. | Köpek bir kemik kazıp çıkardı.
+C: dig **deeper** | daha derine inmek | If we dig deeper, we'll find the cause. | Daha derine inersek nedeni buluruz.
+C: dig **into** | -i incelemek; (yemeğe) dalmak | Dinner's ready; dig in! | Yemek hazır; buyurun, başlayın!
+C: dig **for gold** | altın aramak | Thousands came to dig for gold. | Binlerce kişi altın aramaya geldi.
+C: dig **a tunnel** | tünel kazmak | The prisoners dug a tunnel. | Mahkûmlar bir tünel kazdı.
+C: dig **your own grave** | kendi mezarını kazmak | By lying, he's digging his own grave. | Yalan söyleyerek kendi mezarını kazıyor.
+M: Geçmiş hâli **dug**'dır: ~~digged~~ yanlıştır.
+M: "Yemeğe başlayın" için ~~start eating please~~ yerine gündelik dilde **Dig in!** denir.
+B: The kids dug a big hole on the beach. | Çocuklar kumsalda büyük bir çukur kazdı.
+B: Let's dig into the numbers before the meeting. | Toplantıdan önce rakamları inceleyelim.
+Q: They ______ a deep hole yesterday. | dug
+Q: Dinner's on the table. Dig ______! | in
+Q: The dog dug ______ an old shoe. | up
+
+@dive|dive|dalmak|daɪv|dayv|dive – dived / dove – dived (düzensiz; dove Amerikan İngilizcesinde)|diver (dalgıç) · diving (dalış) · dive (isim: dalış; ani düşüş)
+D: Suya baş aşağı atlamak ya da dalış yapmak için kullanılır. Mecazi olarak fiyatların aniden düşmesi (*Shares dived*) ve bir işe hevesle girişmek (**dive into**) anlamları da vardır. İngiliz İngilizcesinde geçmiş hâli **dived**, Amerikan İngilizcesinde **dove**'dur.
+A: dalmak | She dived into the pool. | Havuza daldı.
+A: (fiyat) aniden düşmek | Oil prices dived last week. | Petrol fiyatları geçen hafta aniden düştü.
+C: dive **into the water** | suya dalmak | He dived into the cold water. | Soğuk suya daldı.
+C: dive **off a rock** | kayadan atlamak | The boys dived off the rocks. | Çocuklar kayalardan suya atladı.
+C: **scuba** dive | tüplü dalış yapmak | I learned to scuba dive in Kaş. | Tüplü dalışı Kaş'ta öğrendim.
+C: dive **deep** | derine dalmak | Whales can dive very deep. | Balinalar çok derine dalabilir.
+C: dive **into a project** | bir projeye dalmak | Let's dive into the new project. | Yeni projeye dalalım.
+C: dive **for cover** | siper almak | Everyone dived for cover. | Herkes siper aldı.
+C: **shares** dive | hisseler çakılır | Shares dived after the news. | Haberden sonra hisseler çakıldı.
+C: **take a** dive | aniden düşmek | Sales took a dive in March. | Satışlar martta aniden düştü.
+M: "Dalmak" için ~~dip into the sea~~ yerine **dive into the sea** denir (**dip** "kısaca batırmak"tır).
+M: İngiliz İngilizcesinde **dived**, Amerikan İngilizcesinde **dove** kullanılır; ikisi de doğrudur.
+B: Have you ever tried scuba diving? | Hiç tüplü dalış denedin mi?
+B: Let's dive straight into the first item on the agenda. | Gündemin ilk maddesine hemen geçelim.
+Q: He ______ into the river to save the dog. (geçmiş, İngiliz) | dived
+Q: Let's dive ______ the details. | into
+Q: Profits took a ______ last quarter. | dive
+
+@draw|draw|çizmek; çekmek; (maç) berabere kalmak|drɔː|droo|draw – drew – drawn (düzensiz)|drawing (çizim, resim) · drawer (çekmece) · draw (isim: beraberlik; çekiliş)
+D: Kalemle resim çizmek en bilinen anlamıdır. Bunun yanında perdeyi çekmek, dikkat çekmek, sonuç çıkarmak, para çekmek ve maçın berabere bitmesi için kullanılır. **draw attention** ve **draw a conclusion** iş İngilizcesinde çok yaygındır.
+A: çizmek | She draws beautiful pictures. | Çok güzel resimler çiziyor.
+A: çekmek | Please draw the curtains. | Lütfen perdeleri çek.
+A: berabere kalmak | The teams drew 2–2. | Takımlar 2–2 berabere kaldı.
+C: draw **a picture** | resim çizmek | My son drew a picture of our house. | Oğlum evimizin resmini çizdi.
+C: draw **attention to** | -e dikkat çekmek | I'd like to draw your attention to page 5. | Dikkatinizi 5. sayfaya çekmek istiyorum.
+C: draw **a conclusion** | sonuç çıkarmak | What conclusion can we draw from this? | Bundan ne sonuç çıkarabiliriz?
+C: draw **the curtains** | perdeleri çekmek | It's dark; draw the curtains. | Hava karardı; perdeleri çek.
+C: draw **a line** | çizgi çekmek; sınır koymak | You need to draw a line somewhere. | Bir yerde sınır koymalısın.
+C: draw **a crowd** | kalabalık toplamak | The concert drew a huge crowd. | Konser büyük bir kalabalık topladı.
+C: draw **money** | para çekmek | I drew some money from the cashpoint. | ATM'den biraz para çektim.
+C: draw **a comparison** | karşılaştırma yapmak | The writer draws a comparison between the two cities. | Yazar iki şehir arasında karşılaştırma yapıyor.
+M: Geçmiş hâli **drew**, V3 hâli **drawn**'dur: ~~drawed~~ denmez.
+M: "Para çekmek" için en yaygın ifade **withdraw money**'dir; **draw money** daha gündeliktir.
+K: **draw** (çizmek; resim) · **paint** (boyayla resim yapmak) · **drawer** (çekmece).
+B: Can you draw me a map to your house? | Bana evine giden bir harita çizer misin?
+B: The new product has drawn a lot of attention. | Yeni ürün çok dikkat çekti.
+Q: She ______ a lovely picture of her cat. (geçmiş) | drew
+Q: The match ended in a ______: 1–1. | draw
+Q: I'd like to draw your ______ to the second chart. | attention
+
+@dream|dream|rüya görmek; hayal etmek|driːm|driim|dream – dreamt / dreamed – dreamt / dreamed (düzensiz; Amerikan İngilizcesinde dreamed)|dream (isim: rüya, hayal) · dreamer (hayalperest) · dreamy (rüya gibi)
+D: Uykuda rüya görmek ve uyanıkken hayal kurmak için kullanılır. "-i hayal etmek" **dream of / about**, "aklının ucundan bile geçmemek" ise **wouldn't dream of** biçimindedir. İngiliz İngilizcesinde **dreamt** ("dremt"), Amerikan İngilizcesinde **dreamed** yaygındır.
+A: rüya görmek | I dreamt about you last night. | Dün gece seni rüyamda gördüm.
+A: hayal etmek | She dreams of becoming a doctor. | Doktor olmayı hayal ediyor.
+C: dream **of** success | başarıyı hayal etmek | Everyone dreams of success. | Herkes başarıyı hayal eder.
+C: dream **about** someone | rüyasında birini görmek | I dreamed about my grandmother. | Rüyamda büyükannemi gördüm.
+C: dream **big** | büyük hayaller kurmak | Dream big and work hard. | Büyük hayal kur ve çok çalış.
+C: **wouldn't** dream **of** | aklından bile geçirmemek | I wouldn't dream of lying to you. | Sana yalan söylemek aklımdan bile geçmez.
+C: **have a** dream | rüya görmek | I had a strange dream last night. | Dün gece garip bir rüya gördüm.
+C: **a** dream **come true** | gerçek olan bir hayal | Visiting Japan was a dream come true. | Japonya'ya gitmek gerçek olan bir hayaldi.
+C: **dream job** | hayalindeki iş | She finally got her dream job. | Sonunda hayalindeki işe kavuştu.
+C: dream **up** | uydurmak, akıl etmek | Who dreamed up this crazy idea? | Bu çılgın fikri kim akıl etti?
+M: "Rüya görmek" için ~~see a dream~~ değil, **have a dream** ya da **dream** denir.
+M: "-i hayal etmek" için **of / about** gerekir: ~~I dream to be rich~~ yerine **I dream of being rich**.
+B: I had a nightmare last night. I dreamt I was lost. | Dün gece kâbus gördüm. Rüyamda kaybolmuştum.
+B: Working here is my dream job. | Burada çalışmak hayalimdeki iş.
+Q: Last night I ______ that I could fly. | dreamt / dreamed
+Q: He dreams ______ opening his own café. | of
+Q: I wouldn't ______ of asking her for money. | dream
+
+@drink|drink|içmek|drɪŋk|drink|drink – drank – drunk (düzensiz)|drink (isim: içecek) · drunk (sarhoş) · drinkable (içilebilir)
+D: Sıvı içmek için kullanılır. Nesnesiz **drink** çoğu zaman "alkol içmek" anlamı taşır: *I don't drink* (Alkol kullanmam). V3 hâli **drunk** aynı zamanda "sarhoş" anlamına gelir. Türkçede "çorba içmek" deriz ama İngilizcede **eat soup** denir.
+A: içmek | Drink plenty of water. | Bol su için.
+A: alkol içmek | He doesn't drink or smoke. | İçki ve sigara kullanmaz.
+C: drink **water** | su içmek | Drink a glass of water every morning. | Her sabah bir bardak su iç.
+C: drink **coffee** | kahve içmek | I drink too much coffee. | Çok fazla kahve içiyorum.
+C: drink **tea** | çay içmek | We drink tea after dinner. | Akşam yemeğinden sonra çay içeriz.
+C: drink **a toast** | kadeh kaldırmak | Let's drink a toast to the happy couple. | Mutlu çift için kadeh kaldıralım.
+C: drink **heavily** | çok içki içmek | He used to drink heavily. | Eskiden çok içerdi.
+C: drink **from the bottle** | şişeden içmek | Don't drink from the bottle! | Şişeden içme!
+C: **have a** drink | bir şey içmek | Shall we have a drink after work? | İşten sonra bir şeyler içelim mi?
+C: **soft** drink | alkolsüz içecek | Would you like a soft drink? | Alkolsüz bir içecek ister misin?
+M: Çorba için ~~drink soup~~ değil, **eat soup** denir (kaşıkla yenir).
+M: V2 **drank**, V3 **drunk**'tır: ~~I have drank~~ yanlış, **I have drunk** doğrudur.
+M: İlaç için genellikle **take medicine** denir: ~~drink medicine~~ yerine **take your medicine**.
+B: Would you like something to drink? | İçecek bir şey ister misiniz?
+B: Let's have a drink to celebrate the new contract. | Yeni sözleşmeyi kutlamak için bir şeyler içelim.
+Q: I ______ three cups of coffee yesterday. | drank
+Q: Have you ever ______ Turkish coffee? | drunk
+Q: Don't forget to ______ your medicine. | take
+
+@drive|drive|araba sürmek; (birini) arabayla götürmek; yönlendirmek|draɪv|drayv|drive – drove – driven (düzensiz)|driver (sürücü) · driving (sürüş) · drive (isim: sürüş; yol; azim) · driven (azimli)
+D: Araba, otobüs gibi araçları kullanmak ve birini arabayla bir yere bırakmak için kullanılır. İş İngilizcesinde "bir şeyi ileri itmek, etkilemek" anlamı yaygındır: **drive growth** (büyümeyi sağlamak). **drive someone crazy** ise "birini çıldırtmak"tır.
+A: (araç) sürmek | Can you drive? | Araba kullanabiliyor musun?
+A: arabayla götürmek | I'll drive you to the airport. | Seni havalimanına bırakırım.
+A: yönlendirmek, sürüklemek | Innovation drives growth. | İnovasyon büyümeyi sağlar.
+C: drive **a car** | araba kullanmak | I learned to drive a car at 18. | 18 yaşında araba kullanmayı öğrendim.
+C: drive **to work** | işe arabayla gitmek | I drive to work every day. | Her gün işe arabayla giderim.
+C: drive **someone home** | birini eve bırakmak | Can you drive me home? | Beni eve bırakır mısın?
+C: drive **carefully** | dikkatli sürmek | Drive carefully; it's icy. | Dikkatli sür; yollar buzlu.
+C: drive **someone crazy** | birini çıldırtmak | This noise is driving me crazy. | Bu gürültü beni çıldırtıyor.
+C: drive **growth** | büyümeyi sağlamak | New products drive growth. | Yeni ürünler büyümeyi sağlar.
+C: drive **sales** | satışları artırmak | The campaign drove sales up by 20%. | Kampanya satışları %20 artırdı.
+C: **driving** licence | ehliyet | Do you have a driving licence? | Ehliyetin var mı?
+M: "Bisiklet / motosiklet sürmek" için **drive** değil **ride** kullanılır: **ride a bike**.
+M: V3 hâli **driven**'dır: ~~I have drove~~ değil, **I have driven**.
+K: **drive** (araba, otobüs, kamyon) · **ride** (bisiklet, motosiklet, at; yolcu olarak binmek).
+B: It's a two-hour drive to the coast. | Sahile arabayla iki saat.
+B: Customer feedback drives our product decisions. | Müşteri geri bildirimi ürün kararlarımızı yönlendiriyor.
+Q: She ______ to Ankara last weekend. | drove
+Q: Have you ever ______ on the left? | driven
+Q: Stop it! You're driving me ______! | crazy
+
+@dwell|dwell|(on) üzerinde durmak, takılmak; ikamet etmek (edebi)|dwel|duel|dwell – dwelt / dwelled – dwelt / dwelled (düzensiz)|dwelling (konut) · dweller (sakin: city dweller)
+D: "Bir yerde yaşamak" anlamı eski ve edebidir. Günlük dilde en çok **dwell on** kalıbı kullanılır: olumsuz bir şeyi sürekli düşünmek, ona takılıp kalmak. **city dweller** (şehirli) ve **dwelling** (konut) resmî metinlerde görülür.
+A: (on) üzerinde durmak, takılmak | Don't dwell on your mistakes. | Hatalarına takılıp kalma.
+A: (edebi) yaşamak, ikamet etmek | They dwelt in a small village. | Küçük bir köyde yaşadılar.
+C: dwell **on the past** | geçmişe takılmak | It's no use dwelling on the past. | Geçmişe takılmanın faydası yok.
+C: dwell **on mistakes** | hatalar üzerinde durmak | Learn from mistakes; don't dwell on them. | Hatalardan ders al; onlara takılma.
+C: dwell **on a problem** | bir sorunu kafaya takmak | Try not to dwell on the problem. | Sorunu kafana takmamaya çalış.
+C: dwell **on the details** | ayrıntılarda oyalanmak | Let's not dwell on the details. | Ayrıntılarda oyalanmayalım.
+C: **city** dweller | şehirli | Most city dwellers live in flats. | Şehirlilerin çoğu dairelerde yaşıyor.
+C: **cave** dweller | mağara insanı | Early humans were cave dwellers. | İlk insanlar mağarada yaşardı.
+C: dwell **in the forest** | ormanda yaşamak | Many animals dwell in the forest. | Pek çok hayvan ormanda yaşar.
+C: **private** dwelling | özel konut | The building is a private dwelling. | Bina özel bir konuttur.
+M: Gündelik dilde "yaşamak" için ~~I dwell in Istanbul~~ demeyin; **I live in Istanbul** deyin.
+M: "Takılmak" anlamında **on** gerekir: ~~dwell the past~~ değil, **dwell on the past**.
+B: I know you're upset, but don't dwell on it. | Üzgün olduğunu biliyorum ama buna takılma.
+B: Let's not dwell on last quarter's results and focus on the next steps. | Geçen çeyreğin sonuçlarına takılmayalım, sonraki adımlara odaklanalım.
+Q: There's no point dwelling ______ what went wrong. | on
+Q: More people are becoming city ______. | dwellers
+Q: She ______ on the problem for weeks. (geçmiş) | dwelt / dwelled
+
+@eat|eat|yemek|iːt|iit|eat – ate – eaten (düzensiz)|eating (yemek yeme) · eatery (lokanta) · edible (yenilebilir)
+D: Yemek yemek için en temel fiildir. Öğünler için çoğu zaman **have** da kullanılır (*have breakfast*). **eat out** (dışarıda yemek), **eat in** (evde yemek) ve **eat up** (hepsini yemek) yaygın kalıplardır.
+A: yemek | I don't eat meat. | Et yemem.
+A: (eat out) dışarıda yemek | Let's eat out tonight. | Bu akşam dışarıda yiyelim.
+C: eat **breakfast** | kahvaltı etmek | I never eat breakfast. | Hiç kahvaltı etmem.
+C: eat **out** | dışarıda yemek | We eat out on Fridays. | Cumaları dışarıda yeriz.
+C: eat **healthily** | sağlıklı beslenmek | I'm trying to eat healthily. | Sağlıklı beslenmeye çalışıyorum.
+C: eat **up** | hepsini yemek | Eat up your vegetables! | Sebzelerini bitir!
+C: eat **a meal** | yemek yemek | We ate a big meal together. | Birlikte büyük bir yemek yedik.
+C: **something to** eat | yiyecek bir şey | Do you want something to eat? | Yiyecek bir şey ister misin?
+C: eat **like a horse** | çok yemek | My brother eats like a horse. | Kardeşim çok yer.
+C: eat **into** savings | birikimleri eritmek | The repairs ate into our savings. | Tamir masrafları birikimlerimizi eritti.
+M: V3 hâli **eaten**'dır: ~~I have ate~~ değil, **I have eaten**.
+M: Çorba için de **eat** kullanılır: **eat soup** (~~drink soup~~ değil).
+B: Have you eaten yet? | Yemek yedin mi?
+B: Rising costs are eating into our profits. | Artan maliyetler kârımızı eritiyor.
+Q: We ______ pizza last night. | ate
+Q: Have you ______ sushi before? | eaten
+Q: Let's not cook tonight. Let's eat ______. | out
+
+@feed|feed|beslemek, yemek vermek|fiːd|fiid|feed – fed – fed (düzensiz)|food (yiyecek) · feed (isim: yem; akış: news feed) · feedback (geri bildirim)
+D: Bir insana ya da hayvana yemek vermek demektir. **feed on** hayvanların ne ile beslendiğini anlatır. **fed up** "bıkmış, usanmış" anlamına gelen çok yaygın bir gündelik ifadedir. **feedback** de bu fiilden gelir.
+A: beslemek, yemek vermek | Don't forget to feed the cat. | Kediyi beslemeyi unutma.
+A: (on) ile beslenmek | Cows feed on grass. | İnekler otla beslenir.
+C: feed **the cat** | kediyi beslemek | Can you feed the cat while I'm away? | Ben yokken kediyi besler misin?
+C: feed **a baby** | bebeği beslemek | She's feeding the baby. | Bebeği besliyor.
+C: feed **a family** | bir aileyi geçindirmek | He works two jobs to feed his family. | Ailesini geçindirmek için iki işte çalışıyor.
+C: feed **on** | ile beslenmek | Owls feed on mice. | Baykuşlar farelerle beslenir.
+C: feed **information** | bilgi aktarmak | Sensors feed information to the computer. | Sensörler bilgisayara bilgi aktarır.
+C: **be** fed up **with** | -den bıkmak | I'm fed up with this weather. | Bu havadan bıktım.
+C: **well**-fed | iyi beslenmiş | The animals look well-fed. | Hayvanlar iyi beslenmiş görünüyor.
+C: **news** feed | haber akışı | I check my news feed every morning. | Her sabah haber akışıma bakarım.
+M: Geçmiş hâli **fed**'dir: ~~feeded~~ denmez.
+M: "Bıkmak" için ~~I'm fed up of~~ yerine standart dilde **I'm fed up with** tercih edilir.
+B: Please don't feed the animals. | Lütfen hayvanlara yiyecek vermeyin.
+B: The data is fed into our system every hour. | Veriler her saat sistemimize aktarılıyor.
+Q: Have you ______ the dog today? | fed
+Q: I'm really fed ______ with my job. | up
+Q: Pandas ______ on bamboo. | feed
+
+@fight|fight|kavga etmek; savaşmak; mücadele etmek|faɪt|fayt|fight – fought – fought (düzensiz)|fight (isim: kavga) · fighter (savaşçı) · fighting (çatışma)
+D: Fiziksel kavga, savaş ve bir şeye karşı mücadele (hastalık, yangın, suç) için kullanılır. Sevgililer ya da kardeşler arasındaki tartışma da gündelik dilde **fight** olarak anlatılır. **fight for** bir şey için savaşmak, **fight against** bir şeye karşı savaşmaktır.
+A: kavga etmek | The boys were fighting in the street. | Çocuklar sokakta kavga ediyordu.
+A: mücadele etmek | Doctors are fighting the disease. | Doktorlar hastalıkla mücadele ediyor.
+A: tartışmak | My parents never fight. | Annemle babam hiç tartışmaz.
+C: fight **for** your rights | hakları için savaşmak | Workers fought for their rights. | İşçiler hakları için savaştı.
+C: fight **against** crime | suça karşı mücadele etmek | The police fight against crime. | Polis suça karşı mücadele eder.
+C: fight **a fire** | yangınla mücadele etmek | Firefighters fought the fire all night. | İtfaiyeciler bütün gece yangınla mücadele etti.
+C: fight **a war** | savaşmak | The two countries fought a war. | İki ülke savaştı.
+C: fight **back** | karşılık vermek | If someone attacks you, fight back. | Biri sana saldırırsa karşılık ver.
+C: fight **an illness** | bir hastalıkla savaşmak | She is fighting a serious illness. | Ciddi bir hastalıkla savaşıyor.
+C: **have a** fight | kavga etmek | We had a fight about money. | Para yüzünden kavga ettik.
+C: fight **the urge** | dürtüye karşı koymak | I fought the urge to call him. | Onu arama isteğine karşı koydum.
+M: Geçmiş hâli **fought**'tur: ~~fighted~~ yanlıştır.
+M: "Biriyle kavga etmek" **fight with someone**'dır; ~~fight to someone~~ denmez.
+B: My brother and I used to fight all the time. | Kardeşimle eskiden sürekli kavga ederdik.
+B: We're fighting hard to win this contract. | Bu sözleşmeyi kazanmak için sıkı mücadele ediyoruz.
+Q: They ______ about money last night. | fought
+Q: Women fought ______ the right to vote. | for
+Q: The government is fighting ______ corruption. | against
+
+@fit|fit|(beden) uymak, olmak; sığmak; takmak|fɪt|fit|fit – fit / fitted – fit / fitted (düzensiz; Amerikan İngilizcesinde fit)|fit (sıfat: formda; uygun) · fitness (zindelik) · fitting (prova; uygun)
+D: Giysinin bedene uyması (**This dress doesn't fit me**), bir şeyin bir yere sığması ve bir parçanın takılması için kullanılır. Sıfat olarak **fit** "formda, sağlıklı" demektir. **suit** ise "yakışmak"tır; ikisi sık karıştırılır.
+A: (beden) uymak, olmak | These shoes don't fit me. | Bu ayakkabılar bana olmuyor.
+A: sığmak | Will the sofa fit in the car? | Kanepe arabaya sığar mı?
+A: takmak, monte etmek | They fitted a new lock. | Yeni bir kilit taktılar.
+C: fit **perfectly** | tam olmak | The jacket fits perfectly. | Ceket tam oldu.
+C: fit **in** | uyum sağlamak, sığmak | It's hard to fit in at a new school. | Yeni bir okula uyum sağlamak zor.
+C: fit **into** | -e sığmak | All my clothes fit into one bag. | Bütün kıyafetlerim tek çantaya sığıyor.
+C: fit **the description** | tarife uymak | A man who fits the description was seen nearby. | Tarife uyan bir adam yakınlarda görüldü.
+C: fit **a schedule** | programa uymak | Does Tuesday fit your schedule? | Salı programına uyar mı?
+C: fit **someone in** | birine zaman ayırmak | The doctor can fit you in at 4. | Doktor size saat 4'te zaman ayırabilir.
+C: **keep** fit | formda kalmak | I swim to keep fit. | Formda kalmak için yüzerim.
+C: **one size fits all** | herkese uyan tek çözüm | There's no one-size-fits-all solution. | Herkese uyan tek bir çözüm yok.
+M: "Yakışmak" için **suit** kullanılır: *Blue suits you* (Mavi sana yakışıyor). **fit** ise bedenle ilgilidir.
+M: "Bana olmuyor" için ~~It doesn't fit to me~~ değil, **It doesn't fit me** denir.
+K: **fit** (beden olarak uymak) · **suit** (yakışmak; işine gelmek) · **match** (renk/desen olarak uyumlu olmak).
+B: Can I try a bigger size? This one doesn't fit. | Bir büyük beden deneyebilir miyim? Bu olmadı.
+B: I'm busy today, but I can fit you in tomorrow morning. | Bugün meşgulüm ama yarın sabah sana zaman ayırabilirim.
+Q: These jeans don't ______ me anymore. | fit
+Q: I go to the gym to keep ______. | fit
+Q: It took him a while to fit ______ at his new job. | in

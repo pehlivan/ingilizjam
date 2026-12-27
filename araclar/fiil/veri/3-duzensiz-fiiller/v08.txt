@@ -1,0 +1,224 @@
+@shed|shed|dökmek (yaprak, tüy, gözyaşı); atmak, kurtulmak|ʃed|şed|shed – shed – shed (düzensiz)|shed (isim: kulübe, baraka)
+D: Ağaçların yaprak dökmesi, hayvanların tüy dökmesi ve gözyaşı dökmek için kullanılır. İş dünyasında **shed jobs** (iş gücünü azaltmak) ve **shed weight / pounds** (kilo vermek) yaygındır. **shed light on** "-e ışık tutmak, aydınlatmak" demektir. İsim olarak **shed** bahçedeki "kulübe"dir.
+A: dökmek | Trees shed their leaves in autumn. | Ağaçlar sonbaharda yaprak döker.
+A: -den kurtulmak, azaltmak | The company shed 500 jobs. | Şirket 500 kişilik kadroyu azalttı.
+C: shed **leaves** | yaprak dökmek | The oak has shed its leaves. | Meşe yapraklarını döktü.
+C: shed **tears** | gözyaşı dökmek | She shed tears of joy. | Sevinç gözyaşları döktü.
+C: shed **light on** | -e ışık tutmak | The report sheds light on the problem. | Rapor soruna ışık tutuyor.
+C: shed **jobs** | iş gücünü azaltmak | The bank plans to shed 2,000 jobs. | Banka 2.000 kişilik kadroyu azaltmayı planlıyor.
+C: shed **weight** | kilo vermek | I want to shed a few kilos. | Birkaç kilo vermek istiyorum.
+C: shed **hair** | tüy dökmek | Our dog sheds hair everywhere. | Köpeğimiz her yere tüy döküyor.
+C: shed **skin** | deri değiştirmek | Snakes shed their skin. | Yılanlar deri değiştirir.
+C: **garden** shed | bahçe kulübesi | The tools are in the garden shed. | Aletler bahçe kulübesinde.
+M: Geçmiş hâli de **shed**'dir: ~~shedded~~ yanlıştır.
+M: "Gözyaşı dökmek" için ~~pour tears~~ değil, **shed tears** denir.
+B: Can you shed some light on why sales fell? | Satışların neden düştüğüne biraz ışık tutabilir misin?
+B: The airline shed 10% of its workforce last year. | Havayolu geçen yıl iş gücünün %10'unu azalttı.
+Q: The trees have ______ all their leaves. | shed
+Q: This book sheds ______ on the history of the city. | light
+Q: She didn't ______ a tear at the funeral. | shed
+
+@shine|shine|parlamak; (ışık) tutmak|ʃaɪn|şayn|shine – shone – shone (düzensiz; "parlatmak" anlamında shined)|shine (isim: parlaklık) · shiny (parlak) · sunshine (güneş ışığı)
+D: Güneşin, ışığın parlaması ve bir şeye ışık tutmak için kullanılır. Mecazi olarak birinin bir alanda çok başarılı olması da **shine**'dır: *She shines at maths.* "Ayakkabı parlatmak" anlamında düzenli çekilir: **shined**.
+A: parlamak | The sun is shining. | Güneş parlıyor.
+A: (ışık) tutmak | He shone a torch in my face. | Yüzüme fener tuttu.
+A: (bir alanda) parlamak, çok iyi olmak | She really shines in meetings. | Toplantılarda gerçekten parlıyor.
+C: **the sun** shines | güneş parlar | The sun shone all day. | Bütün gün güneş parladı.
+C: shine **a light** | ışık tutmak | Shine the light over here. | Işığı buraya tut.
+C: shine **a torch** | fener tutmak | He shone a torch into the dark room. | Karanlık odaya fener tuttu.
+C: shine **brightly** | parlak bir şekilde parlamak | The stars were shining brightly. | Yıldızlar parlak bir şekilde parlıyordu.
+C: **eyes** shine | gözler parlar | Her eyes shone with excitement. | Gözleri heyecanla parladı.
+C: shine **at** | -de çok iyi olmak | He shines at football. | Futbolda çok iyidir.
+C: shine **shoes** | ayakkabı boyamak | He shined his shoes before the interview. | Mülakattan önce ayakkabılarını boyadı.
+C: **rain or** shine | ne olursa olsun | The market is open rain or shine. | Pazar her koşulda açık.
+M: Işık anlamında geçmiş hâli **shone**'dur: ~~The sun shined~~ yerine **The sun shone** daha doğrudur.
+M: "Parlak" sıfatı **shiny**'dir: ~~a shine car~~ değil, **a shiny car**.
+B: Let's go out; the sun is shining! | Dışarı çıkalım; güneş parlıyor!
+B: This project is your chance to shine. | Bu proje senin parlama şansın.
+Q: The sun ______ all afternoon. (geçmiş) | shone
+Q: She bought a new ______ red car. (parlak) | shiny
+Q: We'll have the party, rain or ______. | shine
+
+@shoe|shoe|(at) nallamak|ʃuː|şuu|shoe – shod – shod (düzensiz)|shoe (isim: ayakkabı) · horseshoe (at nalı) · shod (ayakkabılı, nallı)
+D: İsim olarak **shoe** "ayakkabı"dır ve çok yaygındır. Fiil olarak ise ata nal çakmak anlamındadır ve çekimi düzensizdir: **shoe – shod – shod**. **shod** sıfat olarak "ayakkabılı" anlamında edebi metinlerde görülür: *well-shod* (iyi ayakkabılı).
+A: (at) nallamak | The blacksmith shod the horse. | Nalbant atı nalladı.
+A: (isim) ayakkabı | I need new shoes. | Yeni ayakkabıya ihtiyacım var.
+C: shoe **a horse** | at nallamak | It takes an hour to shoe a horse. | Bir atı nallamak bir saat sürer.
+C: **well-**shod | iyi ayakkabılı | The guests were all well-shod. | Konukların hepsi iyi ayakkabılıydı.
+C: **horseshoe** | at nalı | A horseshoe is a symbol of good luck. | At nalı şans sembolüdür.
+C: **a pair of** shoes | bir çift ayakkabı | I bought a pair of shoes. | Bir çift ayakkabı aldım.
+C: **put on your** shoes | ayakkabını giymek | Put on your shoes; we're leaving. | Ayakkabını giy; çıkıyoruz.
+C: **in someone's** shoes | birinin yerinde | I wouldn't like to be in his shoes. | Onun yerinde olmak istemezdim.
+C: **on a** shoestring | kıt kanaat, çok az parayla | They started the business on a shoestring. | İşi çok az parayla kurdular.
+C: **shoe** shop | ayakkabıcı | Is there a shoe shop near here? | Buralarda ayakkabıcı var mı?
+M: Ayakkabı giymek için ~~shoe your feet~~ değil, **put on your shoes** denir.
+M: "Nalladı" anlamında geçmiş hâli **shod**'dur: ~~shoed~~ nadiren kullanılır.
+B: If I were in your shoes, I'd take the job. | Senin yerinde olsam o işi kabul ederdim.
+B: We launched the product on a shoestring budget. | Ürünü çok kısıtlı bir bütçeyle piyasaya sürdük.
+Q: The farrier ______ the horse this morning. (geçmiş) | shod
+Q: Put yourself in my ______. How would you feel? | shoes
+Q: They started the café on a ______. (çok az parayla) | shoestring
+
+@shoot|shoot|ateş etmek, vurmak; (film, fotoğraf) çekmek; şut çekmek|ʃuːt|şuut|shoot – shot – shot (düzensiz)|shot (isim: atış; şut; çekim; aşı) · shooting (silahlı saldırı; çekim)
+D: Silahla ateş etmek ya da birini vurmak, film/fotoğraf çekmek ve futbolda şut çekmek için kullanılır. Gündelik dilde **Shoot!** "Söyle bakalım!" ya da (kızgınlık) "Hay aksi!" anlamına gelir. İsim olarak **shot** "atış, deneme" demektir: **give it a shot** (bir denemek).
+A: ateş etmek, vurmak | The hunter shot a deer. | Avcı bir geyik vurdu.
+A: (film, fotoğraf) çekmek | They shot the film in Istanbul. | Filmi İstanbul'da çektiler.
+A: şut çekmek | He shot and scored! | Şut çekti ve gol attı!
+C: shoot **a film** | film çekmek | The movie was shot in Cappadocia. | Film Kapadokya'da çekildi.
+C: shoot **a video** | video çekmek | We shot a short video for Instagram. | Instagram için kısa bir video çektik.
+C: shoot **a gun** | silahla ateş etmek | He had never shot a gun before. | Daha önce hiç silahla ateş etmemişti.
+C: shoot **at** | -e ateş etmek | Someone shot at the car. | Biri arabaya ateş etti.
+C: shoot **up** | fırlamak, hızla artmak | Prices shot up last month. | Fiyatlar geçen ay fırladı.
+C: **give it a** shot | bir denemek | I've never tried it, but I'll give it a shot. | Hiç denemedim ama bir deneyeceğim.
+C: **photo** shoot | fotoğraf çekimi | She has a photo shoot tomorrow. | Yarın fotoğraf çekimi var.
+C: shoot **for the stars** | yüksek hedeflemek | Don't be afraid to shoot for the stars. | Yüksek hedeflemekten korkma.
+M: Geçmiş hâli **shot**'tır: ~~shooted~~ yanlıştır.
+M: **shoot at** "-e ateş etmek" (vurmayabilir), **shoot** ise "vurmak" anlamındadır.
+B: "Can I ask you a question?" "Sure, shoot." | "Bir soru sorabilir miyim?" "Tabii, sor bakalım."
+B: Demand shot up after the advert went viral. | Reklam viral olunca talep fırladı.
+Q: The commercial was ______ in Antalya. | shot
+Q: House prices have shot ______ this year. | up
+Q: I don't know if I can do it, but I'll give it a ______. | shot
+
+@shrink|shrink|küçülmek, çekmek (kumaş); azalmak|ʃrɪŋk|şrink|shrink – shrank – shrunk (düzensiz)|shrinkage (küçülme, fire) · shrink (isim, argo: psikiyatrist)
+D: Bir şeyin boyutunun küçülmesi demektir; en tipik örnek yıkanınca çeken kıyafetlerdir. Ekonomide pazarın ya da kârın küçülmesi için de kullanılır. **shrink from** "-den çekinmek, kaçınmak" anlamındadır. Gündelik Amerikan argosunda **a shrink** "psikiyatrist"tir.
+A: küçülmek, çekmek | My jumper shrank in the wash. | Kazağım yıkamada çekti.
+A: azalmak, küçülmek | The market is shrinking. | Pazar küçülüyor.
+C: shrink **in the wash** | yıkamada çekmek | Cotton shirts can shrink in the wash. | Pamuklu gömlekler yıkamada çekebilir.
+C: **the economy** shrinks | ekonomi küçülür | The economy shrank by 2%. | Ekonomi %2 küçüldü.
+C: **profits** shrink | kâr azalır | Our profits are shrinking. | Kârımız azalıyor.
+C: shrink **from** | -den kaçınmak | She never shrinks from a challenge. | Zorluktan asla kaçınmaz.
+C: shrink **back** | geri çekilmek | The child shrank back in fear. | Çocuk korkuyla geri çekildi.
+C: **shrinking** market | daralan pazar | It's hard to grow in a shrinking market. | Daralan bir pazarda büyümek zor.
+C: shrink **dramatically** | dramatik şekilde küçülmek | The forest has shrunk dramatically. | Orman dramatik şekilde küçüldü.
+C: **shrink-wrapped** | streç ambalajlı | The books arrived shrink-wrapped. | Kitaplar streç ambalajlı geldi.
+M: V2 **shrank**, V3 **shrunk**'tur: ~~shrinked~~ yanlıştır.
+M: Kıyafet için ~~My shirt got small~~ yerine **My shirt shrank** denir.
+B: Wash it in cold water or it will shrink. | Soğuk suda yıka yoksa çeker.
+B: Our market share has shrunk from 20% to 15%. | Pazar payımız %20'den %15'e geriledi.
+Q: My new T-shirt ______ in the wash. (geçmiş) | shrank
+Q: The company has ______ from 500 to 200 employees. | shrunk
+Q: She never shrinks ______ hard work. | from
+
+@shut|shut|kapatmak; kapanmak|ʃʌt|şat|shut – shut – shut (düzensiz)|shut (sıfat: kapalı) · shutter (panjur, kepenk) · shutdown (kapanma)
+D: **close** ile aynı anlamdadır ama biraz daha gündelik ve serttir. **Shut up!** "Kes sesini!" demektir ve kaba bir ifadedir. **shut down** (fabrika, bilgisayar: tamamen kapatmak, kapanmak) iş dünyasında yaygındır.
+A: kapatmak | Shut the door, please. | Kapıyı kapat lütfen.
+A: kapanmak | The shop shuts at 6. | Dükkân 6'da kapanır.
+C: shut **the door** | kapıyı kapatmak | Shut the door behind you. | Arkandan kapıyı kapat.
+C: shut **the window** | pencereyi kapatmak | Shut the window; it's cold. | Pencereyi kapat; hava soğuk.
+C: shut **your eyes** | gözlerini kapatmak | Shut your eyes and make a wish. | Gözlerini kapat ve bir dilek tut.
+C: shut **down** | tamamen kapatmak/kapanmak | The factory shut down last year. | Fabrika geçen yıl kapandı.
+C: shut **up** | susmak (kaba) | Shut up and listen! | Sus ve dinle!
+C: shut **someone out** | birini dışlamak | Don't shut me out; talk to me. | Beni dışlama; konuş benimle.
+C: **slam** shut | çarparak kapanmak | The door slammed shut. | Kapı çarparak kapandı.
+C: **keep your mouth** shut | ağzını kapalı tutmak | Keep your mouth shut about this. | Bu konuda ağzını kapalı tut.
+M: Geçmiş hâli de **shut**'tır: ~~shutted~~ yanlıştır.
+M: **Shut up!** kabadır; kibarca susmasını istemek için **Could you be quiet, please?** deyin.
+K: **shut** (kapatmak, gündelik) · **close** (kapatmak, genel ve kibar) · **shut down** (tamamen durdurmak: makine, şirket).
+B: Could you shut the window? There's a draught. | Pencereyi kapatır mısın? Cereyan var.
+B: The plant will shut down for maintenance next week. | Tesis gelecek hafta bakım için kapanacak.
+Q: She ______ the door and left. (geçmiş) | shut
+Q: Remember to shut ______ your computer before you leave. | down
+Q: ______ your eyes and count to ten. | Shut
+
+@sing|sing|şarkı söylemek; (kuş) ötmek|sɪŋ|sing|sing – sang – sung (düzensiz)|song (şarkı) · singer (şarkıcı) · singing (şarkı söyleme)
+D: Şarkı söylemek ve kuşların ötmesi için kullanılır. **sing along** (şarkıya eşlik etmek) ve **sing someone's praises** (birini övmek) yaygın ifadelerdir. **song** (şarkı) ismi de bu fiilden gelir.
+A: şarkı söylemek | She sings beautifully. | Çok güzel şarkı söylüyor.
+A: (kuş) ötmek | The birds were singing. | Kuşlar ötüyordu.
+C: sing **a song** | şarkı söylemek | Sing us a song! | Bize bir şarkı söyle!
+C: sing **along** | şarkıya eşlik etmek | Everyone sang along at the concert. | Konserde herkes şarkıya eşlik etti.
+C: sing **in a choir** | koroda şarkı söylemek | I sing in a choir. | Bir koroda şarkı söylüyorum.
+C: sing **out of tune** | detone söylemek | He always sings out of tune. | Hep detone söyler.
+C: sing **karaoke** | karaoke yapmak | We sang karaoke all night. | Bütün gece karaoke yaptık.
+C: sing **Happy Birthday** | doğum günü şarkısı söylemek | Let's sing Happy Birthday! | Doğum günü şarkısını söyleyelim!
+C: sing **someone's praises** | birini göklere çıkarmak | The manager is always singing your praises. | Müdür hep seni göklere çıkarıyor.
+C: **birds** sing | kuşlar öter | I love hearing the birds sing in the morning. | Sabahları kuşların ötüşünü duymayı severim.
+M: V2 **sang**, V3 **sung**'dur: ~~I have sang~~ yanlış, **I have sung** doğrudur.
+M: "Şarkı söylemek" için ~~say a song~~ değil, **sing a song** denir.
+B: Do you like singing in the shower? | Duşta şarkı söylemeyi sever misin?
+B: Our customers are singing the praises of the new app. | Müşterilerimiz yeni uygulamayı göklere çıkarıyor.
+Q: She ______ a beautiful song at the wedding. (geçmiş) | sang
+Q: Have you ever ______ karaoke? | sung
+Q: The crowd sang ______ with the band. | along
+
+@sink|sink|batmak; batırmak; (düşmek) azalmak|sɪŋk|sink|sink – sank – sunk (düzensiz)|sink (isim: lavabo, eviye) · sinking (batan)
+D: Suya batmak ya da bir gemiyi batırmak için kullanılır. Mecazi olarak fiyatların düşmesi, kalbinin "cız" etmesi (**my heart sank**) ve bir bilginin yavaş yavaş anlaşılması (**it sank in**) için de kullanılır. İsim olarak **sink** mutfaktaki "eviye" ya da banyodaki "lavabo"dur.
+A: batmak | The ship sank in the storm. | Gemi fırtınada battı.
+A: (fiyat vb.) düşmek | The pound sank to a new low. | Sterlin yeni bir dip seviyeye düştü.
+C: **the ship** sinks | gemi batar | The Titanic sank in 1912. | Titanik 1912'de battı.
+C: sink **to the bottom** | dibe batmak | The stone sank to the bottom. | Taş dibe battı.
+C: **my heart** sank | içim cız etti | My heart sank when I saw the bill. | Faturayı görünce içim cız etti.
+C: sink **in** | (bilgi) yavaş yavaş anlaşılmak | The news hasn't sunk in yet. | Haber henüz tam idrak edilmedi.
+C: sink **into a chair** | koltuğa çökmek | She sank into a chair, exhausted. | Bitkin bir hâlde koltuğa çöktü.
+C: **sink or swim** | ya batacak ya çıkacak | It's sink or swim in this job. | Bu işte ya batarsın ya çıkarsın.
+C: **kitchen** sink | mutfak eviyesi | The dishes are in the kitchen sink. | Bulaşıklar mutfak eviyesinde.
+C: sink **money into** | -e para gömmek | They sank millions into the project. | Projeye milyonlar gömdüler.
+M: V2 **sank**, V3 **sunk**'tur: ~~sinked~~ yanlıştır.
+M: **sink in** mecazi olarak "kafaya dank etmek" demektir; fiziksel batmakla karıştırmayın.
+B: It took a few days for the good news to sink in. | İyi haberin idrak edilmesi birkaç gün sürdü.
+B: We sank a lot of money into marketing last year. | Geçen yıl pazarlamaya çok para gömdük.
+Q: The boat ______ in the storm. (geçmiş) | sank
+Q: The ship has ______ to the bottom of the sea. | sunk
+Q: I couldn't believe I'd won. It took a while to sink ______. | in
+
+@slay|slay|öldürmek, katletmek (edebi); (argo) harika olmak|sleɪ|sley|slay – slew – slain (düzensiz; argo anlamında slayed)|slayer (öldüren, katil) · slaying (cinayet)
+D: Masallarda ve edebi metinlerde "öldürmek" anlamında kullanılır: *The knight slew the dragon.* Haber dilinde **slain** "öldürülmüş" anlamında görülür. Gençlerin argosunda ise **slay** "harika görünmek, çok başarılı olmak" demektir (*You slayed!*); bu anlamda düzenli çekilir.
+A: (edebi) öldürmek | The knight slew the dragon. | Şövalye ejderhayı öldürdü.
+A: (argo) harika olmak, döktürmek | She slayed on stage last night. | Dün akşam sahnede döktürdü.
+C: slay **the dragon** | ejderhayı öldürmek | The prince slew the dragon. | Prens ejderhayı öldürdü.
+C: slay **an enemy** | düşmanı öldürmek | The hero slew his enemies. | Kahraman düşmanlarını öldürdü.
+C: **be** slain | öldürülmek | Two soldiers were slain in battle. | Savaşta iki asker öldürüldü.
+C: **slain** journalist | öldürülen gazeteci | Thousands attended the slain journalist's funeral. | Öldürülen gazetecinin cenazesine binlerce kişi katıldı.
+C: **dragon** slayer | ejderha avcısı | He was known as the dragon slayer. | Ejderha avcısı olarak bilinirdi.
+C: slay **the competition** | rakipleri ezip geçmek (argo) | Our new ad slayed the competition. | Yeni reklamımız rakipleri ezip geçti.
+C: **you** slay | harikasın (argo) | Love the outfit, you slay! | Kıyafete bayıldım, harikasın!
+C: slay **your demons** | iç şeytanlarını yenmek | She finally slew her demons. | Sonunda iç şeytanlarını yendi.
+M: Gündelik konuşmada "öldürmek" için **kill** kullanılır; **slay** edebi ya da haber dilidir.
+M: Edebi anlamda geçmiş hâli **slew**'dur; argo anlamda **slayed** kullanılır.
+B: In the story, the young girl slays the monster. | Hikâyede genç kız canavarı öldürüyor.
+B: Your presentation today? You totally slayed it! | Bugünkü sunumun mu? Tamamen döktürdün!
+Q: St George ______ the dragon. (edebi, geçmiş) | slew
+Q: Three men were ______ in the attack. | slain
+Q: (argo) Wow, your dress is amazing. You ______! | slay
+
+@sleep|sleep|uyumak|sliːp|sliip|sleep – slept – slept (düzensiz)|sleep (isim: uyku) · sleepy (uykulu) · asleep (uyumakta) · sleepless (uykusuz)
+D: Uyumak için temel fiildir. **go to sleep** (uykuya dalmak), **fall asleep** (uyuyakalmak), **be asleep** (uyuyor olmak) gibi kalıplar sık kullanılır. **sleep on it** "bir gece düşünmek" anlamında iş dünyasında da yaygındır.
+A: uyumak | I slept for ten hours. | On saat uyudum.
+A: (sleep on it) bir gece düşünmek | Let me sleep on it and tell you tomorrow. | Bir gece düşüneyim, yarın söylerim.
+C: sleep **well** | iyi uyumak | Did you sleep well? | İyi uyudun mu?
+C: sleep **badly** | kötü uyumak | I slept badly last night. | Dün gece kötü uyudum.
+C: sleep **late** | geç saate kadar uyumak | I like to sleep late on Sundays. | Pazarları geç saate kadar uyumayı severim.
+C: sleep **in** | sabah geç kalkmak | I slept in this morning. | Bu sabah geç kalktım.
+C: sleep **like a baby** | bebek gibi uyumak | I slept like a baby. | Bebek gibi uyudum.
+C: **go to** sleep | uyumak, uykuya dalmak | It's late; go to sleep. | Geç oldu; uyu.
+C: **get some** sleep | biraz uyumak | You look tired; get some sleep. | Yorgun görünüyorsun; biraz uyu.
+C: sleep **on it** | bir gece düşünmek | Don't decide now; sleep on it. | Şimdi karar verme; bir gece düşün.
+M: Geçmiş hâli **slept**'tir: ~~sleeped~~ yanlıştır.
+M: "Uyuyor" için ~~He is sleep~~ değil, **He is sleeping** ya da **He is asleep** denir.
+K: **sleep** (uyumak, fiil) · **asleep** (uyumakta, sıfat: *She's asleep*) · **sleepy** (uykulu).
+B: I couldn't sleep because of the noise. | Gürültü yüzünden uyuyamadım.
+B: It's a big decision. Can I sleep on it? | Büyük bir karar. Bir gece düşünebilir miyim?
+Q: I ______ for nine hours last night. | slept
+Q: Shh! The baby is ______. | asleep / sleeping
+Q: I need to sleep ______ it before I decide. | on
+
+@slide|slide|kaymak; kaydırmak|slaɪd|slayd|slide – slid – slid (düzensiz)|slide (isim: kaydırak; slayt; düşüş) · sliding (kayar: sliding door)
+D: Düz bir yüzey üzerinde kaymak ya da bir şeyi kaydırmak demektir. Sunumlardaki **slide** "slayt", parktaki **slide** ise "kaydırak"tır. Mecazi olarak fiyatların ya da standartların yavaş yavaş düşmesi için de kullanılır. **let something slide** "bir şeyi boş vermek, ihmal etmek" demektir.
+A: kaymak | The kids slid down the hill on a sled. | Çocuklar kızakla tepeden aşağı kaydı.
+A: kaydırmak | He slid the letter under the door. | Mektubu kapının altından kaydırdı.
+A: (fiyat) düşmek | Shares slid by 5%. | Hisseler %5 geriledi.
+C: slide **down** | aşağı kaymak | The kids slid down the slide. | Çocuklar kaydıraktan kaydı.
+C: slide **on the ice** | buzda kaymak | I slid on the ice and fell. | Buzda kayıp düştüm.
+C: slide **open** | kayarak açılmak | The doors slid open. | Kapılar kayarak açıldı.
+C: slide **into** | -e süzülmek, düşmek | The country slid into recession. | Ülke resesyona girdi.
+C: **let** something slide | bir şeyi ihmal etmek, boş vermek | I let my diet slide over the holidays. | Tatilde diyetimi boşladım.
+C: **next** slide | sonraki slayt | On the next slide, you can see our results. | Sonraki slaytta sonuçlarımızı görebilirsiniz.
+C: **sliding** door | sürgülü kapı | The shop has sliding doors. | Mağazanın sürgülü kapıları var.
+C: **prices** slide | fiyatlar düşer | Oil prices continued to slide. | Petrol fiyatları düşmeye devam etti.
+M: Geçmiş hâli **slid**'dir: ~~slided~~ yanlıştır.
+M: Sunumda ~~next page~~ yerine **next slide** denir.
+B: Let's move on to the next slide. | Bir sonraki slayta geçelim.
+B: I'll let it slide this time, but don't be late again. | Bu seferlik boş veriyorum ama bir daha geç kalma.
+Q: He ______ on the wet floor. (geçmiş) | slid
+Q: The doors slid ______ automatically. | open
+Q: Please look at the graph on this ______. | slide

@@ -1,0 +1,224 @@
+@sick-of|sick|of|bıkmış, usanmış; hasta|sɪk|sik|sickness: hastalık; sickly: hastalıklı
+K: be / get + sick + of + isim / -ing
+D: Bir şeyden bıkıp usanmaktır. **sick** tek başına "hasta" demektir; **sick of** ise "-den bıkmış" anlamına gelir.
+S: I'm sick **of** this rain. | Bu yağmurdan bıktım.
+S: She's sick **of** her job. | İşinden bıktı.
+S: We're sick **of** waiting. | Beklemekten bıktık.
+S: Aren't you sick **of** fast food? | Hazır yemekten bıkmadın mı?
+S: I'm sick and tired **of** your excuses. | Bahanelerinden bıkıp usandım.
+S: He got sick **of** living in the city. | Şehirde yaşamaktan bıktı.
+S: People are sick **of** rising prices. | İnsanlar artan fiyatlardan bıktı.
+S: I'm sick **of** hearing the same song. | Aynı şarkıyı dinlemekten bıktım.
+M: ~~sick from waiting~~ değil, **sick of waiting**.
+M: **sick and tired of** daha güçlü bir vurgu yapar.
+R: fed-up-with | fed up with | -den bıkmış | I'm fed up with it.
+R: tired-of | tired of | -den yorulmuş | She's tired of waiting.
+R: bored-with | bored with | -den sıkılmış | He's bored with the game.
+B: Customers are sick of complicated contracts. | Müşteriler karmaşık sözleşmelerden bıktı.
+B: Staff are sick of long meetings with no results. | Çalışanlar sonuçsuz uzun toplantılardan bıktı.
+Q: I'm sick ______ this weather. | of
+Q: I'm sick and ______ of it. | tired
+Q: She's sick of ______ (do) the same thing every day. | doing
+
+@similar-to|similar|to|benzer|ˈsɪmələ|simılır|similarity: benzerlik; similarly: benzer şekilde
+K: be + similar + to + isim · similar + in + özellik
+D: Bir şeye benzemek, onunla ortak özelliklere sahip olmaktır.
+S: Your bag is similar **to** mine. | Çantan benimkine benziyor.
+S: Turkish coffee is similar **to** Greek coffee. | Türk kahvesi Yunan kahvesine benzer.
+S: The two brothers are similar **in** appearance. | İki kardeş dış görünüş olarak birbirine benziyor.
+S: My idea is very similar **to** yours. | Fikrim seninkine çok benziyor.
+S: Is Spanish similar **to** Italian? | İspanyolca İtalyancaya benzer mi?
+S: We have similar tastes in music. | Müzik zevklerimiz benzer.
+S: The weather is similar **to** last year. | Hava geçen yıla benzer.
+S: This problem is similar **to** the one we had before. | Bu sorun daha önce yaşadığımıza benziyor.
+M: ~~similar with~~ ya da ~~similar as~~ değil, **similar to**.
+M: Hangi açıdan benzer olduğunu söylemek için **similar in**: *similar in size*.
+R: identical-to | identical to | -in tıpatıp aynı | It's identical to mine.
+R: different-from | different from | -den farklı | It's different from yours.
+B: Our product is similar to theirs, but cheaper. | Ürünümüz onlarınkine benzer ama daha ucuz.
+B: We've worked on similar projects before. | Daha önce benzer projelerde çalıştık.
+Q: Your phone is similar ______ mine. | to
+Q: They're similar ______ size. | in
+Q: There's a strong ______ between them. (isim) | similarity
+
+@skillful-at|skillful|at|becerikli, usta|ˈskɪlfl|skilfıl|skill: beceri; skilled: kalifiye, vasıflı
+K: be + skillful + at + isim / -ing
+D: Bir işte becerikli, usta olmaktır. İngiliz İngilizcesinde **skilful** diye yazılır.
+S: He's skillful **at** fixing cars. | Araba tamir etmekte usta.
+S: She's very skillful **at** negotiating. | Pazarlık yapmakta çok becerikli.
+S: The players are skillful **at** passing the ball. | Oyuncular pas vermekte becerikli.
+S: You're skillful **at** handling difficult customers. | Zor müşterilerle ilgilenmekte çok iyisin.
+S: Is he skillful **at** drawing? | Çizimde becerikli mi?
+S: She's a skillful driver. | Becerikli bir sürücü.
+S: Our chef is skillful **at** using local ingredients. | Şefimiz yerel malzemeleri kullanmakta usta.
+S: He became skillful **at** solving puzzles. | Bulmaca çözmekte ustalaştı.
+M: Amerikan İngilizcesinde **skillful**, İngiliz İngilizcesinde **skilful** yazılır; ikisi de doğrudur.
+M: ~~skillful in cooking~~ yerine **skillful at cooking** daha doğaldır.
+R: im-good-at | good at | -de iyi | He's good at football.
+R: talented-at | talented at | -de yetenekli | She's talented at music.
+R: experienced-in | experienced in | -de deneyimli | He's experienced in sales.
+B: We need someone skillful at managing budgets. | Bütçe yönetiminde becerikli birine ihtiyacımız var.
+B: Communication is one of the most important skills at work. | İletişim, iş hayatındaki en önemli becerilerden biridir.
+Q: She's skillful ______ making jewellery. | at
+Q: Teamwork is an important ______. | skill
+Q: We're looking for ______ workers. (kalifiye) | skilled
+
+@slow-at|slow|at|yavaş, ağır|sləʊ|slou|slowly: yavaşça; slow down: yavaşlamak
+K: be + slow + at + isim / -ing · be + slow + to + fiil
+D: Bir şeyi yapmakta yavaş ya da zorlanan biri olmaktır.
+S: I'm slow **at** typing. | Yazı yazmakta yavaşım.
+S: He's slow **at** maths. | Matematikte yavaş.
+S: She's slow **at** making decisions. | Karar vermekte yavaştır.
+S: Don't worry if you're slow **at** first. | Başta yavaşsan endişelenme.
+S: The company was slow **to** respond. | Şirket tepki vermekte yavaş kaldı.
+S: Are you slow **at** reading in English? | İngilizce okumakta yavaş mısın?
+S: My computer is really slow today. | Bilgisayarım bugün çok yavaş.
+S: Please speak slowly. | Lütfen yavaş konuşun.
+M: ~~slow in typing~~ yerine **slow at typing**; fiille **slow to react**.
+M: Yavaş konuşmak için zarf kullanılır: ~~speak slow~~ yerine **speak slowly**.
+R: bad-at | bad at | -de kötü | I'm bad at maths.
+R: im-good-at | good at | -de iyi | She's good at it.
+B: The bank was slow to approve our loan. | Banka kredimizi onaylamakta yavaş kaldı.
+B: New staff may be slow at first, but they'll learn. | Yeni çalışanlar başta yavaş olabilir ama öğrenecekler.
+Q: He's slow ______ learning new things. | at
+Q: Could you speak more ______, please? | slowly
+Q: The government was slow ______ act. | to
+
+@sorry-for-about|sorry|for / about|üzgün; özür dileyen|ˈsɒri|sori|sorrow: keder
+K: be + sorry + about + şey · sorry + for + -ing / kişi · feel sorry for + kişi
+D: Bir şey için üzülmek ya da özür dilemektir. Edat neye üzüldüğünüze göre değişir.
+P: about | Bir **durum, olay** için üzgün olmak | I'm sorry about the noise. | Gürültü için özür dilerim.
+P: for | Yaptığınız şey için özür dilemek (**+ -ing**) ya da birine **acımak** | I'm sorry for being late. / I feel sorry for him. | Geç kaldığım için özür dilerim. / Ona acıyorum.
+S: I'm sorry **about** yesterday. | Dün için özür dilerim.
+S: Sorry **for** the delay. | Gecikme için özür dilerim.
+S: She's sorry **for** shouting at you. | Sana bağırdığı için üzgün.
+S: I feel sorry **for** the people who lost their homes. | Evlerini kaybeden insanlar için üzülüyorum.
+S: We're sorry **about** the mistake. | Hata için özür dileriz.
+S: Don't feel sorry **for** me. | Bana acıma.
+S: I'm sorry **about** your dog. | Köpeğin için çok üzgünüm.
+S: Sorry **for** interrupting. | Sözünü kestiğim için özür dilerim.
+M: ~~I'm sorry for to be late~~ değil, **I'm sorry for being late** ya da **I'm sorry I'm late**.
+M: Birine acımak için **feel sorry for someone**: ~~feel sorry about him~~ değil.
+R: im-sorry-to | I'm sorry to | -mek beni üzdü | I'm sorry to hear that.
+R: sad-about | sad about | -e üzgün | I'm sad about it.
+R: upset-about | upset about | -e üzgün | She's upset about the news.
+B: We're sorry for any inconvenience caused. | Yaşanan aksaklık için özür dileriz.
+B: Sorry about the late reply. | Geç cevap için özür dilerim.
+Q: I'm sorry ______ being rude. | for
+Q: We're sorry ______ the problem with your order. | about
+Q: I feel sorry ______ him; he lost his job. | for
+
+@successful-at-in|successful|at / in|başarılı|səkˈsesfl|sıksesfıl|success: başarı; succeed: başarmak; successfully: başarıyla
+K: be + successful + in + alan / -ing · at + aktivite
+D: Bir işte ya da alanda başarılı olmaktır. **in** daha yaygındır.
+P: in | Bir **alanda** ya da bir şeyi **yapmakta** başarılı olmak | She's successful in business. | İş hayatında başarılı.
+P: at | Bir **aktivitede, işte** başarılı olmak | He's successful at selling. | Satışta başarılı.
+S: She's very successful **in** her career. | Kariyerinde çok başarılı.
+S: Were you successful **in** finding a flat? | Daire bulmayı başardın mı?
+S: He's successful **at** everything he does. | Yaptığı her işte başarılı.
+S: The campaign was very successful. | Kampanya çok başarılı oldu.
+S: They were successful **in** winning the contract. | Sözleşmeyi kazanmayı başardılar.
+S: What makes people successful **at** work? | İnsanları işte başarılı kılan nedir?
+S: I hope you'll be successful **in** your exams. | Umarım sınavlarında başarılı olursun.
+S: She was successful **at** convincing the client. | Müşteriyi ikna etmeyi başardı.
+M: ~~successful to find~~ değil, **successful in finding**.
+M: ~~successful on business~~ değil, **successful in business**.
+R: succeed | succeed in | -i başarmak | We succeeded in reducing costs.
+R: lucky-at-with | lucky with | konusunda şanslı | We were lucky with the weather.
+R: excellent-at | excellent at | -de mükemmel | She's excellent at maths.
+B: We were successful in reducing costs by 15%. | Maliyetleri %15 düşürmeyi başardık.
+B: Thank you; your application was successful. | Teşekkürler; başvurunuz olumlu sonuçlandı.
+Q: She was successful ______ getting the job. | in
+Q: The project was a great ______. (isim) | success
+Q: He finished the course ______. (zarf) | successfully
+
+@suitable-for|suitable|for|uygun|ˈsuːtəbl|suutıbıl|suit: uymak, yakışmak; suitability: uygunluk; unsuitable: uygunsuz
+K: be + suitable + for + kişi / amaç
+D: Bir kişi, amaç ya da durum için uygun olmaktır.
+S: This film isn't suitable **for** children. | Bu film çocuklar için uygun değil.
+S: Is this dress suitable **for** a wedding? | Bu elbise düğün için uygun mu?
+S: The flat is suitable **for** a small family. | Daire küçük bir aile için uygun.
+S: He's not suitable **for** the job. | İşe uygun değil.
+S: This course is suitable **for** beginners. | Bu kurs yeni başlayanlar için uygun.
+S: We're looking for a suitable date. | Uygun bir tarih arıyoruz.
+S: Is Monday suitable **for** you? | Pazartesi sizin için uygun mu?
+S: These shoes are suitable **for** running. | Bu ayakkabılar koşu için uygun.
+M: ~~suitable to children~~ yerine **suitable for children**.
+M: Fiil olarak **suit** + nesne: *Does Monday suit you?* (Pazartesi size uyar mı?)
+R: eligible-for | eligible for | -e hak kazanan | You're eligible for a discount.
+R: qualified-for | qualified for | -e nitelikli | She's qualified for the role.
+R: ready-for | ready for | -e hazır | Are you ready for the test?
+B: Is next Tuesday suitable for a meeting? | Gelecek salı toplantı için uygun mu?
+B: We'll find the most suitable solution for your business. | İşletmeniz için en uygun çözümü bulacağız.
+Q: This book isn't suitable ______ young children. | for
+Q: Does 3 pm ______ you? (fiil) | suit
+Q: That's an ______ thing to say. (uygunsuz) | unsuitable
+
+@superior-to|superior|to|-den üstün|suːˈpɪəriə|supiıriır|superiority: üstünlük; superior: üst (amir)
+K: be + superior + to + isim
+D: Kalite, değer ya da konum olarak başka bir şeyden üstün olmaktır. Karşıtı **inferior to**'dur. İsim olarak "üst, amir" anlamına gelir.
+S: Our product is superior **to** theirs. | Ürünümüz onlarınkinden üstün.
+S: This model is far superior **to** the old one. | Bu model eskisinden çok daha üstün.
+S: He thinks he's superior **to** everyone. | Herkesten üstün olduğunu düşünüyor.
+S: Is natural light superior **to** artificial light? | Doğal ışık yapay ışıktan daha mı iyi?
+S: The team was clearly superior **to** their opponents. | Takım rakiplerinden açıkça üstündü.
+S: No one is superior **to** anyone else. | Kimse kimseden üstün değildir.
+S: Please talk to your superior. | Lütfen amirinizle konuşun.
+S: The hotel offers superior rooms. | Otel üst sınıf odalar sunuyor.
+M: **superior** zaten karşılaştırma içerir: ~~more superior than~~ değil, **superior to**.
+M: ~~superior than~~ değil, **superior to**.
+R: inferior-to | inferior to | -den aşağı | It's inferior to the original.
+R: excellent-at | excellent at | -de mükemmel | She's excellent at chess.
+B: Our service is superior to that of our competitors. | Hizmetimiz rakiplerimizinkinden üstündür.
+B: Please discuss this with your immediate superior. | Lütfen bunu doğrudan amirinizle görüşün.
+Q: This phone is superior ______ the old model. | to
+Q: The opposite of "superior" is "______". | inferior
+Q: I need to ask my ______ first. (amir) | superior
+
+@sure-of-about|sure|of / about|emin|ʃʊə|şuır|surely: elbette, kesinlikle; make sure: emin olmak
+K: be + sure + of / about + isim · be + sure + (that) + cümle · be sure + to + fiil
+D: Bir şeyden emin olmaktır. **of** ve **about** çoğu zaman birbirinin yerine kullanılabilir.
+P: about | Bir **karar, bilgi** hakkında emin olmak | Are you sure about this? | Bundan emin misin?
+P: of | Bir şeyden **kesin olarak emin** olmak (biraz daha resmi) | I'm sure of his honesty. | Dürüstlüğünden eminim.
+S: I'm not sure **about** the date. | Tarihten emin değilim.
+S: Are you sure **about** that? | Ondan emin misin?
+S: She's sure **of** herself. | Kendinden emin.
+S: I'm sure (**that**) he'll come. | Geleceğinden eminim.
+S: We're not sure **about** the new plan. | Yeni plandan emin değiliz.
+S: Be sure **to** lock the door. | Kapıyı kilitlemeyi unutma.
+S: Are you sure **of** the answer? | Cevaptan emin misin?
+S: I'm pretty sure **about** it. | Bundan oldukça eminim.
+M: ~~I'm sure for it~~ değil, **I'm sure about / of it**.
+M: **Be sure to** + fiil "-meyi unutma" anlamında bir hatırlatmadır.
+R: im-not-sure-if | I'm not sure if | -ip -mediğinden emin değilim | I'm not sure if he's coming.
+R: please-make-sure | Please make sure | lütfen emin olun | Please make sure the door is locked.
+R: doubtful-about | doubtful about | -den şüpheli | I'm doubtful about it.
+B: Are you sure about these figures? | Bu rakamlardan emin misiniz?
+B: Be sure to read the contract carefully. | Sözleşmeyi dikkatlice okumayı unutmayın.
+Q: Are you sure ______ the time? | about
+Q: Be sure ______ call me when you arrive. | to
+Q: She's very sure ______ herself. | of
+
+@surprised-at-by|surprised|at / by|şaşırmış|səˈpraɪzd|sıprayzd|surprise: sürpriz; surprising: şaşırtıcı; surprisingly: şaşırtıcı bir şekilde
+K: be + surprised + at / by + isim · be + surprised + to + fiil
+D: Beklenmedik bir şey karşısında şaşırmaktır. **at** ve **by** ikisi de kullanılır; **by** daha yaygındır.
+P: at | Bir şeyi **görünce, duyunca** şaşırmak | I was surprised at the price. | Fiyata şaşırdım.
+P: by | Bir şeyin **etkisiyle** şaşırmak | She was surprised by the gift. | Hediyeye şaşırdı.
+S: I'm surprised **at** you! | Sana şaşırdım!
+S: We were surprised **by** the result. | Sonuca şaşırdık.
+S: She was surprised **to** see me. | Beni görünce şaşırdı.
+S: Don't be surprised **if** he's late. | Geç kalırsa şaşırma.
+S: Were you surprised **by** the news? | Habere şaşırdın mı?
+S: I was surprised **at** how easy it was. | Ne kadar kolay olduğuna şaşırdım.
+S: He's surprised **by** how fast the time went. | Zamanın ne kadar hızlı geçtiğine şaşırdı.
+S: I'm not surprised. | Şaşırmadım.
+M: **surprised** (şaşırmış) ile **surprising** (şaşırtıcı) karıştırılır: *The result was surprising. I was surprised.*
+M: ~~surprised from~~ değil, **surprised at / by**.
+R: amazed-at-by | amazed at / by | -e hayran kalmış | I was amazed by it.
+R: astonished-at-by | astonished at | -e hayret etmiş | We were astonished at it.
+R: shocked-by | shocked by | -den şok olmuş | She was shocked by the news.
+B: We were surprised by the high demand for the product. | Ürüne gelen yüksek talep karşısında şaşırdık.
+B: Don't be surprised if prices rise next year. | Gelecek yıl fiyatlar artarsa şaşırmayın.
+Q: I was surprised ______ the result. | by
+Q: It's not ______ (surprise) that she won. | surprising
+Q: She was surprised ______ find the door open. | to

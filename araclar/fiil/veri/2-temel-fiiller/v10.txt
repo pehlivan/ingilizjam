@@ -1,0 +1,172 @@
+@can|can|-ebilmek|kæn|ken|modal fiil: çekimlenmez (geçmiş hali: could · olumsuz: can't / cannot)|ability (yetenek) · be able to (-ebilmek)
+D: Yetenek, olasılık, izin ve rica bildiren yardımcı (modal) fiildir. Her öznede aynı kalır, ardından **to** almadan fiilin yalın hali gelir: *She can swim.*
+A: yetenek | I can speak English. | İngilizce konuşabilirim.
+A: izin | You can go now. | Artık gidebilirsin.
+A: rica | Can you help me? | Bana yardım edebilir misin?
+A: olasılık | It can be cold in winter. | Kışın soğuk olabiliyor.
+C: can **swim** | yüzebilmek | Can you swim? | Yüzebilir misin?
+C: can **help** | yardım edebilmek | How can I help you? | Size nasıl yardımcı olabilirim?
+C: can't **believe** | inanamamak | I can't believe it! | İnanamıyorum!
+C: can **see** | görebilmek | I can see the sea from here. | Buradan denizi görebiliyorum.
+C: can **afford** | -e gücü yetmek | We can't afford a new car. | Yeni bir arabaya gücümüz yetmez.
+C: can't **wait** | sabırsızlanmak | I can't wait for the weekend. | Hafta sonu için sabırsızlanıyorum.
+C: can't **stand** | dayanamamak | I can't stand the noise. | Gürültüye dayanamıyorum.
+C: **as soon as you** can | en kısa sürede | Call me as soon as you can. | En kısa sürede beni ara.
+M: **can**'den sonra **to** gelmez: ~~I can to swim~~ değil, **I can swim**.
+M: Üçüncü tekil şahısta **-s** almaz: ~~She cans~~ değil, **She can**.
+M: Gelecek ya da başka zamanlar için **be able to** kullanılır: **I will be able to come**; ~~I will can~~ denmez.
+B: Can you send me the report by tomorrow? | Raporu yarına kadar bana gönderebilir misin?
+B: How can we improve our service? | Hizmetimizi nasıl geliştirebiliriz?
+Q: She ______ speak three languages. | can
+Q: I can ______ the piano. (play) | play
+Q: I will be ______ to help you tomorrow. | able
+
+@could|could|-ebildi; -ebilir (kibar)|kʊd|kud|modal fiil: çekimlenmez (can'in geçmişi · olumsuz: couldn't)|-
+D: **can**'in geçmiş halidir, ayrıca kibar rica ve olasılık için kullanılır. Ardından fiilin yalın hali gelir. **l** okunmaz: /kʊd/.
+A: geçmişte yetenek | I could swim when I was five. | Beş yaşındayken yüzebiliyordum.
+A: kibar rica | Could you open the window? | Pencereyi açabilir misiniz?
+A: olasılık | It could rain later. | Sonra yağmur yağabilir.
+A: öneri | We could go to the cinema. | Sinemaya gidebiliriz.
+C: could **you** | -ebilir misiniz | Could you help me, please? | Bana yardım edebilir misiniz lütfen?
+C: could **be** | olabilir | It could be true. | Doğru olabilir.
+C: could **have** | -ebilirdi | You could have told me! | Bana söyleyebilirdin!
+C: couldn't **find** | bulamamak | I couldn't find my keys. | Anahtarlarımı bulamadım.
+C: couldn't **care less** | hiç umurunda olmamak | I couldn't care less. | Hiç umurumda değil.
+C: couldn't **agree more** | tamamen katılmak | I couldn't agree more. | Kesinlikle katılıyorum.
+C: **if I** could | yapabilseydim | If I could, I would help. | Yapabilseydim yardım ederdim.
+C: could **I** | -ebilir miyim | Could I ask a question? | Bir soru sorabilir miyim?
+M: **could**'dan sonra **to** gelmez: ~~Could you to help~~ değil, **Could you help**.
+M: **l** harfi okunmaz: "kud"; ~~kuld~~ değil.
+B: Could you send me the invoice, please? | Faturayı bana gönderebilir misiniz lütfen?
+B: We could schedule a call for next week. | Gelecek hafta için bir görüşme ayarlayabiliriz.
+Q: ______ you help me, please? (kibar) | Could
+Q: I ______ find my phone yesterday. (olumsuz) | couldn't
+Q: I couldn't agree ______. | more
+
+@will|will|-ecek (gelecek zaman)|wɪl|vil|modal fiil: çekimlenmez (kısa hali: 'll · olumsuz: won't)|will (irade; vasiyet) · willing (istekli)
+D: Gelecek zaman, anlık karar, söz ve rica için kullanılan yardımcı fiildir. Konuşmada genelde kısaltılır: *I'll*, *you'll*. Olumsuzu **won't**'tur.
+A: gelecek zaman | It will rain tomorrow. | Yarın yağmur yağacak.
+A: anlık karar | I'll have a coffee. | Ben kahve alayım.
+A: söz | I'll call you later. | Seni sonra ararım.
+A: rica | Will you marry me? | Benimle evlenir misin?
+C: will **be** | olacak | It will be fine. | Her şey yoluna girecek.
+C: I'll **call** | ararım | I'll call you back. | Seni geri ararım.
+C: won't **take long** | uzun sürmeyecek | It won't take long. | Uzun sürmeyecek.
+C: will **you** | -er misin | Will you help me? | Bana yardım eder misin?
+C: I'll **have** | (siparişte) alayım | I'll have the chicken, please. | Ben tavuk alayım lütfen.
+C: will **probably** | muhtemelen -ecek | She will probably be late. | Muhtemelen geç kalacak.
+C: I'll **let you know** | haber veririm | I'll let you know tomorrow. | Yarın haber veririm.
+C: **I hope it** will | umarım -ir | I hope it will be sunny. | Umarım güneşli olur.
+M: **will**'den sonra **to** gelmez: ~~I will to go~~ değil, **I will go**.
+M: Planlanmış işler için genelde **be going to** daha doğaldır: *I'm going to visit my aunt this weekend.*
+M: Olumsuzu **won't**'tur: ~~willn't~~ denmez.
+B: I'll get back to you by the end of the day. | Gün sonuna kadar size dönüş yapacağım.
+B: The new system will save us a lot of time. | Yeni sistem bize çok zaman kazandıracak.
+Q: I ______ call you later. (söz) | will
+Q: Don't worry, it ______ take long. (olumsuz) | won't
+Q: I'll ______ you know. (haber veririm) | let
+
+@would|would|-erdi; -er misiniz (kibar)|wʊd|vud|modal fiil: çekimlenmez (kısa hali: 'd · olumsuz: wouldn't)|-
+D: Kibar istek, varsayım (şart cümleleri) ve geçmişteki alışkanlıklar için kullanılır. **would like** "isterim", **would rather** "tercih ederim" demektir. **l** okunmaz.
+A: kibar istek | I would like a coffee. | Bir kahve isterim.
+A: şart cümlesi | I would help if I could. | Yapabilsem yardım ederdim.
+A: geçmiş alışkanlık | We would play outside every day. | Her gün dışarıda oynardık.
+C: would **like** | istemek (kibar) | Would you like some tea? | Biraz çay ister misiniz?
+C: would **love** | çok istemek | I'd love to come. | Gelmeyi çok isterim.
+C: would **rather** | tercih etmek | I'd rather stay home. | Evde kalmayı tercih ederim.
+C: would **you mind** | sakıncası var mı | Would you mind closing the door? | Kapıyı kapatır mısınız?
+C: **if I were you, I** would | yerinde olsam | If I were you, I would wait. | Yerinde olsam beklerdim.
+C: would **be** | olurdu | That would be great! | Harika olur!
+C: wouldn't **dare** | cesaret edemezdi | He wouldn't dare. | Buna cesaret edemez.
+C: would **have** | -ardı | I would have called you. | Seni arardım.
+M: **would like** + **to** + fiil: ~~I would like go~~ değil, **I would like to go**.
+M: **Would you mind** + **-ing**: ~~Would you mind to close~~ değil, **Would you mind closing**.
+B: I would like to schedule a meeting with you. | Sizinle bir toplantı ayarlamak istiyorum.
+B: Would you mind sending me the details? | Ayrıntıları bana gönderir misiniz?
+Q: ______ you like some coffee? | Would
+Q: I'd rather ______ at home. (stay) | stay
+Q: Would you mind ______ the window? (open) | opening
+
+@may|may|-ebilir (olasılık, izin)|meɪ|mey|modal fiil: çekimlenmez (olumsuz: may not)|maybe (belki)
+D: Olasılık ve resmî izin bildirir. **can**'e göre daha resmî ve kibardır. **maybe** (belki) bu kelimeden gelir. **May** büyük harfle "mayıs" ayıdır.
+A: olasılık | It may rain tonight. | Bu gece yağmur yağabilir.
+A: izin (resmî) | May I come in? | Girebilir miyim?
+A: dilek | May all your dreams come true. | Tüm hayallerin gerçek olsun.
+C: may **I** | -ebilir miyim | May I ask a question? | Bir soru sorabilir miyim?
+C: may **be** | olabilir | He may be at home. | Evde olabilir.
+C: may **not** | -meyebilir | She may not come. | Gelmeyebilir.
+C: **you** may | -ebilirsiniz | You may begin. | Başlayabilirsiniz.
+C: may **as well** | bari, -sek de olur | We may as well go home. | Bari eve gidelim.
+C: may **have** | -miş olabilir | He may have forgotten. | Unutmuş olabilir.
+C: **be that as it** may | her neyse | Be that as it may, we must decide. | Her neyse, karar vermeliyiz.
+C: may **I help** | yardımcı olabilir miyim | May I help you? | Yardımcı olabilir miyim?
+M: **may**'den sonra **to** gelmez: ~~It may to rain~~ değil, **It may rain**.
+M: **may be** (olabilir, iki kelime) ile **maybe** (belki, tek kelime) karıştırılır.
+B: There may be a delay in delivery. | Teslimatta gecikme olabilir.
+B: May I ask who is calling? | Kiminle görüşüyorum acaba?
+Q: ______ I come in? (resmî izin) | May
+Q: He ______ be at the office. Call him. | may
+Q: ______ we can meet tomorrow. (belki) | Maybe
+
+@might|might|-ebilir (zayıf olasılık)|maɪt|mayt|modal fiil: çekimlenmez (olumsuz: might not / mightn't)|-
+D: **may**'den daha zayıf bir olasılık bildirir: "belki, olabilir". **gh** okunmaz: /maɪt/. Ardından fiilin yalın hali gelir.
+C: might **be** | olabilir | It might be true. | Doğru olabilir.
+C: might **rain** | yağmur yağabilir | Take an umbrella, it might rain. | Şemsiye al, yağmur yağabilir.
+C: might **not** | -meyebilir | I might not come. | Gelmeyebilirim.
+C: might **as well** | bari | We might as well start. | Bari başlayalım.
+C: might **have** | -miş olabilir | She might have left. | Gitmiş olabilir.
+C: **I** might | belki -rim | I might go to the party. | Belki partiye giderim.
+C: might **want to** | -sen iyi olur | You might want to check that again. | Bunu tekrar kontrol etsen iyi olur.
+C: **just** might | belki de | It just might work. | Belki de işe yarar.
+M: **might**'tan sonra **to** gelmez: ~~I might to go~~ değil, **I might go**.
+M: **gh** okunmaz: "mayt"; ~~migt~~ değil.
+B: You might want to double-check the figures. | Rakamları bir kez daha kontrol etseniz iyi olur.
+B: We might need more time to finish the project. | Projeyi bitirmek için daha fazla zamana ihtiyacımız olabilir.
+Q: Take an umbrella. It ______ rain. | might
+Q: I might ______ come tonight. (olumsuz) | not
+Q: You might want ______ check again. | to
+
+@should|should|-meli (tavsiye)|ʃʊd|şud|modal fiil: çekimlenmez (olumsuz: shouldn't)|-
+D: Tavsiye, öneri ve beklenti bildirir. **must**'tan daha yumuşaktır: "…-sen iyi olur, …-meli". **l** okunmaz: /ʃʊd/.
+A: tavsiye | You should see a doctor. | Doktora görünmelisin.
+A: beklenti | The package should arrive today. | Paketin bugün gelmesi lazım.
+A: pişmanlık (should have) | I should have listened. | Dinlemeliydim.
+C: should **try** | denemeli | You should try this cake. | Bu pastayı denemelisin.
+C: shouldn't **worry** | endişelenmemeli | You shouldn't worry so much. | Bu kadar endişelenmemelisin.
+C: should **have** | -meliydi | You should have told me. | Bana söylemeliydin.
+C: **what** should **I** | ne yapmalıyım | What should I do? | Ne yapmalıyım?
+C: should **be** | olmalı | It should be ready by now. | Şimdiye kadar hazır olmalı.
+C: **maybe you** should | belki de -melisin | Maybe you should rest. | Belki de dinlenmelisin.
+C: should **I** | -eyim mi | Should I call him? | Onu arayayım mı?
+C: **I think you** should | bence -melisin | I think you should go. | Bence gitmelisin.
+M: **should**'dan sonra **to** gelmez: ~~You should to go~~ değil, **You should go**.
+M: **must** zorunluluk, **should** tavsiyedir: *You must stop at a red light* / *You should eat more vegetables*.
+K: [must](/blog/must/) (zorunluluk, güçlü), **should** (tavsiye, yumuşak).
+B: We should discuss this in the next meeting. | Bunu bir sonraki toplantıda konuşmalıyız.
+B: The new version should be ready by Monday. | Yeni sürüm pazartesiye kadar hazır olmalı.
+Q: You ______ see a doctor. (tavsiye) | should
+Q: I should ______ studied harder. (pişmanlık) | have
+Q: You shouldn't ______ so much. (worry) | worry
+
+@must|must|-meli, zorunda olmak|mʌst|mast|modal fiil: çekimlenmez (olumsuz: mustn't · geçmiş: had to)|-
+D: Güçlü zorunluluk ve kesine yakın tahmin bildirir. Olumsuzu **mustn't** "yasak" demektir; "gerek yok" için **don't have to** kullanılır.
+A: zorunluluk | You must wear a seatbelt. | Emniyet kemeri takmalısın.
+A: güçlü tahmin | She must be tired. | Yorgun olmalı.
+A: yasak (mustn't) | You mustn't smoke here. | Burada sigara içmemelisin.
+C: must **be** | olmalı (tahmin) | You must be hungry. | Acıkmış olmalısın.
+C: mustn't **forget** | unutmamalı | I mustn't forget her birthday. | Doğum gününü unutmamalıyım.
+C: must **have** | -miş olmalı | He must have left already. | Çoktan gitmiş olmalı.
+C: **a** must | olmazsa olmaz | This film is a must. | Bu film mutlaka izlenmeli.
+C: **I** must **admit** | itiraf etmeliyim | I must admit, I was wrong. | İtiraf etmeliyim, yanılmışım.
+C: must **see** | mutlaka görülmeli | Cappadocia is a must-see. | Kapadokya mutlaka görülmeli.
+C: **you** must **be joking** | şaka yapıyor olmalısın | You must be joking! | Şaka yapıyorsun herhalde!
+C: must **follow** | uymak zorunda | All staff must follow the rules. | Tüm personel kurallara uymak zorunda.
+M: **mustn't** (yasak) ile **don't have to** (gerek yok) farklıdır: *You mustn't park here* / *You don't have to come*.
+M: Geçmiş zaman zorunluluk için **had to** kullanılır: ~~I musted~~ değil, **I had to work**.
+M: **must**'tan sonra **to** gelmez: ~~You must to go~~ değil, **You must go**.
+K: [should](/blog/should/) (tavsiye), **must** (zorunluluk), **have to** (dış zorunluluk).
+B: All visitors must sign in at reception. | Tüm ziyaretçiler resepsiyonda kayıt yaptırmalıdır.
+B: You must be Mr. Brown. Welcome! | Siz Bay Brown olmalısınız. Hoş geldiniz!
+Q: You ______ wear a helmet. (zorunluluk) | must
+Q: Yesterday I ______ to work late. (must'ın geçmişi) | had
+Q: You ______ have to come if you're busy. (gerek yok) | don't

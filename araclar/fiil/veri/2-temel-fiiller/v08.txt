@@ -1,0 +1,205 @@
+@create|create|yaratmak, oluşturmak|kriˈeɪt|krieyt|create – created – created|creation (yaratım) · creative (yaratıcı) · creator (yaratıcı kişi)
+D: Daha önce var olmayan bir şeyi ortaya çıkarmaktır: hesap, iş, tasarım, içerik. [make](/blog/make/)'e göre daha resmî ve yaratıcılık vurgusu taşır.
+C: create **an account** | hesap oluşturmak | Create an account to continue. | Devam etmek için hesap oluşturun.
+C: create **jobs** | iş imkânı yaratmak | The factory created 500 jobs. | Fabrika 500 kişiye iş imkânı yarattı.
+C: create **a password** | şifre oluşturmak | Create a strong password. | Güçlü bir şifre oluştur.
+C: create **content** | içerik üretmek | She creates content for YouTube. | YouTube için içerik üretiyor.
+C: create **a problem** | sorun yaratmak | This will create problems later. | Bu ileride sorun yaratacak.
+C: create **opportunities** | fırsat yaratmak | Technology creates new opportunities. | Teknoloji yeni fırsatlar yaratıyor.
+C: create **a file** | dosya oluşturmak | Create a new file and save it. | Yeni bir dosya oluştur ve kaydet.
+C: create **value** | değer yaratmak | Our goal is to create value for customers. | Amacımız müşteriler için değer yaratmak.
+M: Okunuşta iki ayrı hece vardır: kri-**EYT**; ~~kreyt~~ değil.
+M: Günlük basit işlerde **make** daha doğaldır: ~~create a cake~~ yerine **make a cake**.
+B: We created a new team to handle customer feedback. | Müşteri geri bildirimlerini yönetmek için yeni bir ekip kurduk.
+B: The campaign created a lot of interest. | Kampanya büyük ilgi yarattı.
+Q: ______ an account to continue. | Create
+Q: The project ______ 200 jobs. (geçmiş) | created
+Q: She is very ______. (yaratıcı) | creative
+
+@speak|speak|konuşmak|spiːk|spiik|speak – spoke – spoken (düzensiz)|speech (konuşma) · speaker (konuşmacı, hoparlör)
+D: Konuşmak, bir dili konuşabilmek ya da resmî bir konuşma yapmaktır. Dil için her zaman **speak** kullanılır: *speak English*. Sohbet için [talk](/blog/talk/) daha yaygındır.
+C: speak **English** | İngilizce konuşmak | Do you speak English? | İngilizce konuşuyor musun?
+C: speak **fluently** | akıcı konuşmak | She speaks French fluently. | Fransızcayı akıcı konuşuyor.
+C: speak **to** | ile konuşmak | Can I speak to the manager? | Müdürle konuşabilir miyim?
+C: speak **up** | sesini yükseltmek, fikrini söylemek | Please speak up, I can't hear you. | Lütfen yüksek sesle konuş, seni duyamıyorum.
+C: speak **slowly** | yavaş konuşmak | Could you speak more slowly? | Daha yavaş konuşabilir misiniz?
+C: speak **in public** | topluluk önünde konuşmak | I'm nervous about speaking in public. | Topluluk önünde konuşmaktan geriliyorum.
+C: **generally** speaking | genel olarak | Generally speaking, people are kind. | Genel olarak insanlar naziktir.
+C: speak **your mind** | aklından geçeni söylemek | He always speaks his mind. | Her zaman aklından geçeni söyler.
+M: Dil konuşmak için **talk** kullanılmaz: ~~talk English~~ değil, **speak English**.
+M: Telefonda: **Who's speaking?** (Kiminle görüşüyorum?) / **Speaking.** (Benim.)
+K: [talk](/blog/talk/) (sohbet etmek), [say](/blog/say/) (söylemek), [tell](/blog/tell/) (anlatmak), **speak** (konuşmak, dil konuşmak).
+B: Could I speak to someone in customer service? | Müşteri hizmetlerinden biriyle konuşabilir miyim?
+B: She will speak at the conference next month. | Gelecek ay konferansta konuşma yapacak.
+Q: Do you ______ English? | speak
+Q: Please speak ______. I can't hear you. | up
+Q: Have you ______ to him? (V3) | spoken
+
+@read|read|okumak|riːd|riid|read – read – read (düzensiz; geçmiş halleri /red/ okunur)|reader (okuyucu) · reading (okuma)
+D: Yazılı bir metni okumak ve anlamaktır. Üç hali de aynı yazılır ama geçmiş zaman ve V3 /red/ diye okunur.
+C: read **a book** | kitap okumak | I read a book every month. | Her ay bir kitap okurum.
+C: read **the news** | haberleri okumak | I read the news on my phone. | Haberleri telefonumdan okurum.
+C: read **aloud** | sesli okumak | Read the text aloud. | Metni sesli oku.
+C: read **carefully** | dikkatlice okumak | Read the contract carefully. | Sözleşmeyi dikkatlice oku.
+C: read **an email** | e-posta okumak | Did you read my email? | E-postamı okudun mu?
+C: read **between the lines** | satır aralarını okumak | You have to read between the lines. | Satır aralarını okumalısın.
+C: read **someone's mind** | birinin aklını okumak | I can't read your mind! | Aklını okuyamam!
+C: read **a map** | harita okumak | Can you read a map? | Harita okuyabilir misin?
+M: Geçmiş zaman **read** /red/ okunur: ~~readed~~ denmez.
+M: "Okula gitmek" anlamında kullanılmaz: ~~I read at university~~ yerine **I study at university**.
+B: Please read the attached document before the meeting. | Lütfen toplantıdan önce ekteki belgeyi okuyun.
+B: I've read your proposal and I have a few questions. | Teklifinizi okudum ve birkaç sorum var.
+Q: I ______ a book every week. | read
+Q: Read the text ______. (sesli) | aloud
+Q: Have you read ______ email? (benim) | my
+
+@allow|allow|izin vermek|əˈlaʊ|ılau|allow – allowed – allowed|allowance (harçlık; ödenek)
+D: Birinin bir şeyi yapmasına izin vermek ya da bir şeyi mümkün kılmaktır. Yapısı **allow someone to + fiil**'dir. [let](/blog/let/)'e göre daha resmîdir.
+C: allow **someone to** | birinin …-masına izin vermek | My parents allowed me to go. | Ailem gitmeme izin verdi.
+C: be **allowed to** | …-maya izni olmak | You're not allowed to smoke here. | Burada sigara içmek yasak.
+C: allow **time** | zaman ayırmak | Allow two hours for the trip. | Yolculuk için iki saat ayırın.
+C: allow **access** | erişime izin vermek | Allow access to your camera. | Kameranıza erişime izin verin.
+C: **not** allowed | yasak, izin yok | Pets are not allowed. | Evcil hayvan girmez.
+C: allow **for** | hesaba katmak | Allow for delays. | Gecikmeleri hesaba kat.
+C: allow **users** | kullanıcılara olanak vermek | The app allows users to pay online. | Uygulama kullanıcıların online ödeme yapmasını sağlıyor.
+C: allow **cookies** | çerezlere izin vermek | Please allow cookies. | Lütfen çerezlere izin verin.
+M: **allow** + kişi + **to**: ~~allow me go~~ değil, **allow me to go**. (**let me go** ise to almaz.)
+M: Okunuşu "ılau"dur; ~~alov~~ diye okunmaz.
+B: Employees are allowed to work from home twice a week. | Çalışanların haftada iki gün evden çalışmasına izin veriliyor.
+B: This tool allows us to track every order. | Bu araç her siparişi takip etmemizi sağlıyor.
+Q: You are not ______ to park here. | allowed
+Q: My boss allowed me ______ leave early. | to
+Q: Dogs are not ______. | allowed
+
+@spend|spend|harcamak; geçirmek (zaman)|spend|spend|spend – spent – spent (düzensiz)|spending (harcama)
+D: Para harcamak ya da zaman geçirmektir. **spend time / money + -ing** yapısı çok kullanılır: *I spent two hours cooking.*
+A: harcamak (para) | I spent 100 lira. | 100 lira harcadım.
+A: geçirmek (zaman) | We spent the weekend at home. | Hafta sonunu evde geçirdik.
+C: spend **money** | para harcamak | Don't spend all your money. | Bütün paranı harcama.
+C: spend **time** | zaman geçirmek | I want to spend more time with my kids. | Çocuklarımla daha çok zaman geçirmek istiyorum.
+C: spend **the night** | geceyi geçirmek | Can I spend the night here? | Geceyi burada geçirebilir miyim?
+C: spend **a fortune** | servet harcamak | They spent a fortune on the wedding. | Düğüne servet harcadılar.
+C: spend **on** | -e harcamak | How much do you spend on food? | Yemeğe ne kadar harcıyorsun?
+C: spend **hours** | saatler harcamak | I spent hours on this report. | Bu rapora saatlerimi harcadım.
+C: spend **a holiday** | tatil geçirmek | We spent our holiday in Bodrum. | Tatilimizi Bodrum'da geçirdik.
+C: spend **wisely** | akıllıca harcamak | Spend your money wisely. | Paranı akıllıca harca.
+M: **spend + time + -ing**: ~~I spent two hours to study~~ değil, **I spent two hours studying**.
+M: Geçmiş zamanı **spent**'tir: ~~spended~~ denmez.
+B: We spend a lot on marketing every year. | Her yıl pazarlamaya çok harcıyoruz.
+B: I spent the morning answering emails. | Sabahı e-postalara cevap vererek geçirdim.
+Q: I spent two hours ______ the report. (write) | writing
+Q: How much do you spend ______ clothes? | on
+Q: We ______ the summer in Antalya. (geçmiş) | spent
+
+@grow|grow|büyümek; yetiştirmek|ɡroʊ|grou|grow – grew – grown (düzensiz)|growth (büyüme) · grown-up (yetişkin)
+D: Boyut, sayı ya da miktar olarak artmak, büyümektir. Bitki yetiştirmek ve "…hale gelmek" (*grow old*) anlamlarında da kullanılır.
+A: büyümek | The company is growing fast. | Şirket hızla büyüyor.
+A: yetiştirmek | My grandfather grows tomatoes. | Dedem domates yetiştiriyor.
+A: …hale gelmek | It's growing dark. | Hava kararıyor.
+C: grow **up** | büyümek (çocuk) | I grew up in İzmir. | İzmir'de büyüdüm.
+C: grow **fast** | hızlı büyümek | Children grow so fast. | Çocuklar çok hızlı büyüyor.
+C: grow **vegetables** | sebze yetiştirmek | We grow vegetables in our garden. | Bahçemizde sebze yetiştiriyoruz.
+C: grow **a beard** | sakal bırakmak | He's growing a beard. | Sakal bırakıyor.
+C: grow **old** | yaşlanmak | We grow old together. | Birlikte yaşlanıyoruz.
+C: grow **the business** | işi büyütmek | We want to grow the business abroad. | İşi yurt dışında büyütmek istiyoruz.
+C: grow **by** | oranında büyümek | Sales grew by 20%. | Satışlar %20 arttı.
+C: grow **tired of** | -den bıkmak | I grew tired of waiting. | Beklemekten bıktım.
+M: Geçmiş zamanı **grew**, V3 hali **grown**'dur: ~~growed~~ denmez.
+M: Çocukluk için **grow up**: ~~I grew in Ankara~~ yerine **I grew up in Ankara**.
+B: Our customer base grew by 30% this year. | Müşteri tabanımız bu yıl %30 büyüdü.
+B: We plan to grow the team next year. | Gelecek yıl ekibi büyütmeyi planlıyoruz.
+Q: I grew ______ in a small town. | up
+Q: Sales ______ by 10% last year. (geçmiş) | grew
+Q: He's growing a ______. (sakal) | beard
+
+@open|open|açmak; açılmak|ˈoʊpən|oupın|open – opened – opened|open (açık) · opening (açılış)
+D: Kapalı bir şeyi açmak ya da bir yerin hizmete başlamasıdır. Aynı zamanda "açık" anlamında sıfattır.
+C: open **the door** | kapıyı açmak | Can you open the door? | Kapıyı açar mısın?
+C: open **an account** | hesap açmak | I want to open a bank account. | Banka hesabı açmak istiyorum.
+C: open **a file** | dosya açmak | Open the file and check it. | Dosyayı aç ve kontrol et.
+C: open **at** | saatte açılmak | The shop opens at 9. | Dükkân 9'da açılıyor.
+C: open **a business** | iş yeri açmak | She opened a café last year. | Geçen yıl bir kafe açtı.
+C: open **your eyes** | gözlerini açmak | Open your eyes. | Gözlerini aç.
+C: open **up** | açılmak (duygusal) | He finally opened up to me. | Sonunda bana açıldı.
+C: open **the window** | pencereyi açmak | Can I open the window? | Pencereyi açabilir miyim?
+M: Işık ya da cihaz için **open** değil **turn on** kullanılır: ~~open the TV~~ yerine **turn on the TV**.
+M: "Açık" sıfatı **open**'dır: ~~The shop is opened~~ yerine **The shop is open**.
+B: We're opening a new office in Ankara. | Ankara'da yeni bir ofis açıyoruz.
+B: Please open the attachment and sign it. | Lütfen eki açıp imzalayın.
+Q: The museum ______ at 10 a.m. | opens
+Q: Can you turn ______ the TV? (open değil) | on
+Q: Is the shop ______ on Sunday? | open
+
+@walk|walk|yürümek|wɔːk|vok|walk – walked – walked|walk (yürüyüş) · walker (yürüyüşçü)
+D: Ayakla yürümektir. **go for a walk** "yürüyüşe çıkmak", **walk the dog** "köpeği gezdirmek" demektir. **l** okunmaz: /wɔːk/.
+C: walk **to work** | işe yürümek | I walk to work every day. | Her gün işe yürüyerek giderim.
+C: go for **a walk** | yürüyüşe çıkmak | Let's go for a walk. | Yürüyüşe çıkalım.
+C: walk **the dog** | köpeği gezdirmek | I walk the dog in the morning. | Sabahları köpeği gezdiririm.
+C: walk **home** | eve yürümek | We walked home after dinner. | Yemekten sonra eve yürüdük.
+C: walk **slowly** | yavaş yürümek | Walk slowly, please. | Lütfen yavaş yürüyün.
+C: walk **away** | çekip gitmek | He just walked away. | Öylece çekip gitti.
+C: walking **distance** | yürüme mesafesi | The hotel is within walking distance. | Otel yürüme mesafesinde.
+C: walk **someone through** | adım adım anlatmak | Let me walk you through the process. | Süreci size adım adım anlatayım.
+M: "Eve yürümek" **walk home**: ~~walk to home~~ denmez.
+M: **l** harfi okunmaz: "vok"; ~~valk~~ değil.
+B: Let me walk you through the new system. | Size yeni sistemi adım adım anlatayım.
+B: The office is a five-minute walk from the station. | Ofis istasyona beş dakika yürüme mesafesinde.
+Q: Let's go for a ______. | walk
+Q: I walk ______ every day. (eve) | home
+Q: Let me walk you ______ the steps. | through
+
+@win|win|kazanmak|wɪn|vin|win – won – won (düzensiz)|winner (kazanan) · win (galibiyet)
+D: Bir yarışmada, oyunda ya da savaşta kazanmak ya da ödül almaktır. Para "kazanmak" (çalışarak) için **earn** kullanılır.
+C: win **a game** | oyun kazanmak | We won the game! | Oyunu kazandık!
+C: win **a prize** | ödül kazanmak | She won first prize. | Birincilik ödülünü kazandı.
+C: win **the lottery** | piyango kazanmak | What would you do if you won the lottery? | Piyango çıksa ne yapardın?
+C: win **an award** | ödül almak | The film won three awards. | Film üç ödül aldı.
+C: win **a contract** | ihale/sözleşme kazanmak | We won a big contract. | Büyük bir sözleşme kazandık.
+C: win **an election** | seçim kazanmak | Who won the election? | Seçimi kim kazandı?
+C: win **customers** | müşteri kazanmak | Good service wins customers. | İyi hizmet müşteri kazandırır.
+C: win **easily** | kolayca kazanmak | They won easily. | Kolayca kazandılar.
+M: Çalışarak para kazanmak **earn**'dür: ~~I win 30.000 lira a month~~ yerine **I earn 30.000 lira a month**.
+M: Kişiyi yenmek **beat**'tir: ~~We won them~~ yerine **We beat them**.
+B: We won the contract against strong competition. | Güçlü rekabete rağmen sözleşmeyi kazandık.
+B: Our goal is to win new customers this year. | Bu yılki hedefimiz yeni müşteriler kazanmak.
+Q: Our team ______ the match yesterday. (geçmiş) | won
+Q: She ______ 40.000 lira a month. (çalışarak kazanır) | earns
+Q: We ______ them 3-0. (yendik) | beat
+
+@offer|offer|teklif etmek, sunmak|ˈɔːfər|ofır|offer – offered – offered|offer (teklif) · offering (sunulan ürün)
+D: Birine bir şey teklif etmek ya da sunmaktır. **offer to + fiil** "…-meyi teklif etmek" anlamındadır. İsim olarak "teklif, kampanya" demektir.
+C: offer **help** | yardım teklif etmek | He offered his help. | Yardım teklif etti.
+C: offer **to** | -meyi teklif etmek | She offered to drive me home. | Beni eve bırakmayı teklif etti.
+C: offer **a job** | iş teklif etmek | They offered me a job. | Bana iş teklif ettiler.
+C: offer **a discount** | indirim sunmak | We offer a 10% discount. | %10 indirim sunuyoruz.
+C: offer **a service** | hizmet sunmak | We offer free delivery. | Ücretsiz teslimat sunuyoruz.
+C: offer **a drink** | içecek ikram etmek | Can I offer you a drink? | Size bir içecek ikram edebilir miyim?
+C: offer **advice** | tavsiye vermek | Can I offer some advice? | Bir tavsiye verebilir miyim?
+C: **special** offer | özel kampanya | This is a special offer. | Bu özel bir kampanya.
+M: **offer** + kişi + şey: **offer him a job**; ~~offer to him a job~~ değil.
+M: **offer to** + fiil: ~~offered helping~~ değil, **offered to help**.
+B: We can offer you a better price for larger orders. | Büyük siparişler için size daha iyi bir fiyat sunabiliriz.
+B: They offered me the position and I accepted. | Bana pozisyonu teklif ettiler, ben de kabul ettim.
+Q: She offered ______ help me. | to
+Q: They ______ me a job last week. (geçmiş) | offered
+Q: Can I offer you a ______? (içecek) | drink
+
+@remember|remember|hatırlamak|rɪˈmembər|rimembır|remember – remembered – remembered|memory (hafıza, anı) · reminder (hatırlatıcı)
+D: Geçmişteki bir şeyi hatırlamak ya da yapılacak bir şeyi unutmamaktır. **remember to + fiil** "…-meyi unutmamak", **remember + -ing** "…-diğini hatırlamak" demektir.
+A: hatırlamak (geçmiş) | I remember meeting her. | Onunla tanıştığımı hatırlıyorum.
+A: unutmamak (gelecek) | Remember to call me. | Beni aramayı unutma.
+C: remember **a name** | ismi hatırlamak | I can't remember his name. | Adını hatırlayamıyorum.
+C: remember **to** | -meyi unutmamak | Remember to lock the door. | Kapıyı kilitlemeyi unutma.
+C: remember **clearly** | net hatırlamak | I remember it clearly. | Net hatırlıyorum.
+C: if I remember **correctly** | yanlış hatırlamıyorsam | If I remember correctly, it was Monday. | Yanlış hatırlamıyorsam pazartesiydi.
+C: remember **the day** | o günü hatırlamak | I remember the day we met. | Tanıştığımız günü hatırlıyorum.
+C: remember **a password** | şifreyi hatırlamak | I can't remember my password. | Şifremi hatırlayamıyorum.
+C: **as far as I** remember | hatırladığım kadarıyla | As far as I remember, he's from Bursa. | Hatırladığım kadarıyla Bursalı.
+C: remember **me to** | selamımı söyle | Remember me to your family. | Ailene selamımı söyle.
+M: **remember to** ile **remember -ing** farklıdır: *Remember to send it* (göndermeyi unutma) / *I remember sending it* (gönderdiğimi hatırlıyorum).
+M: Birine hatırlatmak **remind**'dır: ~~Remember me to call him~~ yerine **Remind me to call him**.
+B: Please remember to submit your report by Friday. | Lütfen raporunuzu cumaya kadar teslim etmeyi unutmayın.
+B: If I remember correctly, the deadline is next week. | Yanlış hatırlamıyorsam teslim tarihi gelecek hafta.
+Q: Remember ______ lock the door. | to
+Q: I remember ______ him at the party. (see) | seeing
+Q: ______ me to buy milk. (hatırlat) | Remind

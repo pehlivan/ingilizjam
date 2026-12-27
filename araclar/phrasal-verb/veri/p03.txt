@@ -1,0 +1,232 @@
+@dip-into|dip into|(birikimden) harcamak; göz gezdirmek|dip intu|dip into – dipped into – dipped into|Hayır: *dip into savings*|dip
+D: Birikmiş paradan ya da yedek bir kaynaktan bir miktar kullanmaktır. Bir kitaba göz gezdirmek anlamında da kullanılır.
+A: **(birikimden, yedekten) harcamak** | We had to dip into our savings. | Birikimimize el atmak zorunda kaldık.
+A: **(kitap) göz gezdirmek** | I dipped into the book on holiday. | Tatilde kitaba göz gezdirdim.
+N: Ayrılmaz; nesne **into**'dan sonra gelir: *dip into the budget*, *dip into it*.
+S: I don't want to **dip into** my savings. | Birikimime dokunmak istemiyorum.
+S: The company **dipped into** its reserves. | Şirket yedek fonlarını kullandı.
+S: We may have to **dip into** the emergency fund. | Acil durum fonunu kullanmak zorunda kalabiliriz.
+S: She **dipped into** her pocket and paid. | Elini cebine attı ve ödedi.
+S: Try not to **dip into** this money. | Bu paraya dokunmamaya çalış.
+S: I like to **dip into** poetry books. | Şiir kitaplarına göz gezdirmeyi severim.
+S: They **dipped into** the marketing budget for the event. | Etkinlik için pazarlama bütçesinden harcadılar.
+S: Have you **dipped into** your pension? | Emeklilik birikimini kullandın mı?
+M: Geçmiş zamanda **p** iki kez yazılır: **dipped** (~~diped~~ değil).
+M: ~~dip in my savings~~ yerine **dip into my savings**.
+R: cut-back | cut back | kısmak | We cut back on costs.
+R: set-aside | set aside | ayırmak | Set aside some money.
+B: We had to dip into our cash reserves to pay suppliers. | Tedarikçilere ödeme yapmak için nakit rezervlerimizi kullanmak zorunda kaldık.
+B: Let's not dip into next year's budget. | Gelecek yılın bütçesine dokunmayalım.
+Q: We had to dip ______ our savings. | into
+Q: She ______ into the fund last month. (geçmiş) | dipped
+Q: Don't dip into the emergency ______. (fon) | fund
+
+@draw-up|draw up|(belge, plan) hazırlamak|droo ap|draw up – drew up – drawn up (düzensiz)|Evet: *draw up a contract* / *draw a contract up*; zamirle **draw it up**|up
+D: Bir sözleşme, liste, plan ya da belge gibi resmi bir metni hazırlamak, düzenlemektir.
+A: **(belge, plan, liste) hazırlamak, düzenlemek** | Our lawyers will draw up the agreement. | Avukatlarımız sözleşmeyi hazırlayacak.
+A: **(araç) durmak, yanaşmak** | A taxi drew up outside. | Dışarıda bir taksi durdu.
+N: Ayrılabilir: *draw up a list* / *draw a list up*. Zamir ortaya girer: **draw it up**.
+S: Let's **draw up** a list of guests. | Bir misafir listesi hazırlayalım.
+S: The lawyer **drew up** the contract. | Avukat sözleşmeyi hazırladı.
+S: We need to **draw up** a plan for next year. | Gelecek yıl için bir plan hazırlamamız gerekiyor.
+S: Can you **draw up** a budget? | Bir bütçe hazırlayabilir misin?
+S: A new schedule has been **drawn up**. | Yeni bir program hazırlandı.
+S: I'll **draw** it **up** tonight. | Bu akşam hazırlarım.
+S: They **drew up** new rules for the office. | Ofis için yeni kurallar hazırladılar.
+S: A black car **drew up** in front of the house. | Evin önünde siyah bir araba durdu.
+M: Geçmiş zaman **drew up**, üçüncü hali **drawn up**: ~~drawed up~~ yok.
+M: **draw** (çizmek) ile karıştırmayın; **draw up** resim değil belge hazırlamaktır.
+R: lay-out | lay out | ayrıntılı açıklamak | She laid out the plan.
+R: map-out | map out | ayrıntılı planlamak | We mapped out the strategy.
+R: write-down | write down | not almak | Write it down.
+B: Could you draw up a proposal by Friday? | Cuma gününe kadar bir teklif hazırlayabilir misiniz?
+B: The contract was drawn up by our legal team. | Sözleşme hukuk ekibimiz tarafından hazırlandı.
+Q: Let's draw ______ a contract. | up
+Q: The plan was ______ up last week. (3. hal) | drawn
+Q: She ______ up a list of names. (geçmiş) | drew
+
+@drop-off|drop off|bırakmak; uyuyakalmak|drop of|drop off – dropped off – dropped off|Evet: *drop off the kids* / *drop the kids off*; zamirle **drop me off**|off|drop-off (bırakma noktası; düşüş)
+D: Birini ya da bir şeyi bir yere bırakmaktır. Günlük dilde "uyuyakalmak" ve "azalmak, düşmek" anlamları da vardır.
+A: **(birini, bir şeyi) bırakmak** | Can you drop me off at the station? | Beni istasyonda bırakabilir misin?
+A: **uyuyakalmak** | I dropped off in front of the TV. | Televizyonun karşısında uyuyakaldım.
+A: **azalmak, düşmek** | Sales dropped off in summer. | Yazın satışlar düştü.
+N: "Bırakmak" anlamında ayrılabilir: *drop off the package* / *drop the package off*. Zamir ortaya girer: **drop me off**.
+S: I **drop off** the kids at school every morning. | Her sabah çocukları okula bırakırım.
+S: Can you **drop off** this package at the post office? | Bu paketi postaneye bırakabilir misin?
+S: I'll **drop** you **off** on my way home. | Eve giderken seni bırakırım.
+S: She **dropped off** during the film. | Film sırasında uyuyakaldı.
+S: Where should I **drop off** the keys? | Anahtarları nereye bırakayım?
+S: Interest in the product **dropped off** quickly. | Ürüne olan ilgi hızla azaldı.
+S: Please **drop off** your documents at reception. | Lütfen belgelerinizi resepsiyona bırakın.
+S: The taxi **dropped** us **off** at the airport. | Taksi bizi havalimanına bıraktı.
+M: Zamir ortaya girer: ~~drop off me~~ değil, **drop me off**.
+M: Geçmiş zamanda **p** iki kez: **dropped off**.
+R: - | pick up | (birini) almak | I'll pick you up at 8.
+R: hand-over | hand over | teslim etmek | He handed over the keys.
+B: Please drop off the signed documents at our office. | Lütfen imzalı belgeleri ofisimize bırakın.
+B: Website traffic dropped off after the campaign ended. | Kampanya bittikten sonra site trafiği düştü.
+Q: Can you drop me ______ at the bank? | off
+Q: I'll drop ______ off later. (onu) | it
+Q: He ______ off on the sofa. (geçmiş, uyuyakaldı) | dropped
+
+@fall-through|fall through|suya düşmek, gerçekleşmemek|fool θruu|fall through – fell through – fallen through (düzensiz)|Hayır, nesne almaz|through
+D: Bir planın, anlaşmanın ya da işin son anda gerçekleşmemesi, suya düşmesidir.
+A: **(plan, anlaşma) suya düşmek, gerçekleşmemek** | The deal fell through at the last minute. | Anlaşma son dakikada suya düştü.
+N: Nesne almaz: *Our plans fell through.* Özne her zaman plan, anlaşma, iş gibi bir şeydir.
+S: Our holiday plans **fell through**. | Tatil planlarımız suya düştü.
+S: The sale of the house **fell through**. | Evin satışı gerçekleşmedi.
+S: If this deal **falls through**, we have a backup plan. | Bu anlaşma suya düşerse bir B planımız var.
+S: The project **fell through** due to lack of money. | Proje para yetersizliği yüzünden gerçekleşmedi.
+S: Why did the merger **fall through**? | Birleşme neden suya düştü?
+S: I hope this doesn't **fall through**. | Umarım bu suya düşmez.
+S: The job offer **fell through** at the last moment. | İş teklifi son anda suya düştü.
+S: All my plans have **fallen through**. | Bütün planlarım suya düştü.
+M: Geçmiş zaman **fell through**, üçüncü hali **fallen through**: ~~falled through~~ yok.
+M: Nesne almaz: ~~They fell through the deal~~ değil, **The deal fell through**.
+R: pull-off | pull off | (zor bir işi) başarmak | They pulled off the deal.
+R: call-off | call off | iptal etmek | They called off the deal.
+B: The partnership fell through because we couldn't agree on terms. | Şartlarda anlaşamadığımız için ortaklık gerçekleşmedi.
+B: If the contract falls through, we'll lose a major client. | Sözleşme suya düşerse büyük bir müşteri kaybederiz.
+Q: The deal fell ______ at the last minute. | through
+Q: Our plans ______ through. (geçmiş) | fell
+Q: The opposite of "fall through" is "pull ______". | off
+
+@figure-out|figure out|anlamak, çözmek, çıkarmak|figır aut|figure out – figured out – figured out|Evet: *figure out the answer* / *figure the answer out*; zamirle **figure it out**|out
+D: Düşünerek bir şeyi anlamak, bir sorunun çözümünü ya da cevabını bulmaktır.
+A: **anlamak, çözmek, bulmak** | I can't figure out how to fix this. | Bunu nasıl tamir edeceğimi çözemiyorum.
+N: Ayrılabilir: *figure out the problem* / *figure the problem out*. Zamir ortaya girer: **figure it out**. Soru kelimeleriyle çok kullanılır: *figure out what / how / why*.
+S: I finally **figured out** the answer. | Sonunda cevabı buldum.
+S: Can you **figure out** what's wrong with my computer? | Bilgisayarımın neyi var çözebilir misin?
+S: Don't worry, we'll **figure** it **out**. | Merak etme, çözeriz.
+S: I'm trying to **figure out** how this works. | Bunun nasıl çalıştığını anlamaya çalışıyorum.
+S: She couldn't **figure out** why he was angry. | Neden kızgın olduğunu anlayamadı.
+S: It took me a week to **figure** him **out**. | Onu çözmem bir hafta sürdü.
+S: Have you **figured out** where to go? | Nereye gideceğine karar verebildin mi?
+S: We need to **figure out** a better way. | Daha iyi bir yol bulmamız gerekiyor.
+M: Zamir ortaya girer: ~~figure out it~~ değil, **figure it out**.
+M: **figure** tek başına "rakam, şekil" demektir: *sales figures* (satış rakamları).
+R: work-out | work out | çözmek | We worked it out.
+R: find-out | find out | öğrenmek | I found out the truth.
+R: come-up-with | come up with | (fikir) bulmak | She came up with a plan.
+B: We need to figure out why sales are falling. | Satışların neden düştüğünü anlamamız gerekiyor.
+B: Let me figure out the costs and get back to you. | Maliyetleri hesaplayıp size döneyim.
+Q: I can't figure ______ this puzzle. | out
+Q: Don't worry, we'll figure ______ out. (onu) | it
+Q: Can you figure out ______ to open this box? | how
+
+@find-out|find out|öğrenmek, öğrenip anlamak|faynd aut|find out – found out – found out (düzensiz)|Evet: *find out the truth* / *find the truth out* (genellikle sona gelir); zamirle **find it out** nadir|out
+D: Bir bilgiyi öğrenmek, araştırarak ya da tesadüfen bir şeyi keşfetmektir. **learn**'den daha günlüktür.
+A: **öğrenmek, keşfetmek** | I just found out about the meeting. | Toplantıyı daha yeni öğrendim.
+N: Nesne genellikle **out**'tan sonra gelir: *find out the time*. Konu **about**, cümle **that / if / what** ile gelir: *find out about the job*, *find out if it's open*.
+S: How did you **find out**? | Nasıl öğrendin?
+S: I **found out** that she was leaving. | Gideceğini öğrendim.
+S: Can you **find out** what time the train leaves? | Trenin saat kaçta kalktığını öğrenebilir misin?
+S: We need to **find out** more about the product. | Ürün hakkında daha fazla bilgi edinmemiz gerekiyor.
+S: I'll **find out** and let you know. | Öğrenip sana haber veririm.
+S: His parents **found out** about the party. | Ailesi partiyi öğrendi.
+S: Let's **find out** if the shop is open. | Dükkânın açık olup olmadığını öğrenelim.
+S: You'll never **find out** the truth. | Gerçeği asla öğrenemeyeceksin.
+M: Geçmiş zaman **found out**: ~~finded out~~ yok.
+M: **find** (bulmak) bir nesneyi bulmak, **find out** bir bilgiyi öğrenmek içindir: *I found my keys. I found out the truth.*
+R: figure-out | figure out | çözmek | I figured it out.
+R: look-into | look into | araştırmak | We'll look into it.
+R: track-down | track down | izini bulmak | We tracked down the parcel.
+B: I'll find out who's responsible and call you back. | Kimin sorumlu olduğunu öğrenip sizi geri arayacağım.
+B: Customers can find out more on our website. | Müşteriler web sitemizden daha fazla bilgi edinebilir.
+Q: How did you find ______ about the job? | out
+Q: I ______ out the truth yesterday. (geçmiş) | found
+Q: Let's find out ______ the museum is open. | if
+
+@follow-through|follow through|sonuna kadar götürmek, sözünü tutmak|folou θruu|follow through – followed through – followed through|Hayır; plan **on / with** ile gelir|through|follow-through (sonuca ulaştırma)
+D: Başladığınız bir işi ya da verdiğiniz bir sözü sonuna kadar götürmek, yarım bırakmamaktır.
+A: **sonuna kadar götürmek, sözünü yerine getirmek** | He followed through on his promise. | Sözünü yerine getirdi.
+N: Nesne doğrudan gelmez; **on** ya da **with** kullanılır: *follow through on a plan*, *follow through with an idea*.
+S: It's easy to make plans, but hard to **follow through**. | Plan yapmak kolay ama sonuna kadar götürmek zor.
+S: She always **follows through** on her promises. | Verdiği sözleri hep tutar.
+S: Did they **follow through** with the changes? | Değişiklikleri hayata geçirdiler mi?
+S: You need to **follow through** on what you start. | Başladığın işi bitirmen gerekiyor.
+S: He never **follows through**. | Hiçbir işi sonuna kadar götürmez.
+S: We'll **follow through** with the plan. | Planı sonuna kadar uygulayacağız.
+S: Good leaders **follow through** on their decisions. | İyi liderler kararlarının arkasında durur.
+S: I hope you'll **follow through** this time. | Umarım bu sefer sonuna kadar gidersin.
+M: **follow through** (sonuna kadar götürmek) ile **follow up** (takip etmek) karıştırılır.
+M: ~~follow through the plan~~ yerine **follow through on / with the plan**.
+R: follow-up | follow up | takip etmek | I'll follow up next week.
+R: carry-out | carry out | uygulamak | We carried out the plan.
+B: Clients trust us because we follow through on our commitments. | Müşteriler bize güveniyor çünkü taahhütlerimizi yerine getiriyoruz.
+B: Ideas are worthless if you don't follow through. | Sonuna kadar götürmezseniz fikirlerin değeri yoktur.
+Q: He didn't follow ______ on his promise. | through
+Q: Will you follow through ______ the plan? | with
+Q: She always follows through ______ her promises. | on
+
+@follow-up|follow up|takip etmek; ardından gelmek|folou ap|follow up – followed up – followed up|Nesne **on** ya da **with** ile gelir: *follow up on the request*, *follow up with the client*|up|follow-up (takip; takip e-postası/toplantısı)
+D: Bir işin, talebin ya da görüşmenin devamını getirmek, gelişmeyi takip etmektir. İş e-postalarında en sık geçen phrasal verb'lerden biridir. **follow up on** da aynı anlamdadır.
+A: **(bir konuyu) takip etmek, peşini bırakmamak** | I'll follow up on your request. | Talebinizi takip edeceğim.
+A: **(kişiyle) tekrar iletişime geçmek** | I'll follow up with the client tomorrow. | Yarın müşteriyle tekrar görüşeceğim.
+A: **(bir şeyin) ardından getirmek** | She followed up the email with a call. | E-postanın ardından bir de telefon etti.
+N: Konu **on**, kişi **with** ile gelir: *follow up on the order*, *follow up with Ayşe*. Bir şeyin ardından gelmek anlamında ayrılabilir: *follow it up with a call*.
+S: I'm writing to **follow up on** our meeting. | Toplantımızın devamı olarak yazıyorum.
+S: Did you **follow up with** the supplier? | Tedarikçiyle tekrar görüştün mü?
+S: We'll **follow up** next week. | Gelecek hafta konuyu takip edeceğiz.
+S: Please **follow up on** this as soon as possible. | Lütfen bu konuyu en kısa sürede takip edin.
+S: The doctor wants to see me for a **follow-up**. | Doktor kontrol için beni görmek istiyor.
+S: She **followed up** her letter **with** a phone call. | Mektubunun ardından bir de telefon etti.
+S: Nobody **followed up on** my complaint. | Şikâyetimle kimse ilgilenmedi.
+S: I'll send a **follow-up** email tomorrow. | Yarın bir takip e-postası göndereceğim.
+M: Fiil iki kelime (**follow up**), isim tireli (**follow-up**): *a follow-up meeting*.
+M: **follow up** (takip etmek) ile **follow through** (sonuna kadar götürmek) karıştırılır.
+R: follow-through | follow through | sonuna kadar götürmek | He followed through on it.
+R: call-back | call back | geri aramak | I'll call you back.
+R: reach-out | reach out | iletişime geçmek | Feel free to reach out.
+B: I'm just following up on my email from last week. | Geçen haftaki e-postamla ilgili bilgi almak için yazıyorum.
+B: Let's schedule a follow-up meeting next Tuesday. | Gelecek salı bir takip toplantısı ayarlayalım.
+Q: I'm writing to follow up ______ our conversation. | on
+Q: I'll follow up ______ the client tomorrow. | with
+Q: Let's have a ______ meeting next week. (isim) | follow-up
+
+@get-along|get along|iyi geçinmek, anlaşmak|get ılong|get along – got along – got along (düzensiz)|Hayır; kişi **with** ile gelir|along
+D: Biriyle iyi geçinmek, iyi anlaşmaktır. İngiliz İngilizcesinde **get on (with)** da aynı anlamdadır.
+A: **iyi geçinmek, anlaşmak** | They get along well. | Birbirleriyle iyi geçiniyorlar.
+A: **idare etmek, ilerlemek** | How are you getting along with your English? | İngilizcen nasıl gidiyor?
+N: Nesne doğrudan gelmez; kişi **with** ile gelir: *get along with my boss*.
+S: I **get along** really well with my colleagues. | İş arkadaşlarımla çok iyi anlaşıyorum.
+S: Do you **get along** with your brother? | Kardeşinle iyi geçinir misin?
+S: They don't **get along**. | Birbirleriyle anlaşamıyorlar.
+S: She's easy to **get along** with. | Onunla anlaşmak kolay.
+S: Our cats **get along** fine. | Kedilerimiz iyi geçiniyor.
+S: We **got along** from the first day. | İlk günden anlaştık.
+S: How are you **getting along** in your new job? | Yeni işinde nasıl gidiyor?
+S: It's important to **get along** with your neighbours. | Komşularınla iyi geçinmek önemli.
+M: ~~get along my boss~~ değil, **get along with my boss**.
+M: "Kolay anlaşılan biri" için **easy to get along with** (sondaki **with** unutulmaz).
+R: team-up | team up | güçlerini birleştirmek | We teamed up with them.
+R: make-up | make up | barışmak | They made up after the fight.
+R: pull-together | pull together | el ele vermek | The team pulled together.
+B: It's important that the new manager gets along with the team. | Yeni müdürün ekiple iyi anlaşması önemli.
+B: Our two departments get along well. | İki departmanımız iyi anlaşıyor.
+Q: Do you get along ______ your boss? | with
+Q: She's very easy to get along ______. | with
+Q: They ______ along well last year. (geçmiş) | got
+
+@give-in|give in|pes etmek, boyun eğmek; teslim etmek|giv in|give in – gave in – given in (düzensiz)|"Pes etmek" anlamında nesne almaz; "teslim etmek" anlamında ayrılabilir: *give in your homework*|in
+D: Bir baskıya ya da isteğe daha fazla direnmeyip pes etmek, boyun eğmektir. İngiliz İngilizcesinde ödev ya da belge teslim etmek anlamı da vardır.
+A: **pes etmek, boyun eğmek** | She finally gave in. | Sonunda pes etti.
+A: **(ödev, belge) teslim etmek** | Please give in your forms. | Lütfen formlarınızı teslim edin.
+N: "Pes etmek" anlamında nesne almaz; neye boyun eğildiği **to** ile gelir: *give in to pressure*, *give in to their demands*.
+S: Don't **give in**! You can do it. | Pes etme! Yapabilirsin.
+S: The company **gave in** to the workers' demands. | Şirket işçilerin taleplerine boyun eğdi.
+S: My parents finally **gave in** and bought me a dog. | Ailem sonunda pes edip bana bir köpek aldı.
+S: I won't **give in** to pressure. | Baskıya boyun eğmeyeceğim.
+S: Please **give in** your homework by Friday. | Lütfen ödevlerinizi cuma gününe kadar teslim edin.
+S: He never **gives in** easily. | Kolay kolay pes etmez.
+S: I **gave in** to temptation and ate the cake. | Dayanamayıp pastayı yedim.
+S: Why did you **give in** so quickly? | Neden bu kadar çabuk pes ettin?
+M: ~~give in the pressure~~ değil, **give in to the pressure**.
+M: **give up** (vazgeçmek, bırakmak) ile benzer ama farklıdır: **give in** = karşı tarafa boyun eğmek.
+R: back-down | back down | geri adım atmak | They backed down.
+R: hold-out | hold out | direnmek | We're holding out for a better offer.
+B: We won't give in to unreasonable demands. | Makul olmayan taleplere boyun eğmeyeceğiz.
+B: After long negotiations, the supplier gave in on price. | Uzun görüşmelerden sonra tedarikçi fiyat konusunda pes etti.
+Q: Don't give ______! Keep trying. | in
+Q: The government gave in ______ public pressure. | to
+Q: She finally ______ in and said yes. (geçmiş) | gave

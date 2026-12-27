@@ -1,0 +1,278 @@
+@take-with-a-pinch-of-salt|take something with a pinch of salt|bir şeye temkinle yaklaşmak, tamamen inanmamak|teyk samting viz ı pinç ıv solt|bir tutam tuzla almak|ihtiyatla yaklaşmak, her söylenene inanmamak|günlük konuşma ve iş hayatı; Amerikan İngilizcesinde **with a grain of salt**
+D: Duyduğunuz bir bilgiye, habere ya da yoruma şüpheyle yaklaşmak, hepsinin doğru olmayabileceğini düşünmektir.
+O: Eski bir inanışa göre zehirli olabilecek yiyecekler bir tutam tuzla yenirse daha az zarar verirmiş. Yani "dikkatli tüket" demek.
+K: take + bir şey + with a pinch of salt | Take his advice with a pinch of salt. | Tavsiyesine ihtiyatla yaklaş.
+K: take it with a grain of salt (Amerikan) | I take online reviews with a grain of salt. | İnternetteki yorumlara temkinli yaklaşırım.
+S: **Take** what he says **with a pinch of salt**. | Söylediklerine ihtiyatla yaklaş.
+S: I **take** online reviews **with a pinch of salt**. | İnternetteki yorumlara temkinle bakarım.
+S: You should **take** these statistics **with a pinch of salt**. | Bu istatistiklere şüpheyle yaklaşmalısın.
+S: She tends to exaggerate, so **take it with a pinch of salt**. | Abartmaya meyillidir, o yüzden her dediğine inanma.
+S: News on social media should be **taken with a pinch of salt**. | Sosyal medyadaki haberlere temkinli yaklaşılmalı.
+S: I **took** his promises **with a pinch of salt**. | Verdiği sözlere pek inanmadım.
+S: **Take** my advice **with a pinch of salt**; I'm not an expert. | Tavsiyeme ihtiyatla yaklaş; uzman değilim.
+S: Experts say we should **take** the report **with a grain of salt**. | Uzmanlar rapora temkinle yaklaşmamız gerektiğini söylüyor.
+M: Nesne ortaya girer: **take it with a pinch of salt**.
+M: ~~with a pinch of sugar~~ gibi değiştirilmez; hep **salt**.
+R: - | not take something at face value | göründüğü gibi kabul etmemek | Don't take it at face value.
+R: - | too good to be true | gerçek olamayacak kadar iyi | That offer sounds too good to be true.
+B: Take the sales forecast with a pinch of salt; it's very optimistic. | Satış tahminine ihtiyatla yaklaşın; çok iyimser.
+B: We take unsolicited offers with a pinch of salt. | İstenmeden gelen tekliflere temkinle yaklaşırız.
+Q: Take it with a pinch of ______. | salt
+Q: Take it with a ______ of salt. | pinch
+Q: In American English: take it with a ______ of salt. | grain
+
+@feel-like-a-million-bucks|feel like a million bucks|kendini harika hissetmek|fiil layk ı milyın baks|kendini bir milyon dolar gibi hissetmek|turp gibi olmak, kendini dünyanın kralı gibi hissetmek|günlük konuşma; samimi
+D: Kendinizi çok iyi, sağlıklı, mutlu ya da çekici hissettiğinizde kullanılır. **look like a million bucks** ise "çok şık, harika görünmek" demektir.
+K: feel like a million bucks | I feel like a million bucks today. | Bugün kendimi harika hissediyorum.
+K: look like a million bucks | You look like a million bucks! | Harika görünüyorsun!
+K: make + kişi + feel like a million bucks | This dress makes me feel like a million bucks. | Bu elbise beni çok iyi hissettiriyor.
+S: After a good night's sleep, I **feel like a million bucks**. | İyi bir uykudan sonra kendimi turp gibi hissediyorum.
+S: You **look like a million bucks** in that suit. | O takım elbiseyle harika görünüyorsun.
+S: Her compliment made me **feel like a million bucks**. | İltifatı bana kendimi harika hissettirdi.
+S: I went to the gym and now I **feel like a million bucks**. | Spora gittim, şimdi kendimi dünyanın kralı gibi hissediyorum.
+S: She walked out of the salon **looking like a million bucks**. | Kuaförden harika görünerek çıktı.
+S: A holiday will make you **feel like a million bucks**. | Bir tatil seni yeniler.
+S: I don't **feel like a million bucks** today. | Bugün pek iyi hissetmiyorum.
+S: Getting the job made him **feel like a million bucks**. | İşi almak onu çok mutlu etti.
+M: **bucks** çoğuldur: ~~a million buck~~ denmez.
+M: Günlük ve samimi bir ifadedir; resmî yazıda kullanılmaz.
+R: under-the-weather | under the weather | (tam tersi) keyifsiz, rahatsız | I'm a bit under the weather.
+R: - | on top of the world | çok mutlu, havalarda | I'm on top of the world.
+B: Winning the award made the whole team feel like a million bucks. | Ödülü kazanmak bütün ekibi çok mutlu etti.
+B: You'll look like a million bucks at the gala. | Galada harika görüneceksin.
+Q: I feel like a million ______. | bucks
+Q: You look like a ______ bucks. | million
+Q: It made me ______ like a million bucks. | feel
+
+@miss-the-boat|miss the boat|fırsatı kaçırmak|mis dı bout|tekneyi kaçırmak|treni kaçırmak, fırsatı kaçırmak|günlük konuşma ve iş hayatı
+D: Bir fırsattan yararlanmak için çok geç kalmaktır. Türkçedeki "treni kaçırmak" deyimine çok yakındır.
+O: Gemi ya da tekne kalkmadan yetişemeyen yolcu, yolculuğu kaçırır.
+K: miss the boat | Hurry or you'll miss the boat. | Acele et yoksa fırsatı kaçırırsın.
+K: miss the boat on + bir şey | We missed the boat on that investment. | O yatırım fırsatını kaçırdık.
+S: If you don't apply today, you'll **miss the boat**. | Bugün başvurmazsan fırsatı kaçıracaksın.
+S: I **missed the boat** on cheap flights this year. | Bu yıl ucuz uçuşlar için treni kaçırdım.
+S: Many companies **missed the boat** on online shopping. | Birçok şirket online alışveriş trenini kaçırdı.
+S: Don't **miss the boat**; the offer ends on Friday. | Fırsatı kaçırma; teklif cuma bitiyor.
+S: I think we've **missed the boat**. | Sanırım treni kaçırdık.
+S: She **missed the boat** because she waited too long. | Çok beklediği için fırsatı kaçırdı.
+S: Buy now or you'll **miss the boat**. | Şimdi al yoksa fırsatı kaçırırsın.
+S: He **missed the boat** with that job offer. | O iş teklifinde treni kaçırdı.
+M: **the boat** sabittir: ~~miss a boat~~ deyim değildir.
+M: Ne kaçırıldığı **on** ile söylenir: **miss the boat on crypto**.
+R: - | miss out on | kaçırmak | Don't miss out on the sale.
+R: - | strike while the iron is hot | demir tavında dövülür | Strike while the iron is hot.
+B: If we don't launch this year, we'll miss the boat. | Bu yıl lansman yapmazsak fırsatı kaçıracağız.
+B: Competitors who missed the boat on mobile are struggling now. | Mobil trenini kaçıran rakipler şimdi zorlanıyor.
+Q: Hurry or you'll miss the ______. | boat
+Q: We ______ the boat on that deal. (miss, geçmiş) | missed
+Q: I missed the boat ______ cheap tickets. | on
+
+@a-dime-a-dozen|a dime a dozen|çok yaygın, sıradan, değersiz|ı daym ı dazın|düzinesi bir dime (10 sent)|sokakta bulunur, dünya kadar var, sıradan|günlük konuşma; İngiliz İngilizcesinde **ten a penny** de denir
+D: Çok yaygın, kolay bulunan ve bu yüzden özel bir değeri olmayan şeyler için kullanılır. İngiliz İngilizcesindeki karşılığı **ten a penny**'dir ve aynı anlama gelir.
+O: Amerika'da bir zamanlar yumurta ve elma gibi ucuz ürünler düzinesi bir dime'a (10 sent) satılırdı. **ten a penny** de "bir penny'ye on tane" demektir.
+K: be a dime a dozen | Cafés are a dime a dozen here. | Burada kafe dünya kadar var.
+K: be ten a penny (İngiliz) | Good ideas are ten a penny. | İyi fikir sokakta bulunur.
+S: Coffee shops are **a dime a dozen** in this city. | Bu şehirde kafe dünya kadar.
+S: Ideas are **a dime a dozen**; action is rare. | Fikir çok, harekete geçen az.
+S: Cheap phones are **a dime a dozen** these days. | Bugünlerde ucuz telefon sokakta bulunur.
+S: Good teachers are not **a dime a dozen**. | İyi öğretmen her yerde bulunmaz.
+S: In London, sandwich shops are **ten a penny**. | Londra'da sandviççi dünya kadar.
+S: Singers like him are **a dime a dozen**. | Onun gibi şarkıcılar sıradan.
+S: Online courses are **a dime a dozen**, but good ones are rare. | Online kurs çok ama iyisi az.
+S: Diet tips are **ten a penny** on the internet. | İnternette diyet tavsiyesi dünya kadar.
+M: **a** iki kez gelir: ~~dime a dozen~~ değil, **a dime a dozen**.
+M: Çoğul özneyle de tekil kalır: **They are a dime a dozen.**
+R: - | common as muck | (İngiliz, samimi) çok sıradan | These stones are common as muck.
+R: - | run-of-the-mill | sıradan | It was a run-of-the-mill hotel.
+B: Marketing agencies are a dime a dozen, so we need to stand out. | Pazarlama ajansı dünya kadar, bu yüzden öne çıkmamız lazım.
+B: Skilled engineers are not a dime a dozen. | Yetenekli mühendis her yerde bulunmaz.
+Q: Cafés are a dime a ______ here. | dozen
+Q: They are a ______ a dozen. | dime
+Q: (İngiliz) Good ideas are ten a ______. | penny
+
+@in-the-red|in the red / in the black|zararda olmak / kârda olmak|in dı red / in dı blek|kırmızıda / siyahta|zarar etmek, eksiye düşmek / kâr etmek, artıda olmak|iş hayatı, finans ve haber dili
+D: **in the red** bir şirketin ya da hesabın zararda, borçta, eksi bakiyede olması demektir. Tersi **in the black**: kârda, artıda olmak.
+O: Muhasebeciler eskiden zararları kırmızı, kârları siyah mürekkeple yazardı.
+K: be in the red | The company is in the red. | Şirket zararda.
+K: be back in the black | We're back in the black. | Yeniden kâra geçtik.
+K: go into the red | My account went into the red. | Hesabım eksiye düştü.
+S: The company has been **in the red** for two years. | Şirket iki yıldır zararda.
+S: My bank account is **in the red** again. | Banka hesabım yine eksiye düştü.
+S: We finally got back **in the black** this quarter. | Bu çeyrekte nihayet yeniden kâra geçtik.
+S: The airline went **into the red** during the crisis. | Havayolu kriz sırasında zarara geçti.
+S: If sales don't improve, we'll be **in the red**. | Satışlar düzelmezse zarar edeceğiz.
+S: The shop is **in the black** for the first time. | Dükkân ilk kez kâra geçti.
+S: Don't let your account go **into the red**. | Hesabının eksiye düşmesine izin verme.
+S: Most startups are **in the red** for the first few years. | Çoğu girişim ilk birkaç yıl zarar eder.
+M: **the** unutulmaz: ~~in red~~ değil, **in the red**.
+M: Hareket bildirirken **into** kullanılır: **go into the red**.
+R: break-the-bank | break the bank | çok pahalıya patlamak | This won't break the bank.
+R: - | break even | başa baş noktasına gelmek | We broke even last year.
+B: The project is in the red, so we need to cut costs. | Proje zararda, masrafları kısmamız lazım.
+B: The new strategy helped us get back in the black. | Yeni strateji yeniden kâra geçmemize yardım etti.
+Q: The company is in the ______. (zararda) | red
+Q: We're back in the ______. (kârda) | black
+Q: My account went ______ the red. | into
+
+@the-elephant-in-the-room|the elephant in the room|herkesin bildiği ama kimsenin konuşmak istemediği büyük sorun|di elıfınt in dı ruum|odadaki fil|herkesin bildiği ama dile getirilmeyen sorun, ortadaki fil|günlük konuşma ve iş hayatı
+D: Çok açık ve önemli olduğu halde, rahatsız edici olduğu için kimsenin söz etmediği sorun ya da konudur. Odada bir fil olsa herkes görür ama kimse ondan bahsetmezse tuhaf olur.
+K: the elephant in the room | Let's talk about the elephant in the room. | Ortadaki fili konuşalım.
+K: address the elephant in the room | We need to address the elephant in the room. | Herkesin bildiği o sorunu ele almalıyız.
+K: ignore the elephant in the room | Stop ignoring the elephant in the room. | Ortadaki sorunu görmezden gelmeyi bırak.
+S: Let's talk about **the elephant in the room**: the budget. | Herkesin aklındaki konuyu konuşalım: bütçe.
+S: His drinking was **the elephant in the room**. | İçki sorunu herkesin bildiği ama konuşmadığı konuydu.
+S: Nobody mentioned **the elephant in the room**. | Kimse ortadaki fili dile getirmedi.
+S: We need to address **the elephant in the room**. | Ortadaki sorunu ele almamız gerek.
+S: The price increase is **the elephant in the room**. | Zam herkesin bildiği ama konuşulmayan konu.
+S: She finally mentioned **the elephant in the room**. | Sonunda herkesin kaçındığı konuyu açtı.
+S: There's **an elephant in the room** we have to discuss. | Konuşmamız gereken, herkesin bildiği bir sorun var.
+S: Ignoring **the elephant in the room** won't help. | Ortadaki sorunu görmezden gelmek işe yaramaz.
+M: Genelde **the** ile kullanılır; ~~an elephant in a room~~ deyimsel değildir.
+M: Fil gerçek değildir; sadece "büyük, belli ama konuşulmayan sorun" anlamındadır.
+R: beat-around-the-bush | beat around the bush | lafı dolandırmak | Stop beating around the bush.
+R: - | sweep under the rug | halının altına süpürmek | They swept the problem under the rug.
+B: Let's address the elephant in the room: our sales are falling. | Ortadaki fili konuşalım: satışlarımız düşüyor.
+B: The layoffs were the elephant in the room at the meeting. | İşten çıkarmalar toplantıda herkesin bildiği ama konuşmadığı konuydu.
+Q: Let's talk about the ______ in the room. | elephant
+Q: The elephant in the ______. | room
+Q: We need to ______ the elephant in the room. (ele almak) | address
+
+@break-the-bank|break the bank|çok pahalıya patlamak, bütçeyi sarsmak|breyk dı benk|bankayı kırmak|cebi yakmak, bütçeyi sarsmak|günlük konuşma; çoğunlukla olumsuz: **won't break the bank**
+D: Bir şeyin çok pahalı olup bütün paranızı götürmesidir. Çoğunlukla olumsuz cümlede kullanılır: **It won't break the bank** (Cebini yakmaz, uygun fiyatlı).
+O: Kumarhanelerden gelir. Bir oyuncu kasadaki (bank) bütün parayı kazanırsa "bankayı kırmış" olurdu.
+K: won't break the bank | A coffee won't break the bank. | Bir kahve cebini yakmaz.
+K: without breaking the bank | Travel without breaking the bank. | Bütçeni sarsmadan seyahat et.
+S: This phone is good and it won't **break the bank**. | Bu telefon iyi ve cebini yakmaz.
+S: You can eat well without **breaking the bank**. | Bütçeni sarsmadan iyi beslenebilirsin.
+S: A small holiday won't **break the bank**. | Küçük bir tatil cebini yakmaz.
+S: Buying a new car would **break the bank**. | Yeni araba almak bütçemizi sarsar.
+S: Here are ten gift ideas that won't **break the bank**. | İşte cebinizi yakmayacak on hediye fikri.
+S: The wedding **broke the bank**. | Düğün bütçeyi alt üst etti.
+S: Let's find a hotel that doesn't **break the bank**. | Cebimizi yakmayacak bir otel bulalım.
+S: It's possible to decorate without **breaking the bank**. | Bütçeni sarsmadan dekorasyon yapmak mümkün.
+M: **the bank** sabittir: ~~break a bank~~ denmez.
+M: Edattan sonra **-ing**: **without breaking the bank**.
+R: cost-an-arm-and-a-leg | cost an arm and a leg | ateş pahası olmak | It costs an arm and a leg.
+R: in-the-red | in the red | zararda olmak | We're in the red.
+B: We can improve the website without breaking the bank. | Bütçeyi sarsmadan web sitesini geliştirebiliriz.
+B: A small marketing test won't break the bank. | Küçük bir pazarlama testi bütçemizi sarsmaz.
+Q: It won't break the ______. | bank
+Q: Travel without ______ the bank. (break) | breaking
+Q: The wedding ______ the bank. (break, geçmiş) | broke
+
+@by-the-skin-of-your-teeth|by the skin of your teeth|kıl payı, son anda|bay dı skin ıv yor tiits|dişlerinin derisiyle|kıl payı, son anda, ucu ucuna|günlük konuşma
+D: Bir şeyi çok az bir farkla, neredeyse başaramayacakken başarmak ya da tehlikeden son anda kurtulmaktır. İyelik değişir: **by the skin of my / his / her teeth**.
+O: İncil'deki Eyüp kitabından gelir: "Dişlerimin derisiyle kurtuldum." Dişin derisi yoktur; yani kurtuluş payı neredeyse sıfırdır.
+K: by the skin of + iyelik + teeth | I passed by the skin of my teeth. | Sınavı kıl payı geçtim.
+K: escape by the skin of + iyelik + teeth | They escaped by the skin of their teeth. | Son anda kurtuldular.
+S: I passed the exam **by the skin of my teeth**. | Sınavı kıl payı geçtim.
+S: We caught the train **by the skin of our teeth**. | Trene son anda yetiştik.
+S: He escaped the fire **by the skin of his teeth**. | Yangından kıl payı kurtuldu.
+S: The team won **by the skin of their teeth**. | Takım ucu ucuna kazandı.
+S: She made the deadline **by the skin of her teeth**. | Teslim tarihine son anda yetişti.
+S: We avoided the accident **by the skin of our teeth**. | Kazadan kıl payı kurtulduk.
+S: I got the last ticket **by the skin of my teeth**. | Son bileti ucu ucuna aldım.
+S: The company survived the crisis **by the skin of its teeth**. | Şirket krizi kıl payı atlattı.
+M: İyelik özneye uyar: **I ... my teeth**, **she ... her teeth**.
+M: **teeth** çoğuldur: ~~skin of my tooth~~ denmez.
+R: - | just in time | tam zamanında | We arrived just in time.
+R: - | a close call | kıl payı atlatılan tehlike | That was a close call!
+B: We met the deadline by the skin of our teeth. | Teslim tarihine kıl payı yetiştik.
+B: The company avoided bankruptcy by the skin of its teeth. | Şirket iflastan kıl payı kurtuldu.
+Q: I passed by the skin of my ______. | teeth
+Q: By the ______ of my teeth. | skin
+Q: She made it by the skin of ______ teeth. | her
+
+@hit-the-sack|hit the sack / hit the hay|yatmak, uyumaya gitmek|hit dı sek / hit dı hey|çuvala vurmak / samana vurmak|yatağa girmek, kafayı vurup yatmak|günlük konuşma; samimi
+D: Yatmaya, uyumaya gitmek demektir. İki hali de aynı anlama gelir: **hit the sack** ve **hit the hay**. Genelde yorgunken söylenir.
+O: Eskiden yataklar saman doldurulmuş çuvallardan yapılırdı. Yatmak, çuvala ya da samana "vurmak" demekti.
+K: hit the sack | I'm going to hit the sack. | Ben yatıyorum.
+K: hit the hay | Time to hit the hay. | Yatma vakti.
+K: hit the sack early | I hit the sack early last night. | Dün gece erken yattım.
+S: I'm exhausted. I'm going to **hit the sack**. | Çok yorgunum. Yatmaya gidiyorum.
+S: It's midnight; time to **hit the hay**. | Gece yarısı oldu; yatma vakti.
+S: I **hit the sack** at 10 last night. | Dün gece 10'da yattım.
+S: Let's **hit the sack**; we have an early flight. | Yatalım; erken uçağımız var.
+S: She **hit the hay** right after dinner. | Akşam yemeğinden hemen sonra yattı.
+S: You should **hit the sack** early tonight. | Bu gece erken yatmalısın.
+S: After the long drive, we **hit the sack** immediately. | Uzun yolculuktan sonra hemen yattık.
+S: I can't **hit the sack** until I finish this. | Bunu bitirmeden yatamam.
+M: Geçmiş zamanı da **hit**'tir: ~~hitted~~ denmez.
+M: Samimidir; resmî ortamda **go to bed** tercih edilir.
+R: out-like-a-light | out like a light | anında uyuyakalmak | I was out like a light.
+R: call-it-a-day | call it a day | paydos etmek | Let's call it a day.
+B: I'm going to hit the sack; we have a big meeting tomorrow. | Ben yatıyorum; yarın büyük bir toplantımız var.
+B: After the conference dinner, most of us hit the hay early. | Konferans yemeğinden sonra çoğumuz erkenden yattık.
+Q: I'm going to hit the ______. | sack
+Q: Time to hit the ______. (saman) | hay
+Q: I ______ the sack at ten. (hit, geçmiş) | hit
+
+@on-the-ball|on the ball|uyanık, işini bilen, her şeyden haberdar|on dı bool|topun üstünde|uyanık, tetikte, işinin ehli|günlük konuşma ve iş hayatı; övgü bildirir
+D: Hızlı düşünen, olup biteni takip eden ve işini zamanında, iyi yapan biri için kullanılır. *She's really on the ball* = Çok uyanık, işini biliyor.
+O: Spordan gelir. Topu gözünden kaçırmayan oyuncu oyunun içindedir.
+K: be on the ball | She's really on the ball. | Gerçekten çok uyanık.
+K: keep on the ball | You need to keep on the ball. | Tetikte olman gerekiyor.
+S: Our new assistant is really **on the ball**. | Yeni asistanımız gerçekten çok uyanık.
+S: You have to be **on the ball** in this job. | Bu işte tetikte olmalısın.
+S: He wasn't **on the ball** today; he forgot the meeting. | Bugün dalgındı; toplantıyı unuttu.
+S: Thanks for sending it so fast. You're **on the ball**! | Bu kadar hızlı gönderdiğin için sağ ol. Çok uyanıksın!
+S: The kids are very **on the ball** in the mornings. | Çocuklar sabahları çok canlı ve dikkatli.
+S: I'm not very **on the ball** before my coffee. | Kahvemi içmeden pek kendimde değilim.
+S: You need to stay **on the ball** to catch these errors. | Bu hataları yakalamak için tetikte olmalısın.
+S: The support team was very **on the ball**. | Destek ekibi çok hızlı ve ilgiliydi.
+M: **the** unutulmaz: ~~on ball~~ değil.
+M: Kişi için kullanılır; ~~The computer is on the ball~~ pek doğal değildir.
+R: sharp-as-a-tack | sharp as a tack | çok zeki | She's sharp as a tack.
+R: - | on top of things | her şeye hâkim | He's always on top of things.
+B: Our accountant is really on the ball; she spotted the error immediately. | Muhasebecimiz çok uyanık; hatayı hemen fark etti.
+B: We need someone on the ball to manage the launch. | Lansmanı yönetecek uyanık birine ihtiyacımız var.
+Q: She's really on the ______. | ball
+Q: You have to be ______ the ball. | on
+Q: He wasn't on ______ ball today. | the
+
+@the-last-straw|the last straw|bardağı taşıran son damla|dı laast stroo|son saman çöpü|bardağı taşıran son damla|günlük konuşma ve iş hayatı
+D: Zaten uzun süredir biriken sorunlara eklenen ve sonunda sabrınızı tüketen küçük olaydır. Türkçedeki "bardağı taşıran son damla" ile birebir aynıdır.
+O: Atasözünden gelir: **the straw that broke the camel's back** (devenin belini kıran saman çöpü). Deve ağır yükü taşır ama son eklenen hafif bir saman çöpü bile belini kırabilir.
+K: the last straw | That was the last straw. | Bu bardağı taşıran son damlaydı.
+K: the final straw | The final straw was his lie. | Son damla onun yalanıydı.
+K: the straw that broke the camel's back | It was the straw that broke the camel's back. | Bardağı taşıran son damla oydu.
+S: Being late again was **the last straw**. | Yine geç kalması bardağı taşıran son damlaydı.
+S: When he lied to me, that was **the last straw**. | Bana yalan söylediğinde, o son damla oldu.
+S: The new tax was **the last straw** for many small businesses. | Yeni vergi birçok küçük işletme için son damla oldu.
+S: This is **the last straw**! I'm leaving. | Bu kadarı da fazla! Gidiyorum.
+S: The broken heater was **the final straw**. | Bozuk kalorifer son damla oldu.
+S: Her rude email was **the last straw**. | Kaba e-postası bardağı taşırdı.
+S: The price increase was **the last straw** for customers. | Zam müşteriler için son damlaydı.
+S: I've had enough. This is **the last straw**. | Yeter artık. Bardak taştı.
+M: **the** ile kullanılır: ~~a last straw~~ denmez.
+M: **straw** burada "saman çöpü"dür, pipet değil.
+R: - | the final nail in the coffin | tabuttaki son çivi | It was the final nail in the coffin.
+R: hit-the-roof | hit the roof | tepesi atmak | He hit the roof.
+B: Another missed deadline was the last straw, so we changed suppliers. | Kaçırılan bir teslim tarihi daha son damla oldu ve tedarikçiyi değiştirdik.
+B: The software crash during the demo was the final straw. | Demo sırasında yazılımın çökmesi son damla oldu.
+Q: That was the last ______. | straw
+Q: That was the ______ straw. (son) | last
+Q: The straw that broke the ______'s back. | camel
+
+@make-matters-worse|to make matters worse|üstüne üstlük, durum daha da kötüleşsin diye|tu meyk metırz vörs|durumu daha kötü yapmak için|üstüne üstlük, yetmezmiş gibi, bir de üstüne|günlük konuşma, hikâye anlatma ve haber dili
+D: Kötü bir durumu anlatırken, durumu daha da kötüleştiren bir şey eklemek için kullanılır. Genelde cümlenin başında, virgülle gelir.
+K: To make matters worse, ... | To make matters worse, it started raining. | Üstüne üstlük yağmur başladı.
+K: make matters worse (fiil olarak) | Don't make matters worse. | Durumu daha da kötüleştirme.
+K: What made matters worse was ... | What made matters worse was the delay. | Durumu daha da kötüleştiren şey gecikmeydi.
+S: I missed the bus, and **to make matters worse**, it started raining. | Otobüsü kaçırdım, üstüne üstlük yağmur başladı.
+S: My phone died. **To make matters worse**, I had no cash. | Telefonumun şarjı bitti. Yetmezmiş gibi nakit param da yoktu.
+S: Shouting will only **make matters worse**. | Bağırmak durumu daha da kötüleştirir.
+S: **To make matters worse**, the hotel lost our booking. | Bir de üstüne otel rezervasyonumuzu kaybetti.
+S: Don't **make matters worse** by lying. | Yalan söyleyerek durumu daha da kötüleştirme.
+S: The flight was late, and **to make matters worse**, my bag didn't arrive. | Uçuş gecikti, üstüne üstlük bavulum gelmedi.
+S: His comments **made matters worse**. | Yorumları durumu daha da kötüleştirdi.
+S: **To make matters worse**, the printer broke. | Yetmezmiş gibi yazıcı da bozuldu.
+M: **matters** çoğuldur: ~~to make matter worse~~ denmez.
+M: Karşılaştırma **worse**'tür: ~~more bad~~ değil.
+R: - | on top of that | üstelik | On top of that, it was expensive.
+R: the-last-straw | the last straw | bardağı taşıran son damla | That was the last straw.
+B: Sales dropped, and to make matters worse, two key clients left. | Satışlar düştü, üstüne üstlük iki önemli müşteri ayrıldı.
+B: Ignoring customer complaints will only make matters worse. | Müşteri şikâyetlerini görmezden gelmek durumu daha da kötüleştirir.
+Q: To make matters ______, it started raining. | worse
+Q: To make ______ worse, I lost my keys. | matters
+Q: Don't ______ matters worse. | make

@@ -1,0 +1,224 @@
+@lead-a-double-life|lead a double life|gizli, ikinci bir hayat sürmek|liid ı dabıl layf|çift hayat sürmek|iki ayrı hayat yaşamak, çift hayat sürmek|günlük konuşma, haber ve dizi-film dili
+D: Çevrenizdekilerin bilmediği, gizli ikinci bir hayat yaşamaktır. Genelde sır, yalan ya da gizli bir ilişki içerir ama esprili şekilde de kullanılabilir.
+K: lead a double life | He led a double life for years. | Yıllarca çift hayat sürdü.
+K: live a double life | She was living a double life. | İki ayrı hayat yaşıyordu.
+S: Nobody knew he was **leading a double life**. | Çift hayat sürdüğünü kimse bilmiyordu.
+S: The spy **led a double life** for ten years. | Casus on yıl boyunca iki ayrı hayat yaşadı.
+S: She **led a double life** as a teacher and a rock singer. | Hem öğretmen hem de rock şarkıcısı olarak iki ayrı hayat yaşadı.
+S: The film is about a man who **leads a double life**. | Film çift hayat süren bir adamı anlatıyor.
+S: I couldn't **lead a double life**; I'm a terrible liar. | Çift hayat süremem; çok kötü yalan söylerim.
+S: He was **living a double life** with two families. | İki ailesiyle çift hayat sürüyordu.
+S: By day an accountant, by night a DJ, he **leads a double life**. | Gündüz muhasebeci, gece DJ; iki ayrı hayat yaşıyor.
+S: The truth came out: she had been **leading a double life**. | Gerçek ortaya çıktı: çift hayat sürüyormuş.
+M: Geçmiş zamanı **led**'dir: ~~leaded~~ denmez.
+M: **a double life** sabittir: ~~lead double lives~~ yalnızca çoğul öznede.
+R: a-snake-in-the-grass | a snake in the grass | sinsi kişi | He's a snake in the grass.
+R: wear-your-heart-on-your-sleeve | wear your heart on your sleeve | (tam tersi) duygularını açıkça göstermek | She wears her heart on her sleeve.
+B: Many freelancers lead a double life with a day job and a side business. | Birçok serbest çalışan, gündüz işi ve yan işiyle iki ayrı hayat yaşıyor.
+B: The fraud case revealed that the manager had led a double life. | Dolandırıcılık davası müdürün çift hayat sürdüğünü ortaya çıkardı.
+Q: He led a double ______. | life
+Q: She ______ a double life. (lead, geçmiş) | led
+Q: Lead a ______ life. | double
+
+@spread-like-wildfire|spread like wildfire|(haber, söylenti) çok hızlı yayılmak|spred layk vayldfayır|orman yangını gibi yayılmak|kulaktan kulağa yayılmak, yangın gibi yayılmak, bir anda duyulmak|günlük konuşma ve haber dili
+D: Bir haberin, dedikodunun, modanın ya da hastalığın çok kısa sürede ve kontrolsüzce yayılmasıdır. Sosyal medya çağında çok sık kullanılır.
+O: Kuru otların arasındaki bir orman yangını rüzgârla çok hızlı yayılır ve durdurmak zordur.
+K: spread like wildfire | The news spread like wildfire. | Haber bir anda yayıldı.
+K: + isim + spread like wildfire on/through + yer | The video spread like wildfire on social media. | Video sosyal medyada yangın gibi yayıldı.
+S: The news **spread like wildfire**. | Haber bir anda yayıldı.
+S: The rumour **spread like wildfire** through the school. | Söylenti okulda kulaktan kulağa yayıldı.
+S: Her video **spread like wildfire** online. | Videosu internette yangın gibi yayıldı.
+S: The new trend is **spreading like wildfire**. | Yeni akım hızla yayılıyor.
+S: Gossip **spreads like wildfire** in small towns. | Küçük kasabalarda dedikodu bir anda yayılır.
+S: The song **spread like wildfire** on TikTok. | Şarkı TikTok'ta yangın gibi yayıldı.
+S: When the shop announced the sale, the news **spread like wildfire**. | Mağaza indirimi duyurunca haber bir anda yayıldı.
+S: The virus **spread like wildfire** in the city. | Virüs şehirde hızla yayıldı.
+M: **spread** düzensizdir; geçmişi de **spread**'dir: ~~spreaded~~ denmez.
+M: **wildfire** tek kelimedir ve **a** almaz: ~~like a wildfire~~ yerine **like wildfire**.
+R: - | go viral | viral olmak | The post went viral.
+R: let-the-cat-out-of-the-bag | let the cat out of the bag | sırrı ağzından kaçırmak | Someone let the cat out of the bag.
+B: News of the price cut spread like wildfire among customers. | İndirim haberi müşteriler arasında bir anda yayıldı.
+B: Bad reviews can spread like wildfire, so respond quickly. | Kötü yorumlar bir anda yayılabilir, bu yüzden hızlı yanıt verin.
+Q: The news spread like ______. | wildfire
+Q: It ______ like wildfire. (spread, geçmiş) | spread
+Q: Spread ______ wildfire. | like
+
+@hit-the-roof|hit the roof|çok sinirlenmek, tepesi atmak|hit dı ruuf|tavana vurmak|tepesi atmak, küplere binmek, tavana sıçramak|günlük konuşma; samimi
+D: Aniden ve çok fazla öfkelenmektir. Genelde birinin yaptığı bir şeyi öğrenince verilen tepkiyi anlatır. **hit the ceiling** da aynı anlama gelir.
+O: Öfkeden yerinden fırlayan birinin kafasını tavana çarpacak kadar zıpladığı hayal edilir.
+K: hit the roof | Dad will hit the roof. | Babamın tepesi atacak.
+K: hit the roof when + olay | She hit the roof when she saw the bill. | Faturayı görünce küplere bindi.
+S: My mum **hit the roof** when she saw my grades. | Notlarımı görünce annemin tepesi attı.
+S: If the boss finds out, he'll **hit the roof**. | Patron öğrenirse küplere biner.
+S: Dad **hit the roof** when I scratched the car. | Arabayı çizince babamın tepesi attı.
+S: She'll **hit the roof** if you're late again. | Yine geç kalırsan çok sinirlenecek.
+S: The customers **hit the roof** over the price increase. | Müşteriler zam yüzünden küplere bindi.
+S: Don't tell him yet; he'll **hit the roof**. | Ona daha söyleme; tepesi atar.
+S: My neighbour **hit the roof** about the noise. | Komşum gürültü yüzünden çok sinirlendi.
+S: Prices **hit the roof** last year. | Geçen yıl fiyatlar tavan yaptı. (başka anlam: fiyatların fırlaması)
+M: Geçmiş zamanı da **hit**'tir.
+M: Fiyatlar için **go through the roof** daha yaygındır: *Prices went through the roof.*
+R: bent-out-of-shape | bent out of shape | boş yere sinirlenmek | Don't get bent out of shape.
+R: - | lose your temper | kendini kaybetmek | He lost his temper.
+B: The client hit the roof when the shipment was delayed again. | Sevkiyat yine gecikince müşterinin tepesi attı.
+B: Energy prices have gone through the roof this year. | Enerji fiyatları bu yıl tavan yaptı.
+Q: Dad will hit the ______. | roof
+Q: She ______ the roof yesterday. (hit, geçmiş) | hit
+Q: Prices went ______ the roof. | through
+
+@when-all-is-said-and-done|when all is said and done|her şey düşünüldüğünde, sonuçta|ven ool iz sed ınd dan|her şey söylenip yapıldığında|sonuçta, ne olursa olsun, eninde sonunda, sözün özü|günlük konuşma ve iş hayatı
+D: Bir konunun bütün yönleri düşünüldükten sonra ulaşılan asıl sonucu, en önemli noktayı vurgulamak için kullanılır. Genelde cümlenin başında gelir.
+K: When all is said and done, ... | When all is said and done, family comes first. | Sonuçta aile her şeyden önce gelir.
+K: ..., when all is said and done. | It was a good year, when all is said and done. | Her şey düşünüldüğünde iyi bir yıldı.
+S: **When all is said and done**, health is what matters. | Sonuçta önemli olan sağlık.
+S: **When all is said and done**, he's still my brother. | Ne olursa olsun, o hâlâ benim kardeşim.
+S: It was a hard trip, but **when all is said and done**, I loved it. | Zor bir yolculuktu ama sonuçta bayıldım.
+S: **When all is said and done**, we did our best. | Sözün özü, elimizden geleni yaptık.
+S: **When all is said and done**, money isn't everything. | Eninde sonunda para her şey değil.
+S: She's a good manager, **when all is said and done**. | Her şey düşünüldüğünde iyi bir yönetici.
+S: **When all is said and done**, the customer decides. | Sonuçta kararı müşteri verir.
+S: **When all is said and done**, you have to be happy. | Sonuçta mutlu olman lazım.
+M: Fiil **is**'tir: ~~when all are said and done~~ denmez.
+M: Sıra sabittir: **said and done** (~~done and said~~ değil).
+R: - | at the end of the day | günün sonunda, sonuçta | At the end of the day, it's your choice.
+R: - | all things considered | her şey göz önüne alındığında | All things considered, it went well.
+B: When all is said and done, our clients care about results. | Sonuçta müşterilerimiz sonuca bakar.
+B: When all is said and done, it was a profitable year. | Her şey düşünüldüğünde kârlı bir yıldı.
+Q: When all is said and ______. | done
+Q: When all is ______ and done. | said
+Q: When all ______ said and done. | is
+
+@out-like-a-light|out like a light|anında ve derin bir uykuya dalmak|aut layk ı layt|bir ışık gibi sönmüş|yatar yatmaz uyumak, ölü gibi uyumak, sızmak|günlük konuşma; samimi
+D: Çok yorgun olduğunuz için yatağa girer girmez hemen ve derin bir uykuya dalmaktır. **go out like a light** şeklinde de kullanılır.
+O: Düğmeye basınca ışığın birden sönmesi gibi, kişi de bir anda uykuya dalar.
+K: be out like a light | I was out like a light. | Yatar yatmaz uyumuşum.
+K: go out like a light | The kids went out like a light. | Çocuklar anında uyuyakaldı.
+S: I was so tired that I was **out like a light**. | O kadar yorgundum ki anında uyuyakaldım.
+S: The baby went **out like a light** after the bath. | Bebek banyodan sonra hemen uyudu.
+S: As soon as my head hit the pillow, I was **out like a light**. | Başımı yastığa koyar koymaz uyumuşum.
+S: After the long hike, we were **out like a light**. | Uzun yürüyüşten sonra ölü gibi uyuduk.
+S: He sat on the sofa and was **out like a light**. | Kanepeye oturdu ve hemen sızdı.
+S: The kids will be **out like a light** tonight. | Çocuklar bu gece yatar yatmaz uyur.
+S: I watched ten minutes of the film and then I was **out like a light**. | Filmin on dakikasını izledim, sonra uyuyakalmışım.
+S: She was **out like a light** on the plane. | Uçakta hemen uyuyakaldı.
+M: **a** unutulmaz: ~~out like light~~ değil.
+M: Bayılma anlamında da kullanılabilir; bağlama dikkat edin.
+R: hit-the-sack | hit the sack | yatmaya gitmek | I'm going to hit the sack.
+R: - | sleep like a log | kütük gibi uyumak | I slept like a log.
+B: After the three-day conference, I was out like a light. | Üç günlük konferanstan sonra yatar yatmaz uyudum.
+B: Jet lag hit me and I was out like a light at 8 p.m. | Jet lag beni çarptı ve akşam sekizde sızdım.
+Q: I was out like a ______. | light
+Q: I was ______ like a light. | out
+Q: The kids ______ out like a light. (go, geçmiş) | went
+
+@as-poor-as-a-church-mouse|as poor as a church mouse|çok yoksul, beş parasız|ez puır ez ı çörç maus|kilise faresi kadar yoksul|cami faresi gibi, beş parasız, çok fakir|günlük konuşma; esprili
+D: Hiç parası olmayan, çok yoksul biri için kullanılır. Türkçedeki "cami faresi gibi" ifadesiyle aynı mantıktadır. Esprili şekilde öğrenciler ve ay sonunu bekleyenler için de söylenir.
+O: Eskiden kiliselerde yemek saklanmazdı. Bu yüzden kilisede yaşayan bir fare yiyecek bulamaz ve hep aç kalırdı.
+K: (as) poor as a church mouse | He's as poor as a church mouse. | Beş parasız.
+K: be as poor as church mice | They were as poor as church mice. | Cami faresi gibi yoksuldular.
+S: When I was a student, I was **as poor as a church mouse**. | Öğrenciyken beş parasızdım.
+S: They were **as poor as church mice**, but very happy. | Çok yoksuldular ama çok mutluydular.
+S: I can't go on holiday; I'm **as poor as a church mouse**. | Tatile gidemem; cebimde beş kuruş yok.
+S: My grandparents were **as poor as church mice** after the war. | Büyükannemle büyükbabam savaştan sonra çok yoksuldu.
+S: He started **as poor as a church mouse** and became a millionaire. | Beş parasız başladı ve milyoner oldu.
+S: At the end of the month, I'm **as poor as a church mouse**. | Ay sonunda cami faresine dönüyorum.
+S: The artist lived **as poor as a church mouse**. | Sanatçı çok yoksul yaşadı.
+S: Don't ask me for money. I'm **poor as a church mouse**. | Benden para isteme. Beş parasızım.
+M: Çoğulu **church mice**'tır: ~~church mouses~~ denmez.
+M: Başta **as** olabilir ya da düşebilir.
+R: - | broke | meteliksiz | I'm broke until payday.
+R: - | strapped for cash | parası sıkışık | We're a bit strapped for cash.
+B: Many founders are as poor as church mice in the first years. | Birçok kurucu ilk yıllarda beş parasızdır.
+B: We started the company as poor as church mice. | Şirketi beş parasız kurduk.
+Q: As poor as a church ______. | mouse
+Q: As ______ as a church mouse. | poor
+Q: They were as poor as church ______. (çoğul) | mice
+
+@wrap-your-head-around|wrap your head around something|karmaşık bir şeyi anlamak, kavramak|rep yor hed ıraund samting|kafanı bir şeyin etrafına sarmak|kafası almak, aklı ermek, idrak etmek|günlük konuşma; çoğunlukla olumsuz: **I can't wrap my head around it.**
+D: Zor, karmaşık ya da şaşırtıcı bir fikri, durumu anlamak ve kabul etmektir. Genelde "bir türlü kafam almıyor" anlamında olumsuz kullanılır.
+K: wrap your head around + bir şey | I can't wrap my head around this. | Bu kafamın almıyor.
+K: get your head around + bir şey (İngiliz) | I can't get my head around the new rules. | Yeni kuralları bir türlü kavrayamıyorum.
+S: I can't **wrap my head around** these tax rules. | Bu vergi kurallarını bir türlü kavrayamıyorum.
+S: It took me a while to **wrap my head around** the idea. | Fikri kavramam biraz zaman aldı.
+S: She still can't **wrap her head around** what happened. | Olanlara hâlâ aklı ermiyor.
+S: **Wrap your head around** this: the universe is still growing. | Şunu bir düşün: evren hâlâ genişliyor.
+S: Quantum physics is hard to **wrap your head around**. | Kuantum fiziğini kavramak zor.
+S: I'm trying to **wrap my head around** the new software. | Yeni yazılımı anlamaya çalışıyorum.
+S: He couldn't **wrap his head around** losing the match. | Maçı kaybettiğini bir türlü kabullenemedi.
+S: Once you **wrap your head around** the basics, it's easy. | Temelleri kavradıktan sonra kolay.
+M: İyelik özneye uyar: **wrap my / her / his head around**.
+M: **around** unutulmaz: ~~wrap my head this~~ olmaz.
+R: its-not-rocket-science | it's not rocket science | o kadar zor değil | It's not rocket science.
+R: - | make sense of | anlamlandırmak | I can't make sense of it.
+B: It took the team a week to wrap their heads around the new system. | Ekibin yeni sistemi kavraması bir hafta sürdü.
+B: Let me explain the pricing so you can wrap your head around it. | Fiyatlandırmayı açıklayayım ki kafanızda netleşsin.
+Q: I can't wrap my ______ around it. | head
+Q: Wrap your head ______ this. | around
+Q: She can't wrap ______ head around it. (onun) | her
+
+@have-bigger-fish-to-fry|have bigger fish to fry|ilgilenilecek daha önemli işleri olmak|hev bigır fiş tu fray|kızartacak daha büyük balıkları olmak|daha önemli işleri olmak, uğraşacak daha büyük dertleri olmak|günlük konuşma ve iş hayatı
+D: Önemsiz bir konuyla uğraşmak istemediğinizi, çünkü ilgilenmeniz gereken daha önemli işler olduğunu söylemenin yoludur. **other fish to fry** da denir.
+K: have bigger fish to fry | I have bigger fish to fry. | Benim daha önemli işlerim var.
+K: have other fish to fry | Sorry, I have other fish to fry. | Kusura bakma, başka işlerim var.
+S: I don't care about the gossip; I **have bigger fish to fry**. | Dedikoduyla ilgilenmiyorum; daha önemli işlerim var.
+S: Forget the small mistakes. We **have bigger fish to fry**. | Küçük hataları boş ver. Uğraşacak daha büyük işlerimiz var.
+S: The police **had bigger fish to fry** than a parking ticket. | Polisin park cezasından daha önemli işleri vardı.
+S: She ignored his comment because she **had bigger fish to fry**. | Daha önemli işleri olduğu için yorumunu görmezden geldi.
+S: I'd help, but I **have other fish to fry** today. | Yardım ederdim ama bugün başka işlerim var.
+S: Don't worry about the colour of the logo; we **have bigger fish to fry**. | Logonun rengini kafana takma; daha önemli işlerimiz var.
+S: The government **has bigger fish to fry** right now. | Hükümetin şu an daha büyük dertleri var.
+S: He **had bigger fish to fry** than arguing with me. | Benimle tartışmaktan daha önemli işleri vardı.
+M: **fish** burada çoğul anlamdadır ama **-es** almaz: ~~bigger fishes~~ denmez.
+M: **fry** (kızartmak) fiilinin **to** ile kullanımına dikkat: **fish to fry**.
+R: - | have a lot on your plate | çok işi olmak | I have a lot on my plate.
+R: a-storm-in-a-teacup | a storm in a teacup | bir bardak suda fırtına | It's a storm in a teacup.
+B: Let's not argue about the font; we have bigger fish to fry. | Yazı tipi için tartışmayalım; daha önemli işlerimiz var.
+B: The CEO has bigger fish to fry than approving small expenses. | Genel müdürün küçük harcamaları onaylamaktan daha önemli işleri var.
+Q: I have bigger fish to ______. | fry
+Q: I have bigger ______ to fry. | fish
+Q: I have ______ fish to fry. (başka) | other
+
+@not-miss-a-beat|not miss a beat|hiç duraksamadan, aksamadan devam etmek|nat mis ı biit|bir vuruşu bile kaçırmamak|istifini bozmamak, hiç aksatmadan devam etmek, hemen toparlanmak|günlük konuşma ve iş hayatı
+D: Bir kesinti, sürpriz ya da sorun karşısında hiç duraksamadan, hiç şaşırmadan işine devam etmektir. Genelde **didn't miss a beat** şeklinde geçmiş zamanla kullanılır.
+O: Müzikten gelir. Usta bir davulcu bir şey olsa bile tek bir vuruşu kaçırmadan ritmi sürdürür.
+K: not miss a beat | She didn't miss a beat. | İstifini hiç bozmadı.
+K: without missing a beat | He answered without missing a beat. | Hiç duraksamadan cevap verdi.
+S: The phone rang, but the speaker **didn't miss a beat**. | Telefon çaldı ama konuşmacı istifini bozmadı.
+S: She answered the tough question **without missing a beat**. | Zor soruyu hiç duraksamadan cevapladı.
+S: After the holiday, he went back to work and **didn't miss a beat**. | Tatilden sonra işe döndü ve hiç aksatmadan devam etti.
+S: The power went off, but the band **didn't miss a beat**. | Elektrik kesildi ama grup hiç durmadı.
+S: Our new manager **didn't miss a beat** on her first day. | Yeni müdürümüz ilk gününde hiç bocalamadı.
+S: He switched to English **without missing a beat**. | Hiç duraksamadan İngilizceye geçti.
+S: The company **didn't miss a beat** during the move. | Şirket taşınma sırasında hiç aksamadı.
+S: Even with a broken arm, she **didn't miss a beat**. | Kolu kırık olmasına rağmen hiç aksatmadı.
+M: Genelde olumsuz ya da **without + -ing** ile kullanılır: **without missing a beat**.
+M: **beat** tekildir ve **a** ile gelir.
+R: hang-in-there | hang in there | dayan, pes etme | Hang in there.
+R: on-the-ball | on the ball | uyanık, işini bilen | She's really on the ball.
+B: The support team didn't miss a beat during the system upgrade. | Destek ekibi sistem güncellemesi sırasında hiç aksamadı.
+B: She handled the client's questions without missing a beat. | Müşterinin sorularını hiç duraksamadan yanıtladı.
+Q: She didn't miss a ______. | beat
+Q: He answered without ______ a beat. (miss) | missing
+Q: She didn't ______ a beat. | miss
+
+@cross-that-bridge-when-you-come-to-it|cross that bridge when you come to it|bir sorunu ancak gerçekten ortaya çıkınca düşünmek|kros dät bric ven yu kam tu it|o köprüye geldiğinde geçmek|o köprüye gelince geçeriz, şimdiden dert etme, gün doğmadan neler doğar|günlük konuşma ve iş hayatı; genelde **We'll cross that bridge when we come to it.**
+D: Henüz olmamış, belki hiç olmayacak bir sorun için şimdiden endişelenmemek gerektiğini söyler. Sorun ortaya çıkarsa o zaman çözülür.
+K: We'll cross that bridge when we come to it. | "What if it rains?" "We'll cross that bridge when we come to it." | "Ya yağmur yağarsa?" "O köprüye gelince geçeriz."
+K: cross that bridge when + özne + get to it | Let's cross that bridge when we get to it. | O zaman gelince düşünürüz.
+S: "What if they say no?" "**We'll cross that bridge when we come to it.**" | "Ya hayır derlerse?" "O köprüye gelince geçeriz."
+S: Don't worry about next year. **Cross that bridge when you come to it.** | Gelecek yılı dert etme. Zamanı gelince düşünürsün.
+S: I might need a visa, but **I'll cross that bridge when I come to it**. | Vize gerekebilir ama zamanı gelince bakarım.
+S: Let's finish this first and **cross that bridge when we get to it**. | Önce bunu bitirelim, o konuyu zamanı gelince düşünürüz.
+S: "How will we pay for university?" "**We'll cross that bridge when we come to it.**" | "Üniversiteyi nasıl ödeyeceğiz?" "Zamanı gelince düşünürüz."
+S: My mum always says, "**Cross that bridge when you come to it.**" | Annem hep "Gün doğmadan neler doğar" der.
+S: There may be problems, but **we'll cross that bridge when we come to it**. | Sorunlar olabilir ama zamanı gelince hallederiz.
+S: I prefer to **cross that bridge when I come to it**. | Ben sorunu ortaya çıkınca düşünmeyi tercih ederim.
+M: **that bridge** sabittir: ~~cross the bridge~~ deyimsel değildir.
+M: Zaman cümlesinde gelecek zaman kullanılmaz: ~~when we will come to it~~ değil, **when we come to it**.
+R: dont-count-your-chickens | don't count your chickens before they hatch | erken sevinme | Don't count your chickens.
+R: kick-the-can-down-the-road | kick the can down the road | sorunu ertelemek | They kicked the can down the road.
+B: If the client asks for changes, we'll cross that bridge when we come to it. | Müşteri değişiklik isterse zamanı gelince hallederiz.
+B: Budget cuts are possible, but let's cross that bridge when we get to it. | Bütçe kesintisi olabilir ama o konuyu zamanı gelince düşünelim.
+Q: We'll cross that ______ when we come to it. | bridge
+Q: We'll ______ that bridge when we come to it. | cross
+Q: We'll cross that bridge when we ______ to it. | come

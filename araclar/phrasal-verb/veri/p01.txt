@@ -1,0 +1,230 @@
+@add-up|add up|toplamak; mantıklı gelmek|ed ap|add up – added up – added up|Evet: *add up the numbers* / *add the numbers up*; zamirle **add them up**|up
+D: Sayıları toplamak demektir. Olumsuz cümlede **doesn't add up** "bir şey mantıklı gelmiyor, tutmuyor" anlamında çok kullanılır.
+A: **toplamak** | Can you add up these numbers? | Bu sayıları toplayabilir misin?
+A: **mantıklı gelmek, tutarlı olmak** | His story doesn't add up. | Hikâyesi tutmuyor.
+A: **(zamanla) birikmek** | Small costs add up. | Küçük masraflar birikir.
+N: Toplamak anlamında nesne alır ve ayrılabilir: *add the bill up*, *add it up*.
+N: "Mantıklı gelmek" ve "birikmek" anlamlarında nesne almaz: *It doesn't add up.*
+S: Let's **add up** the costs. | Masrafları toplayalım.
+S: The numbers don't **add up**. | Rakamlar tutmuyor.
+S: Something about this story doesn't **add up**. | Bu hikâyede bir şey tutmuyor.
+S: Did you **add** them **up** correctly? | Onları doğru topladın mı?
+S: A few euros a day soon **adds up**. | Günde birkaç euro kısa sürede birikir.
+S: When you **add up** all the hours, it's a lot. | Bütün saatleri toplayınca çok ediyor.
+S: It all **adds up** now. | Şimdi her şey yerine oturdu.
+S: **Add up** your score at the end. | Sonunda puanını topla.
+M: ~~add it up the numbers~~ gibi çift nesne olmaz: **add up the numbers** ya da **add them up**.
+M: **add up to** bir toplam vermek demektir: *The bill adds up to 500 TL.*
+R: work-out | work out | hesaplamak, çözmek | Can you work out the total?
+R: figure-out | figure out | anlamak, çözmek | I can't figure it out.
+B: The figures in the report don't add up; please check them again. | Rapordaki rakamlar tutmuyor; lütfen tekrar kontrol edin.
+B: Small savings add up over a year. | Küçük tasarruflar bir yılda birikir.
+Q: Can you add ______ these figures for me? | up
+Q: His excuse doesn't add ______. | up
+Q: The total adds up ______ 300 dollars. | to
+
+@back-down|back down|geri adım atmak|bek daun|back down – backed down – backed down|Hayır, nesne almaz; konu **on** ya da **from** ile gelir|down
+D: Bir tartışmada ya da anlaşmazlıkta iddiasından vazgeçip geri adım atmaktır.
+A: **geri adım atmak, iddiadan vazgeçmek** | They refused to back down. | Geri adım atmayı reddettiler.
+N: Nesne almaz: *He backed down.* Neden geri adım atıldığı **on** ya da **from** ile söylenir: *back down on the price*, *back down from the fight*.
+S: Neither side will **back down**. | İki taraf da geri adım atmayacak.
+S: The company **backed down** on the price increase. | Şirket zamdan vazgeçti.
+S: I'm not going to **back down** this time. | Bu sefer geri adım atmayacağım.
+S: She never **backs down** from a challenge. | Bir meydan okumadan asla geri çekilmez.
+S: The government was forced to **back down**. | Hükümet geri adım atmak zorunda kaldı.
+S: Why did you **back down**? | Neden geri adım attın?
+S: He **backed down** after a long argument. | Uzun bir tartışmadan sonra geri adım attı.
+S: Don't **back down** if you're right. | Haklıysan geri adım atma.
+M: ~~back down the decision~~ değil, **back down on the decision**.
+M: **back up** (desteklemek) ile karıştırmayın; anlamları farklı.
+R: give-in | give in | pes etmek, boyun eğmek | She finally gave in.
+R: hold-out | hold out | direnmek | They're holding out for more money.
+B: The supplier backed down and agreed to our terms. | Tedarikçi geri adım attı ve şartlarımızı kabul etti.
+B: We won't back down on quality. | Kalite konusunda geri adım atmayacağız.
+Q: The union refused to back ______. | down
+Q: They backed down ______ their demands. | on
+Q: I won't back down ______ this fight. | from
+
+@back-up|back up|desteklemek; yedeklemek|bek ap|back up – backed up – backed up|Evet: *back up your files* / *back your files up*; zamirle **back me up**|up|backup (yedek, destek)
+D: Birini bir konuda desteklemek, bir iddiayı kanıtla güçlendirmek ya da bilgisayardaki dosyaları yedeklemektir.
+A: **desteklemek, arka çıkmak** | Can you back me up in the meeting? | Toplantıda bana arka çıkar mısın?
+A: **(kanıtla) desteklemek** | Back up your ideas with data. | Fikirlerini verilerle destekle.
+A: **yedeklemek** | Always back up your files. | Dosyalarını her zaman yedekle.
+N: Ayrılabilir: *back up the data* / *back the data up*. Zamir ortaya girer: **back me up**, **back it up**.
+S: Thanks for **backing** me **up**. | Bana arka çıktığın için teşekkürler.
+S: Do you have any evidence to **back up** your claim? | İddianı destekleyecek kanıtın var mı?
+S: I **back up** my phone every week. | Telefonumu her hafta yedeklerim.
+S: My team always **backs** me **up**. | Ekibim her zaman beni destekler.
+S: Did you **back up** the files before the update? | Güncellemeden önce dosyaları yedekledin mi?
+S: The research **backs up** our theory. | Araştırma teorimizi destekliyor.
+S: I'll **back** you **up** if they ask. | Sorarlarsa sana destek olurum.
+S: We need a **backup** plan. | Bir B planına ihtiyacımız var.
+M: Zamir ortaya girer: ~~back up me~~ değil, **back me up**.
+M: Fiil iki kelime (**back up**), isim tek kelime (**backup**): *Do you have a backup?*
+R: step-in | step in | araya girmek | The manager stepped in.
+R: pitch-in | pitch in | yardıma koşmak | Everyone pitched in.
+B: Please back up all project files to the shared drive. | Lütfen tüm proje dosyalarını ortak sürücüye yedekleyin.
+B: Our proposal is backed up by market research. | Teklifimiz pazar araştırmasıyla destekleniyor.
+Q: Will you back me ______ if the boss disagrees? | up
+Q: Don't forget to back ______ up. (dosyaları, zamir) | them
+Q: We need a ______ in case the server fails. (isim) | backup
+
+@branch-out|branch out|yeni alanlara açılmak|brenç aut|branch out – branched out – branched out|Hayır, nesne almaz; yeni alan **into** ile gelir|out
+D: Ağacın dal salması gibi, bir şirketin ya da kişinin yeni bir alana, pazara ya da işe açılmasıdır.
+A: **yeni alanlara açılmak, faaliyet alanını genişletmek** | The company is branching out into e-commerce. | Şirket e-ticarete açılıyor.
+N: Nesne almaz: *We want to branch out.* Yeni alan **into** ile gelir: *branch out into tourism*.
+S: The bakery **branched out** into catering. | Fırın catering işine açıldı.
+S: We're planning to **branch out** next year. | Gelecek yıl yeni alanlara açılmayı planlıyoruz.
+S: After ten years as a teacher, she **branched out** into writing. | On yıl öğretmenlik yaptıktan sonra yazarlığa da başladı.
+S: It's risky to **branch out** too fast. | Çok hızlı yeni alanlara açılmak risklidir.
+S: Have you thought about **branching out**? | Faaliyet alanını genişletmeyi düşündün mü?
+S: The band **branched out** into jazz. | Grup caza da yöneldi.
+S: Small businesses often **branch out** online. | Küçük işletmeler genellikle internete açılır.
+S: Why don't you **branch out** a bit? | Neden biraz farklı şeyler denemiyorsun?
+M: ~~branch out to e-commerce~~ yerine **branch out into e-commerce**.
+M: **branch** tek başına "şube" demektir: *We opened a new branch.*
+R: scale-up | scale up | büyütmek | We're scaling up production.
+R: build-up | build up | geliştirmek, büyütmek | We need to build up our client base.
+B: We're branching out into the European market. | Avrupa pazarına açılıyoruz.
+B: Branching out helped the company reduce its risk. | Yeni alanlara açılmak şirketin riskini azaltmasına yardımcı oldu.
+Q: The company is branching ______ into furniture. | out
+Q: They branched out ______ online sales. | into
+Q: We opened a new ______ in Izmir. (şube) | branch
+
+@break-down|break down|bozulmak; parçalara ayırmak; yıkılmak|breyk daun|break down – broke down – broken down (düzensiz)|Evet (parçalara ayırmak anlamında): *break down the problem* / *break it down*|down|breakdown (arıza, döküm; sinir krizi)
+D: Bir makinenin bozulması, bir şeyin daha küçük parçalara ayrılarak incelenmesi ya da bir kişinin duygusal olarak yıkılmasıdır.
+A: **bozulmak, arıza yapmak** | My car broke down on the motorway. | Arabam otoyolda bozuldu.
+A: **parçalara ayırmak, ayrıntılı incelemek** | Let's break down the problem. | Sorunu parçalara ayıralım.
+A: **(görüşme) çıkmaza girmek / (duygusal olarak) yıkılmak** | The talks broke down. | Görüşmeler çıkmaza girdi.
+N: "Bozulmak" anlamında nesne almaz: *The printer broke down.*
+N: "Parçalara ayırmak" anlamında ayrılabilir: *break the costs down*, **break it down**.
+S: The bus **broke down** on the way to work. | Otobüs işe giderken bozuldu.
+S: Can you **break down** the costs for me? | Maliyetleri benim için kalem kalem ayırabilir misin?
+S: Let's **break** it **down** into smaller steps. | Bunu daha küçük adımlara bölelim.
+S: Negotiations **broke down** last night. | Müzakereler dün gece çıkmaza girdi.
+S: She **broke down** in tears. | Gözyaşlarına boğuldu.
+S: The washing machine has **broken down** again. | Çamaşır makinesi yine bozuldu.
+S: Here's a **breakdown** of the budget. | İşte bütçenin dökümü.
+S: If we **break down** the task, it's easier. | Görevi parçalara ayırırsak daha kolay olur.
+M: Geçmiş zaman **broke down**, üçüncü hali **broken down**: ~~breaked down~~ yok.
+M: Fiil iki kelime (**break down**), isim tek kelime (**breakdown**).
+R: sort-out | sort out | çözmek, düzene sokmak | We need to sort this out.
+R: figure-out | figure out | çözmek | I can't figure it out.
+B: Could you send me a breakdown of the costs? | Bana maliyetlerin dökümünü gönderebilir misiniz?
+B: Let's break the project down into three phases. | Projeyi üç aşamaya bölelim.
+Q: My car broke ______ again. | down
+Q: Let's break the problem ______ into parts. | down
+Q: Please send me a ______ of the costs. (isim) | breakdown
+
+@bring-about|bring about|neden olmak, yol açmak|bring ıbaut|bring about – brought about – brought about (düzensiz)|Genelde ayrılmaz: *bring about change*|about
+D: Bir değişikliğe ya da sonuca neden olmak, bir şeyin olmasını sağlamaktır. Resmi bir ifadedir.
+A: **neden olmak, yol açmak, sağlamak** | The new policy brought about big changes. | Yeni politika büyük değişikliklere yol açtı.
+N: Nesne genellikle **about**'tan sonra gelir: *bring about change*. Zamirle ayrılabilir ama nadirdir: *What brought it about?*
+S: Technology has **brought about** huge changes in education. | Teknoloji eğitimde büyük değişikliklere yol açtı.
+S: What **brought about** this decision? | Bu karara ne yol açtı?
+S: The war **brought about** a lot of suffering. | Savaş büyük acılara neden oldu.
+S: We want to **bring about** real change. | Gerçek bir değişim sağlamak istiyoruz.
+S: The new manager **brought about** a better atmosphere. | Yeni müdür daha iyi bir atmosfer sağladı.
+S: Stress can **bring about** health problems. | Stres sağlık sorunlarına yol açabilir.
+S: Small steps can **bring about** big results. | Küçük adımlar büyük sonuçlar doğurabilir.
+S: How can we **bring about** peace? | Barışı nasıl sağlayabiliriz?
+M: **bring up** (konuyu açmak) ile karıştırmayın: *bring about* = neden olmak.
+M: Günlük dilde **cause** ya da **lead to** daha yaygındır: *It led to big changes.*
+R: turn-out | turn out | sonuçlanmak | It turned out well.
+R: carry-out | carry out | yürütmek, gerçekleştirmek | We carried out a survey.
+B: The merger brought about several changes in management. | Birleşme yönetimde birkaç değişikliğe yol açtı.
+B: Digital tools have brought about a big increase in productivity. | Dijital araçlar verimlilikte büyük bir artış sağladı.
+Q: What brought ______ the change? | about
+Q: The new law ______ about many problems. (geçmiş) | brought
+Q: Technology brings ______ new opportunities. | about
+
+@bring-up|bring up|(konu) açmak; büyütmek|bring ap|bring up – brought up – brought up (düzensiz)|Evet: *bring up the topic* / *bring the topic up*; zamirle **bring it up**|up|upbringing (yetiştirilme)
+D: Bir konuyu açmak, gündeme getirmek ya da bir çocuğu büyütmektir.
+A: **(konuyu) açmak, gündeme getirmek** | She brought up an interesting point. | İlginç bir konu açtı.
+A: **(çocuk) büyütmek, yetiştirmek** | I was brought up in Izmir. | İzmir'de büyüdüm.
+N: Ayrılabilir: *bring up the issue* / *bring the issue up*. Zamir ortaya girer: **bring it up**.
+S: Don't **bring up** politics at dinner. | Akşam yemeğinde siyaset konusunu açma.
+S: I'll **bring** it **up** at the next meeting. | Bir sonraki toplantıda bunu gündeme getiririm.
+S: She was **brought up** by her grandparents. | Büyükanne ve büyükbabası tarafından büyütüldü.
+S: Why did you **bring** that **up**? | Bunu neden açtın?
+S: He **brought up** a good question. | İyi bir soru gündeme getirdi.
+S: They **brought up** three children. | Üç çocuk büyüttüler.
+S: Can I **bring up** something else? | Başka bir konuyu açabilir miyim?
+S: I didn't want to **bring up** the past. | Geçmişi açmak istemedim.
+M: Zamir ortaya girer: ~~bring up it~~ değil, **bring it up**.
+M: Çocuk büyütmek için **grow up** değil **bring up** kullanılır: *She brought up two kids.* (**grow up** = kendisi büyümek: *I grew up in Ankara.*)
+R: come-up | come up | (konu) gündeme gelmek | Your name came up.
+R: point-out | point out | belirtmek | She pointed out a mistake.
+B: I'd like to bring up the budget issue. | Bütçe konusunu gündeme getirmek istiyorum.
+B: Please bring any problems up at the weekly meeting. | Lütfen sorunları haftalık toplantıda dile getirin.
+Q: Please don't bring ______ that subject again. | up
+Q: I was ______ up in a small village. (geçmiş) | brought
+Q: I'll bring ______ up with the manager. (onu) | it
+
+@build-up|build up|geliştirmek, artırmak; birikmek|bild ap|build up – built up – built up (düzensiz)|Evet: *build up your skills* / *build your skills up*; zamirle **build it up**|up|build-up (birikme, artış)
+D: Bir şeyi zamanla geliştirmek, güçlendirmek ya da bir şeyin yavaş yavaş birikmesidir.
+A: **geliştirmek, güçlendirmek, oluşturmak** | We need to build up our client base. | Müşteri tabanımızı genişletmeliyiz.
+A: **birikmek, artmak** | Traffic builds up in the evening. | Akşamları trafik artar.
+N: "Geliştirmek" anlamında nesne alır ve ayrılabilir: *build up confidence*, *build it up*.
+N: "Birikmek" anlamında nesne almaz: *Stress builds up.*
+S: It takes time to **build up** trust. | Güven oluşturmak zaman alır.
+S: She **built up** the business from nothing. | İşi sıfırdan büyüttü.
+S: Exercise helps **build up** your strength. | Egzersiz gücünü artırmana yardımcı olur.
+S: Don't let the work **build up**. | İşlerin birikmesine izin verme.
+S: We've **built up** a good reputation. | İyi bir itibar oluşturduk.
+S: Stress can **build up** over time. | Stres zamanla birikebilir.
+S: I'm trying to **build up** my vocabulary. | Kelime dağarcığımı geliştirmeye çalışıyorum.
+S: Dust **builds up** quickly here. | Burada toz çabuk birikir.
+M: Geçmiş zaman **built up**: ~~builded up~~ yok.
+M: **build** (inşa etmek) tek başına bina için; **build up** ise zamanla geliştirmek için kullanılır.
+R: scale-up | scale up | büyütmek | We're scaling up production.
+R: level-up | level up | seviye atlamak | She levelled up her skills.
+B: We've built up a strong network of partners. | Güçlü bir iş ortakları ağı oluşturduk.
+B: Our aim this year is to build up our online presence. | Bu yılki hedefimiz internetteki varlığımızı güçlendirmek.
+Q: It takes years to build ______ a business. | up
+Q: She ______ up a great team. (geçmiş) | built
+Q: Don't let your emails build ______. | up
+
+@call-back|call back|geri aramak|kool bek|call back – called back – called back|Evet: *call back the client* / *call the client back*; zamirle **call me back**|back
+D: Size gelen bir aramaya sonradan karşılık vermek ya da birini tekrar aramaktır.
+A: **geri aramak** | I'll call you back later. | Seni sonra geri ararım.
+N: Ayrılabilir; kişi genellikle ortaya girer: **call me back**, *call the client back*.
+S: Can you **call** me **back** in ten minutes? | Beni on dakika sonra geri arayabilir misin?
+S: She didn't **call** me **back**. | Beni geri aramadı.
+S: I'll **call** you **back** as soon as possible. | Sizi en kısa sürede geri arayacağım.
+S: Please ask him to **call** me **back**. | Lütfen beni geri aramasını söyleyin.
+S: I'm busy now. Can I **call** you **back**? | Şu an meşgulüm. Seni geri arayabilir miyim?
+S: Has the bank **called back** yet? | Banka geri aradı mı?
+S: Sorry, I forgot to **call** you **back**. | Kusura bakma, seni geri aramayı unuttum.
+S: They promised to **call back** tomorrow. | Yarın geri arayacaklarına söz verdiler.
+M: Zamir ortaya girer: ~~call back me~~ değil, **call me back**.
+M: ~~return back the call~~ gereksiz tekrardır; **return the call** ya da **call back** deyin.
+R: follow-up | follow up | takip etmek | I'll follow up with the client.
+R: reach-out | reach out | iletişime geçmek | Feel free to reach out.
+B: Could you ask Ms Aydın to call me back, please? | Aydın Hanım'a beni geri aramasını söyleyebilir misiniz?
+B: I'll call you back once I have the figures. | Rakamlar elime geçince sizi geri ararım.
+Q: I'll call you ______ in an hour. | back
+Q: Can you ask her to call ______ back? (beni) | me
+Q: He never called me ______. | back
+
+@call-off|call off|iptal etmek|kool of|call off – called off – called off|Evet: *call off the meeting* / *call the meeting off*; zamirle **call it off**|off
+D: Planlanmış bir etkinliği, toplantıyı ya da anlaşmayı iptal etmektir. **cancel**'dan daha günlük bir ifadedir.
+A: **iptal etmek** | They called off the meeting. | Toplantıyı iptal ettiler.
+N: Ayrılabilir: *call off the match* / *call the match off*. Zamir ortaya girer: **call it off**.
+S: The match was **called off** because of the rain. | Maç yağmur yüzünden iptal edildi.
+S: They **called off** the wedding. | Düğünü iptal ettiler.
+S: We had to **call off** the trip. | Geziyi iptal etmek zorunda kaldık.
+S: Let's **call** it **off** for today. | Bugünlük iptal edelim.
+S: The strike has been **called off**. | Grev iptal edildi.
+S: Why did you **call off** the party? | Partiyi neden iptal ettin?
+S: Don't **call off** the meeting; just postpone it. | Toplantıyı iptal etme, sadece ertele.
+S: The search was **called off** at night. | Arama gece durduruldu.
+M: Zamir ortaya girer: ~~call off it~~ değil, **call it off**.
+M: **call off** (iptal) ile **put off** (ertelemek) karıştırılır.
+R: put-off | put off | ertelemek | We put off the meeting.
+R: shut-down | shut down | kapatmak | The factory shut down.
+B: The client called off the deal at the last minute. | Müşteri anlaşmayı son dakikada iptal etti.
+B: We've called off tomorrow's training session. | Yarınki eğitimi iptal ettik.
+Q: The concert was called ______ because of the storm. | off
+Q: Let's call ______ off. (onu) | it
+Q: To postpone means to put ______. | off

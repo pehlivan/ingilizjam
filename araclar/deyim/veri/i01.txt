@@ -1,0 +1,279 @@
+@cut-corners|cut corners|bir işi en kolay ya da en ucuz yoldan, özensizce yapmak|kat kornırz|köşeleri kesmek|işi baştan savma yapmak, kestirmeden gitmek, işin kolayına kaçmak|günlük konuşma ve iş hayatı; genelde eleştiri bildirir
+D: Zaman ya da para kazanmak için bir işin gerekli adımlarını atlamak, kaliteden ödün vermektir. Çoğu zaman olumsuz bir anlam taşır: sonuç kötü, güvensiz ya da eksik olur.
+O: Yolda viraja girerken köşeyi keserek kısa yoldan gitmekten gelir. Zaman kazanırsınız ama kural dışı ve riskli bir yol seçmiş olursunuz.
+K: cut corners | Don't cut corners. | İşin kolayına kaçma.
+K: cut corners on + bir şey | They cut corners on safety. | Güvenlikten kıstılar.
+K: cut corners to + fiil | We cut corners to save time. | Zaman kazanmak için işi kestirmeden yaptık.
+S: Good builders never **cut corners**. | İyi inşaatçılar asla işi baştan savma yapmaz.
+S: The company **cut corners** on safety to save money. | Şirket para kazanmak için güvenlikten kıstı.
+S: If you **cut corners** now, you'll pay for it later. | Şimdi işin kolayına kaçarsan sonra bedelini ödersin.
+S: I don't want to **cut corners** on this project. | Bu projede kestirmeden gitmek istemiyorum.
+S: They clearly **cut corners** with the cheap materials. | Ucuz malzemelerle işi baştan savma yaptıkları belli.
+S: We can't afford to **cut corners** in healthcare. | Sağlıkta özensizliği göze alamayız.
+S: She never **cuts corners**, even when she's busy. | Meşgulken bile asla işin kolayına kaçmaz.
+S: The report looks rushed; someone **cut corners**. | Rapor aceleyle yazılmış gibi; biri işi baştan savmış.
+M: Hep çoğul kullanılır: ~~cut the corner~~ değil, **cut corners**.
+M: Geçmiş zamanı da **cut**'tır: ~~cutted corners~~ denmez.
+M: Neyden kısıldığı **on** ile söylenir: **cut corners on quality**.
+R: - | do a half-baked job | yarım yamalak iş yapmak | It was a half-baked plan.
+R: go-the-extra-mile | go the extra mile | (tam tersi) fazlasını yapmak | She always goes the extra mile.
+B: We can lower the price, but we won't cut corners on quality. | Fiyatı düşürebiliriz ama kaliteden ödün vermeyiz.
+B: Cutting corners on testing caused the delay. | Testlerde işin kolayına kaçmak gecikmeye neden oldu.
+Q: They cut ______ to finish early. | corners
+Q: Never cut corners ______ safety. | on
+Q: Last year the factory ______ corners and had an accident. (cut, geçmiş) | cut
+
+@hit-the-nail-on-the-head|hit the nail on the head|bir şeyi tam isabetle söylemek, tam üstüne basmak|hit dı neyl on dı hed|çiviyi tam kafasından vurmak|tam üstüne basmak, tam on ikiden vurmak|günlük konuşma ve iş hayatı; övgü bildirir
+D: Bir sorunu ya da durumu tam doğru şekilde tanımlamak, asıl noktayı yakalamaktır. Birinin söylediği şey tam olarak doğruysa *You've hit the nail on the head!* dersiniz.
+O: Çekiçle çivi çakarken çiviyi tam başından vurursanız çivi düzgün girer. Kenarından vurursanız eğilir. Tam isabet = tam doğru söz.
+K: hit the nail on the head | You hit the nail on the head. | Tam üstüne bastın.
+K: hit the nail on the head with + bir şey | She hit the nail on the head with that comment. | O yorumla tam on ikiden vurdu.
+S: You've **hit the nail on the head**. That's exactly the problem. | Tam üstüne bastın. Sorun tam olarak bu.
+S: I think Ali **hit the nail on the head** in the meeting. | Bence Ali toplantıda tam isabetli konuştu.
+S: Her review really **hit the nail on the head**. | Onun değerlendirmesi gerçekten tam yerindeydi.
+S: You **hit the nail on the head** with your idea about the problem. | Sorunla ilgili fikrinle tam üstüne bastın.
+S: The article **hits the nail on the head** about remote work. | Makale uzaktan çalışma konusunda tam isabet.
+S: I couldn't explain it, but you **hit the nail on the head**. | Ben açıklayamadım ama sen tam üstüne bastın.
+S: Did he **hit the nail on the head**? I think so. | Tam isabet mi etti? Bence evet.
+S: That's it! You've **hit the nail on the head**. | İşte bu! Tam on ikiden vurdun.
+M: **nail** (çivi) yerine ~~hit the point on the head~~ denmez.
+M: **the** iki kez gelir: ~~hit nail on head~~ değil, **hit the nail on the head**.
+R: - | spot on | tam doğru, tam isabet | Your answer was spot on.
+R: straight-from-the-horses-mouth | straight from the horse's mouth | bilgiyi doğrudan kaynağından almak | I heard it straight from the horse's mouth.
+B: Our client hit the nail on the head: the onboarding is too long. | Müşterimiz tam üstüne bastı: işe alıştırma süreci çok uzun.
+B: You've hit the nail on the head, so let's focus on pricing. | Tam üstüne bastın, o zaman fiyatlandırmaya odaklanalım.
+Q: You've hit the ______ on the head. | nail
+Q: She hit the nail on the ______. | head
+Q: He ______ the nail on the head yesterday. (hit, geçmiş) | hit
+
+@piece-of-cake|piece of cake|çok kolay bir şey, çocuk oyuncağı|pis ıv keyk|bir dilim pasta|çocuk oyuncağı, çok kolay, çantada keklik|günlük konuşma; samimi
+D: Yapması çok kolay olan bir iş için kullanılır. Pasta yemek ne kadar kolay ve keyifliyse o iş de öyledir. Genelde **It was a piece of cake** şeklinde söylenir.
+O: 1930'larda Amerika'da kolay ve hoş şeyler için "pasta gibi" benzetmesi yaygınlaştı. Bugün dünyanın her yerinde bilinen bir deyim.
+K: It's a piece of cake. | Don't worry, it's a piece of cake. | Merak etme, çocuk oyuncağı.
+K: be a piece of cake for + kişi | This job is a piece of cake for him. | Bu iş onun için çocuk oyuncağı.
+K: Piece of cake! (tek başına) | "Can you fix it?" "Piece of cake!" | "Tamir edebilir misin?" "Çok kolay!"
+S: The exam was a **piece of cake**. | Sınav çok kolaydı.
+S: Don't worry, the interview will be a **piece of cake**. | Merak etme, mülakat çocuk oyuncağı olacak.
+S: Setting up the app is a **piece of cake**. | Uygulamayı kurmak çok kolay.
+S: For her, speaking in public is a **piece of cake**. | Onun için topluluk önünde konuşmak çok kolay.
+S: The first level was a **piece of cake**, but the second was hard. | İlk seviye çok kolaydı ama ikincisi zordu.
+S: "Can you carry this box?" "**Piece of cake**!" | "Bu kutuyu taşıyabilir misin?" "Çok kolay!"
+S: Learning English won't be a **piece of cake**, but it's possible. | İngilizce öğrenmek çocuk oyuncağı olmayacak ama mümkün.
+S: Once you know the rules, it's a **piece of cake**. | Kuralları bir bilince çok kolay.
+M: Tam hali **a piece of cake**'tir: ~~It was piece of cake~~ değil, **It was a piece of cake**. (Tek başına ünlem olarak "Piece of cake!" denebilir.)
+M: ~~a cake piece~~ ya da ~~a slice of cake~~ deyim olarak kullanılmaz.
+R: its-not-rocket-science | it's not rocket science | çok zor değil, uzay bilimi değil | Relax, it's not rocket science.
+R: easy-does-it | easy does it | yavaş ve dikkatli ol | Easy does it, the box is heavy.
+B: Don't worry about the new software. It's a piece of cake. | Yeni yazılım için endişelenme. Çok kolay.
+B: The first quarter was a piece of cake compared to this one. | İlk çeyrek bununla kıyaslayınca çocuk oyuncağıydı.
+Q: The test was a piece of ______. | cake
+Q: It was ______ piece of cake. | a
+Q: "Can you do it?" "______ of cake!" | Piece
+
+@cost-an-arm-and-a-leg|cost an arm and a leg|çok pahalı olmak, ateş pahası olmak|kost ın aam ınd ı leg|bir kola ve bir bacağa mal olmak|ateş pahası, dudak uçuklatan fiyat, servet değerinde|günlük konuşma; samimi
+D: Bir şey çok ama çok pahalıysa *It costs an arm and a leg* dersiniz. Sanki o şeyi almak için vücudunuzdan bir parça vermeniz gerekiyormuş gibi.
+K: cost an arm and a leg | That car costs an arm and a leg. | O araba ateş pahası.
+K: pay an arm and a leg for + bir şey | I paid an arm and a leg for these shoes. | Bu ayakkabılara servet ödedim.
+K: charge an arm and a leg | They charge an arm and a leg for parking. | Otopark için fahiş ücret alıyorlar.
+S: That new phone **costs an arm and a leg**. | O yeni telefon ateş pahası.
+S: Rent in Istanbul **costs an arm and a leg** now. | İstanbul'da kira artık dudak uçuklatıyor.
+S: The repair **cost** me **an arm and a leg**. | Tamir bana servete mal oldu.
+S: I'd love to go, but tickets **cost an arm and a leg**. | Gitmek isterdim ama biletler çok pahalı.
+S: We **paid an arm and a leg** for this sofa. | Bu kanepeye servet ödedik.
+S: It doesn't have to **cost an arm and a leg** to eat well. | İyi beslenmek çok pahalı olmak zorunda değil.
+S: Hotels in the city centre **charge an arm and a leg**. | Şehir merkezindeki oteller fahiş fiyat istiyor.
+S: A good lawyer can **cost an arm and a leg**. | İyi bir avukat servete mal olabilir.
+M: Kişiyle kullanılınca kişi ortaya girer: **It cost me an arm and a leg.**
+M: ~~cost a leg and an arm~~ denmez; sıra hep **an arm and a leg**.
+R: break-the-bank | break the bank | çok pahalıya patlamak, bütçeyi sarsmak | This trip won't break the bank.
+R: - | cost a fortune | servete mal olmak | That watch cost a fortune.
+B: Good marketing doesn't have to cost an arm and a leg. | İyi pazarlama servete mal olmak zorunda değil.
+B: Hiring an agency would cost an arm and a leg, so let's do it in-house. | Bir ajansla çalışmak çok pahalıya patlar; işi şirket içinde yapalım.
+Q: That bag costs an arm and a ______. | leg
+Q: The trip cost ______ an arm and a leg. (bana) | me
+Q: We paid an ______ and a leg for it. | arm
+
+@bite-off-more-than-you-can-chew|bite off more than you can chew|gücünün yetmeyeceği kadar çok işe girişmek|bayt of moor dın yu kın çuu|çiğneyebileceğinden fazlasını ısırmak|kaldıramayacağı yükün altına girmek, ağzına büyük lokma almak|günlük konuşma ve iş hayatı
+D: Kapasitenizden fazla iş, sorumluluk ya da görev üstlenmektir. Sonuçta hepsini yetiştiremez, zorlanırsınız. Türkçedeki "ağzından büyük lokma almak" deyimine çok yakındır.
+O: Ağzınıza sığmayacak kadar büyük bir lokma ısırırsanız çiğneyemezsiniz. İş de böyledir: fazla yüklenirseniz başa çıkamazsınız.
+K: bite off more than you can chew | Don't bite off more than you can chew. | Ağzından büyük lokma alma.
+K: bite off more than + özne + can chew | I bit off more than I could chew. | Kaldıramayacağım kadar çok iş üstlendim.
+S: By taking two jobs, I **bit off more than I could chew**. | İki işe birden girerek kaldıramayacağım yükün altına girdim.
+S: Be careful not to **bite off more than you can chew**. | Gücünün yetmeyeceği kadar çok iş almamaya dikkat et.
+S: The startup **bit off more than it could chew** with that project. | Girişim o projeyle ağzından büyük lokma aldı.
+S: I think she's **bitten off more than she can chew**. | Sanırım kaldıramayacağı kadar çok işe girişti.
+S: Don't **bite off more than you can chew** this semester. | Bu dönem gücünün yetmeyeceği kadar çok ders alma.
+S: We **bit off more than we could chew** and missed the deadline. | Fazla yüklendik ve teslim tarihini kaçırdık.
+S: He always **bites off more than he can chew**. | Hep ağzından büyük lokma alır.
+S: Start small so you don't **bite off more than you can chew**. | Fazla yüklenmemek için küçük başla.
+M: Zaman uyumuna dikkat: geçmişte **bit off more than I could chew** (can → could).
+M: Kişi zamiri değişir: **more than he can chew**, **more than they can chew**.
+M: Geçmiş zamanı **bit**, üçüncü hali **bitten**'dır.
+R: - | take on too much | çok fazla iş üstlenmek | I've taken on too much this month.
+R: burn-the-midnight-oil | burn the midnight oil | gece yarılarına kadar çalışmak | I'm burning the midnight oil to catch up.
+B: Let's not bite off more than we can chew; one market at a time. | Ağzımızdan büyük lokma almayalım; her seferinde tek pazar.
+B: I may have bitten off more than I can chew with this deadline. | Bu teslim tarihiyle kaldıramayacağım bir yükün altına girmiş olabilirim.
+Q: Don't bite off more than you can ______. | chew
+Q: I ______ off more than I could chew. (bite, geçmiş) | bit
+Q: She bit off more than she ______ chew. (geçmiş uyumu) | could
+
+@beat-around-the-bush|beat around the bush|lafı dolandırmak, sadede gelmemek|biit ıraund dı buş|çalıların etrafına vurmak|lafı dolandırmak, eveleyip gevelemek, sadede gelmemek|günlük konuşma ve iş hayatı; İngiliz İngilizcesinde **beat about the bush**
+D: Önemli ya da rahatsız edici bir konuyu doğrudan söylemek yerine etrafından dolaşmaktır. Genelde olumsuz cümlede kullanılır: *Stop beating around the bush!* (Lafı dolandırmayı bırak!)
+O: Eskiden avcılar kuşları uçurmak için çalılara sopayla vururdu. Asıl hedef kuştu ama önce çalının etrafında dolaşırlardı.
+K: Stop beating around the bush. | Stop beating around the bush and tell me. | Lafı dolandırmayı bırak ve söyle.
+K: not beat around the bush | I won't beat around the bush. | Lafı dolandırmayacağım.
+S: Please stop **beating around the bush** and tell me what happened. | Lütfen lafı dolandırmayı bırak ve ne olduğunu anlat.
+S: I won't **beat around the bush**: we need to cut costs. | Lafı dolandırmayacağım: masrafları kısmamız lazım.
+S: He always **beats around the bush** when he's nervous. | Gergin olduğunda hep lafı dolandırır.
+S: Don't **beat around the bush**. Just say no. | Eveleyip geveleme. Sadece hayır de.
+S: She didn't **beat around the bush**; she told him the truth. | Lafı dolandırmadı; ona gerçeği söyledi.
+S: Why are you **beating around the bush**? | Neden lafı dolandırıyorsun?
+S: Let's not **beat around the bush**. Are you leaving? | Lafı dolandırmayalım. Gidiyor musun?
+S: The manager **beat around the bush** for ten minutes. | Müdür on dakika boyunca sadede gelmedi.
+M: Edat **around** (Amerikan) ya da **about** (İngiliz) olur: ~~beat on the bush~~ denmez.
+M: **bush** tekildir: ~~beat around the bushes~~ değil.
+R: - | get to the point | sadede gelmek | Let's get to the point.
+R: the-elephant-in-the-room | the elephant in the room | herkesin bilip konuşmadığı sorun | Let's talk about the elephant in the room.
+B: I won't beat around the bush: the project is over budget. | Lafı dolandırmayacağım: proje bütçeyi aştı.
+B: Clients appreciate it when you don't beat around the bush. | Lafı dolandırmadığınızda müşteriler bunu takdir eder.
+Q: Stop beating around the ______. | bush
+Q: Don't beat ______ the bush. | around
+Q: She didn't beat around the bush; she ______ the truth. (söyledi) | told
+
+@cry-over-spilled-milk|cry over spilled milk|olmuş bitmiş, değiştirilemeyen bir şeye üzülmek|kray ovır spild milk|dökülmüş süte ağlamak|olan oldu, geçmişe ağlamanın anlamı yok|günlük konuşma; çoğunlukla olumsuz: **There's no use crying over spilled milk.**
+D: Geri alınamayacak bir şey için üzülüp durmaktır. Neredeyse her zaman "boşuna üzülme" anlamında olumsuz kullanılır. İngiliz İngilizcesinde **spilt milk** yazılır.
+O: Dökülen sütü geri toplayamazsınız. Ağlamak da işe yaramaz. Bu atasözü 1600'lerden beri İngilizcede var.
+K: Don't cry over spilled milk. | Don't cry over spilled milk; just try again. | Olan oldu, üzülme; tekrar dene.
+K: There's no use crying over spilled milk. | There's no use crying over spilled milk now. | Artık olana üzülmenin anlamı yok.
+K: no point crying over spilled milk | There's no point crying over spilled milk. | Geçmişe ağlamanın bir anlamı yok.
+S: Don't **cry over spilled milk**; let's fix the problem. | Olana üzülme; sorunu çözelim.
+S: **There's no use crying over spilled milk.** | Olan oldu, üzülmenin faydası yok.
+S: I lost the game, but I won't **cry over spilled milk**. | Maçı kaybettim ama geçmişe ağlamayacağım.
+S: She missed the train, but there was **no point crying over spilled milk**. | Treni kaçırdı ama olana üzülmenin anlamı yoktu.
+S: Stop **crying over spilled milk** and focus on the next exam. | Olana ağlamayı bırak ve bir sonraki sınava odaklan.
+S: The deal is gone. **No use crying over spilled milk.** | Anlaşma kaçtı. Üzülmenin faydası yok.
+S: I know you're upset, but don't **cry over spilled milk**. | Üzgün olduğunu biliyorum ama olmuş bitmiş şeye üzülme.
+S: We made a mistake. Let's not **cry over spilled milk**. | Bir hata yaptık. Geçmişe takılıp kalmayalım.
+M: **There's no use + -ing** kalıbında fiil -ing alır: ~~no use to cry~~ değil, **no use crying**.
+M: **milk** sayılamaz: ~~spilled milks~~ denmez.
+R: - | water under the bridge | geçmişte kaldı, unutuldu | Forget it, it's water under the bridge.
+R: - | what's done is done | olan oldu | What's done is done. Let's move on.
+B: We lost the client, but there's no use crying over spilled milk. Let's learn from it. | Müşteriyi kaybettik ama olana üzülmenin anlamı yok. Ders çıkaralım.
+B: Don't cry over spilled milk; focus on next quarter's targets. | Geçmişe takılma; gelecek çeyreğin hedeflerine odaklan.
+Q: There's no use crying over spilled ______. | milk
+Q: There's no use ______ over spilled milk. (cry) | crying
+Q: Don't cry ______ spilled milk. | over
+
+@get-your-act-together|get your act together|kendine çeki düzen vermek, toparlanmak|get yor ekt tıgedır|gösterini bir araya getirmek|kendine gelmek, kendine çeki düzen vermek, toparlanmak|günlük konuşma; samimi, bazen uyarı tonunda
+D: Dağınık, düzensiz ya da verimsiz davranmayı bırakıp düzenli ve ciddi hale gelmektir. Genelde birini uyarırken söylenir: *You need to get your act together!*
+O: Tiyatrodaki "act" (perde, gösteri) kelimesinden gelir. Sahneye çıkmadan önce gösterinizi toparlamanız gerekir.
+K: get your act together | You need to get your act together. | Kendine çeki düzen vermen lazım.
+K: get + iyelik + act together | He finally got his act together. | Sonunda toparlandı.
+S: You need to **get your act together** if you want to pass. | Geçmek istiyorsan kendine çeki düzen vermen lazım.
+S: He finally **got his act together** and found a job. | Sonunda toparlandı ve bir iş buldu.
+S: It's time to **get our act together**. | Toparlanma zamanı geldi.
+S: The team must **get its act together** before the final. | Takımın finalden önce toparlanması gerek.
+S: I really need to **get my act together** this year. | Bu yıl gerçekten kendime çeki düzen vermem lazım.
+S: If they don't **get their act together**, they'll lose the contract. | Toparlanmazlarsa sözleşmeyi kaybedecekler.
+S: She **got her act together** after a difficult year. | Zor bir yılın ardından kendini toparladı.
+S: **Get your act together**! We start in five minutes. | Toparlan! Beş dakika sonra başlıyoruz.
+M: İyelik sıfatı özneye uyar: **I get my act together**, **she gets her act together**.
+M: **act** tekildir: ~~get your acts together~~ denmez.
+R: - | pull yourself together | kendini toparlamak (genelde duygusal olarak) | Pull yourself together and stop crying.
+R: - | shape up | düzelmek, toparlanmak | Shape up or ship out!
+B: The supplier needs to get its act together or we'll find another one. | Tedarikçi toparlanmalı, yoksa başka birini buluruz.
+B: After a slow start, the sales team really got its act together. | Yavaş bir başlangıcın ardından satış ekibi gerçekten toparlandı.
+Q: You need to get your ______ together. | act
+Q: She finally got ______ act together. (onun) | her
+Q: We need to get our act ______. | together
+
+@kill-two-birds-with-one-stone|kill two birds with one stone|tek hamlede iki işi birden halletmek|kil tu börd viz van stoun|bir taşla iki kuş öldürmek|bir taşla iki kuş vurmak|günlük konuşma ve iş hayatı
+D: Tek bir hareketle iki farklı amaca ulaşmaktır. Türkçedeki "bir taşla iki kuş vurmak" ile birebir aynıdır, bu yüzden öğrenmesi en kolay deyimlerden biridir.
+K: kill two birds with one stone | We can kill two birds with one stone. | Bir taşla iki kuş vurabiliriz.
+K: kill two birds with one stone by + -ing | I killed two birds with one stone by cycling to work. | İşe bisikletle giderek bir taşla iki kuş vurdum.
+S: By walking to work, I **kill two birds with one stone**. | İşe yürüyerek gidip bir taşla iki kuş vuruyorum.
+S: Let's **kill two birds with one stone** and visit both offices today. | Bir taşla iki kuş vuralım ve bugün iki ofisi de ziyaret edelim.
+S: She **killed two birds with one stone** by studying on the bus. | Otobüste ders çalışarak bir taşla iki kuş vurdu.
+S: If we meet for lunch, we can **kill two birds with one stone**. | Öğle yemeğinde buluşursak bir taşla iki kuş vurabiliriz.
+S: Learning English through films **kills two birds with one stone**. | Filmlerle İngilizce öğrenmek bir taşla iki kuş vurmaktır.
+S: I'll **kill two birds with one stone** and pick up the kids too. | Bir taşla iki kuş vurup çocukları da alırım.
+S: This plan **kills two birds with one stone**. | Bu plan tek hamlede iki sorunu çözüyor.
+S: Can we **kill two birds with one stone** here? | Burada bir taşla iki kuş vurabilir miyiz?
+M: Sayılar sabittir: ~~kill two birds with a stone~~ yerine **with one stone**.
+M: İngilizcede **kill** (öldürmek) kullanılır; ~~hit two birds~~ denmez.
+R: - | two for the price of one | birinin fiyatına iki | It's two for the price of one.
+B: Let's kill two birds with one stone and review the budget during the client call. | Bir taşla iki kuş vuralım ve müşteri görüşmesinde bütçeyi de gözden geçirelim.
+B: The new system kills two birds with one stone: it saves time and money. | Yeni sistem tek taşla iki kuş vuruyor: hem zamandan hem paradan tasarruf sağlıyor.
+Q: Kill two ______ with one stone. | birds
+Q: Kill two birds with ______ stone. | one
+Q: She killed two birds with one stone ______ studying on the bus. | by
+
+@let-the-cat-out-of-the-bag|let the cat out of the bag|sırrı (çoğu zaman yanlışlıkla) ağzından kaçırmak|let dı ket aut ıv dı beg|kediyi çantadan çıkarmak|baklayı ağzından çıkarmak, sırrı ağzından kaçırmak|günlük konuşma; samimi
+D: Gizli kalması gereken bir şeyi istemeden ya da düşünmeden söylemektir. Türkçedeki "baklayı ağzından çıkarmak" deyimine çok benzer.
+O: Rivayete göre eski pazarlarda bazı satıcılar çantaya domuz yavrusu yerine kedi koyup satarmış. Çanta açılınca kedi dışarı çıkar ve hile ortaya çıkarmış.
+K: let the cat out of the bag | Who let the cat out of the bag? | Sırrı kim ağzından kaçırdı?
+K: let the cat out of the bag about + bir şey | I let the cat out of the bag about the party. | Parti hakkındaki sırrı ağzımdan kaçırdım.
+K: The cat is out of the bag. | Well, the cat's out of the bag now. | Eh, artık sır ortaya çıktı.
+S: I **let the cat out of the bag** about the surprise party. | Sürpriz partiyi ağzımdan kaçırdım.
+S: Who **let the cat out of the bag**? | Sırrı kim ağzından kaçırdı?
+S: Don't **let the cat out of the bag**. It's a secret. | Ağzından kaçırma. Bu bir sır.
+S: My little brother **let the cat out of the bag**. | Küçük kardeşim baklayı ağzından çıkardı.
+S: **The cat is out of the bag** now; everyone knows. | Artık sır ortaya çıktı; herkes biliyor.
+S: She almost **let the cat out of the bag** at dinner. | Akşam yemeğinde neredeyse ağzından kaçırıyordu.
+S: The CEO **let the cat out of the bag** in an interview. | CEO bir röportajda baklayı ağzından çıkardı.
+S: Try not to **let the cat out of the bag** before Friday. | Cuma'dan önce ağzından kaçırmamaya çalış.
+M: **let**'in geçmişi de **let**'tir: ~~letted the cat~~ denmez.
+M: ~~let the cat out from the bag~~ değil, **out of the bag**.
+R: spill-the-beans | spill the beans | sırrı açığa vurmak | Come on, spill the beans!
+R: - | give the game away | işi ele vermek | His smile gave the game away.
+B: Please don't let the cat out of the bag before the official launch. | Lütfen resmî lansmandan önce bunu ağzından kaçırma.
+B: Someone let the cat out of the bag about the merger. | Birisi birleşme haberini ağzından kaçırdı.
+Q: Who let the ______ out of the bag? | cat
+Q: I let the cat out ______ the bag. | of
+Q: The cat is out of the ______ now. | bag
+
+@pull-someones-leg|pull someone's leg|birine şaka yapmak, onu işletmek|pul samvanz leg|birinin bacağını çekmek|birini işletmek, dalga geçmek, şaka yapmak|günlük konuşma; samimi
+D: Birine doğru olmayan bir şeyi şaka amaçlı, ciddiymiş gibi söylemektir. Kötü niyet yoktur, eğlencesine yapılır. *I'm just pulling your leg!* (Sadece şaka yapıyorum!)
+K: pull + kişi + 's leg | He's pulling your leg. | Seni işletiyor.
+K: I'm (just) pulling your leg. | Relax, I'm just pulling your leg. | Rahatla, sadece şaka yapıyorum.
+K: Are you pulling my leg? | You won the lottery? Are you pulling my leg? | Piyango mu çıktı? Dalga mı geçiyorsun?
+S: Don't worry, I'm just **pulling your leg**. | Merak etme, sadece şaka yapıyorum.
+S: Are you **pulling my leg**? | Dalga mı geçiyorsun benimle?
+S: He was **pulling her leg** about the exam results. | Sınav sonuçları hakkında onu işletiyordu.
+S: I thought he was **pulling my leg**, but it was true. | Şaka yaptığını sandım ama doğruymuş.
+S: Stop **pulling my leg** and tell me the truth. | Beni işletmeyi bırak da doğruyu söyle.
+S: My dad loves **pulling my leg**. | Babam beni işletmeye bayılır.
+S: You're **pulling my leg**! That can't be real. | Şaka yapıyorsun! Bu gerçek olamaz.
+S: They **pulled his leg** about his new haircut. | Yeni saç kesimiyle dalga geçtiler.
+M: İyelik değişir: **pull my leg**, **pull your leg**, **pull his leg**.
+M: **leg** tekildir: ~~pull my legs~~ denmez.
+R: - | kid | şaka yapmak | Are you kidding me?
+R: - | have someone on | birini kandırmak, işletmek (İngiliz) | You're having me on!
+B: "We're moving the office to Bali." "You're pulling my leg!" | "Ofisi Bali'ye taşıyoruz." "Şaka yapıyorsun!"
+B: Don't take him seriously; he's pulling your leg. | Onu ciddiye alma; seni işletiyor.
+Q: I'm just pulling your ______. | leg
+Q: Are you pulling ______ leg? (benim) | my
+Q: He was pulling her leg ______ the results. | about
+
+@burn-the-midnight-oil|burn the midnight oil|gece geç saatlere kadar çalışmak|börn dı midnayt oyl|gece yarısı yağını yakmak|gece yarılarına kadar çalışmak, sabahlamak|günlük konuşma ve iş hayatı
+D: Bir işi bitirmek ya da sınava hazırlanmak için gece geç saatlere kadar çalışmaktır. Genelde sürekli fiil (**be burning**) ile kullanılır.
+O: Elektrikten önce insanlar gece çalışmak için yağ lambası yakardı. Gece yarısı yanan lamba, geç saate kadar çalışmak demekti.
+K: burn the midnight oil | I'm burning the midnight oil this week. | Bu hafta gece yarılarına kadar çalışıyorum.
+K: burn the midnight oil to + fiil | We burned the midnight oil to finish it. | Bitirmek için sabahladık.
+S: I've been **burning the midnight oil** to finish this project. | Bu projeyi bitirmek için gece yarılarına kadar çalışıyorum.
+S: Students **burn the midnight oil** before exams. | Öğrenciler sınavlardan önce sabahlar.
+S: She **burned the midnight oil** to prepare the presentation. | Sunumu hazırlamak için gece geç saatlere kadar çalıştı.
+S: Don't **burn the midnight oil** every night; you need sleep. | Her gece sabahlama; uykuya ihtiyacın var.
+S: We'll have to **burn the midnight oil** to meet the deadline. | Teslim tarihine yetişmek için gece geç saatlere kadar çalışmamız gerekecek.
+S: He's been **burning the midnight oil** all week. | Bütün hafta gece yarılarına kadar çalıştı.
+S: I'm too old to **burn the midnight oil** now. | Artık sabahlamak için çok yaşlıyım.
+S: The team **burned the midnight oil** before the launch. | Ekip lansmandan önce gece yarılarına kadar çalıştı.
+M: **the** unutulmaz: ~~burn midnight oil~~ değil, **burn the midnight oil**.
+M: Geçmiş zamanı **burned** (Amerikan) ya da **burnt** (İngiliz) olabilir.
+R: call-it-a-day | call it a day | işi o günlük bırakmak | Let's call it a day.
+R: - | pull an all-nighter | sabaha kadar çalışmak | I pulled an all-nighter for the exam.
+B: The finance team is burning the midnight oil before the year-end close. | Finans ekibi yıl sonu kapanışı öncesi gece geç saatlere kadar çalışıyor.
+B: We burned the midnight oil, but the proposal went out on time. | Sabahladık ama teklif zamanında gitti.
+Q: I'm burning the midnight ______. | oil
+Q: She ______ the midnight oil last night. (burn, geçmiş) | burned (burnt)
+Q: Burn ______ midnight oil. | the

@@ -1,0 +1,221 @@
+@experienced-in|experienced|in|deneyimli, tecrübeli|ɪkˈspɪəriənst|ikspiıriınst|experience: deneyim; inexperienced: deneyimsiz
+K: be + experienced + in + isim / -ing
+D: Bir alanda deneyim sahibi olmaktır. Alan **in** ile gelir; **at** daha çok beceri için kullanılır.
+S: She's experienced **in** marketing. | Pazarlamada deneyimli.
+S: We need someone experienced **in** sales. | Satışta deneyimli birine ihtiyacımız var.
+S: He's very experienced **in** teaching children. | Çocuklara öğretmede çok tecrübeli.
+S: Are you experienced **in** project management? | Proje yönetiminde deneyimin var mı?
+S: Our lawyers are experienced **in** tax law. | Avukatlarımız vergi hukukunda deneyimli.
+S: I'm not very experienced **in** this area. | Bu alanda pek deneyimli değilim.
+S: She's an experienced driver. | Deneyimli bir sürücü.
+S: They're experienced **in** working with international clients. | Uluslararası müşterilerle çalışma konusunda deneyimliler.
+M: ~~experienced on~~ değil, **experienced in**: *experienced in finance*.
+M: CV'de **experience in** + alan: *5 years' experience in sales*.
+R: qualified-for | qualified for | -e nitelikli | She's qualified for the role.
+R: skillful-at | skillful at | -de becerikli | He's skillful at design.
+B: We are looking for a developer experienced in Python. | Python'da deneyimli bir geliştirici arıyoruz.
+B: I have ten years' experience in customer service. | Müşteri hizmetlerinde on yıllık deneyimim var.
+Q: She's experienced ______ graphic design. | in
+Q: He's still ______ (deneyimsiz). | inexperienced
+Q: I have five years' ______ in teaching. | experience
+
+@exposed-to|exposed|to|maruz kalmış, açık|ɪkˈspəʊzd|ikspouzd|expose: maruz bırakmak, ifşa etmek; exposure: maruz kalma
+K: be + exposed + to + isim
+D: Bir şeyin etkisine maruz kalmak ya da bir şeyle tanışmaktır.
+S: Workers are exposed **to** loud noise. | İşçiler yüksek gürültüye maruz kalıyor.
+S: Don't stay exposed **to** the sun for too long. | Güneşte çok uzun kalma.
+S: Children are exposed **to** many languages here. | Burada çocuklar birçok dille tanışıyor.
+S: The skin was exposed **to** cold air. | Cilt soğuk havaya maruz kaldı.
+S: She was exposed **to** music from a young age. | Küçük yaştan beri müzikle iç içe büyüdü.
+S: Were you exposed **to** the virus? | Virüse maruz kaldın mı?
+S: The company is exposed **to** high risks. | Şirket yüksek risklere açık.
+S: Many people are exposed **to** stress at work. | Birçok kişi iş yerinde strese maruz kalıyor.
+M: ~~exposed at~~ ya da ~~exposed of~~ değil, **exposed to**.
+M: İsim hali: **exposure to** something.
+R: - | open to | -e açık | We are open to new ideas.
+R: immune-to | immune to | -e bağışık | He's immune to criticism.
+B: The company is exposed to currency risks. | Şirket kur risklerine açık.
+B: Interns are exposed to every part of the business. | Stajyerler işin her alanıyla tanışıyor.
+Q: Workers are exposed ______ chemicals. | to
+Q: Too much ______ to the sun is dangerous. (isim) | exposure
+Q: She was ______ to English at an early age. | exposed
+
+@fascinated-by|fascinated|by / with|büyülenmiş, hayran|ˈfæsɪneɪtɪd|fesineytıd|fascinate: büyülemek; fascinating: büyüleyici; fascination: hayranlık
+K: be + fascinated + by / with + isim
+D: Bir şeyin büyüsüne kapılmak, ona derin bir ilgi ve hayranlık duymaktır.
+S: I'm fascinated **by** space. | Uzay beni büyülüyor.
+S: The children were fascinated **by** the magician. | Çocuklar sihirbaza hayran kaldı.
+S: She's fascinated **by** ancient history. | Antik tarih onu büyülüyor.
+S: He's always been fascinated **with** cars. | Arabalara hep hayran olmuştur.
+S: Are you fascinated **by** different cultures? | Farklı kültürler seni büyülüyor mu?
+S: We were fascinated **by** her story. | Hikâyesine hayran kaldık.
+S: I've been fascinated **by** languages since I was a child. | Çocukluğumdan beri dillere hayranım.
+S: The audience was fascinated **by** the dancers. | Seyirciler dansçılara hayran kaldı.
+M: **fascinated** (büyülenmiş) ile **fascinating** (büyüleyici) karıştırılır: *The book is fascinating. I'm fascinated.*
+M: ~~fascinated about~~ değil, **fascinated by / with**.
+R: amazed-at-by | amazed at / by | -e hayran kalmış | I was amazed by the view.
+R: curious-about | curious about | -i merak eden | I'm curious about it.
+R: impressed-with | impressed with | -den etkilenmiş | We're impressed with your work.
+B: Investors are fascinated by the company's growth. | Yatırımcılar şirketin büyümesine hayran.
+B: Our customers are fascinated by how simple the app is. | Müşterilerimiz uygulamanın ne kadar basit olduğuna hayran.
+Q: She's fascinated ______ old maps. | by
+Q: The documentary was ______ (fascinate). | fascinating
+Q: He's always been fascinated ______ trains. | with
+
+@fed-up-with|fed up|with|bıkmış, usanmış|ˌfed ˈʌp|fed ap|
+K: be / get + fed up + with + isim / -ing
+D: Bir şeyden bıkıp usanmak, artık katlanamamaktır. Günlük konuşmada çok yaygındır.
+S: I'm fed up **with** this weather. | Bu havadan bıktım.
+S: She's fed up **with** her job. | İşinden bıkmış.
+S: We're fed up **with** waiting. | Beklemekten bıktık.
+S: Aren't you fed up **with** his excuses? | Bahanelerinden bıkmadın mı?
+S: I'm fed up **with** being tired all the time. | Sürekli yorgun olmaktan bıktım.
+S: People are fed up **with** high prices. | İnsanlar yüksek fiyatlardan bıktı.
+S: He got fed up **with** the noise and moved out. | Gürültüden bıkıp taşındı.
+S: I'm so fed up! | Bıktım artık!
+M: ~~fed up of~~ İngiliz günlük dilinde duyulur ama standart olan **fed up with**'tir.
+M: Fiil gelirse **-ing** alır: *fed up with cooking*.
+R: sick-of | sick of | -den usanmış | I'm sick of this.
+R: tired-of | tired of | -den yorulmuş | She's tired of waiting.
+R: bored-with | bored with | -den sıkılmış | I'm bored with this game.
+B: Customers are fed up with long waiting times. | Müşteriler uzun bekleme sürelerinden bıktı.
+B: The staff are fed up with working overtime. | Çalışanlar fazla mesaiden bıktı.
+Q: I'm fed up ______ this traffic. | with
+Q: She's fed up with ______ (cook) every day. | cooking
+Q: We're ______ up with the delays. | fed
+
+@fond-of|fond|of|düşkün, seven|fɒnd|fond|fondness: düşkünlük, sevgi; fondly: sevgiyle
+K: be + fond + of + isim / -ing
+D: Birini ya da bir şeyi sevmek, ona düşkün olmaktır. **like**'tan daha sıcak ve biraz daha resmi bir ifadedir.
+S: I'm very fond **of** my grandmother. | Büyükanneme çok düşkünüm.
+S: She's fond **of** cats. | Kedileri sever.
+S: He's fond **of** cooking. | Yemek yapmayı sever.
+S: We've grown fond **of** this town. | Bu kasabayı sevmeye başladık.
+S: Are you fond **of** classical music? | Klasik müziği sever misin?
+S: I'm not very fond **of** spicy food. | Acı yemeklere pek düşkün değilim.
+S: The children are fond **of** their teacher. | Çocuklar öğretmenlerini çok seviyor.
+S: She was fond **of** saying "life is short". | "Hayat kısa" demeyi severdi.
+M: ~~fond with~~ ya da ~~fond to~~ değil, **fond of**.
+M: **fond** isimden önce de gelebilir: *fond memories* (güzel anılar).
+R: keen-on | keen on | -e meraklı | She's keen on music.
+R: crazy-about | crazy about | -e bayılan | I'm crazy about pizza.
+R: attached-to | attached to | -e bağlı | He's attached to his dog.
+B: I've grown quite fond of working from home. | Evden çalışmayı epey sevmeye başladım.
+B: Our clients are fond of our personal service. | Müşterilerimiz kişisel hizmetimizi çok seviyor.
+Q: I'm very fond ______ my neighbours. | of
+Q: She's fond of ______ (read) novels. | reading
+Q: I have ______ memories of that summer. | fond
+
+@free-of-from|free|of / from|-den arınmış, -siz|friː|frii|freedom: özgürlük; freely: serbestçe; free: ücretsiz
+K: be + free + of / from + isim
+D: Bir şeyden kurtulmuş, onu içermeyen olmaktır: *sugar-free* (şekersiz), *free from pain* (ağrısız).
+P: of | Bir şeyi **içermeyen, ondan arınmış** | The area is free of crime. | Bölgede suç yok.
+P: from | Kötü bir şeyden **kurtulmuş, uzak** | She's finally free from pain. | Sonunda ağrısı geçti.
+S: This product is free **of** chemicals. | Bu ürün kimyasal içermez.
+S: I want a life free **from** stress. | Stressiz bir hayat istiyorum.
+S: The roads are free **of** traffic today. | Bugün yollarda trafik yok.
+S: The prisoners are free **from** prison now. | Mahkûmlar artık hapisten kurtuldu.
+S: Everyone should be free **from** fear. | Herkes korkudan uzak yaşamalı.
+S: The report is free **of** errors. | Raporda hata yok.
+S: Children's meals are free **of** charge. | Çocuk menüleri ücretsiz.
+S: Are you free **from** work this weekend? | Bu hafta sonu işten boş musun?
+M: **free of charge** "ücretsiz" demektir; ~~free from charge~~ denmez.
+M: **-free** birleşik sıfat yapar: *sugar-free, tax-free, stress-free*.
+R: - | full of | ile dolu (karşıt) | The bag is full of books.
+R: limited-to | limited to | ile sınırlı | Entry is limited to adults.
+B: Delivery is free of charge for orders over 300 TL. | 300 TL üzeri siparişlerde teslimat ücretsiz.
+B: All our products are free from harmful chemicals. | Tüm ürünlerimiz zararlı kimyasallardan arındırılmıştır.
+Q: Delivery is free ______ charge. | of
+Q: I just want to be free ______ worry. | from
+Q: This chocolate is sugar-______. | free
+
+@friendly-with|friendly|with / to|dost, arkadaş canlısı|ˈfrendli|frendli|friend: arkadaş; friendship: arkadaşlık; unfriendly: soğuk, düşmanca
+K: be + friendly + with + kişi (arkadaş olmak) · be + friendly + to + kişi (sıcak davranmak)
+D: **friendly with** biriyle arkadaş olmak, **friendly to / towards** ise birine sıcak ve nazik davranmak demektir.
+P: with | Biriyle **arkadaş, samimi** olmak | I'm friendly with my neighbours. | Komşularımla aram iyi.
+P: to | Birine **sıcak, nazik davranmak** | The staff were friendly to us. | Çalışanlar bize çok sıcak davrandı.
+S: She's friendly **with** everyone at work. | İş yerinde herkesle arası iyi.
+S: The locals were very friendly **to** tourists. | Yerel halk turistlere çok sıcak davrandı.
+S: Are you friendly **with** him? | Onunla aranız iyi mi?
+S: Our dog is friendly **to** strangers. | Köpeğimiz yabancılara karşı uysal.
+S: He became friendly **with** his teacher. | Öğretmeniyle samimi oldu.
+S: Be friendly **to** new students. | Yeni öğrencilere sıcak davran.
+S: They're not very friendly **with** each other. | Birbirleriyle pek iyi anlaşmıyorlar.
+S: This app is very user-friendly. | Bu uygulama çok kullanıcı dostu.
+M: **friendly** bir sıfattır, zarf değildir: ~~He spoke friendly~~ değil, **He spoke in a friendly way**.
+M: **-friendly** birleşik sıfat yapar: *user-friendly, eco-friendly, family-friendly*.
+R: kind-to | kind to | -e nazik | She's kind to animals.
+R: polite-to | polite to | -e kibar | Be polite to guests.
+R: popular-with | popular with | arasında popüler | He's popular with students.
+B: Our staff are always friendly to customers. | Çalışanlarımız müşterilere her zaman güler yüzlüdür.
+B: We offer eco-friendly packaging. | Çevre dostu ambalaj sunuyoruz.
+Q: I'm quite friendly ______ my boss. | with
+Q: The waiter was very friendly ______ us. | to
+Q: This website is very user-______. | friendly
+
+@frightened-of|frightened|of|korkmuş|ˈfraɪtnd|fraytınd|fright: korku, dehşet; frighten: korkutmak; frightening: korkutucu
+K: be + frightened + of + isim / -ing
+D: Bir şeyden korkmaktır. **afraid** ile aynı anlamdadır ama isimden önce de kullanılabilir: *a frightened child*.
+S: She's frightened **of** dogs. | Köpeklerden korkuyor.
+S: I was frightened **of** the storm. | Fırtınadan korktum.
+S: Don't be frightened **of** the dark. | Karanlıktan korkma.
+S: He's frightened **of** losing his job. | İşini kaybetmekten korkuyor.
+S: What are you frightened **of**? | Neden korkuyorsun?
+S: The children were frightened **of** the loud noise. | Çocuklar yüksek sesten korktu.
+S: Are you frightened **of** flying? | Uçaktan korkar mısın?
+S: She looked frightened. | Korkmuş görünüyordu.
+M: **frightened** (korkmuş) ile **frightening** (korkutucu) karıştırılır: *The film was frightening. I was frightened.*
+M: ~~frightened from~~ değil, **frightened of**.
+R: afraid-of | afraid of | -den korkan | I'm afraid of spiders.
+R: terrified-of | terrified of | -den dehşete düşmüş | She's terrified of snakes.
+R: nervous-of-about | nervous of | -den çekinen | He's nervous of dogs.
+B: New employees are often frightened of making mistakes. | Yeni çalışanlar genellikle hata yapmaktan korkar.
+B: Don't be frightened of change; it brings new opportunities. | Değişimden korkmayın; yeni fırsatlar getirir.
+Q: He's frightened ______ heights. | of
+Q: That was a ______ experience. (frighten) | frightening
+Q: Don't be frightened of ______ (ask) questions. | asking
+
+@full-of|full|of|dolu|fʊl|ful|fill: doldurmak; fully: tamamen; fullness: doluluk
+K: be + full + of + isim
+D: Bir şeyle dolu olmaktır. Mecazi olarak "enerji dolu", "fikir dolu" gibi de kullanılır.
+S: The bottle is full **of** water. | Şişe su dolu.
+S: The room was full **of** people. | Oda insanlarla doluydu.
+S: She's full **of** energy today. | Bugün enerji dolu.
+S: Life is full **of** surprises. | Hayat sürprizlerle dolu.
+S: His essay was full **of** mistakes. | Kompozisyonu hatalarla doluydu.
+S: The kids are full **of** questions. | Çocukların aklı soru dolu.
+S: Is the box full **of** books? | Kutu kitap mı dolu?
+S: I'm full. I can't eat any more. | Doydum. Daha fazla yiyemem.
+M: ~~full with water~~ değil, **full of water**.
+M: Yemekten sonra **I'm full** "Doydum" demektir.
+R: crowded-with | crowded with | ile kalabalık | The street was crowded with people.
+R: free-of-from | free of | -den arınmış | The text is free of errors.
+B: The market is full of opportunities for small businesses. | Pazar küçük işletmeler için fırsatlarla dolu.
+B: Our calendar is full of meetings this week. | Bu hafta takvimimiz toplantılarla dolu.
+Q: The glass is full ______ juice. | of
+Q: Please ______ in this form. (fiil) | fill
+Q: He's always full ______ good ideas. | of
+
+@furious-about|furious|about / with|öfkeden kudurmuş, çok kızgın|ˈfjʊəriəs|fyuriıs|fury: öfke, hiddet; furiously: öfkeyle
+K: be + furious + about / at + şey · with + kişi
+D: Çok öfkeli olmaktır; **angry**'nin çok güçlü halidir.
+P: about | Bir **şeye, duruma** çok kızmak | She was furious about the mistake. | Hataya çok kızdı.
+P: with | Bir **kişiye** çok kızmak | He's furious with his son. | Oğluna çok kızgın.
+S: I'm furious **about** the delay. | Gecikmeye çok kızgınım.
+S: She'll be furious **with** me. | Bana çok kızacak.
+S: The fans were furious **about** the referee's decision. | Taraftarlar hakem kararına çok kızdı.
+S: He was furious **with** himself. | Kendine çok kızgındı.
+S: Why is she so furious **about** it? | Neden buna bu kadar kızgın?
+S: Customers are furious **about** the price increase. | Müşteriler zamma çok kızgın.
+S: My dad was furious **at** the news. | Babam habere çok kızdı.
+S: Don't be furious **with** me. | Bana bu kadar kızma.
+M: ~~furious to someone~~ değil, **furious with someone**.
+M: **furious** zaten "çok kızgın" demektir; ~~very furious~~ yerine **absolutely furious** denir.
+R: angry-with-about | angry with / about | -e kızgın | I'm angry about it.
+R: mad-at-about | mad at | -e kızgın | She's mad at me.
+R: annoyed-with-about-at | annoyed with | -e sinirli | I'm annoyed with him.
+B: The client was furious about the missed deadline. | Müşteri kaçırılan son tarih yüzünden çok öfkeliydi.
+B: Shareholders are furious about the losses. | Hissedarlar zarara çok öfkeli.
+Q: He was furious ______ the delay. | about
+Q: She's absolutely furious ______ me. | with
+Q: He shouted ______. (zarf) | furiously

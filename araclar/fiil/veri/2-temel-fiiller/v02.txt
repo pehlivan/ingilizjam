@@ -1,0 +1,167 @@
+@think|think|düşünmek; sanmak|θɪŋk|tink|think – thought – thought (düzensiz)|thought (düşünce) · thoughtful (düşünceli)
+D: Zihinde bir şeyi değerlendirmek (düşünmek) ve bir fikre sahip olmak (sanmak, bence) anlamlarında kullanılır. **th** sesi dili dişlerin arasına koyarak çıkarılır.
+A: sanmak, …-ce düşünmek (fikir) | I think it's a good idea. | Bence iyi bir fikir.
+A: düşünmek (zihinsel süreç) | I'm thinking about my future. | Geleceğimi düşünüyorum.
+C: think **about** | hakkında düşünmek | Think about it and call me. | Bunu düşün ve beni ara.
+C: think **of** | aklına gelmek, düşünmek | I can't think of his name. | Adı aklıma gelmiyor.
+C: think **so** | öyle düşünmek | "Is it open?" "I think so." | "Açık mı?" "Sanırım öyle."
+C: think **twice** | iki kez düşünmek | Think twice before you sign. | İmzalamadan önce iki kez düşün.
+C: think **ahead** | ileriyi düşünmek | Good managers think ahead. | İyi yöneticiler ileriyi düşünür.
+C: think **positive** | olumlu düşünmek | Try to think positive. | Olumlu düşünmeye çalış.
+C: think **carefully** | dikkatlice düşünmek | Think carefully before you answer. | Cevap vermeden önce dikkatlice düşün.
+C: think **outside the box** | farklı düşünmek | We need to think outside the box. | Kalıpların dışında düşünmemiz gerek.
+M: Fikir bildirirken şimdiki zaman kullanılmaz: ~~I'm thinking it's good~~ değil, **I think it's good**.
+M: Olumsuz fikirde olumsuzluk **think**'e gelir: **I don't think it's true** (~~I think it isn't true~~ daha az doğal).
+B: What do you think about the new design? | Yeni tasarım hakkında ne düşünüyorsun?
+B: I think we should postpone the meeting. | Bence toplantıyı ertelemeliyiz.
+Q: What do you ______ about it? | think
+Q: I can't think ______ his name. | of
+Q: I ______ you were right. (geçmiş) | thought
+
+@take|take|almak; götürmek; (zaman) sürmek|teɪk|teyk|take – took – taken (düzensiz)|-
+D: Çok anlamlı temel fiillerden biridir: bir şeyi eline almak, bir yere götürmek, ulaşım aracına binmek, zaman almak, ilaç içmek, fotoğraf çekmek gibi.
+A: almak, tutmak | Take my hand. | Elimi tut.
+A: götürmek | I'll take you to the airport. | Seni havalimanına götürürüm.
+A: (zaman) sürmek | It takes 20 minutes. | 20 dakika sürer.
+A: binmek (taşıt) | Let's take a taxi. | Taksiye binelim.
+C: take **a photo** | fotoğraf çekmek | Can you take a photo of us? | Bizim bir fotoğrafımızı çeker misin?
+C: take **a break** | mola vermek | Let's take a short break. | Kısa bir mola verelim.
+C: take **a bus** | otobüse binmek | I take the bus to work. | İşe otobüsle giderim.
+C: take **medicine** | ilaç içmek | Take this medicine twice a day. | Bu ilacı günde iki kez iç.
+C: take **time** | zaman almak | Learning a language takes time. | Dil öğrenmek zaman alır.
+C: take **an exam** | sınava girmek | I'm taking an exam tomorrow. | Yarın sınava giriyorum.
+C: take **care of** | ilgilenmek, bakmak | She takes care of her mother. | Annesine bakıyor.
+C: take **a seat** | oturmak (kibar) | Please take a seat. | Lütfen oturun.
+M: Sınava girmek **take an exam**'dir: ~~give an exam~~ "sınav yaptırmak" demektir.
+M: Süre bildirirken **It takes + süre + to**: **It takes an hour to get there.**
+K: **take** (yanında götürmek) ve [bring](/blog/bring/) (buraya getirmek): *Take an umbrella.* / *Bring me a coffee.*
+B: How long does it take to get to the office? | Ofise gitmek ne kadar sürüyor?
+B: I'll take care of it. | Ben hallederim.
+Q: Can you ______ a photo of us? | take
+Q: It ______ two hours yesterday. (geçmiş) | took
+Q: Please take a ______. (oturun) | seat
+
+@see|see|görmek; anlamak; görüşmek|siː|sii|see – saw – seen (düzensiz)|sight (görüş, manzara) · vision (görme)
+D: Gözle görmek anlamındaki temel fiildir. İstemeden, kendiliğinden görmeyi anlatır. Ayrıca "anlamak" (*I see*) ve "biriyle görüşmek" anlamlarında kullanılır.
+A: görmek | I saw him at the station. | Onu istasyonda gördüm.
+A: anlamak | I see what you mean. | Ne demek istediğini anlıyorum.
+A: görüşmek, buluşmak | See you tomorrow! | Yarın görüşürüz!
+C: see **a doctor** | doktora görünmek | You should see a doctor. | Doktora görünmelisin.
+C: see **a film** | film izlemek (sinemada) | We saw a great film last night. | Dün gece harika bir film izledik.
+C: see **you later** | sonra görüşürüz | See you later! | Sonra görüşürüz!
+C: see **the point** | mantığını anlamak | I don't see the point. | Anlamını göremiyorum.
+C: see **the difference** | farkı görmek | Can you see the difference? | Farkı görebiliyor musun?
+C: see **a friend** | bir arkadaşla görüşmek | I'm seeing a friend tonight. | Bu akşam bir arkadaşla buluşuyorum.
+C: see **the world** | dünyayı görmek | I want to see the world. | Dünyayı görmek istiyorum.
+C: see **for yourself** | kendi gözünle görmek | Come and see for yourself. | Gel kendi gözünle gör.
+M: Görme anlamında şimdiki zaman kullanılmaz: ~~I'm seeing a bird~~ değil, **I can see a bird**.
+M: Geçmiş zamanı **saw**, üçüncü hali **seen**'dir: ~~seed~~ denmez.
+K: **see** (görmek), [look](/blog/look/) (bakmak), [watch](/blog/watch/) (izlemek): *I saw an accident.* / *Look at me.* / *I watch TV.*
+B: I see your point, but I don't agree. | Ne demek istediğini anlıyorum ama katılmıyorum.
+B: Let's see how the market reacts. | Piyasanın nasıl tepki vereceğine bakalım.
+Q: You should ______ a doctor. | see
+Q: I ______ him yesterday. (geçmiş) | saw
+Q: ______ you tomorrow! | See
+
+@come|come|gelmek|kʌm|kam|come – came – come (düzensiz)|coming (gelecek) · income (gelir)
+D: Konuşan kişinin bulunduğu yere ya da dinleyenin yanına doğru hareket etmektir. Karşı yöne gitmek için [go](/blog/go/) kullanılır.
+A: gelmek | Come here, please. | Buraya gel lütfen.
+A: (bir yerden) olmak, gelmek | Where do you come from? | Nerelisin?
+A: (sırası) gelmek | Spring comes after winter. | Kıştan sonra bahar gelir.
+C: come **home** | eve gelmek | What time do you come home? | Eve kaçta geliyorsun?
+C: come **back** | geri gelmek | Please come back soon. | Lütfen yakında geri gel.
+C: come **in** | içeri girmek | Come in, please! | Buyurun, içeri girin!
+C: come **true** | gerçek olmak | My dream came true. | Hayalim gerçek oldu.
+C: come **first** | birinci olmak | She came first in the race. | Yarışta birinci oldu.
+C: come **late** | geç gelmek | Don't come late. | Geç gelme.
+C: come **to a decision** | bir karara varmak | We came to a decision. | Bir karara vardık.
+C: come **with** | birlikte gelmek | Can I come with you? | Seninle gelebilir miyim?
+M: **home** ile **to** kullanılmaz: ~~come to home~~ değil, **come home**.
+M: Geçmiş zamanı **came**, üçüncü hali **come**'dır: ~~comed~~ denmez.
+K: **come** (buraya, size doğru) / [go](/blog/go/) (oraya): *Come to my party!* / *I'm going to the shop.*
+B: Thank you for coming today. | Bugün geldiğiniz için teşekkürler.
+B: Our products come with a two-year warranty. | Ürünlerimiz iki yıl garantiyle gelir.
+Q: Please come ______ soon. (geri) | back
+Q: My dream ______ true. (geçmiş) | came
+Q: Where do you come ______? | from
+
+@want|want|istemek|wɑːnt|vant|want – wanted – wanted|-
+D: Bir şeye sahip olmayı ya da bir şeyi yapmayı arzu etmektir. **want to + fiil** (…-mak istemek) ve **want someone to + fiil** (birinin bir şey yapmasını istemek) kalıplarıyla çok kullanılır.
+C: want **to go** | gitmek istemek | I want to go home. | Eve gitmek istiyorum.
+C: want **a coffee** | bir kahve istemek | Do you want a coffee? | Kahve ister misin?
+C: want **someone to** | birinin …mesini istemek | I want you to help me. | Bana yardım etmeni istiyorum.
+C: want **more** | daha fazlasını istemek | The kids want more cake. | Çocuklar daha fazla kek istiyor.
+C: want **to know** | bilmek istemek | I want to know the truth. | Gerçeği bilmek istiyorum.
+C: want **to be** | olmak istemek | She wants to be a doctor. | Doktor olmak istiyor.
+C: want **nothing** | hiçbir şey istememek | I want nothing from you. | Senden hiçbir şey istemiyorum.
+C: want **back** | geri istemek | I want my money back. | Paramı geri istiyorum.
+M: Birinin bir şey yapmasını isterken **that** kullanılmaz: ~~I want that you come~~ değil, **I want you to come**.
+M: Genelde şimdiki zamanda kullanılmaz: ~~I'm wanting~~ yerine **I want**.
+M: Daha kibar hali **would like**'tır: *I'd like a coffee, please.*
+B: Do you want me to send you the report? | Raporu göndermemi ister misin?
+B: Customers want fast delivery. | Müşteriler hızlı teslimat istiyor.
+Q: I want ______ help me. (seni) | you to
+Q: She wants ______ be a teacher. | to
+Q: I want my money ______. | back
+
+@look|look|bakmak; görünmek|lʊk|luk|look – looked – looked|-
+D: Bir şeyi görmek için gözlerini ona çevirmektir (bakmak). Ayrıca **look + sıfat** yapısıyla "…görünmek" anlamına gelir: *You look tired.*
+A: bakmak | Look at this photo. | Şu fotoğrafa bak.
+A: görünmek | She looks happy. | Mutlu görünüyor.
+A: aramak (look for) | I'm looking for my keys. | Anahtarlarımı arıyorum.
+C: look **at** | -e bakmak | Look at me. | Bana bak.
+C: look **for** | aramak | What are you looking for? | Ne arıyorsun?
+C: look **like** | -e benzemek | You look like your father. | Babana benziyorsun.
+C: look **forward to** | dört gözle beklemek | I look forward to seeing you. | Sizi görmeyi dört gözle bekliyorum.
+C: look **tired** | yorgun görünmek | You look tired today. | Bugün yorgun görünüyorsun.
+C: look **around** | etrafa bakmak | We're just looking around. | Sadece bakınıyoruz.
+C: look **up** | (sözlükte) bakmak | Look up the word in the dictionary. | Kelimeye sözlükten bak.
+C: look **great** | harika görünmek | That dress looks great on you. | O elbise sana çok yakışmış.
+M: Bir şeye bakarken **at** gerekir: ~~Look this~~ değil, **Look at this**.
+M: **look + sıfat** kullanılır, zarf değil: ~~You look nicely~~ değil, **You look nice**.
+M: **look forward to** + -ing: ~~look forward to see~~ değil, **look forward to seeing**.
+K: **look** (bakmak), [see](/blog/see/) (görmek), [watch](/blog/watch/) (izlemek).
+B: I look forward to hearing from you. | Sizden haber almayı dört gözle bekliyorum.
+B: We're looking for a new sales manager. | Yeni bir satış müdürü arıyoruz.
+Q: Look ______ this picture. | at
+Q: I'm looking ______ my phone. (arıyorum) | for
+Q: I look forward to ______ you. (see) | seeing
+
+@use|use|kullanmak|juːz|yuuz|use – used – used|use (kullanım, /juːs/) · useful (yararlı) · user (kullanıcı)
+D: Bir aracı, eşyayı, yöntemi ya da kaynağı bir amaç için kullanmaktır. Fiil /juːz/, isim /juːs/ okunur. **used to** ise "eskiden …-ardım" anlamında ayrı bir kalıptır.
+C: use **a computer** | bilgisayar kullanmak | Can you use a computer? | Bilgisayar kullanabiliyor musun?
+C: use **your phone** | telefonunu kullanmak | Can I use your phone? | Telefonunu kullanabilir miyim?
+C: use **the bathroom** | tuvaleti kullanmak | May I use the bathroom? | Tuvaleti kullanabilir miyim?
+C: use **money** | para kullanmak | Use the money wisely. | Parayı akıllıca kullan.
+C: use **your time** | zamanını kullanmak | Use your time well. | Zamanını iyi kullan.
+C: use **a word** | bir kelime kullanmak | Try to use new words. | Yeni kelimeler kullanmaya çalış.
+C: use **energy** | enerji kullanmak | This fridge uses less energy. | Bu buzdolabı daha az enerji harcıyor.
+C: use **public transport** | toplu taşıma kullanmak | I use public transport every day. | Her gün toplu taşıma kullanırım.
+M: Fiil /juːz/ okunur: *use* (kullanmak) ile *a use* (/juːs/, kullanım) aynı yazılır ama farklı okunur.
+M: **used to** (eskiden) ile **be used to** (alışkın olmak) karıştırılır: *I used to smoke.* / *I'm used to it.*
+B: We use this software to manage our projects. | Projelerimizi yönetmek için bu yazılımı kullanıyoruz.
+B: Please use the side entrance. | Lütfen yan girişi kullanın.
+Q: Can I ______ your phone? | use
+Q: This car ______ less fuel. (use, geniş zaman, o) | uses
+Q: I ______ to smoke, but I quit. (eskiden) | used
+
+@find|find|bulmak|faɪnd|faynd|find – found – found (düzensiz)|finding (bulgu)
+D: Aranan ya da kaybolan bir şeyi bulmaktır. Ayrıca **find + nesne + sıfat** yapısıyla "…bulmak, …olarak değerlendirmek" anlamına gelir: *I find it difficult.*
+A: bulmak | I found my keys. | Anahtarlarımı buldum.
+A: (bir şeyi) … bulmak | I find English easy. | İngilizceyi kolay buluyorum.
+A: öğrenmek (find out) | I found out the truth. | Gerçeği öğrendim.
+C: find **a job** | iş bulmak | It's hard to find a job. | İş bulmak zor.
+C: find **time** | zaman bulmak | I can't find time to exercise. | Spor yapmaya zaman bulamıyorum.
+C: find **a way** | bir yol bulmak | We'll find a way. | Bir yolunu buluruz.
+C: find **a solution** | çözüm bulmak | Let's find a solution. | Bir çözüm bulalım.
+C: find **it difficult** | zor bulmak | I find it difficult to wake up early. | Erken kalkmayı zor buluyorum.
+C: find **out** | öğrenmek | How did you find out? | Nasıl öğrendin?
+C: find **a place** | bir yer bulmak | We found a nice place to eat. | Yemek için güzel bir yer bulduk.
+C: find **interesting** | ilginç bulmak | I find history interesting. | Tarihi ilginç buluyorum.
+M: Geçmiş zamanı **found**'dur: ~~finded~~ denmez.
+M: **find** (bulmak) ile **found** (kurmak, founded) karıştırılmamalı: *The company was founded in 1990.*
+B: We need to find a solution before Friday. | Cuma'dan önce bir çözüm bulmamız gerek.
+B: Please find attached the report. | Rapor ekte sunulmuştur.
+Q: I ______ my keys under the sofa. (geçmiş) | found
+Q: We need to find a ______. (çözüm) | solution
+Q: How did you find ______? (öğrenmek) | out

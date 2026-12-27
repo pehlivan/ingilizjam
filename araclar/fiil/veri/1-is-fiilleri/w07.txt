@@ -1,0 +1,170 @@
+@order|order|sipariş vermek, sıralamak|ˈɔːdə|oodır|order – ordered – ordered|order: sipariş, düzen, sıra (isim)
+D: Bir ürün ya da yemek istemek, sipariş vermektir. "Emretmek" ve "sıraya koymak" anlamları da vardır.
+C: order **food** | yemek siparişi vermek | Let's order food tonight. | Bu akşam yemek sipariş edelim.
+C: order **online** | internetten sipariş vermek | You can order online or by phone. | İnternetten ya da telefonla sipariş verebilirsiniz.
+C: order **from a supplier** | tedarikçiden sipariş vermek | We order paper from a local supplier. | Kâğıdı yerel bir tedarikçiden sipariş ediyoruz.
+C: **place an order** | sipariş vermek | I'd like to place an order. | Sipariş vermek istiyorum.
+C: **track an order** | siparişi takip etmek | You can track your order online. | Siparişinizi internetten takip edebilirsiniz.
+C: order **in alphabetical order** | alfabetik sıraya koymak | The names are listed in alphabetical order. | İsimler alfabetik sırayla listelenmiş.
+C: **out of order** | bozuk, çalışmıyor | The lift is out of order. | Asansör bozuk.
+C: **in order to** | …-mak için | We cut costs in order to survive. | Ayakta kalmak için maliyetleri düşürdük.
+M: Restoranda **Are you ready to order?** (Sipariş vermeye hazır mısınız?) sorusuna **I'll have …** ile cevap verilir.
+B: We received your order and will dispatch it tomorrow. | Siparişinizi aldık, yarın gönderiyoruz.
+B: Can I place an order for 200 units? | 200 adetlik sipariş verebilir miyim?
+Q: I'd like to ______ an order, please. | place
+Q: The coffee machine is out of ______. | order
+Q: You can ______ your order online. | track
+
+@organise|organise|düzenlemek, organize etmek|ˈɔːɡənaɪz|oogınayz|organise – organised – organised (ABD: organize)|organisation: kuruluş, organizasyon; organiser: düzenleyen; organised: düzenli
+D: Bir etkinliği planlayıp hazırlamak ya da bir şeyi düzenli hale getirmektir. Amerikan İngilizcesinde **organize** yazılır.
+C: organise **a meeting** | toplantı düzenlemek | Can you organise a meeting for Monday? | Pazartesi için bir toplantı ayarlayabilir misin?
+C: organise **an event** | etkinlik düzenlemek | We organise two events a year. | Yılda iki etkinlik düzenliyoruz.
+C: organise **a trip** | gezi düzenlemek | The school organised a trip to Rome. | Okul Roma'ya bir gezi düzenledi.
+C: organise **a party** | parti düzenlemek | Let's organise a party for her birthday. | Doğum günü için bir parti düzenleyelim.
+C: organise **your time** | zamanını düzenlemek | Learn to organise your time. | Zamanını düzenlemeyi öğren.
+C: organise **files** | dosyaları düzenlemek | I need to organise my files. | Dosyalarımı düzenlemem lazım.
+C: **well organised** | iyi organize edilmiş | The conference was very well organised. | Konferans çok iyi organize edilmişti.
+C: **get organised** | düzene girmek | I really need to get organised. | Gerçekten düzene girmem lazım.
+M: İngiliz İngilizcesinde **organise / organisation**, Amerikan İngilizcesinde **organize / organization** yazılır. İkisi de doğrudur; bir metinde tek birini kullanın.
+B: We'd be happy to organise a demo for your team. | Ekibiniz için bir demo ayarlamaktan memnuniyet duyarız.
+B: Who is organising the conference? | Konferansı kim düzenliyor?
+Q: Can you ______ a meeting with the client? | organise
+Q: The event was very well ______. | organised
+Q: I need to get ______ this year. | organised
+
+@owe|owe|borçlu olmak|əʊ|ou|owe – owed – owed|owing to: … nedeniyle
+D: Birine para ya da bir iyilik borçlu olmaktır.
+C: owe **money** | borcu olmak | How much money do I owe you? | Sana ne kadar borcum var?
+C: owe **someone something** | birine bir şey borçlu olmak | I owe you 20 euros. | Sana 20 euro borcum var.
+C: owe **someone a favour** | birine iyilik borcu olmak | Thanks! I owe you a favour. | Teşekkürler! Sana bir iyilik borçluyum.
+C: owe **an apology** | özür borçlu olmak | I think you owe her an apology. | Bence ondan özür dilemelisin.
+C: owe **someone an explanation** | birine açıklama borçlu olmak | You owe me an explanation. | Bana bir açıklama borçlusun.
+C: owe **taxes** | vergi borcu olmak | The company owes taxes to the government. | Şirketin devlete vergi borcu var.
+C: owe **a lot to someone** | birine çok şey borçlu olmak | I owe a lot to my first teacher. | İlk öğretmenime çok şey borçluyum.
+C: **I owe you one.** | Sana borçlandım. | Thanks for the lift. I owe you one. | Bıraktığın için teşekkürler, sana borçlandım.
+M: Resmî dilde **owing to** "… nedeniyle" demektir: *Owing to bad weather, the flight was cancelled.*
+B: According to our records, you still owe 1,200 euros. | Kayıtlarımıza göre hâlâ 1.200 euro borcunuz var.
+B: We owe our success to our customers. | Başarımızı müşterilerimize borçluyuz.
+Q: How much do I ______ you? | owe
+Q: You helped me a lot. I owe you ______. | one
+Q: I think you owe him an ______. | apology
+
+@own|own|sahip olmak|əʊn|oun|own – owned – owned|owner: sahip; ownership: sahiplik; own: kendi (sıfat)
+D: Bir şeyin yasal olarak size ait olmasıdır. Sıfat olarak "kendi" anlamına gelir: *my own car*.
+C: own **a house** | ev sahibi olmak | They own a house by the sea. | Deniz kenarında bir evleri var.
+C: own **a business** | işletme sahibi olmak | She owns a small business. | Küçük bir işletmesi var.
+C: own **shares** | hisse sahibi olmak | He owns 30% of the shares. | Hisselerin %30'una sahip.
+C: **privately owned** | özel mülkiyette | It's a privately owned company. | Özel sermayeli bir şirket.
+C: **family-owned** | aile şirketi | We're a family-owned business. | Biz bir aile şirketiyiz.
+C: **on your own** | tek başına | I did it on my own. | Tek başıma yaptım.
+C: **your own** | kendi | I'd like my own office. | Kendi ofisim olsun isterim.
+C: **business owner** | işletme sahibi | Many business owners work long hours. | Birçok işletme sahibi uzun saatler çalışır.
+M: **own** sürekli bir durumu anlattığı için genellikle -ing almaz: ~~I'm owning a car~~ değil, **I own a car**.
+B: The company is owned by a group of investors. | Şirketin sahibi bir yatırımcı grubu.
+B: We are a family-owned business with 40 years of experience. | 40 yıllık tecrübeye sahip bir aile şirketiyiz.
+Q: Who ______ this car? | owns
+Q: She lives on her ______. | own
+Q: The hotel is ______-owned. | family
+
+@pack|pack|paketlemek, bavul hazırlamak|pæk|pek|pack – packed – packed|package: paket; packaging: ambalaj; packed: tıklım tıklım
+D: Eşyaları bir bavula ya da kutuya koymak, ürünleri ambalajlamaktır.
+C: pack **a suitcase** | bavul hazırlamak | I need to pack my suitcase tonight. | Bu akşam bavulumu hazırlamam lazım.
+C: pack **for a trip** | yolculuk için hazırlanmak | Have you packed for the trip? | Yolculuk için eşyalarını topladın mı?
+C: pack **the goods** | malları paketlemek | The goods are packed in boxes of ten. | Mallar onluk kutulara paketleniyor.
+C: pack **carefully** | dikkatle paketlemek | Please pack the glasses carefully. | Lütfen bardakları dikkatle paketleyin.
+C: pack **up** | toplanıp gitmek | It's late. Let's pack up and go home. | Geç oldu, toplanıp eve gidelim.
+C: **packed lunch** | evden hazırlanan öğle yemeği | I take a packed lunch to work. | İşe yanımda yemek götürüyorum.
+C: **be packed** | tıklım tıklım olmak | The restaurant was packed. | Restoran tıklım tıklımdı.
+C: **eco-friendly packaging** | çevre dostu ambalaj | We use eco-friendly packaging. | Çevre dostu ambalaj kullanıyoruz.
+M: **package** paket (isim), **packaging** ambalaj malzemesidir: *The packaging is recyclable.*
+B: All items are packed and checked before dispatch. | Tüm ürünler sevkiyattan önce paketlenip kontrol edilir.
+B: The conference hall was packed. | Konferans salonu tıklım tıklımdı.
+Q: Don't forget to ______ your passport. | pack
+Q: The train was ______. There were no seats. | packed
+Q: We're trying to reduce plastic ______. | packaging
+
+@participate|participate|katılmak|pɑːˈtɪsɪpeɪt|paatisipeyt|participate – participated – participated|participation: katılım; participant: katılımcı
+D: Bir etkinliğe, toplantıya ya da çalışmaya aktif olarak katılmaktır. **take part**'ın resmî karşılığıdır.
+C: participate **in a meeting** | toplantıya katılmak | Everyone should participate in the meeting. | Herkes toplantıya katılmalı.
+C: participate **in a project** | projede yer almak | Ten companies participated in the project. | Projede on şirket yer aldı.
+C: participate **in a survey** | ankete katılmak | Thank you for participating in our survey. | Anketimize katıldığınız için teşekkürler.
+C: participate **actively** | aktif olarak katılmak | Students are encouraged to participate actively. | Öğrenciler aktif katılıma teşvik edilir.
+C: participate **in a discussion** | tartışmaya katılmak | He didn't participate in the discussion. | Tartışmaya katılmadı.
+C: participate **in training** | eğitime katılmak | All staff must participate in the training. | Tüm personel eğitime katılmalı.
+C: **eligible to participate** | katılmaya hak kazanmış | Only members are eligible to participate. | Yalnızca üyeler katılabilir.
+C: **active participation** | aktif katılım | Active participation is important in our classes. | Derslerimizde aktif katılım önemlidir.
+M: **participate**'ten sonra **in** gelir: ~~participate to the meeting~~ değil, **participate in the meeting**.
+B: We invite you to participate in our webinar. | Sizi web seminerimize katılmaya davet ediyoruz.
+B: Thank you to all participants. | Tüm katılımcılara teşekkür ederiz.
+Q: I'd like to participate ______ the workshop. | in
+Q: There were 50 ______ at the conference. | participants
+Q: Thanks for ______ in our survey. | participating
+
+@pay|pay|ödemek|peɪ|pey|pay – paid – paid (düzensiz)|payment: ödeme; pay: maaş (isim); payable: ödenecek
+D: Bir şey için para vermek ya da bir borcu kapatmaktır. **pay attention** gibi kalıplarda "vermek, göstermek" anlamı kazanır.
+C: pay **the bill** | hesabı ödemek | Let me pay the bill. | Hesabı ben ödeyeyim.
+C: pay **for something** | bir şeyin parasını ödemek | How much did you pay for it? | Ona ne kadar ödedin?
+C: pay **by card** | kartla ödemek | Can I pay by card? | Kartla ödeyebilir miyim?
+C: pay **in cash** | nakit ödemek | Do you want to pay in cash? | Nakit mi ödemek istersiniz?
+C: pay **in advance** | peşin ödemek | You need to pay in advance. | Önceden ödemeniz gerekiyor.
+C: pay **attention** | dikkat etmek | Please pay attention to the details. | Lütfen ayrıntılara dikkat edin.
+C: pay **someone a visit** | birini ziyaret etmek | Let's pay grandma a visit. | Büyükanneyi ziyaret edelim.
+C: pay **off** | meyvesini vermek / borcu kapatmak | All our hard work paid off. | Tüm emeğimizin karşılığını aldık.
+M: Bir şeyin parasını öderken **pay for** denir: ~~I paid the coffee~~ değil, **I paid for the coffee**. Ama **pay the bill / the rent** doğrudur.
+M: Geçmiş zamanı **paid**'dir: ~~payed~~ değil.
+B: Payment is due within 30 days. | Ödeme 30 gün içinde yapılmalıdır.
+B: We haven't been paid for the last order. | Son sipariş için bize ödeme yapılmadı.
+Q: Can I pay ______ credit card? | by
+Q: Who paid ______ the tickets? | for
+Q: Please pay ______ to the safety rules. | attention
+
+@plan|plan|planlamak|plæn|plen|plan – planned – planned|plan: plan (isim); planning: planlama
+D: Bir şeyi nasıl yapacağınızı önceden düşünüp ayarlamaktır.
+C: plan **a trip** | gezi planlamak | We're planning a trip to Italy. | İtalya'ya bir gezi planlıyoruz.
+C: plan **to do something** | bir şeyi yapmayı planlamak | I plan to start my own business. | Kendi işimi kurmayı planlıyorum.
+C: plan **ahead** | ileriyi planlamak | It's important to plan ahead. | İleriyi planlamak önemli.
+C: plan **a meeting** | toplantı planlamak | Let's plan a meeting for next week. | Gelecek hafta için bir toplantı planlayalım.
+C: plan **carefully** | dikkatle planlamak | We planned everything carefully. | Her şeyi dikkatle planladık.
+C: **go according to plan** | plana göre gitmek | Everything went according to plan. | Her şey plana göre gitti.
+C: **business plan** | iş planı | Investors want to see a business plan. | Yatırımcılar bir iş planı görmek ister.
+C: **a change of plan** | plan değişikliği | There's been a change of plan. | Planda değişiklik oldu.
+M: Geçmiş zamanda **n** ikilenir: **planned** (~~planed~~ değil).
+B: We are planning to expand into new markets. | Yeni pazarlara açılmayı planlıyoruz.
+B: The launch is planned for March. | Lansman mart ayı için planlandı.
+Q: Did everything go according to ______? | plan
+Q: We ______ our holiday last month. | planned
+Q: It's always good to plan ______. | ahead
+
+@present|present|sunmak|prɪˈzent|prizent|present – presented – presented|presentation: sunum; presenter: sunucu; present: hediye, şimdiki zaman (isim, /ˈpreznt/)
+D: Bir bilgiyi, fikri ya da ürünü bir gruba göstermek, sunmaktır. Ödül vermek ve programı sunmak anlamları da vardır.
+C: present **results** | sonuçları sunmak | She presented the results to the board. | Sonuçları yönetim kuruluna sundu.
+C: present **a report** | rapor sunmak | I'll present the report on Monday. | Raporu pazartesi sunacağım.
+C: present **a proposal** | teklif sunmak | We presented our proposal to the client. | Teklifimizi müşteriye sunduk.
+C: present **an idea** | bir fikir sunmak | Let me present a new idea. | Yeni bir fikir sunmama izin verin.
+C: present **an award** | ödül vermek | The mayor presented the awards. | Ödülleri belediye başkanı verdi.
+C: present **a problem** | sorun teşkil etmek | The new rules present a problem for small companies. | Yeni kurallar küçük şirketler için sorun oluşturuyor.
+C: present **a TV show** | televizyon programı sunmak | He presents a cooking show. | Bir yemek programı sunuyor.
+C: **give a presentation** | sunum yapmak | I have to give a presentation tomorrow. | Yarın sunum yapmam gerekiyor.
+M: Fiil "priZENT", isim (hediye) "PREZınt" diye okunur. Sunum yapmak için **give / make a presentation** denir; ~~do a presentation~~ da konuşmada duyulur ama daha az resmîdir.
+B: Today I'm going to present our sales figures. | Bugün size satış rakamlarımızı sunacağım.
+B: The team presented three options. | Ekip üç seçenek sundu.
+Q: She will ______ the results at the meeting. | present
+Q: I have to give a ______ in English. | presentation
+Q: The award was ______ by the CEO. | presented
+
+@prevent|prevent|önlemek, engellemek|prɪˈvent|privent|prevent – prevented – prevented|prevention: önleme; preventive: önleyici
+D: Kötü bir şeyin olmasını durdurmak, önüne geçmektir.
+C: prevent **an accident** | kazayı önlemek | Good lighting helps prevent accidents. | İyi aydınlatma kazaları önlemeye yardım eder.
+C: prevent **a problem** | sorunu önlemek | Regular checks prevent problems. | Düzenli kontroller sorunları önler.
+C: prevent **someone from doing something** | birinin bir şey yapmasını engellemek | The rain prevented us from playing. | Yağmur oynamamızı engelledi.
+C: prevent **damage** | hasarı önlemek | Cover the furniture to prevent damage. | Hasarı önlemek için mobilyaları örtün.
+C: prevent **fraud** | dolandırıcılığı önlemek | The bank uses new tools to prevent fraud. | Banka dolandırıcılığı önlemek için yeni araçlar kullanıyor.
+C: prevent **the spread of** | …-ın yayılmasını önlemek | Wash your hands to prevent the spread of germs. | Mikropların yayılmasını önlemek için ellerini yıka.
+C: **help prevent** | önlemeye yardım etmek | Exercise can help prevent disease. | Egzersiz hastalıkları önlemeye yardım edebilir.
+C: **Prevention is better than cure.** | Önlem tedaviden iyidir. | Remember, prevention is better than cure. | Unutma, önlem tedaviden iyidir.
+M: Bir kişiyi engellerken **prevent someone from + -ing** kalıbı kullanılır: ~~prevent him to go~~ değil, **prevent him from going**.
+B: This software helps prevent data loss. | Bu yazılım veri kaybını önlemeye yardım eder.
+B: What can we do to prevent this from happening again? | Bunun tekrar olmasını önlemek için ne yapabiliriz?
+Q: The snow prevented us ______ leaving. | from
+Q: Wear a helmet to ______ injuries. | prevent
+Q: ______ is better than cure. | Prevention

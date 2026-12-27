@@ -1,0 +1,311 @@
+@@ 20|perfect-continuous|Perfect continuous zamanlar|Present perfect continuous ve perfect continuous zamanlar konu anlatımı|Present perfect continuous nedir? Have been + -ing yapısı, present perfect ile farkı, how long, for ve since kullanımı, past ve future perfect continuous, hatalar ve alıştırma.
+**Perfect continuous** (perfect progressive) zamanlar, bir eylemin **ne kadar süredir** devam ettiğini vurgular. En sık kullanılanı **present perfect continuous**'tır: *İki saattir bekliyorum*.
+
+> **Kısaca:** **have / has been + fiil-ing**. Geçmişte başlayıp hâlâ süren (ya da az önce bitip etkisi görülen) eylemlerin süresini anlatır. Türkçede genelde "-dır" ve "-yor" ekleriyle karşılanır: *iki saattir bekliyorum*.
+
+## Present perfect continuous
+
+| | Olumlu | Olumsuz | Soru |
+|---|---|---|---|
+| I / you / we / they | I**'ve been waiting** | I **haven't been waiting** | **Have** you **been waiting**? |
+| he / she / it | she**'s been waiting** | she **hasn't been waiting** | **Has** she **been waiting**? |
+
+- I**'ve been waiting** for two hours. (İki saattir bekliyorum.)
+- How long **have** you **been learning** English? (Ne zamandır İngilizce öğreniyorsun?)
+- It**'s been raining** since morning. (Sabahtan beri yağmur yağıyor.)
+- You look tired. **Have** you **been running**? (Yorgun görünüyorsun. Koşuyor muydun?)
+
+## Present perfect mi, present perfect continuous mu?
+
+| Present perfect (sonuç, miktar) | Present perfect continuous (süre, süreç) |
+|---|---|
+| I**'ve written** three emails. (Kaç tane?) | I**'ve been writing** emails all morning. (Ne kadar süre?) |
+| She**'s painted** the room. (Bitti.) | She**'s been painting** the room. (Süreç; belki bitmedi, üstü boya.) |
+| I**'ve known** him for years. (Durum fiili) | ~~I've been knowing~~ olmaz. |
+
+> **Not:** *live, work, study, teach* gibi fiillerde ikisi de doğrudur ve anlam hemen hemen aynıdır: *I've lived / I've been living here for ten years.*
+
+## Past perfect continuous
+
+Geçmişteki bir andan önce süren eylem: ***had been + -ing***.
+
+- She **had been working** there for five years when she quit. (İstifa ettiğinde beş yıldır orada çalışıyordu.)
+
+## Future perfect continuous
+
+Gelecekteki bir ana kadar geçmiş olacak süre: ***will have been + -ing***.
+
+- By June, I **will have been working** here for ten years. (Haziranda burada on yılımı doldurmuş olacağım.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I'm waiting for two hours~~ → **I've been waiting for two hours**. Süre varsa perfect continuous.
+- ~~I've been knowing her since 2015~~ → **I've known her since 2015**. Durum fiili.
+- ~~How long are you learning English?~~ → **How long have you been learning English?**
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I**'ve been working** here **for** three years. (Üç yıldır burada çalışıyorum.)
+2. I**'ve been living** in Ankara **since** 2021. (2021'den beri Ankara'da yaşıyorum.)
+3. I**'ve been trying** to call you all day. (Bütün gün seni aramaya çalışıyorum.)
+4. I**'ve been thinking** about your offer. (Teklifini düşünüyordum.)
+5. She**'s been studying** for hours. (Saatlerdir ders çalışıyor.)
+6. We**'ve been waiting** since 10. (10'dan beri bekliyoruz.)
+7. **How long have** you **been** **playing** the guitar? (Ne zamandır gitar çalıyorsun?)
+8. It **hasn't been working** properly. (Düzgün çalışmıyor.)
+
+## İş İngilizcesinde
+
+- We**'ve been working** with this supplier **for** ten years. (On yıldır bu tedarikçiyle çalışıyoruz.)
+- I**'ve been meaning** to ask you something. (Sana bir şey sormak istiyordum.)
+- Prices **have been rising** steadily. (Fiyatlar istikrarlı bir şekilde artıyor.)
+Q: I've been ______ for you for an hour! (wait) | waiting
+Q: How long have you ______ learning Spanish? | been
+Q: She has ______ three books this year. (write, sonuç) | written
+Q: It has been ______ since morning. (rain) | raining
+Q: I've ______ him since we were kids. (know) | known
+L: present-perfect | Present perfect: have done
+L: past-perfect | Past perfect: had done
+L: im-trying-to | I'm trying to
+
+@@ 21|future-continuous-future-perfect|Future continuous ve future perfect|Future continuous ve future perfect: will be doing ve will have done|Future continuous ve future perfect tense nedir? Will be doing ve will have done yapıları, by ile kullanım, kibar soru, örnekler ve alıştırma.
+Gelecekle ilgili iki ileri yapı: **future continuous** gelecekte belli bir anda **devam ediyor olacak** işleri, **future perfect** ise gelecekte belli bir ana kadar **bitmiş olacak** işleri anlatır.
+
+> **Kısaca:** **will be + -ing**: *Yarın bu saatte uçuyor olacağım.* **will have + V3**: *Cumaya kadar bitirmiş olacağım.*
+
+## Future continuous: will be doing
+
+| Olumlu | Olumsuz | Soru |
+|---|---|---|
+| I**'ll be working** | I **won't be working** | **Will** you **be working**? |
+
+- **Gelecekte belli bir anda süren iş:** *This time tomorrow, I**'ll be lying** on the beach.* (Yarın bu saatte kumsalda uzanıyor olacağım.)
+- **Kesin, olağan akışta olacak işler:** *I**'ll be seeing** Ali tomorrow, so I can give it to him.* (Yarın zaten Ali'yi göreceğim.)
+- **Kibar soru (plan sorma):** ***Will** you **be using** the car tonight?* (Bu akşam arabayı kullanacak mısın?)
+
+## Future perfect: will have done
+
+| Olumlu | Olumsuz | Soru |
+|---|---|---|
+| I**'ll have finished** | I **won't have finished** | **Will** you **have finished**? |
+
+- **by** + zaman ile sık kullanılır: *I**'ll have finished** the report **by** Friday.* (Cumaya kadar raporu bitirmiş olacağım.)
+- *By the time you arrive, we**'ll have eaten**.* (Sen gelene kadar yemiş olacağız.)
+- *In June, we**'ll have been** married for ten years.* (Haziranda evliliğimizin onuncu yılı olacak.)
+
+## Karşılaştırma
+
+| Yapı | Anlam | Örnek |
+|---|---|---|
+| will do | gelecekte olacak | I'll call you at 5. |
+| will be doing | o anda sürüyor olacak | At 5, I'll be driving. |
+| will have done | o ana kadar bitmiş olacak | By 5, I'll have arrived. |
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~By Friday I will finish~~ (bitmiş olmayı vurgularken) → **I'll have finished**.
+- ~~I will working~~ → **I'll be working**.
+- ~~until Friday~~ (son tarih anlamında) → **by Friday**. *until* = -e kadar devam, *by* = en geç.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. This time next week, I**'ll be travelling**. (Gelecek hafta bu saatte yolculukta olacağım.)
+2. At 9, I**'ll be having** a meeting. (9'da toplantıda olacağım.)
+3. Don't call at 8. We**'ll be having** dinner. (8'de arama, yemekte olacağız.)
+4. **Will** you **be joining** us? (Bize katılacak mısınız?)
+5. I**'ll have finished** by 6. (6'ya kadar bitirmiş olurum.)
+6. They**'ll have left** by then. (O zamana kadar gitmiş olurlar.)
+7. By 2030, I**'ll have paid** off the loan. (2030'a kadar krediyi kapatmış olacağım.)
+8. **Will** you **have finished** by tomorrow? (Yarına kadar bitirmiş olur musun?)
+
+## İş İngilizcesinde
+
+- I**'ll be working** from home on Friday. (Cuma evden çalışıyor olacağım.)
+- We**'ll have completed** the project **by** the end of the year. (Yıl sonuna kadar projeyi tamamlamış olacağız.)
+- **Will** you **be attending** the conference? (Konferansa katılacak mısınız?)
+Q: This time tomorrow I'll ______ flying to London. | be
+Q: I'll have ______ the report by Monday. (finish) | finished
+Q: Please send it ______ Friday. (en geç: by / until) | by
+Q: Don't call me at 9. I ______ be sleeping. | will
+Q: By the time you get home, I'll have ______ dinner. (cook) | cooked
+L: will-be-going-to | Gelecek zaman: will ve be going to
+L: perfect-continuous | Perfect continuous zamanlar
+L: will | will ne demek?
+
+@@ 22|used-to-would|Used to ve would: eski alışkanlıklar|Used to ve would: geçmişteki alışkanlıkları anlatma|Used to ne demek, nasıl kullanılır? Used to, would ve be used to farkı, olumsuz ve soru halleri, eski alışkanlıklar, hatalar ve alıştırma.
+Geçmişte düzenli olarak yaptığımız ama artık yapmadığımız şeyleri anlatmak için **used to** kullanılır. Türkçede **-ardım / -erdim** ya da "eskiden" ile karşılanır: *Eskiden sigara içerdim*.
+
+> **Kısaca:** **used to + fiil**: eskiden yapardım, artık yapmıyorum. **would + fiil**: geçmişteki tekrarlanan eylemler (durumlar için değil). **be / get used to + -ing**: bir şeye alışkın olmak / alışmak; tamamen farklı bir yapı.
+
+## used to
+
+| Olumlu | Olumsuz | Soru |
+|---|---|---|
+| I **used to** smoke. | I **didn't use to** smoke. | **Did** you **use to** smoke? |
+
+- I **used to** live in Bursa. (Eskiden Bursa'da yaşardım.)
+- She **used to** have long hair. (Eskiden uzun saçları vardı.)
+- There **used to** be a cinema here. (Eskiden burada bir sinema vardı.)
+
+> **Dikkat:** Olumsuz ve soruda **did** varsa *use to* yazılır (d olmadan): ~~Did you used to~~ → **Did you use to**.
+
+## would ile eski alışkanlıklar
+
+Hikâye anlatırken, geçmişte tekrarlanan **eylemler** için **would** da kullanılır:
+
+- When I was a child, we **would** go to my grandmother's every summer. (Çocukken her yaz babaanneme giderdik.)
+
+Ama **durumlar** (live, have, be, like) için **would** kullanılmaz:
+
+- ~~I would have a dog~~ → **I used to have a dog**. (Eskiden bir köpeğim vardı.)
+
+## used to ile be used to farkı
+
+| Yapı | Anlam | Örnek |
+|---|---|---|
+| **used to** + fiil | eskiden ...-ardım | I **used to** work at night. (Eskiden gece çalışırdım.) |
+| **be used to** + -ing | ...-maya alışkınım | I'**m used to** working at night. (Gece çalışmaya alışkınım.) |
+| **get used to** + -ing | ...-maya alışmak | I'**m getting used to** working at night. (Gece çalışmaya alışıyorum.) |
+
+Ayrıntı için [get used to](/blog/get-used-to/) kalıbına bakın.
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I use to play football~~ (şimdi) → **I usually play football**. *used to* sadece geçmiş içindir.
+- ~~I didn't used to~~ → **I didn't use to**.
+- ~~I'm used to work~~ → **I'm used to working**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I **used to** play the piano. (Eskiden piyano çalardım.)
+2. I **used to** be shy. (Eskiden utangaçtım.)
+3. We **used to** live by the sea. (Eskiden deniz kenarında yaşardık.)
+4. He **used to** work in a bank. (Eskiden bankada çalışırdı.)
+5. I **didn't use to** like coffee. (Eskiden kahve sevmezdim.)
+6. **Did** you **use to** wear glasses? (Eskiden gözlük takar mıydın?)
+7. My dad **would** read us a story every night. (Babam her gece bize hikâye okurdu.)
+8. I'm **used to** getting up early. (Erken kalkmaya alışkınım.)
+
+## İş İngilizcesinde
+
+- We **used to** work with paper files. (Eskiden kâğıt dosyalarla çalışırdık.)
+- This building **used to** be a factory. (Bu bina eskiden fabrikaydı.)
+- I'm **used to** working under pressure. (Baskı altında çalışmaya alışkınım.)
+Q: I ______ to live in Konya. | used
+Q: Did you ______ to play football? | use
+Q: There used to ______ a park here. | be
+Q: I'm used to ______ up early. (get) | getting
+Q: When I was young, my grandma ______ make cookies every Sunday. (would / used, eylem) | would
+L: i-used-to | I used to kalıbı
+L: get-used-to | Get used to ve be used to
+L: would | would ne demek?
+
+@@ 23|irregular-verbs|Düzensiz fiiller|İngilizce düzensiz fiiller listesi: en sık kullanılan 80 fiil (V1, V2, V3)|İngilizce düzensiz fiiller tablosu: go-went-gone, see-saw-seen gibi en sık kullanılan düzensiz fiillerin V1, V2, V3 halleri, Türkçe anlamları, gruplar ve ezber ipuçları.
+İngilizcede fiillerin çoğu geçmiş zamanda **-ed** alır (work → worked). Ama en sık kullanılan fiillerin önemli bir kısmı **düzensizdir**: geçmiş hali (V2) ve üçüncü hali (V3) ayrıca öğrenilir.
+
+> **Kısaca:** V1 fiilin yalın hali, V2 past simple için (I **went**), V3 present perfect, past perfect ve passive için (I have **gone**, it was **made**). Fiilleri benzer gruplarla ezberlemek en kolay yoldur.
+
+## Üç hali aynı olanlar (A-A-A)
+
+| V1 | V2 | V3 | Türkçe |
+|---|---|---|---|
+| cut | cut | cut | kesmek |
+| put | put | put | koymak |
+| let | let | let | izin vermek |
+| set | set | set | ayarlamak |
+| hit | hit | hit | vurmak |
+| cost | cost | cost | mal olmak |
+| shut | shut | shut | kapatmak |
+
+## V2 ve V3 aynı olanlar (A-B-B)
+
+| V1 | V2 | V3 | Türkçe |
+|---|---|---|---|
+| buy | bought | bought | satın almak |
+| bring | brought | brought | getirmek |
+| think | thought | thought | düşünmek |
+| teach | taught | taught | öğretmek |
+| catch | caught | caught | yakalamak |
+| find | found | found | bulmak |
+| have | had | had | sahip olmak |
+| make | made | made | yapmak |
+| say | said | said | söylemek |
+| pay | paid | paid | ödemek |
+| tell | told | told | anlatmak |
+| sell | sold | sold | satmak |
+| leave | left | left | ayrılmak |
+| feel | felt | felt | hissetmek |
+| keep | kept | kept | tutmak |
+| sleep | slept | slept | uyumak |
+| meet | met | met | tanışmak |
+| send | sent | sent | göndermek |
+| spend | spent | spent | harcamak |
+| build | built | built | inşa etmek |
+| lose | lost | lost | kaybetmek |
+| hear | heard | heard | duymak |
+| stand | stood | stood | ayakta durmak |
+| understand | understood | understood | anlamak |
+| sit | sat | sat | oturmak |
+| win | won | won | kazanmak |
+| hold | held | held | tutmak |
+| read | read /red/ | read /red/ | okumak |
+
+## Üç hali farklı olanlar (A-B-C)
+
+| V1 | V2 | V3 | Türkçe |
+|---|---|---|---|
+| be | was / were | been | olmak |
+| do | did | done | yapmak |
+| go | went | gone | gitmek |
+| see | saw | seen | görmek |
+| take | took | taken | almak |
+| give | gave | given | vermek |
+| eat | ate | eaten | yemek |
+| write | wrote | written | yazmak |
+| speak | spoke | spoken | konuşmak |
+| break | broke | broken | kırmak |
+| choose | chose | chosen | seçmek |
+| forget | forgot | forgotten | unutmak |
+| get | got | got / gotten (Am.) | almak, olmak |
+| know | knew | known | bilmek |
+| grow | grew | grown | büyümek |
+| drive | drove | driven | sürmek |
+| ride | rode | ridden | binmek |
+| fall | fell | fallen | düşmek |
+| begin | began | begun | başlamak |
+| drink | drank | drunk | içmek |
+| swim | swam | swum | yüzmek |
+| sing | sang | sung | şarkı söylemek |
+| wear | wore | worn | giymek |
+| steal | stole | stolen | çalmak |
+| show | showed | shown | göstermek |
+
+## V1 ve V3 aynı olanlar (A-B-A)
+
+| V1 | V2 | V3 | Türkçe |
+|---|---|---|---|
+| come | came | come | gelmek |
+| become | became | become | olmak |
+| run | ran | run | koşmak |
+
+## Ezber ipuçları
+
+- Fiilleri tek tek değil **gruplarla** öğrenin: *drink-drank-drunk, swim-swam-swum, sing-sang-sung*.
+- Her fiille bir cümle kurun: *I **took** a taxi. / I've never **taken** a taxi here.*
+- Önce en sık 30 fiili öğrenin: be, have, do, say, go, get, make, know, think, take, see, come, give, find, tell...
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I buyed~~ → **I bought**.
+- ~~I have went~~ → **I have gone**. V3 kullanılır.
+- ~~I seen it~~ → **I saw it** ya da **I have seen it**.
+- ~~It was broked~~ → **It was broken**.
+Q: Yesterday I ______ a new jacket. (buy) | bought
+Q: Have you ever ______ a horse? (ride) | ridden
+Q: She ______ me a letter last week. (write) | wrote
+Q: I've ______ my umbrella. (forget) | forgotten
+Q: We ______ a great time at the party. (have) | had
+Q: The window was ______ by the wind. (break) | broken
+L: past-simple | Geçmiş zaman: past simple
+L: present-perfect | Present perfect: have done
+L: go | go ne demek?

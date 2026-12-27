@@ -1,0 +1,169 @@
+@sell|sell|satmak|sel|sel|sell – sold – sold (düzensiz)|sale: satış; seller: satıcı; best-seller: çok satan
+D: Bir şeyi para karşılığında başkasına vermektir. Bir fikri ikna ederek kabul ettirmek anlamı da vardır.
+C: sell **products** | ürün satmak | We sell products online and in stores. | Ürünlerimizi internette ve mağazalarda satıyoruz.
+C: sell **well** | iyi satmak | The new model is selling well. | Yeni model iyi satıyor.
+C: sell **out** | tükenmek | The tickets sold out in an hour. | Biletler bir saatte tükendi.
+C: sell **something to someone** | birine bir şey satmak | She sold her car to a friend. | Arabasını bir arkadaşına sattı.
+C: sell **at a discount** | indirimli satmak | Old stock is sold at a discount. | Eski stok indirimli satılıyor.
+C: sell **an idea** | bir fikri kabul ettirmek | You need to sell the idea to the board. | Fikri yönetim kuruluna kabul ettirmen gerekiyor.
+C: **for sale** | satılık | Is this house for sale? | Bu ev satılık mı?
+C: **on sale** | indirimde | These shoes are on sale. | Bu ayakkabılar indirimde.
+M: **for sale** satılık, **on sale** indirimde (ya da satışta) demektir.
+B: We sell to customers in over 20 countries. | 20'den fazla ülkedeki müşterilere satış yapıyoruz.
+B: The product sold out in the first week. | Ürün ilk haftada tükendi.
+Q: The concert tickets sold ______ quickly. | out
+Q: Is this car for ______? | sale
+Q: He ______ his house last year. | sold
+
+@send|send|göndermek|send|send|send – sent – sent (düzensiz)|sender: gönderen
+D: Bir şeyi ya da birini bir yere göndermek, iletmektir.
+C: send **an email** | e-posta göndermek | I'll send you an email later. | Sana sonra bir e-posta göndereceğim.
+C: send **a message** | mesaj göndermek | Send me a message when you arrive. | Varınca bana mesaj at.
+C: send **a parcel** | koli göndermek | I need to send a parcel to Germany. | Almanya'ya bir koli göndermem gerekiyor.
+C: send **an invoice** | fatura göndermek | We'll send the invoice tomorrow. | Faturayı yarın göndereceğiz.
+C: send **someone something** | birine bir şey göndermek | Can you send me the file? | Dosyayı bana gönderebilir misin?
+C: send **back** | geri göndermek | I sent the soup back because it was cold. | Çorba soğuk olduğu için geri gönderdim.
+C: send **regards** | selam göndermek | Please send my regards to your family. | Ailene selamlarımı ilet.
+C: send **a reminder** | hatırlatma göndermek | We'll send a reminder before the meeting. | Toplantıdan önce bir hatırlatma göndereceğiz.
+M: Geçmiş zamanı **sent**'tir: ~~sended~~ değil.
+B: Please find the documents we sent yesterday attached. | Dün gönderdiğimiz belgeler ektedir.
+B: Could you send me the updated price list? | Güncel fiyat listesini bana gönderebilir misiniz?
+Q: I ______ you the report yesterday. | sent
+Q: Please send my ______ to your parents. | regards
+Q: The food was cold, so we sent it ______. | back
+
+@separate|separate|ayırmak, ayrılmak|ˈsepəreɪt|sepıreyt|separate – separated – separated|separate: ayrı (sıfat, /ˈseprət/); separately: ayrı ayrı; separation: ayrılık
+D: İki ya da daha fazla şeyi birbirinden ayırmak veya bir çiftin ayrılmasıdır. Sıfat olarak "ayrı" anlamına gelir.
+C: separate **A from B** | A'yı B'den ayırmak | Separate the eggs from the flour. | Yumurtaları undan ayır.
+C: separate **the rubbish** | çöpleri ayırmak | We separate the rubbish for recycling. | Geri dönüşüm için çöpleri ayırıyoruz.
+C: separate **into groups** | gruplara ayırmak | The students were separated into groups. | Öğrenciler gruplara ayrıldı.
+C: separate **work and private life** | iş ve özel hayatı ayırmak | It's hard to separate work and private life. | İş ve özel hayatı ayırmak zor.
+C: **get separated** | (kalabalıkta) ayrı düşmek | We got separated in the crowd. | Kalabalıkta birbirimizden ayrı düştük.
+C: **a separate room** | ayrı bir oda | Each guest has a separate room. | Her misafirin ayrı bir odası var.
+C: **pay separately** | ayrı ayrı ödemek | Can we pay separately? | Ayrı ayrı ödeyebilir miyiz?
+C: **a separate invoice** | ayrı fatura | Please send a separate invoice for each order. | Lütfen her sipariş için ayrı fatura gönderin.
+M: Yazımı **separate**'tir; ortadaki harf **a**'dır (~~seperate~~ yanlış). Fiil "sepıreyt", sıfat "seprıt" diye okunur.
+B: Please keep these documents separate. | Lütfen bu belgeleri ayrı tutun.
+B: Shipping costs are charged separately. | Kargo ücreti ayrıca alınır.
+Q: Can we pay ______? | separately
+Q: Separate the white clothes ______ the coloured ones. | from
+Q: Please send a ______ invoice for the extra work. | separate
+
+@shorten|shorten|kısaltmak|ˈʃɔːtn|şootın|shorten – shortened – shortened|short: kısa; shortage: kıtlık, eksiklik
+D: Bir şeyin boyunu ya da süresini kısaltmaktır.
+C: shorten **a meeting** | toplantıyı kısaltmak | Let's shorten the meeting to 30 minutes. | Toplantıyı 30 dakikaya kısaltalım.
+C: shorten **a text** | metni kısaltmak | Can you shorten this text? | Bu metni kısaltabilir misin?
+C: shorten **the process** | süreci kısaltmak | The new software shortens the process. | Yeni yazılım süreci kısaltıyor.
+C: shorten **delivery times** | teslim sürelerini kısaltmak | We managed to shorten delivery times. | Teslim sürelerini kısaltmayı başardık.
+C: shorten **trousers** | pantolonu kısaltmak | I need to get these trousers shortened. | Bu pantolonu kısalttırmam lazım.
+C: shorten **a name** | ismi kısaltmak | Alexander is often shortened to Alex. | Alexander genellikle Alex diye kısaltılır.
+C: shorten **the working week** | çalışma haftasını kısaltmak | Some companies have shortened the working week. | Bazı şirketler çalışma haftasını kısalttı.
+C: shorten **the list** | listeyi kısaltmak | We shortened the list to five candidates. | Listeyi beş adaya indirdik.
+M: Yazıyı kısaltmak için **shorten** ya da **cut** kullanılır; kelimenin kısaltması (ör. *ASAP*) için isim olarak **abbreviation** denir.
+B: Can we shorten the deadline to two weeks? | Süreyi iki haftaya indirebilir miyiz?
+B: The new system has shortened waiting times. | Yeni sistem bekleme sürelerini kısalttı.
+Q: Please ______ your answer to 100 words. | shorten
+Q: Elizabeth is often ______ to Liz. | shortened
+Q: There's a ______ of nurses. | shortage
+
+@split|split|bölmek, paylaşmak|splɪt|split|split – split – split (düzensiz)|split: bölünme, ayrılık (isim)
+D: Bir şeyi parçalara ayırmak, bir masrafı paylaşmak ya da bir çiftin veya grubun ayrılmasıdır.
+C: split **the bill** | hesabı bölüşmek | Let's split the bill. | Hesabı bölüşelim.
+C: split **the cost** | maliyeti paylaşmak | We split the cost of the taxi. | Taksi parasını bölüştük.
+C: split **into groups** | gruplara ayrılmak | Let's split into three groups. | Üç gruba ayrılalım.
+C: split **fifty-fifty** | yarı yarıya bölüşmek | We split the profits fifty-fifty. | Kârı yarı yarıya bölüştük.
+C: split **up** | ayrılmak (çift) | They split up last year. | Geçen yıl ayrıldılar.
+C: split **the work** | işi bölüşmek | Let's split the work between us. | İşi aramızda bölüşelim.
+C: **a split decision** | oy çokluğuyla alınan karar | It was a split decision. | Oy birliği olmayan bir karardı.
+C: **in a split second** | bir anda | It happened in a split second. | Bir anda oldu.
+M: Çekimi her üç halde de aynıdır: **split – split – split**. ~~splitted~~ diye bir kelime yoktur.
+B: The budget is split between three departments. | Bütçe üç departman arasında paylaştırılıyor.
+B: We'll split the project into two phases. | Projeyi iki aşamaya böleceğiz.
+Q: Shall we ______ the bill? | split
+Q: The couple split ______ after five years. | up
+Q: Let's split the money fifty-______. | fifty
+
+@structure|structure|yapılandırmak, düzenlemek|ˈstrʌktʃə|strakçır|structure – structured – structured|structure: yapı (isim); structural: yapısal
+D: Bir şeyi belirli bir düzene ve plana göre kurmak, bölümlere ayırmaktır. İsim olarak "yapı" anlamına gelir.
+C: structure **a presentation** | sunumu yapılandırmak | How should I structure my presentation? | Sunumumu nasıl yapılandırmalıyım?
+C: structure **an essay** | yazıyı düzenlemek | Structure your essay in three parts. | Yazını üç bölüm halinde düzenle.
+C: structure **a deal** | anlaşmayı yapılandırmak | The deal was structured over five years. | Anlaşma beş yıla yayılacak şekilde yapılandırıldı.
+C: structure **your day** | gününü planlamak | It helps to structure your day. | Gününü planlamak işe yarar.
+C: structure **a company** | şirketi yapılandırmak | The company is structured into four divisions. | Şirket dört bölüm halinde yapılandırılmış.
+C: **well structured** | iyi yapılandırılmış | The report is clear and well structured. | Rapor açık ve iyi yapılandırılmış.
+C: **company structure** | şirket yapısı | Can you explain the company structure? | Şirket yapısını açıklayabilir misiniz?
+C: **pay structure** | maaş yapısı | We're reviewing our pay structure. | Maaş yapımızı gözden geçiriyoruz.
+M: Fiil olarak **structure** daha çok yazı, sunum ve kurum için kullanılır; günlük planlar için **organise** da olur.
+B: We restructured the sales team last year. | Geçen yıl satış ekibini yeniden yapılandırdık.
+B: The training is structured in four modules. | Eğitim dört modül halinde yapılandırılmış.
+Q: Her presentation was very well ______. | structured
+Q: Let me explain the company ______. | structure
+Q: Try to ______ your essay clearly. | structure
+
+@succeed|succeed|başarmak, başarılı olmak|səkˈsiːd|sıksiid|succeed – succeeded – succeeded|success: başarı; successful: başarılı; successor: halef
+D: İstediğiniz sonuca ulaşmak, başarılı olmaktır. Resmî dilde birinin yerine geçmek anlamı da vardır.
+C: succeed **in doing something** | bir şeyi yapmayı başarmak | We succeeded in reducing costs. | Maliyetleri düşürmeyi başardık.
+C: succeed **in business** | işte başarılı olmak | You need patience to succeed in business. | İşte başarılı olmak için sabır gerekir.
+C: **finally succeed** | sonunda başarmak | After three attempts, she finally succeeded. | Üç denemeden sonra sonunda başardı.
+C: **help someone succeed** | birinin başarmasına yardım etmek | Our job is to help students succeed. | İşimiz öğrencilerin başarmasına yardım etmek.
+C: succeed **someone as** | birinin yerine … olmak | She will succeed him as CEO. | Genel müdür olarak onun yerine geçecek.
+C: **a great success** | büyük başarı | The launch was a great success. | Lansman büyük bir başarıydı.
+C: **successful career** | başarılı kariyer | He had a successful career in banking. | Bankacılıkta başarılı bir kariyeri oldu.
+C: **the key to success** | başarının anahtarı | Practice is the key to success. | Pratik başarının anahtarıdır.
+M: **succeed**'den sonra **in + -ing** gelir: ~~succeed to finish~~ değil, **succeed in finishing**. Günlük dilde **manage to** daha yaygındır: *I managed to finish.*
+B: We want every client to succeed. | Her müşterimizin başarılı olmasını istiyoruz.
+B: The project was a huge success. | Proje büyük bir başarıydı.
+Q: She succeeded ______ getting the job. | in
+Q: The event was a great ______. | success
+Q: He is a very ______ businessman. | successful
+
+@suggest|suggest|önermek|səˈdʒest|sıcest|suggest – suggested – suggested|suggestion: öneri
+D: Bir fikri ya da planı düşünülmesi için ortaya atmak, önermektir.
+C: suggest **an idea** | fikir önermek | Can I suggest an idea? | Bir fikir önerebilir miyim?
+C: suggest **doing something** | bir şeyi yapmayı önermek | I suggest leaving early. | Erken çıkmayı öneririm.
+C: suggest **that …** | …-masını önermek | I suggest that we meet on Monday. | Pazartesi buluşmamızı öneririm.
+C: suggest **a solution** | çözüm önermek | The team suggested a new solution. | Ekip yeni bir çözüm önerdi.
+C: suggest **a date** | tarih önermek | Could you suggest a date for the call? | Görüşme için bir tarih önerebilir misiniz?
+C: suggest **a restaurant** | restoran önermek | Can you suggest a good restaurant? | İyi bir restoran önerebilir misin?
+C: **make a suggestion** | öneride bulunmak | May I make a suggestion? | Bir öneride bulunabilir miyim?
+C: **research suggests** | araştırmalar gösteriyor | Research suggests that sleep improves memory. | Araştırmalar uykunun hafızayı güçlendirdiğini gösteriyor.
+M: **suggest**'ten sonra kişi + to gelmez: ~~I suggest you to go~~ değil, **I suggest (that) you go** ya da **I suggest going**.
+B: I'd like to suggest a few changes to the contract. | Sözleşmede birkaç değişiklik önermek istiyorum.
+B: Do you have any suggestions? | Öneriniz var mı?
+Q: I suggest ______ (take) a taxi. | taking
+Q: Can I make a ______? | suggestion
+Q: I suggest that you ______ (call) him. | call
+
+@vary|vary|değişmek, farklılık göstermek|ˈveəri|veıri|vary – varied – varied|variety: çeşitlilik; various: çeşitli; variable: değişken
+D: Duruma göre farklılık göstermek, değişmek ya da bir şeyi çeşitlendirmektir.
+C: **prices vary** | fiyatlar değişir | Prices vary from shop to shop. | Fiyatlar mağazadan mağazaya değişir.
+C: vary **from … to …** | …-dan …-a değişmek | The weather varies from day to day. | Hava günden güne değişiyor.
+C: vary **in size** | boyut olarak farklılık göstermek | The rooms vary in size. | Odaların boyutları farklı.
+C: vary **depending on** | …-a bağlı olarak değişmek | Delivery time varies depending on the location. | Teslim süresi konuma göre değişir.
+C: vary **greatly** | büyük farklılık göstermek | Opinions vary greatly. | Görüşler büyük farklılık gösteriyor.
+C: vary **your diet** | beslenmeni çeşitlendirmek | Try to vary your diet. | Beslenmeni çeşitlendirmeye çalış.
+C: vary **between** | … arasında değişmek | Salaries vary between 2,000 and 4,000 euros. | Maaşlar 2.000 ile 4.000 euro arasında değişiyor.
+C: **a wide variety of** | geniş bir çeşitlilik | We offer a wide variety of courses. | Geniş bir kurs yelpazesi sunuyoruz.
+M: Geçmiş zamanda **y** → **i** olur: **varied** (~~varyed~~ değil). Okunuşu "veıri"dir; **very** (çok) ile karıştırmayın.
+B: Prices vary depending on the quantity ordered. | Fiyatlar sipariş miktarına göre değişir.
+B: Results may vary. | Sonuçlar farklılık gösterebilir.
+Q: Prices ______ from city to city. | vary
+Q: The shop sells a wide ______ of products. | variety
+Q: The cost varies depending ______ the season. | on
+
+@write|write|yazmak|raɪt|rayt|write – wrote – written (düzensiz)|writer: yazar; writing: yazı; written: yazılı
+D: Kelimeleri kâğıda ya da ekrana yazmak, bir metin, e-posta veya rapor hazırlamaktır.
+C: write **an email** | e-posta yazmak | I need to write an email to the client. | Müşteriye bir e-posta yazmam gerekiyor.
+C: write **a report** | rapor yazmak | She's writing a report on sales. | Satışlarla ilgili bir rapor yazıyor.
+C: write **to someone** | birine yazmak | I'm writing to you about your order. | Siparişinizle ilgili size yazıyorum.
+C: write **down** | not almak | Write down the phone number. | Telefon numarasını not al.
+C: write **a book** | kitap yazmak | He wrote a book about his life. | Hayatı hakkında bir kitap yazdı.
+C: write **a proposal** | teklif hazırlamak | We're writing a proposal for the project. | Proje için bir teklif hazırlıyoruz.
+C: **in writing** | yazılı olarak | Please confirm in writing. | Lütfen yazılı olarak teyit edin.
+C: **a written agreement** | yazılı sözleşme | We need a written agreement. | Yazılı bir sözleşmeye ihtiyacımız var.
+M: Çekimi düzensizdir: **write – wrote – written**. Resmî e-postalar genellikle **I am writing to …** ile başlar.
+B: I am writing to inform you about a change in our prices. | Fiyatlarımızdaki bir değişiklik hakkında sizi bilgilendirmek için yazıyorum.
+B: Could you put that in writing? | Bunu yazılı olarak iletebilir misiniz?
+Q: I ______ him an email yesterday. | wrote
+Q: Please write ______ your answers. | down
+Q: Please send your complaint in ______. | writing

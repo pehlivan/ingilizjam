@@ -1,0 +1,542 @@
+@@ 40|questions|Soru kurma: yes/no ve wh- soruları|İngilizcede soru cümlesi nasıl kurulur? Yes/no ve wh- soruları|İngilizce soru kurma kuralları: yardımcı fiil ile yes/no soruları, what, where, when, why, how gibi soru kelimeleri, özne soruları, edatla biten sorular ve alıştırma.
+Türkçede soru yapmak için **mı / mi** eki yeterlidir: *Geliyor musun?* İngilizcede ise kelime sırası değişir: **yardımcı fiil öznenin önüne geçer**. Bu kuralı bir kez öğrenince tüm zamanlarda soru kurabilirsiniz.
+
+> **Kısaca:** **(Soru kelimesi) + yardımcı fiil + özne + fiil?** Yardımcı fiil yoksa **do / does / did** eklenir: *Do you like it? Where does she work? What did you say?*
+
+## Yes / no soruları
+
+Cümlede yardımcı fiil (be, have, can, will...) varsa onu başa alın:
+
+| Cümle | Soru |
+|---|---|
+| She **is** tired. | **Is** she tired? |
+| They **have** finished. | **Have** they finished? |
+| You **can** swim. | **Can** you swim? |
+| It **will** rain. | **Will** it rain? |
+
+Yardımcı fiil yoksa **do / does / did** ekleyin, fiil yalın kalsın:
+
+| Cümle | Soru |
+|---|---|
+| You **like** coffee. | **Do** you **like** coffee? |
+| He **works** here. | **Does** he **work** here? |
+| They **went** home. | **Did** they **go** home? |
+
+## Wh- soruları
+
+| Soru kelimesi | Anlam | Örnek |
+|---|---|---|
+| what | ne | **What** are you doing? |
+| where | nerede, nereye | **Where** do you live? |
+| when | ne zaman | **When** did you arrive? |
+| why | neden | **Why** are you late? |
+| who | kim | **Who** is that man? |
+| which | hangi (seçenekler arasında) | **Which** one do you want? |
+| whose | kimin | **Whose** bag is this? |
+| how | nasıl | **How** do you spell it? |
+| how much / many | ne kadar / kaç | **How many** people are coming? |
+| how long / often / old / far | ne kadar süre / sıklıkla / kaç yaşında / uzaklıkta | **How long** does it take? |
+| what time / what kind of | saat kaçta / ne tür | **What time** does it start? |
+
+## Özne soruları: do kullanılmaz
+
+Soru kelimesi cümlenin **öznesini** soruyorsa **do / does / did** kullanılmaz:
+
+- **Who called** you? (Seni kim aradı?) ~~Who did call you?~~
+- **What happened**? (Ne oldu?) ~~What did happen?~~
+- **Who lives** here? (Burada kim yaşıyor?)
+
+Karşılaştırın: ***Who did you call**?* (Sen kimi aradın?) → burada *who* nesne.
+
+## Edatla biten sorular
+
+İngilizcede edat genelde sorunun sonunda kalır:
+
+- **Where** are you **from**? (Nerelisin?)
+- **What** are you talking **about**? (Neden bahsediyorsun?)
+- **Who** are you waiting **for**? (Kimi bekliyorsun?)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~You are coming?~~ (yazıda) → **Are you coming?**
+- ~~Where you live?~~ → **Where do you live?**
+- ~~What does she wants?~~ → **What does she want?**
+- ~~Why you didn't call?~~ → **Why didn't you call?**
+- ~~Who did tell you?~~ → **Who told you?**
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. **Where do** you work? (Nerede çalışıyorsun?)
+2. **What do** you do? (Ne iş yapıyorsun?)
+3. **How long have** you **been** here? (Ne zamandır buradasın?)
+4. **When does** the meeting start? (Toplantı ne zaman başlıyor?)
+5. **Why didn't** you tell me? (Neden bana söylemedin?)
+6. **Which** one is yours? (Hangisi senin?)
+7. **Who** wants coffee? (Kim kahve ister?)
+8. **What** are you looking **for**? (Ne arıyorsun?)
+
+## İş İngilizcesinde
+
+- **When can** you start? (Ne zaman başlayabilirsiniz?)
+- **How much does** it cost? (Ne kadar tutuyor?)
+- **What** do you think **about** the proposal? (Teklif hakkında ne düşünüyorsunuz?)
+Q: ______ you like tea? | Do
+Q: Where ______ he work? | does
+Q: What ______ you do yesterday? | did
+Q: ______ told you that? (kim, özne) | Who
+Q: How ______ is the ticket? (fiyat) | much
+Q: Where are you ______? (memleket) | from
+L: question-tags | Question tags
+L: what-do-you-think-about | What do you think about
+L: how-come | How come: "nasıl oluyor da?"
+
+@@ 41|question-tags|Question tags: ..., isn't it?|Question tags: "değil mi?" soruları (isn't it, don't you, can't you)|Question tags nedir, nasıl yapılır? Olumlu cümleye olumsuz, olumsuz cümleye olumlu kuyruk; isn't it, don't you, aren't I gibi özel durumlar, tonlama ve alıştırma.
+Türkçede bir cümlenin sonuna **değil mi?** ekleyerek onay isteriz. İngilizcede bunun karşılığı **question tag**'dir. Kuralı biraz karmaşık görünse de aslında tek bir mantığa dayanır.
+
+> **Kısaca:** Olumlu cümle → olumsuz kuyruk (*It's cold, **isn't it**?*). Olumsuz cümle → olumlu kuyruk (*You don't smoke, **do you**?*). Kuyrukta cümledeki yardımcı fiil ve özne zamiri kullanılır.
+
+## Yapısı
+
+| Cümle | Kuyruk |
+|---|---|
+| You **are** tired, | **aren't you**? |
+| She **can** swim, | **can't she**? |
+| They **have** left, | **haven't they**? |
+| He **will** come, | **won't he**? |
+| You **aren't** busy, | **are you**? |
+| It **wasn't** easy, | **was it**? |
+
+## Yardımcı fiil yoksa: do / does / did
+
+- You **like** jazz, **don't you**?
+- She **works** here, **doesn't she**?
+- They **went** home, **didn't they**?
+- You **didn't** see him, **did you**?
+
+## Özel durumlar
+
+- **I am** → **aren't I?** *I'm late, **aren't I**?* (~~amn't I~~ yok)
+- **Let's** → **shall we?** *Let's go, **shall we**?*
+- **Emir** → **will you? / could you?** *Close the door, **will you**?*
+- **There is** → **isn't there?** *There's a problem, **isn't there**?*
+- **Olumsuz anlamlı kelimeler** (never, nobody, nothing) → olumlu kuyruk: *You **never** call, **do you**?*
+- **Nobody / everyone** → **they**: *Everyone is here, **aren't they**?*
+
+## Tonlama
+
+- Ses **düşerse**: Cevabı biliyorum, onay bekliyorum. *Nice day, isn't it? ↘*
+- Ses **yükselirse**: Gerçekten soruyorum, emin değilim. *You're coming, aren't you? ↗*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~It's nice, isn't?~~ → **isn't it?** Zamir unutulmasın.
+- ~~You like it, isn't it?~~ → **don't you?** Her yerde *isn't it* kullanılmaz.
+- ~~She can drive, isn't she?~~ → **can't she?**
+- ~~I'm right, am not I?~~ → **aren't I?**
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. It's beautiful, **isn't it**? (Çok güzel, değil mi?)
+2. You're new here, **aren't you**? (Burada yenisin, değil mi?)
+3. You know him, **don't you**? (Onu tanıyorsun, değil mi?)
+4. She didn't come, **did she**? (Gelmedi, değil mi?)
+5. We can do it, **can't we**? (Yapabiliriz, değil mi?)
+6. They've already left, **haven't they**? (Çoktan gittiler, değil mi?)
+7. Let's start, **shall we**? (Başlayalım mı?)
+8. You won't forget, **will you**? (Unutmazsın, değil mi?)
+
+## İş İngilizcesinde
+
+- You received my email, **didn't you**? (E-postamı aldınız, değil mi?)
+- The meeting is at 3, **isn't it**? (Toplantı saat 3'te, değil mi?)
+- We haven't missed the deadline, **have we**? (Teslim tarihini kaçırmadık, değil mi?)
+Q: It's hot today, ______ it? | isn't
+Q: You don't eat meat, ______ you? | do
+Q: She works in a bank, ______ she? | doesn't
+Q: They went to Paris, ______ they? | didn't
+Q: I'm late, ______ I? | aren't
+Q: Let's go, ______ we? | shall
+L: questions | Soru kurma
+L: you-can-say-that-again | You can say that again: "aynen öyle"
+
+@@ 42|conditionals-zero-first|If cümleleri 1: zero ve first conditional|If cümleleri: zero conditional ve first conditional konu anlatımı|Zero ve first conditional nedir? If clause type 0 ve type 1 yapısı, gerçek ve olası şartlar, unless, when ile farkı, if'li cümlede will kullanılmaması ve alıştırma.
+**If** cümleleri bir şartı ve onun sonucunu anlatır. Türkçede **-sa / -se** ile karşılanır: *Yağmur yağarsa evde kalırız*. Bu derste gerçek ve olası şartları anlatan ilk iki türü öğreniyoruz.
+
+> **Kısaca:** **Zero:** If + geniş zaman, geniş zaman (genel gerçekler). **First:** If + geniş zaman, will + fiil (gelecekte olası durumlar). If'li tarafta **will kullanılmaz**.
+
+## Zero conditional: her zaman doğru olanlar
+
+**If + present simple, present simple**
+
+- If you **heat** water to 100°C, it **boils**. (Suyu 100 dereceye ısıtırsan kaynar.)
+- If I **drink** coffee at night, I **can't** sleep. (Gece kahve içersem uyuyamam.)
+- If you **press** this button, the machine **stops**.
+
+Burada **if** yerine **when** de kullanılabilir; anlam neredeyse aynıdır.
+
+## First conditional: gelecekte olası durumlar
+
+**If + present simple, will + fiil**
+
+- If it **rains** tomorrow, we**'ll stay** at home. (Yarın yağmur yağarsa evde kalırız.)
+- If you **study** hard, you**'ll pass** the exam. (Çok çalışırsan sınavı geçersin.)
+- I**'ll call** you if I **need** help. (Yardıma ihtiyacım olursa seni ararım.)
+
+Sonuç kısmında **will** yerine **can, may, might, should** ya da emir de gelebilir:
+
+- If you **see** him, **tell** him to call me. (Onu görürsen beni aramasını söyle.)
+- If you**'re** tired, you **can** go home.
+
+## Virgül kuralı
+
+If'li kısım başta ise virgül konur, sonda ise konmaz:
+
+- **If** it rains**,** we'll stay home.
+- We'll stay home **if** it rains.
+
+## unless = if ... not
+
+- **Unless** you hurry, you'll miss the bus. = **If** you **don't** hurry, you'll miss the bus. (Acele etmezsen otobüsü kaçırırsın.)
+
+## if mi, when mi?
+
+- **if** → olabilir de olmayabilir de: *If I see him, I'll tell him.* (Görürsem söylerim.)
+- **when** → kesin olacak: *When I see him, I'll tell him.* (Gördüğümde söylerim.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~If it will rain, we'll stay home~~ → **If it rains**. If'li tarafta will yok.
+- ~~If you will need help, call me~~ → **If you need help**.
+- ~~Unless you don't hurry~~ → **Unless you hurry**. unless zaten olumsuz.
+- ~~When I will arrive, I'll call you~~ → **When I arrive**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. If I have time, **I'll call** you. (Vaktim olursa seni ararım.)
+2. If it's sunny, **we'll go** to the beach. (Güneşli olursa plaja gideriz.)
+3. If you're hungry, **I'll make** a sandwich. (Açsan sandviç yaparım.)
+4. If we leave now, **we'll catch** the train. (Şimdi çıkarsak treni yakalarız.)
+5. If you need anything, **let me know**. (Bir şeye ihtiyacın olursa haber ver.)
+6. If he doesn't come, **we'll start** without him. (Gelmezse onsuz başlarız.)
+7. **Unless** it rains, we'll have a picnic. (Yağmur yağmazsa piknik yaparız.)
+8. If you mix red and yellow, **you get** orange. (Kırmızıyla sarıyı karıştırırsan turuncu olur.)
+
+## İş İngilizcesinde
+
+- If you **have** any questions, please **contact** us. (Sorunuz olursa lütfen bizimle iletişime geçin.)
+- If we **sign** today, the price **will stay** the same. (Bugün imzalarsak fiyat aynı kalır.)
+- **Unless** we **receive** payment, we **can't ship** the order. (Ödeme gelmezse siparişi gönderemeyiz.)
+Q: If it ______ tomorrow, we'll cancel the trip. (rain) | rains
+Q: If you heat ice, it ______. (melt) | melts
+Q: If I see her, I ______ tell her. | will
+Q: ______ you hurry, you'll be late. (if ... not) | Unless
+Q: If you ______ help, call me. (need) | need
+L: conditionals-second-third | If cümleleri 2: second, third ve mixed
+L: what-if | What if: "ya ... olursa?"
+
+@@ 43|conditionals-second-third|If cümleleri 2: second, third ve mixed conditional|If cümleleri: second, third ve mixed conditional konu anlatımı|Second ve third conditional nedir? If clause type 2 ve type 3, gerçek dışı şartlar, if I were you, would have done, mixed conditional, hatalar ve alıştırma.
+[Birinci derste](/blog/conditionals-zero-first/) gerçek ve olası şartları gördük. Bu derste **gerçek olmayan** şartları öğreniyoruz: şimdiki hayaller ve geçmişte olmayan olaylar.
+
+> **Kısaca:** **Second:** If + past simple, would + fiil (şimdi ya da gelecekte gerçek dışı: *Param olsa alırdım*). **Third:** If + past perfect, would have + V3 (geçmişte gerçek dışı: *Bilseydim gelirdim*).
+
+## Second conditional: şimdiki hayaller
+
+**If + past simple, would + fiil**
+
+Geçmiş zaman kullanılır ama anlam şimdiki ya da gelecekteki hayali bir durumdur.
+
+- If I **had** more money, I **would buy** a house. (Daha çok param olsa ev alırdım; ama yok.)
+- If I **lived** by the sea, I **would swim** every day. (Deniz kenarında yaşasam her gün yüzerdim.)
+- What **would** you **do** if you **won** the lottery? (Piyango çıksa ne yapardın?)
+
+**be** fiili için tüm öznelerde **were** tercih edilir: **If I were** you, I **would** accept the offer. (Yerinde olsam teklifi kabul ederdim.)
+
+## First mi, second mı?
+
+- *If I **get** the job, I**'ll move** to İstanbul.* → Olası, başvurdum.
+- *If I **got** the job, I**'d move** to İstanbul.* → Pek olası değil, hayal.
+
+## Third conditional: geçmişteki pişmanlıklar
+
+**If + past perfect, would have + V3**
+
+Geçmişte olmamış bir olayı ve onun hayali sonucunu anlatır.
+
+- If I **had known**, I **would have come**. (Bilseydim gelirdim; ama bilmiyordum.)
+- If we **had left** earlier, we **wouldn't have missed** the flight. (Daha erken çıksaydık uçağı kaçırmazdık.)
+- She **would have passed** if she **had studied**. (Çalışsaydı geçerdi.)
+
+## Mixed conditional
+
+Geçmişteki bir şartın **şimdiki** sonucu:
+
+- If I **had taken** that job, I **would be** rich now. (O işi alsaydım şimdi zengin olurdum.)
+- If I **hadn't missed** the bus, I **would be** at home now.
+
+## Özet tablo
+
+| Tür | If kısmı | Sonuç kısmı | Anlam |
+|---|---|---|---|
+| Zero | present simple | present simple | genel gerçek |
+| First | present simple | will + fiil | olası gelecek |
+| Second | past simple | would + fiil | şimdiki hayal |
+| Third | past perfect | would have + V3 | geçmişte olmayan |
+| Mixed | past perfect | would + fiil | geçmiş şart, şimdiki sonuç |
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~If I would have money~~ → **If I had money**. If'li kısımda would yok.
+- ~~If I knew, I would come~~ (geçmiş için) → **If I had known, I would have come**.
+- ~~If I was you~~ → **If I were you** (resmî ve sınavda).
+- ~~I would went~~ → **I would have gone**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. If I **were** you, I**'d** wait. (Yerinde olsam beklerdim.)
+2. If I **had** time, I**'d** help you. (Vaktim olsa sana yardım ederdim.)
+3. If I **could** fly, I**'d** go to Japan. (Uçabilsem Japonya'ya giderdim.)
+4. If it **were** cheaper, I**'d** buy it. (Daha ucuz olsa alırdım.)
+5. If I**'d known**, I**'d have called**. (Bilseydim arardım.)
+6. If you**'d asked**, I**'d have helped**. (Sorsaydın yardım ederdim.)
+7. If we **hadn't** been late, we**'d have** seen the start. (Geç kalmasaydık başlangıcı görürdük.)
+8. If I**'d studied** medicine, I**'d be** a doctor now. (Tıp okusaydım şimdi doktor olurdum.)
+
+## İş İngilizcesinde
+
+- If we **had** more budget, we **would hire** two more people. (Daha fazla bütçemiz olsa iki kişi daha alırdık.)
+- If you **had told** us earlier, we **could have helped**. (Bize daha önce söyleseydiniz yardımcı olabilirdik.)
+- **Would** it be possible if we **moved** the meeting to Friday? (Toplantıyı cumaya alsak mümkün olur mu?)
+Q: If I ______ rich, I would travel the world. (be) | were
+Q: If I had a car, I ______ drive to work. | would
+Q: If I had known, I would ______ come. | have
+Q: If she ______ harder, she would have passed. (study) | had studied
+Q: What would you do if you ______ the lottery? (win) | won
+L: conditionals-zero-first | If cümleleri 1: zero ve first
+L: if-i-were-you | If I were you kalıbı
+L: i-wish-if-only | I wish ve if only
+
+@@ 44|i-wish-if-only|I wish / if only|I wish ve if only kullanımı: keşke cümleleri|I wish ne demek, nasıl kullanılır? Şimdi için I wish + past simple, geçmiş için I wish + past perfect, wish + would, if only, hope ile farkı ve alıştırma.
+Türkçedeki **keşke** kelimesinin İngilizce karşılığı **I wish** ve daha duygusal hali **if only**'dir. Hangi zamanın kullanılacağı, dileğin şimdiyle mi geçmişle mi ilgili olduğuna bağlıdır.
+
+> **Kısaca:** Şimdiki durum için **I wish + past simple** (*I wish I had a car* = Keşke arabam olsa). Geçmiş için **I wish + past perfect** (*I wish I had studied* = Keşke çalışsaydım). Başkasının davranışı için **I wish + would**.
+
+## Şimdi için: I wish + past simple
+
+Şimdi gerçek olmayan, değişmesini istediğimiz durumlar:
+
+- I wish I **had** more time. (Keşke daha çok vaktim olsa.)
+- I wish I **lived** closer. (Keşke daha yakın otursam.)
+- I wish I **were** taller. (Keşke daha uzun olsam.)
+- I wish I **could** speak Japanese. (Keşke Japonca konuşabilsem.)
+
+## Geçmiş için: I wish + past perfect
+
+Geçmişte olan ya da olmayan, pişman olduğumuz şeyler:
+
+- I wish I **had studied** harder. (Keşke daha çok çalışsaydım.)
+- I wish I **hadn't said** that. (Keşke onu söylemeseydim.)
+- I wish we **had gone** with them. (Keşke onlarla gitseydik.)
+
+## Başkası için: I wish + would
+
+Bir kişinin davranışından şikâyet ederken ya da bir değişiklik dilerken:
+
+- I wish you **would stop** smoking. (Keşke sigarayı bıraksan.)
+- I wish it **would stop** raining. (Keşke yağmur dinse.)
+
+> **Dikkat:** Kendimiz için **would** kullanılmaz: ~~I wish I would~~ → **I wish I could**.
+
+## if only
+
+**I wish** ile aynı yapıları alır ama daha güçlü, duygusal bir anlam taşır:
+
+- **If only** I **had** more money! (Keşke biraz daha param olsaydı!)
+- **If only** I **hadn't** missed the train! (Keşke treni kaçırmasaydım!)
+
+## wish mi, hope mu?
+
+- **hope** → olabilecek şeyler için: *I **hope** you **pass** the exam.* (Umarım sınavı geçersin.)
+- **wish** → gerçek dışı şeyler için: *I **wish** I **were** younger.*
+- Kalıplarda: *I **wish** you a happy birthday.* (Sana mutlu yıllar dilerim.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I wish I have a car~~ → **I wish I had a car**.
+- ~~I wish I didn't go there~~ (geçmiş için) → **I wish I hadn't gone there**.
+- ~~I wish you pass the exam~~ → **I hope you pass the exam**.
+- ~~I wish I would know~~ → **I wish I knew**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I wish I **knew** the answer. (Keşke cevabı bilsem.)
+2. I wish I **had** a dog. (Keşke bir köpeğim olsa.)
+3. I wish I **could** stay longer. (Keşke daha uzun kalabilsem.)
+4. I wish it **were** summer. (Keşke yaz olsa.)
+5. I wish I **had listened** to you. (Keşke seni dinleseydim.)
+6. I wish I **hadn't eaten** so much. (Keşke bu kadar çok yemeseydim.)
+7. I wish you **would call** more often. (Keşke daha sık arasan.)
+8. **If only** I **had** more time! (Keşke daha çok vaktim olsaydı!)
+
+## İş İngilizcesinde
+
+- I wish we **had started** the project earlier. (Keşke projeye daha erken başlasaydık.)
+- I wish I **could** help, but I'm fully booked this week. (Keşke yardım edebilsem ama bu hafta tamamen doluyum.)
+Q: I wish I ______ a bigger house. (have) | had
+Q: I wish I ______ studied more for the exam. | had
+Q: I wish I ______ speak Chinese. (can) | could
+Q: I wish it ______ stop raining. | would
+Q: I ______ you have a great trip! (umarım) | hope
+L: i-wish-i-could | I wish I could kalıbı
+L: i-should-have | I should have: pişmanlık kalıbı
+L: conditionals-second-third | If cümleleri 2
+
+@@ 45|relative-clauses|Relative clauses: who, which, that, whose|Relative clauses: who, which, that, whose, where ile sıfat cümlecikleri|Relative clauses nedir? Who, which, that, whose, where kullanımı, defining ve non-defining relative clause farkı, virgül kuralı, that'in düşmesi ve alıştırma.
+**Relative clause** (sıfat cümleciği), bir ismi ayrıntılı olarak tanımlar. Türkçede bunu **-an / -en, -dığı** ekleriyle yaparız: *Yan dairede yaşay**an** adam*, *Dün aldı**ğım** kitap*. İngilizcede ise **who, which, that** gibi kelimeler kullanılır ve cümlecik ismin **arkasından** gelir.
+
+> **Kısaca:** İnsanlar için **who**, eşya ve hayvanlar için **which**, ikisi için de **that**. Sahiplik için **whose**, yer için **where**. Cümleciğin öznesi değilse **who / which / that** düşebilir.
+
+## Tablo
+
+| Kelime | Ne için? | Örnek |
+|---|---|---|
+| **who** | insanlar | The man **who** lives next door is a doctor. (Yan dairede yaşayan adam doktor.) |
+| **which** | eşya, hayvan, fikir | The book **which** I bought is great. (Aldığım kitap harika.) |
+| **that** | insan ve eşya (resmî olmayan) | The car **that** I want is expensive. (İstediğim araba pahalı.) |
+| **whose** | sahiplik | I have a friend **whose** father is a pilot. (Babası pilot olan bir arkadaşım var.) |
+| **where** | yer | This is the café **where** we met. (Burası tanıştığımız kafe.) |
+| **when** | zaman | I remember the day **when** we met. |
+
+## Türkçeden farklı sıra
+
+Türkçede tanımlama isimden **önce**, İngilizcede **sonra** gelir:
+
+- *dün tanıştığım* **kadın** → the **woman** *who I met yesterday*
+- *kırmızı olan* **araba** → the **car** *which is red*
+
+## who / which / that ne zaman düşer?
+
+Cümleciğin **nesnesi** ise düşebilir:
+
+- The book (**that**) I'm reading is great. → *The book I'm reading is great.*
+- The man (**who**) you saw is my uncle.
+
+Cümleciğin **öznesi** ise düşmez:
+
+- The man **who lives** here... ~~The man lives here is...~~
+
+## Defining ve non-defining
+
+- **Defining** (tanımlayıcı): Hangi kişiden ya da şeyden bahsettiğimizi belirler; **virgül yok**: *My brother **who lives in London** is a lawyer.* (Birden fazla erkek kardeşim var; Londra'da yaşayanı avukat.)
+- **Non-defining** (ek bilgi): Kişi zaten belli, ek bilgi veriyoruz; **virgül var**, **that kullanılmaz**: *My brother, **who lives in London**, is a lawyer.* (Tek erkek kardeşim var, o da Londra'da yaşıyor.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~The man which~~ → **The man who**.
+- ~~The book that I bought it~~ → **The book that I bought**. Fazladan zamir yok.
+- ~~Ankara, that is the capital,~~ → **Ankara, which is the capital,**.
+- ~~The woman her car was stolen~~ → **The woman whose car was stolen**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. This is the colleague **who** helped me. (Bu bana yardım eden iş arkadaşım.)
+2. This is the report **that** you asked for. (Bu istediğin rapor.)
+3. This is the restaurant **where** we had dinner. (Bu akşam yemeği yediğimiz restoran.)
+4. This is the man **whose** car I bought. (Bu arabasını satın aldığım adam.)
+5. This is the phone I told you about. (Bu sana bahsettiğim telefon.)
+6. She's the person **who** runs the company. (Şirketi yöneten kişi o.)
+7. Do you know anyone **who** speaks Arabic? (Arapça konuşan birini tanıyor musun?)
+8. İzmir, **which** is on the coast, is my hometown. (Kıyıda olan İzmir, memleketim.)
+
+## İş İngilizcesinde
+
+- We're looking for someone **who** has experience in sales. (Satış deneyimi olan birini arıyoruz.)
+- The product **that** we launched last year sold well. (Geçen yıl çıkardığımız ürün iyi sattı.)
+- Our CEO, **who** founded the company in 2010, will speak first. (Şirketi 2010'da kuran CEO'muz ilk konuşmayı yapacak.)
+Q: The woman ______ lives next door is a nurse. | who
+Q: The laptop ______ I bought is very fast. | which
+Q: I have a friend ______ brother is an actor. | whose
+Q: This is the hotel ______ we stayed. | where
+Q: Ankara, ______ is the capital, is in central Anatolia. | which
+L: questions | Soru kurma: who, which, whose
+L: reported-speech | Dolaylı anlatım
+
+@@ 46|reported-speech|Dolaylı anlatım: reported speech|Reported speech konu anlatımı: dolaylı anlatım ve zaman kaydırma|Reported speech nedir? Say ve tell farkı, dolaylı anlatımda zaman kaydırma, soruları ve emirleri aktarma, zaman ve yer ifadelerinin değişmesi, hatalar ve alıştırma.
+Birinin söylediklerini aktarmanın iki yolu vardır: **direct speech** (dolaysız, aynen) ve **reported speech** (dolaylı). Türkçede *"Yorgunum" dedi* yerine *Yorgun olduğunu söyledi* deriz. İngilizcede dolaylı anlatımda genelde **zaman bir adım geriye kayar**.
+
+> **Kısaca:** *"I'm tired," she said.* → *She said (that) she **was** tired.* Geçmiş zamanlı bir fiille aktarırken zaman bir derece geçmişe kayar; zamirler ve zaman ifadeleri de değişir.
+
+## Zaman kaydırma tablosu
+
+| Direct (söylenen) | Reported (aktarılan) |
+|---|---|
+| present simple: "I **work** here." | past simple: He said he **worked** there. |
+| present continuous: "I**'m leaving**." | past continuous: She said she **was leaving**. |
+| present perfect: "I**'ve finished**." | past perfect: He said he **had finished**. |
+| past simple: "I **saw** him." | past perfect: She said she **had seen** him. |
+| will: "I**'ll call** you." | would: He said he **would call** me. |
+| can: "I **can** help." | could: She said she **could** help. |
+| must: "I **must** go." | had to: He said he **had to** go. |
+
+> **Not:** Söylenen şey hâlâ doğruysa zaman kaydırılmayabilir: *He said he **lives** in Ankara.* (Hâlâ orada yaşıyor.)
+
+## say mi, tell mi?
+
+- **say** + (that): *She **said** (that) she was busy.* ~~She said me~~
+- **tell** + kişi + (that): *She **told me** (that) she was busy.*
+
+## Zaman ve yer ifadeleri
+
+| Direct | Reported |
+|---|---|
+| now | then |
+| today | that day |
+| yesterday | the day before |
+| tomorrow | the next day |
+| here | there |
+| this | that |
+
+## Soruları aktarma
+
+Soru, düz cümle sırasına döner; **do / did** kullanılmaz, soru işareti konmaz.
+
+- Yes/no soruları **if / whether** ile: *"Are you coming?"* → *He asked **if I was** coming.*
+- Wh- soruları soru kelimesiyle: *"Where do you live?"* → *She asked me **where I lived**.* ~~where did I live~~
+
+## Emir ve ricaları aktarma
+
+**tell / ask + kişi + (not) to + fiil**:
+
+- *"Sit down."* → *He **told me to sit** down.*
+- *"Please don't be late."* → *She **asked us not to be** late.*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~He said me~~ → **He told me** / **He said to me**.
+- ~~She asked me where did I live~~ → **where I lived**.
+- ~~He told me don't go~~ → **He told me not to go**.
+- ~~He said that he will come~~ (geçmişte söylendi, plan değişti) → **he would come**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. She said she **was** busy. (Meşgul olduğunu söyledi.)
+2. He said he **would** call later. (Sonra arayacağını söyledi.)
+3. They told me they **had** finished. (Bitirdiklerini söylediler.)
+4. She told me she **couldn't** come. (Gelemeyeceğini söyledi.)
+5. He asked **if** I was free. (Müsait olup olmadığımı sordu.)
+6. She asked me **where** I worked. (Nerede çalıştığımı sordu.)
+7. My boss told me **to send** the report. (Müdürüm raporu göndermemi söyledi.)
+8. The doctor told me **not to** eat sugar. (Doktor şeker yememememi söyledi.)
+
+## İş İngilizcesinde
+
+- The client said they **were** happy with the results. (Müşteri sonuçlardan memnun olduklarını söyledi.)
+- She asked **whether** we **could** deliver by Monday. (Pazartesiye kadar teslim edip edemeyeceğimizi sordu.)
+- The manager told us **to prepare** a new offer. (Müdür yeni bir teklif hazırlamamızı söyledi.)
+Q: "I'm tired." → She said she ______ tired. | was
+Q: "I'll help you." → He said he ______ help me. | would
+Q: "Where do you live?" → She asked me where I ______. (live) | lived
+Q: "Don't touch it." → He told me ______ to touch it. | not
+Q: He ______ me that he was leaving. (say / tell) | told
+L: say | say ne demek?
+L: tell | tell ne demek?
+L: past-perfect | Past perfect

@@ -1,0 +1,196 @@
+@love|love|sevmek, aşık olmak; bayılmak|lʌv|lav|love – loved – loved|love (aşk, sevgi) · lovely (hoş, sevimli) · lover (sevgili)
+D: Birini derinden sevmek ya da bir şeyi çok beğenmektir. [like](/blog/like/)'tan daha güçlüdür. **would love to** "…-mayı çok isterim" demektir.
+A: sevmek (kişi) | I love you. | Seni seviyorum.
+A: bayılmak (şey) | I love pizza. | Pizzaya bayılırım.
+C: love **someone** | birini sevmek | I love my family. | Ailemi seviyorum.
+C: would love **to** | çok isterim | I'd love to come! | Gelmeyi çok isterim!
+C: love **doing** | -meye bayılmak | She loves dancing. | Dans etmeye bayılıyor.
+C: fall **in love** | aşık olmak | They fell in love in Paris. | Paris'te birbirlerine aşık oldular.
+C: love **each other** | birbirini sevmek | They really love each other. | Birbirlerini gerçekten seviyorlar.
+C: love **it** | bayılmak | I love it! | Bayıldım!
+C: **absolutely** love | resmen bayılmak | I absolutely love this song. | Bu şarkıya resmen bayılıyorum.
+C: **with** love | sevgilerle | With love, Ayşe. | Sevgilerle, Ayşe.
+M: Davete cevapta **I'd love to** (to ile biter): ~~I'd love~~ tek başına eksik kalır.
+M: Durum fiilidir ama günlük dilde *I'm loving it* reklam dilinde kullanılır; normalde **I love it**.
+B: We'd love to hear your feedback. | Geri bildiriminizi duymak isteriz.
+B: Our customers love the new design. | Müşterilerimiz yeni tasarıma bayıldı.
+Q: I'd love ______ come. | to
+Q: They fell in ______. | love
+Q: She loves ______. (dance) | dancing
+
+@appear|appear|görünmek; ortaya çıkmak|əˈpɪr|ıpiır|appear – appeared – appeared|appearance (görünüş) · disappear (kaybolmak)
+D: Görünür hale gelmek, ortaya çıkmak ya da "…gibi görünmek" anlamındadır. Son anlamda [seem](/blog/seem/) ile benzerdir ama daha resmîdir.
+A: ortaya çıkmak | A message appeared on the screen. | Ekranda bir mesaj belirdi.
+A: gibi görünmek | He appears to be tired. | Yorgun görünüyor.
+A: (televizyonda vb.) çıkmak | She appeared on TV. | Televizyona çıktı.
+C: appear **on the screen** | ekranda belirmek | An error appeared on the screen. | Ekranda bir hata belirdi.
+C: appear **to be** | gibi görünmek | The problem appears to be serious. | Sorun ciddi görünüyor.
+C: appear **on TV** | televizyona çıkmak | He appeared on TV last night. | Dün akşam televizyona çıktı.
+C: appear **suddenly** | aniden ortaya çıkmak | A man appeared suddenly. | Aniden bir adam ortaya çıktı.
+C: it appears **that** | görünüşe göre | It appears that we were wrong. | Görünüşe göre yanılmışız.
+C: appear **in court** | mahkemeye çıkmak | He will appear in court tomorrow. | Yarın mahkemeye çıkacak.
+C: appear **in a film** | bir filmde oynamak | She appeared in three films. | Üç filmde oynadı.
+C: **would** appear | görünüşe bakılırsa | It would appear so. | Öyle görünüyor.
+M: **appear to + fiil**: ~~He appears being happy~~ değil, **He appears to be happy**.
+M: Kaybolmak **disappear**'dır, ~~unappear~~ diye bir kelime yoktur.
+B: It appears that the payment hasn't been received. | Görünüşe göre ödeme henüz alınmamış.
+B: The new product will appear in stores next month. | Yeni ürün gelecek ay mağazalarda olacak.
+Q: He appears ______ be happy. | to
+Q: A message ______ on the screen. (geçmiş) | appeared
+Q: Where did my keys go? They just ______! (kayboldu) | disappeared
+
+@wait|wait|beklemek|weɪt|veyt|wait – waited – waited|waiter (garson) · waiting (bekleme)
+D: Bir şey olana ya da biri gelene kadar beklemektir. Kişiyi ya da şeyi beklemek için **wait for** kullanılır. **I can't wait** "sabırsızlanıyorum" demektir.
+C: wait **for** | -i beklemek | I'm waiting for the bus. | Otobüsü bekliyorum.
+C: wait **a minute** | bir dakika beklemek | Wait a minute, please. | Bir dakika bekleyin lütfen.
+C: **can't** wait | sabırsızlanmak | I can't wait to see you! | Seni görmek için sabırsızlanıyorum!
+C: wait **in line** | sırada beklemek | We waited in line for an hour. | Bir saat sırada bekledik.
+C: wait **patiently** | sabırla beklemek | Please wait patiently. | Lütfen sabırla bekleyin.
+C: **keep** someone waiting | birini bekletmek | Sorry to keep you waiting. | Beklettiğim için kusura bakmayın.
+C: wait **and see** | bekleyip görmek | Let's wait and see. | Bekleyip görelim.
+C: waiting **room** | bekleme salonu | Please sit in the waiting room. | Lütfen bekleme salonunda oturun.
+M: Nesne alınca **for** gerekir: ~~I'm waiting you~~ değil, **I'm waiting for you**.
+M: "Ummak" için **wait** değil **expect** ya da **hope** kullanılır: ~~I wait good results~~ yerine **I expect good results**.
+K: [expect](/blog/expect/) (beklemek, ummak), **wait** (beklemek, zaman geçirmek).
+B: Sorry to keep you waiting. | Beklettiğim için özür dilerim.
+B: We're still waiting for approval from the client. | Hâlâ müşteriden onay bekliyoruz.
+Q: I'm waiting ______ the bus. | for
+Q: I can't wait ______ see you. | to
+Q: Sorry to keep you ______. | waiting
+
+@serve|serve|hizmet etmek; servis yapmak|sɜːrv|sörv|serve – served – served|service (hizmet) · server (sunucu; garson) · servant (hizmetçi)
+D: Yemek ya da içecek servis etmek, müşteriye hizmet vermek ya da bir amaca hizmet etmektir.
+A: servis yapmak | Dinner is served at 8. | Akşam yemeği 8'de servis ediliyor.
+A: hizmet vermek | We serve customers all over Turkey. | Türkiye'nin her yerindeki müşterilere hizmet veriyoruz.
+A: işe yaramak | This room serves as an office. | Bu oda ofis olarak kullanılıyor.
+C: serve **food** | yemek servis etmek | They serve great food here. | Burada harika yemekler servis ediyorlar.
+C: serve **customers** | müşterilere hizmet etmek | We serve over 1,000 customers. | 1.000'den fazla müşteriye hizmet veriyoruz.
+C: serve **breakfast** | kahvaltı vermek | Breakfast is served from 7 to 10. | Kahvaltı 7'den 10'a kadar veriliyor.
+C: serve **as** | olarak kullanılmak | The sofa also serves as a bed. | Kanepe yatak olarak da kullanılıyor.
+C: serve **a purpose** | bir amaca hizmet etmek | This meeting serves no purpose. | Bu toplantı hiçbir işe yaramıyor.
+C: **first come, first** served | ilk gelen alır | Tickets are first come, first served. | Biletler ilk gelene veriliyor.
+C: serve **hot** | sıcak servis etmek | Serve the soup hot. | Çorbayı sıcak servis edin.
+C: **It serves you right!** | Oh olsun! | You didn't study? It serves you right! | Çalışmadın mı? Oh olsun!
+M: Restoranda **Are you being served?** "Siparişinizi alan oldu mu?" demektir.
+M: **serve** ile **service** karıştırılır: **serve** fiil, **service** isimdir.
+B: We serve clients in more than 20 countries. | 20'den fazla ülkede müşterilere hizmet veriyoruz.
+B: Lunch will be served after the presentation. | Öğle yemeği sunumdan sonra servis edilecek.
+Q: Breakfast is ______ from 7 to 10. | served
+Q: This room serves ______ a guest room. | as
+Q: Thank you for your ______. (hizmet) | service
+
+@die|die|ölmek|daɪ|day|die – died – died (-ing hali: dying)|death (ölüm) · dead (ölü) · dying (ölmekte olan)
+D: Hayatını kaybetmektir. Günlük dilde abartı için de kullanılır: *I'm dying for a coffee* (Kahveye can atıyorum). Bitki ve cihazlar için de söylenir: *My phone died.*
+C: die **of** | -den ölmek | He died of cancer. | Kanserden öldü.
+C: die **young** | genç ölmek | The singer died young. | Şarkıcı genç yaşta öldü.
+C: be dying **for** | -e can atmak | I'm dying for a cup of tea. | Bir bardak çaya can atıyorum.
+C: be dying **to** | -mek için can atmak | I'm dying to see the film. | Filmi görmek için can atıyorum.
+C: die **down** | dinmek, azalmak | The wind died down. | Rüzgâr dindi.
+C: **battery** died | şarjı bitmek | My phone battery died. | Telefonumun şarjı bitti.
+C: die **laughing** | gülmekten ölmek | I nearly died laughing. | Gülmekten ölüyordum.
+C: die **out** | yok olmak | Dinosaurs died out long ago. | Dinozorlar uzun zaman önce yok oldu.
+M: -ing hali **dying**'dir: ~~dieing~~ yazılmaz.
+M: **die** (fiil), **dead** (sıfat), **death** (isim) karıştırılır: *He is dead* (öldü, ölü), *His death was sudden* (ölümü ani oldu).
+B: The project died because of a lack of funding. | Proje finansman eksikliği yüzünden rafa kalktı.
+B: Interest in the product has died down. | Ürüne ilgi azaldı.
+Q: I'm ______ for a coffee. | dying
+Q: He died ______ a heart attack. | of
+Q: My phone is ______. (şarjı bitti; sıfat) | dead
+
+@expect|expect|beklemek, ummak|ɪkˈspekt|ikspekt|expect – expected – expected|expectation (beklenti) · unexpected (beklenmedik)
+D: Bir şeyin olacağını düşünmek ya da birinden bir şey ummaktır. **wait**'ten farkı: **expect** zihinsel bir beklentidir. Hamilelik için *She's expecting* denir.
+C: expect **a call** | telefon beklemek | I'm expecting a call from my boss. | Patronumdan telefon bekliyorum.
+C: expect **to** | -meyi ummak | We expect to finish by Friday. | Cumaya kadar bitirmeyi umuyoruz.
+C: as **expected** | beklendiği gibi | As expected, the results were good. | Beklendiği gibi sonuçlar iyiydi.
+C: expect **too much** | çok fazla şey beklemek | Don't expect too much. | Çok şey bekleme.
+C: expect **someone to** | birinden -mesini beklemek | They expect us to work on Saturday. | Cumartesi çalışmamızı bekliyorlar.
+C: expect **a baby** | bebek beklemek | She's expecting a baby in May. | Mayısta bebek bekliyor.
+C: **I** expect **so** | sanırım öyle | Will he come? I expect so. | Gelecek mi? Sanırım.
+C: expect **results** | sonuç beklemek | Investors expect results. | Yatırımcılar sonuç bekliyor.
+M: "Otobüs beklemek" (fiziksel) **wait for**'dur: ~~I'm expecting the bus here~~ yerine **I'm waiting for the bus**.
+M: **expect** for almaz: ~~expect for a call~~ değil, **expect a call**.
+K: [wait](/blog/wait/) (fiziksel olarak beklemek), **expect** (olacağını düşünmek, ummak).
+B: We expect sales to increase next quarter. | Gelecek çeyrekte satışların artmasını bekliyoruz.
+B: The package is expected to arrive tomorrow. | Paketin yarın gelmesi bekleniyor.
+Q: We expect ______ finish soon. | to
+Q: ______ expected, it rained. | As
+Q: I'm waiting ______ the bus. | for
+
+@stay|stay|kalmak|steɪ|stey|stay – stayed – stayed|stay (konaklama, kalış)
+D: Bir yerde kalmak, konaklamak ya da bir durumda kalmaktır: *stay calm* (sakin kalmak). **stay up** "geç saate kadar uyumamak" demektir.
+A: kalmak (yer) | Stay here. | Burada kal.
+A: konaklamak | We stayed at a hotel. | Bir otelde kaldık.
+A: durumda kalmak | Stay calm. | Sakin ol.
+C: stay **at home** | evde kalmak | I stayed at home all day. | Bütün gün evde kaldım.
+C: stay **at a hotel** | otelde kalmak | Where are you staying? | Nerede kalıyorsun?
+C: stay **calm** | sakin kalmak | Try to stay calm. | Sakin kalmaya çalış.
+C: stay **up** | geç saate kadar oturmak | I stayed up late last night. | Dün gece geç yattım.
+C: stay **in touch** | iletişimde kalmak | Let's stay in touch. | İletişimi koparmayalım.
+C: stay **healthy** | sağlıklı kalmak | Exercise helps you stay healthy. | Spor sağlıklı kalmana yardım eder.
+C: stay **away from** | -den uzak durmak | Stay away from the edge. | Kenardan uzak dur.
+C: stay **the night** | geceyi geçirmek | You can stay the night. | Geceyi burada geçirebilirsin.
+M: Evde kalmak **stay at home** ya da **stay home**: ~~stay in the home~~ doğal değildir.
+M: **stay** ile **live** karıştırılır: kısa süreli kalış **stay**, kalıcı oturma **live**.
+B: Let's stay in touch after the conference. | Konferanstan sonra iletişimde kalalım.
+B: Prices will stay the same until March. | Fiyatlar marta kadar aynı kalacak.
+Q: Let's stay in ______. | touch
+Q: I stayed ______ late to watch the match. | up
+Q: Where are you ______? (otel) | staying
+
+@cut|cut|kesmek; azaltmak|kʌt|kat|cut – cut – cut (düzensiz)|cut (kesik, kesinti)
+D: Bıçakla ya da makasla kesmek, bir şeyi azaltmak (maliyet, fiyat) ya da kısaltmaktır. Üç hali de aynıdır.
+A: kesmek | Cut the bread, please. | Ekmeği kes lütfen.
+A: azaltmak | We need to cut costs. | Maliyetleri azaltmamız gerekiyor.
+C: cut **your hair** | saçını kestirmek | I had my hair cut. | Saçımı kestirdim.
+C: cut **costs** | maliyetleri düşürmek | The company cut costs by 15%. | Şirket maliyetleri %15 düşürdü.
+C: cut **your finger** | parmağını kesmek | I cut my finger. | Parmağımı kestim.
+C: cut **down on** | azaltmak | I'm cutting down on sugar. | Şekeri azaltıyorum.
+C: cut **prices** | fiyat indirmek | They cut prices for the sale. | İndirim için fiyatları düşürdüler.
+C: cut **in half** | ikiye bölmek | Cut the apple in half. | Elmayı ikiye böl.
+C: cut **off** | kesmek (elektrik, bağlantı) | Our electricity was cut off. | Elektriğimiz kesildi.
+C: cut **it out** | kes şunu | Cut it out! | Kes şunu!
+M: Kuaförde saç kestirmek **have / get my hair cut**: ~~I cut my hair~~ kendin kestiğin anlamına gelir.
+M: Geçmiş zamanı da **cut**'tır: ~~cutted~~ denmez.
+B: We need to cut costs without cutting quality. | Kaliteden ödün vermeden maliyetleri düşürmemiz gerekiyor.
+B: The meeting was cut short. | Toplantı kısa kesildi.
+Q: I'm trying to cut down ______ coffee. | on
+Q: I had my hair ______ yesterday. | cut
+Q: Cut the cake ______ half. | in
+
+@kill|kill|öldürmek|kɪl|kil|kill – killed – killed|killer (katil) · killing (öldürme)
+D: Bir canlının ölümüne neden olmaktır. Günlük dilde mecazi olarak da çok kullanılır: *kill time* (vakit öldürmek), *My feet are killing me* (Ayaklarım beni öldürüyor).
+C: kill **time** | vakit öldürmek | We played cards to kill time. | Vakit öldürmek için kâğıt oynadık.
+C: **be** killed | ölmek (kazada vb.) | Three people were killed in the accident. | Kazada üç kişi öldü.
+C: **is** killing **me** | çok acıtmak | My back is killing me. | Sırtım beni öldürüyor.
+C: kill **two birds with one stone** | bir taşla iki kuş vurmak | Let's kill two birds with one stone. | Bir taşla iki kuş vuralım.
+C: kill **the pain** | ağrıyı dindirmek | This pill will kill the pain. | Bu hap ağrıyı dindirecek.
+C: kill **germs** | mikropları öldürmek | Soap kills germs. | Sabun mikropları öldürür.
+C: kill **a project** | projeyi iptal etmek | Management killed the project. | Yönetim projeyi iptal etti.
+C: kill **the mood** | havayı bozmak | That comment killed the mood. | O yorum havayı bozdu.
+M: Kazada ölen için **be killed** kullanılır: ~~He killed in an accident~~ değil, **He was killed in an accident**.
+M: **kill** ile **die** karıştırılır: **die** nesne almaz, **kill** alır.
+B: The board decided to kill the project. | Yönetim kurulu projeyi iptal etmeye karar verdi.
+B: We had an hour to kill before the meeting. | Toplantıdan önce öldürecek bir saatimiz vardı.
+Q: We watched a film to ______ time. | kill
+Q: Two people ______ killed in the crash. (geçmiş, edilgen) | were
+Q: My feet are ______ me. | killing
+
+@remain|remain|kalmak; olduğu gibi kalmak|rɪˈmeɪn|rimeyn|remain – remained – remained|remains (kalıntılar) · remaining (kalan)
+D: Değişmeden aynı durumda kalmak ya da geride kalmaktır. [stay](/blog/stay/)'in daha resmî karşılığıdır.
+A: değişmeden kalmak | Prices remain high. | Fiyatlar yüksek kalmaya devam ediyor.
+A: geride kalmak | Only two tickets remain. | Sadece iki bilet kaldı.
+C: remain **calm** | sakin kalmak | Please remain calm. | Lütfen sakin olun.
+C: remain **seated** | oturmaya devam etmek | Please remain seated. | Lütfen yerinizden kalkmayın.
+C: remain **the same** | aynı kalmak | The price remains the same. | Fiyat aynı kalıyor.
+C: remain **open** | açık kalmak | The shop remains open until 10. | Dükkân 10'a kadar açık kalıyor.
+C: remain **unchanged** | değişmeden kalmak | The rules remain unchanged. | Kurallar değişmeden kalıyor.
+C: **the** remaining | kalan | The remaining money is yours. | Kalan para senin.
+C: **it** remains **to be seen** | zaman gösterecek | It remains to be seen whether it works. | İşe yarayıp yaramayacağını zaman gösterecek.
+C: remain **a problem** | sorun olmaya devam etmek | Traffic remains a problem. | Trafik sorun olmaya devam ediyor.
+M: Günlük konuşmada **stay** daha doğal: *I stayed at home* (~~I remained at home~~ resmî kaçar).
+M: **remain** + sıfat: ~~remain calmly~~ değil, **remain calm**.
+B: Our prices will remain unchanged until the end of the year. | Fiyatlarımız yıl sonuna kadar değişmeyecek.
+B: Several issues remain unresolved. | Birkaç konu hâlâ çözülmemiş durumda.
+Q: Please ______ seated. | remain
+Q: The price remains the ______. | same
+Q: The ______ money is yours. (kalan) | remaining

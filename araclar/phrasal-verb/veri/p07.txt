@@ -1,0 +1,235 @@
+@scale-up|scale up|büyütmek, ölçeği artırmak|skeyl ap|scale up – scaled up – scaled up|Evet: *scale up production* / *scale production up*; zamirle **scale it up**|up|scale-up (hızla büyüyen şirket)
+D: Bir işin, üretimin ya da operasyonun boyutunu ve kapasitesini artırmaktır. Karşıtı **scale down**'dır.
+A: **büyütmek, ölçeğini artırmak** | We're scaling up production to meet demand. | Talebi karşılamak için üretimi artırıyoruz.
+N: Ayrılabilir: *scale up the business* / *scale the business up*. Zamir ortaya girer: **scale it up**. Nesnesiz de kullanılır: *We need to scale up.*
+S: The startup is ready to **scale up**. | Girişim büyümeye hazır.
+S: We plan to **scale up** our operations next year. | Gelecek yıl operasyonlarımızı büyütmeyi planlıyoruz.
+S: It's hard to **scale up** without more staff. | Daha fazla personel olmadan büyümek zor.
+S: The pilot was successful, so let's **scale** it **up**. | Pilot uygulama başarılıydı, o yüzden ölçeği büyütelim.
+S: They **scaled up** production during the busy season. | Yoğun sezonda üretimi artırdılar.
+S: Can the system **scale up** to a million users? | Sistem bir milyon kullanıcıya kadar büyüyebilir mi?
+S: We had to **scale down** after the crisis. | Krizden sonra küçülmek zorunda kaldık.
+S: How fast can you **scale up**? | Ne kadar hızlı büyüyebilirsiniz?
+M: Zamir ortaya girer: ~~scale up it~~ değil, **scale it up**.
+M: Karşıtı **scale down** (küçültmek): *We scaled down the project.*
+R: build-up | build up | geliştirmek | We built up a client base.
+R: branch-out | branch out | yeni alanlara açılmak | We branched out into tourism.
+B: We need more investment to scale up the business. | İşi büyütmek için daha fazla yatırıma ihtiyacımız var.
+B: The factory scaled up production by 30%. | Fabrika üretimi %30 artırdı.
+Q: We're scaling ______ production. | up
+Q: The opposite of "scale up" is "scale ______". | down
+Q: Let's scale ______ up. (onu) | it
+
+@set-aside|set aside|(zaman, para) ayırmak; bir kenara bırakmak|set ısayd|set aside – set aside – set aside (düzensiz)|Evet: *set aside time* / *set time aside*; zamirle **set it aside**|aside
+D: Belirli bir amaç için zaman, para ya da kaynak ayırmak, ya da bir konuyu şimdilik bir kenara bırakmaktır.
+A: **(zaman, para, kaynak) ayırmak** | Let's set aside time to review the proposal. | Teklifi incelemek için zaman ayıralım.
+A: **(konu, fikir) bir kenara bırakmak** | Let's set aside our differences. | Aramızdaki farklılıkları bir kenara bırakalım.
+N: Ayrılabilir: *set aside some money* / *set some money aside*. Zamir ortaya girer: **set it aside**.
+S: I **set aside** an hour every day for English. | Her gün İngilizceye bir saat ayırıyorum.
+S: We've **set aside** funds for the new project. | Yeni proje için fon ayırdık.
+S: Try to **set** some money **aside** each month. | Her ay biraz para ayırmaya çalış.
+S: Let's **set** that question **aside** for now. | O soruyu şimdilik bir kenara bırakalım.
+S: The room was **set aside** for the meeting. | Oda toplantı için ayrıldı.
+S: Can you **set aside** a few minutes for me? | Bana birkaç dakika ayırabilir misin?
+S: They **set aside** their differences and worked together. | Farklılıklarını bir kenara bırakıp birlikte çalıştılar.
+S: I'll **set** it **aside** until next week. | Bunu gelecek haftaya kadar kenara koyacağım.
+M: Çekimi her üç halde de **set aside**: ~~setted aside~~ yok.
+M: Zamir ortaya girer: ~~set aside it~~ değil, **set it aside**.
+R: save-up | save up | para biriktirmek | She's saving up.
+R: set-up | set up | kurmak, ayarlamak | Set up a meeting.
+R: set-out | set out | açıklamak; girişmek | He set out his plan.
+B: We've set aside 10% of the budget for marketing. | Bütçenin %10'unu pazarlamaya ayırdık.
+B: Please set aside 30 minutes for the training. | Lütfen eğitim için 30 dakika ayırın.
+Q: Set ______ some time for reading. | aside
+Q: We set money ______ every month. | aside
+Q: Let's set ______ aside for now. (onu) | it
+
+@set-out|set out|(bir işe) girişmek; ayrıntılı açıklamak; yola çıkmak|set aut|set out – set out – set out (düzensiz)|"Açıklamak" anlamında ayrılabilir: *set out the rules* / *set the rules out*|out
+D: Bir amaçla bir işe girişmek, bir şeyi yazılı ya da sözlü olarak düzenli bir şekilde açıklamak ya da yolculuğa çıkmaktır.
+A: **(bir amaçla) işe girişmek (to + fiil)** | He set out to improve the company's sales. | Şirketin satışlarını artırmak için işe koyuldu.
+A: **ayrıntılı açıklamak, belirtmek** | The report sets out our main goals. | Rapor ana hedeflerimizi ortaya koyuyor.
+A: **yola çıkmak** | We set out early in the morning. | Sabah erkenden yola çıktık.
+N: "Girişmek" anlamında **to + fiil**: *set out to win*. "Açıklamak" anlamında nesne alır: *set out the terms*. "Yola çıkmak" nesne almaz.
+S: She **set out** to become a doctor. | Doktor olmayı hedefledi.
+S: The contract **sets out** the payment terms. | Sözleşme ödeme koşullarını belirliyor.
+S: We **set out** at 6 am. | Sabah 6'da yola çıktık.
+S: What did you **set out** to achieve? | Neyi başarmayı amaçladın?
+S: The rules are clearly **set out** in the handbook. | Kurallar el kitabında açıkça belirtilmiş.
+S: He **set out** his reasons in a letter. | Gerekçelerini bir mektupta açıkladı.
+S: They **set out** on a long journey. | Uzun bir yolculuğa çıktılar.
+S: We achieved everything we **set out** to do. | Yapmayı hedeflediğimiz her şeyi başardık.
+M: Amaç için **to + fiil** kullanılır: ~~set out improving~~ yerine **set out to improve**.
+M: **set out** (girişmek, yola çıkmak) ile **set up** (kurmak) karıştırılır.
+R: set-up | set up | kurmak | She set up a company.
+R: lay-out | lay out | ayrıntılı açıklamak | She laid out the plan.
+R: kick-off | kick off | başlamak | The project kicked off.
+B: The proposal sets out three options for the client. | Teklif müşteri için üç seçeneği ortaya koyuyor.
+B: When we started, we set out to make English easy for everyone. | Başladığımızda İngilizceyi herkes için kolaylaştırmayı amaçladık.
+Q: He set ______ to win the competition. | out
+Q: The terms are set out ______ the contract. | in
+Q: We set out ______ build a better product. | to
+
+@settle-on|settle on|-de karar kılmak, üzerinde anlaşmak|setıl on|settle on – settled on – settled on|Hayır, nesne sona gelir: *settle on a price*|on
+D: Birçok seçeneği düşündükten sonra birinde karar kılmak ya da bir şey üzerinde anlaşmaktır.
+A: **-de karar kılmak, üzerinde anlaşmak** | We settled on a price after hours of negotiation. | Saatler süren pazarlıktan sonra bir fiyatta anlaştık.
+N: Ayrılmaz: nesne **on**'dan sonra gelir: *settle on a name*, **settle on it**.
+S: We finally **settled on** a name for the company. | Sonunda şirket için bir isimde karar kıldık.
+S: Have you **settled on** a date for the wedding? | Düğün için bir tarihte karar kıldınız mı?
+S: After a long search, they **settled on** a small flat. | Uzun bir aramadan sonra küçük bir dairede karar kıldılar.
+S: It took us a week to **settle on** a design. | Bir tasarımda karar kılmamız bir hafta sürdü.
+S: We **settled on** Italian food for dinner. | Akşam yemeği için İtalyan mutfağında karar kıldık.
+S: The two sides **settled on** a compromise. | İki taraf bir uzlaşmada anlaştı.
+S: Did you **settle on** a colour? | Bir renkte karar kıldın mı?
+S: I can't **settle on** what to wear. | Ne giyeceğime karar veremiyorum.
+M: Ayrılmaz: ~~settle a price on~~ değil, **settle on a price**.
+M: **settle down** (yerleşmek, durulmak) ve **settle in** (yeni yere alışmak) farklı phrasal verb'lerdir.
+R: come-to | come to | (karara) varmak | We came to a decision.
+R: hammer-out | hammer out | (uzun görüşmeyle) anlaşmak | We hammered out a deal.
+B: We settled on a two-year contract with the supplier. | Tedarikçiyle iki yıllık bir sözleşmede karar kıldık.
+B: The board settled on a new CEO. | Yönetim kurulu yeni bir genel müdürde karar kıldı.
+Q: We settled ______ a date for the meeting. | on
+Q: They ______ on a price. (geçmiş) | settled
+Q: Have you settled on a ______ for the baby? (isim) | name
+
+@shut-down|shut down|kapatmak, kapanmak|şat daun|shut down – shut down – shut down (düzensiz)|Evet: *shut down the computer* / *shut the computer down*; zamirle **shut it down**|down|shutdown (kapanma, kapatma)
+D: Bir makineyi, bilgisayarı ya da sistemi kapatmak ya da bir işletmenin, fabrikanın faaliyetlerini durdurup kapanmasıdır.
+A: **(bilgisayar, sistem) kapatmak / kapanmak** | The system shut down unexpectedly. | Sistem beklenmedik şekilde kapandı.
+A: **(işletme) kapanmak, faaliyetini durdurmak** | The factory shut down last year. | Fabrika geçen yıl kapandı.
+N: Nesneyle ayrılabilir: *shut down the server* / *shut the server down*, **shut it down**. Nesnesiz de olur: *The computer shut down.*
+S: Please **shut down** your computer before you leave. | Lütfen çıkmadan önce bilgisayarınızı kapatın.
+S: The website was **shut down** for maintenance. | Web sitesi bakım için kapatıldı.
+S: Many shops **shut down** during the crisis. | Kriz sırasında birçok dükkân kapandı.
+S: My laptop **shut down** in the middle of my presentation. | Dizüstü bilgisayarım sunumun ortasında kapandı.
+S: The government **shut down** the factory. | Hükümet fabrikayı kapattı.
+S: **Shut** it **down** and restart it. | Kapatıp yeniden başlat.
+S: The airport was **shut down** because of the storm. | Havalimanı fırtına nedeniyle kapatıldı.
+S: There will be a system **shutdown** at midnight. | Gece yarısı sistem kapatılacak.
+M: Çekimi her üç halde de **shut down**: ~~shutted down~~ yok.
+M: Fiil iki kelime (**shut down**), isim tek kelime (**shutdown**).
+R: call-off | call off | iptal etmek | They called it off.
+R: log-in | log in | giriş yapmak | Please log in.
+R: turn-around | turn around | durumu tersine çevirmek | They turned the company around.
+B: The servers will be shut down for two hours on Sunday. | Sunucular pazar günü iki saatliğine kapatılacak.
+B: The company shut down its Ankara branch. | Şirket Ankara şubesini kapattı.
+Q: Don't forget to shut ______ your computer. | down
+Q: Shut ______ down and restart it. (onu) | it
+Q: The factory ______ down last year. (geçmiş) | shut
+
+@smooth-over|smooth over|(anlaşmazlığı) yatıştırmak, tatlıya bağlamak|smuudh ouvır|smooth over – smoothed over – smoothed over|Evet: *smooth over the problem* / *smooth things over*; zamirle **smooth it over**|over
+D: Bir anlaşmazlığı, gerginliği ya da sorunu yumuşatmak, büyümeden tatlıya bağlamaktır.
+A: **yatıştırmak, tatlıya bağlamak** | The manager smoothed over the disagreement between the teams. | Müdür ekipler arasındaki anlaşmazlığı yatıştırdı.
+N: Ayrılabilir: *smooth over the problem*. En yaygın kalıp: **smooth things over** (things ortaya girer).
+S: She tried to **smooth things over** with her boss. | Patronuyla arayı düzeltmeye çalıştı.
+S: Can you help **smooth over** this problem? | Bu sorunu yatıştırmaya yardım edebilir misin?
+S: He apologised to **smooth** it **over**. | Durumu yatıştırmak için özür diledi.
+S: We need to **smooth things over** with the client. | Müşteriyle arayı düzeltmemiz gerekiyor.
+S: A small gift helped **smooth over** the tension. | Küçük bir hediye gerginliği yumuşattı.
+S: They **smoothed over** their differences. | Farklılıklarını yumuşattılar.
+S: I'll call him and **smooth things over**. | Onu arayıp arayı düzelteceğim.
+S: You can't just **smooth over** a serious mistake. | Ciddi bir hatayı öylece geçiştiremezsin.
+M: Okunuşu **"smuudh"**: **th** sesli okunur.
+M: ~~smooth over with the client~~ yerine **smooth things over with the client**.
+R: iron-out | iron out | (pürüzleri) gidermek | Let's iron out the details.
+R: make-up | make up | barışmak | They made up.
+R: sort-out | sort out | çözmek | Let's sort it out.
+B: Our account manager smoothed things over with the unhappy client. | Müşteri temsilcimiz memnun olmayan müşteriyle arayı düzeltti.
+B: A quick call can often smooth over a misunderstanding. | Kısa bir telefon genellikle bir yanlış anlaşılmayı yatıştırabilir.
+Q: Let's try to smooth things ______. | over
+Q: She ______ things over with her colleague. (geçmiş) | smoothed
+Q: I'll talk to him and smooth ______ over. (onu) | it
+
+@sort-out|sort out|çözmek, halletmek; düzenlemek|soot aut|sort out – sorted out – sorted out|Evet: *sort out the problem* / *sort the problem out*; zamirle **sort it out**|out
+D: Bir sorunu çözmek, bir durumu halletmek ya da dağınık şeyleri düzenlemektir. İngiliz İngilizcesinde çok yaygındır.
+A: **(sorun, durum) çözmek, halletmek** | We need to sort out this misunderstanding. | Bu yanlış anlaşılmayı çözmemiz gerekiyor.
+A: **düzenlemek, ayıklamak** | I need to sort out my wardrobe. | Gardırobumu düzenlemem gerekiyor.
+N: Ayrılabilir: *sort out the problem* / *sort the problem out*. Zamir ortaya girer: **sort it out**.
+S: Don't worry, I'll **sort** it **out**. | Merak etme, ben hallederim.
+S: Have you **sorted out** your visa yet? | Vize işini hallettin mi?
+S: We need to **sort out** who's doing what. | Kimin ne yapacağını netleştirmemiz gerekiyor.
+S: The problem has been **sorted out**. | Sorun halledildi.
+S: Can you **sort out** these papers? | Bu kâğıtları düzenleyebilir misin?
+S: They **sorted out** their differences. | Aralarındaki sorunları çözdüler.
+S: I'm trying to **sort out** my finances. | Mali durumumu düzene sokmaya çalışıyorum.
+S: Let's **sort** this **out** before the meeting. | Bunu toplantıdan önce halledelim.
+M: Zamir ortaya girer: ~~sort out it~~ değil, **sort it out**.
+M: **sort** tek başına "tür" ya da "sıralamak" demektir: *sort by date* (tarihe göre sırala).
+R: work-out | work out | çözmek | We worked it out.
+R: figure-out | figure out | anlamak, çözmek | I figured it out.
+R: iron-out | iron out | pürüzleri gidermek | Let's iron out the details.
+B: Our IT team will sort out the login problem today. | BT ekibimiz giriş sorununu bugün halledecek.
+B: Let's sort out the details over the phone. | Ayrıntıları telefonda halledelim.
+Q: Can you sort ______ this problem? | out
+Q: Don't worry, I'll sort ______ out. (onu) | it
+Q: The issue has been ______ out. (3. hal) | sorted
+
+@speak-up|speak up|daha yüksek sesle konuşmak; fikrini söylemek|spiik ap|speak up – spoke up – spoken up (düzensiz)|Hayır, nesne almaz; konu **about**, desteklenen **for** ile gelir|up
+D: Duyulmak için daha yüksek sesle konuşmak ya da çekinmeden fikrini söylemek, bir şeye karşı sesini yükseltmektir.
+A: **daha yüksek sesle konuşmak** | Please speak up; I can't hear you. | Lütfen biraz daha yüksek sesle konuşun; sizi duyamıyorum.
+A: **fikrini söylemek, sesini yükseltmek** | Don't be afraid to speak up in meetings. | Toplantılarda fikrini söylemekten çekinme.
+N: Nesne almaz. Konu **about**, desteklenen kişi **for** ile gelir: *speak up about the problem*, *speak up for others*.
+S: Could you **speak up** a bit? | Biraz daha yüksek sesle konuşabilir misin?
+S: If you disagree, **speak up**! | Katılmıyorsan söyle!
+S: She **spoke up** about the problem. | Sorun hakkında sesini yükseltti.
+S: Nobody **spoke up** in the meeting. | Toplantıda kimse fikrini söylemedi.
+S: You need to **speak up** for yourself. | Kendini savunman gerekiyor.
+S: I wish I had **spoken up** earlier. | Keşke daha önce söyleseydim.
+S: He's too shy to **speak up**. | Fikrini söyleyemeyecek kadar utangaç.
+S: Thank you for **speaking up**. | Fikrini söylediğin için teşekkürler.
+M: Geçmiş zaman **spoke up**, üçüncü hali **spoken up**: ~~speaked up~~ yok.
+M: **speak out** benzerdir ama daha çok kamuoyu önünde bir şeye karşı çıkmak için kullanılır.
+R: point-out | point out | belirtmek | She pointed out a mistake.
+R: bring-up | bring up | (konuyu) açmak | He brought up an issue.
+R: step-up | step up | sorumluluk almak | She stepped up.
+B: We want every employee to feel safe to speak up. | Her çalışanın fikrini söylerken kendini güvende hissetmesini istiyoruz.
+B: If you see a problem, please speak up. | Bir sorun görürseniz lütfen dile getirin.
+Q: Please speak ______. I can't hear you. | up
+Q: She ______ up about the issue. (geçmiş) | spoke
+Q: Don't be afraid to speak up ______ what you believe. | for
+
+@step-in|step in|araya girmek, müdahale etmek; yerine geçmek|step in|step in – stepped in – stepped in|Hayır, nesne almaz; amaç **to + fiil** ile gelir|in
+D: Bir soruna, anlaşmazlığa ya da duruma müdahale etmek ya da eksik olan birinin yerine geçip yardım etmektir.
+A: **araya girmek, müdahale etmek** | The manager stepped in to resolve the conflict. | Müdür anlaşmazlığı çözmek için araya girdi.
+A: **(birinin) yerine geçmek** | She stepped in when the teacher was ill. | Öğretmen hastalanınca onun yerine derse girdi.
+N: Nesne almaz. Amaç **to + fiil**, kişi **for** ile gelir: *step in to help*, *step in for a colleague*.
+S: The government had to **step in**. | Hükümet müdahale etmek zorunda kaldı.
+S: Thanks for **stepping in** at short notice. | Kısa sürede yardıma koştuğun için teşekkürler.
+S: I'll **step in** if things get difficult. | İşler zorlaşırsa araya girerim.
+S: He **stepped in** for the singer who was sick. | Hasta olan şarkıcının yerine sahneye çıktı.
+S: Nobody **stepped in** to help. | Kimse yardım etmek için araya girmedi.
+S: The referee **stepped in** to stop the fight. | Hakem kavgayı durdurmak için araya girdi.
+S: Can you **step in** for me tomorrow? | Yarın benim yerime geçebilir misin?
+S: Parents shouldn't always **step in**. | Ebeveynler her zaman araya girmemeli.
+M: Geçmiş zamanda **p** iki kez yazılır: **stepped in**.
+M: **step in** (araya girmek) ile **step up** (sorumluluk almak, artırmak) karıştırılır.
+R: step-up | step up | sorumluluk almak | She stepped up to lead.
+R: take-over | take over | devralmak | He took over the team.
+R: back-up | back up | desteklemek | Back me up.
+B: Our CEO stepped in to save the deal. | Anlaşmayı kurtarmak için genel müdürümüz devreye girdi.
+B: Can someone step in for Elif at the client meeting? | Müşteri toplantısında Elif'in yerine geçebilecek biri var mı?
+Q: The manager stepped ______ to help. | in
+Q: Can you step in ______ me tomorrow? | for
+Q: The police ______ in to stop the fight. (geçmiş) | stepped
+
+@step-up|step up|sorumluluk almak, öne çıkmak; artırmak|step ap|step up – stepped up – stepped up|"Artırmak" anlamında nesne alır: *step up security*; "öne çıkmak" anlamında nesne almaz|up
+D: Bir durumda sorumluluk alıp öne çıkmak, inisiyatif kullanmak ya da bir şeyin hızını, miktarını artırmaktır.
+A: **sorumluluk almak, öne çıkmak** | She stepped up to lead the project. | Projeyi yönetmek için öne çıktı.
+A: **artırmak, hızlandırmak** | We need to step up our efforts. | Çabalarımızı artırmamız gerekiyor.
+N: "Öne çıkmak" anlamında nesne almaz, amaç **to + fiil**: *step up to help*. "Artırmak" anlamında nesne alır: *step up production*.
+S: When no one else volunteered, she **stepped up**. | Kimse gönüllü olmayınca o öne çıktı.
+S: It's time for you to **step up**. | Senin sorumluluk alma zamanın geldi.
+S: The police have **stepped up** security. | Polis güvenliği artırdı.
+S: We need to **step up** our marketing. | Pazarlamamızı hızlandırmamız gerekiyor.
+S: He really **stepped up** when we needed him. | İhtiyacımız olduğunda gerçekten öne çıktı.
+S: Young players need to **step up**. | Genç oyuncuların sorumluluk alması gerekiyor.
+S: They've **stepped up** production. | Üretimi artırdılar.
+S: Who's going to **step up** and lead? | Kim öne çıkıp liderlik edecek?
+M: Geçmiş zamanda **p** iki kez yazılır: **stepped up**.
+M: **step up** (sorumluluk almak) ile **step in** (araya girmek) karıştırılır.
+R: step-in | step in | araya girmek | The manager stepped in.
+R: take-on | take on | (sorumluluk) üstlenmek | She took on more work.
+R: level-up | level up | seviye atlamak | Level up your skills.
+B: Several team members stepped up during the busy season. | Yoğun sezonda birkaç ekip üyesi sorumluluk alıp öne çıktı.
+B: We're stepping up our efforts to reach new customers. | Yeni müşterilere ulaşmak için çabalarımızı artırıyoruz.
+Q: She stepped ______ and took charge. | up
+Q: We need to step up ______ efforts. | our
+Q: He ______ up when we needed him. (geçmiş) | stepped

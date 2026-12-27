@@ -1,0 +1,220 @@
+@accused-of|accused|of|suçlanan, itham edilen|əˈkjuːzd|ıkyuuzd|accuse: suçlamak; accusation: suçlama
+K: be + accused + of + isim / -ing
+D: Birinin bir şey yapmakla suçlanmasıdır. Suçlanan şey her zaman **of** ile gelir; fiil gerekiyorsa **-ing** alır.
+S: He was accused **of** theft. | Hırsızlıkla suçlandı.
+S: She was accused **of** lying. | Yalan söylemekle suçlandı.
+S: I've never been accused **of** anything. | Hiçbir şeyle suçlanmadım.
+S: Are you accusing me **of** cheating? | Beni hile yapmakla mı suçluyorsun?
+S: The company was accused **of** hiding the facts. | Şirket gerçekleri saklamakla suçlandı.
+S: Nobody accused him **of** being lazy. | Kimse onu tembellikle suçlamadı.
+S: The minister is accused **of** corruption. | Bakan yolsuzlukla suçlanıyor.
+S: What exactly is he accused **of**? | Tam olarak neyle suçlanıyor?
+M: ~~accused for~~ değil, **accused of**: *He was accused of fraud.*
+M: Edattan sonra fiil gelirse **-ing** olur: ~~accused of steal~~ değil, **accused of stealing**.
+R: - | blamed for | -den sorumlu tutulmak | He was blamed for the mistake.
+R: guilty-of-about | guilty of | -den suçlu | She was found guilty of fraud.
+B: The supplier was accused of breaking the contract. | Tedarikçi sözleşmeyi ihlal etmekle suçlandı.
+B: No one is accusing you of anything; we just need to check the figures. | Kimse sizi bir şeyle suçlamıyor; sadece rakamları kontrol etmemiz gerekiyor.
+Q: He was accused ______ stealing money. | of
+Q: She was accused of ______ (lie). | lying
+Q: The manager was accused ______ hiding the report. | of
+
+@addicted-to|addicted|to|bağımlı, düşkün|əˈdɪktɪd|ıdiktıd|addiction: bağımlılık; addictive: bağımlılık yapan; addict: bağımlı kişi
+K: be / get + addicted + to + isim / -ing
+D: Bir maddeye ya da bir alışkanlığa bağımlı olmaktır. Günlük dilde "bir şeye çok düşkün olmak" anlamında da şakayla kullanılır.
+S: He is addicted **to** coffee. | Kahve bağımlısı.
+S: I'm addicted **to** this series. | Bu diziye bağımlı oldum.
+S: Many teenagers are addicted **to** their phones. | Pek çok genç telefonuna bağımlı.
+S: She got addicted **to** running. | Koşmaya bağımlı hale geldi.
+S: Are you addicted **to** social media? | Sosyal medya bağımlısı mısın?
+S: I'm not addicted **to** sugar, I just love it. | Şekere bağımlı değilim, sadece seviyorum.
+S: He became addicted **to** gambling. | Kumar bağımlısı oldu.
+S: It's easy to get addicted **to** video games. | Video oyunlarına bağımlı olmak kolay.
+M: Türkçedeki "-e bağımlı" eki doğru yönü gösterir ama ~~addicted with~~ ya da ~~addicted of~~ yanlıştır; doğrusu **addicted to**.
+M: **to** burada bir edattır; fiil gelirse **-ing** alır: *addicted to playing* (~~addicted to play~~ değil).
+R: hooked-on | hooked on | -e takılmak, bağımlı olmak | I'm hooked on this game.
+R: keen-on | keen on | -e meraklı | She's keen on tennis.
+B: Our users are addicted to the app's daily challenges. | Kullanıcılarımız uygulamanın günlük görevlerine bağımlı.
+B: Don't get addicted to checking emails at night. | Gece e-posta kontrol etmeye alışma.
+Q: She is addicted ______ chocolate. | to
+Q: He's addicted to ______ (play) online games. | playing
+Q: Many people are ______ to their phones. | addicted
+
+@afraid-of|afraid|of|korkmuş, korkan|əˈfreɪd|ıfreyd|fear: korku; afraid: korkan (yalnızca yüklemde)
+K: be + afraid + of + isim / -ing
+D: Bir şeyden ya da birinden korkmaktır. **afraid** isimden önce kullanılmaz: ~~an afraid boy~~ değil, *a frightened boy* ya da *the boy is afraid*.
+S: I'm afraid **of** spiders. | Örümceklerden korkarım.
+S: She's afraid **of** the dark. | Karanlıktan korkuyor.
+S: Don't be afraid **of** making mistakes. | Hata yapmaktan korkma.
+S: What are you afraid **of**? | Neden korkuyorsun?
+S: He was afraid **of** losing his job. | İşini kaybetmekten korkuyordu.
+S: Are you afraid **of** flying? | Uçmaktan korkar mısın?
+S: My dog is afraid **of** fireworks. | Köpeğim havai fişeklerden korkuyor.
+S: I'm not afraid **of** you. | Senden korkmuyorum.
+M: ~~afraid from~~ değil, **afraid of**. Türkçedeki "-den" eki yanıltır.
+M: **I'm afraid** tek başına kibar bir "maalesef" anlamına da gelir: *I'm afraid we're closed.* (Maalesef kapalıyız.)
+R: frightened-of | frightened of | -den korkmuş | He's frightened of dogs.
+R: terrified-of | terrified of | -den dehşete düşmüş | I'm terrified of heights.
+R: scared-of | scared of | -den korkan (günlük dil) | Are you scared of snakes?
+B: Don't be afraid of asking questions in the meeting. | Toplantıda soru sormaktan çekinmeyin.
+B: I'm afraid the price has gone up. | Maalesef fiyat arttı.
+Q: Children are often afraid ______ the dark. | of
+Q: Don't be afraid of ______ (ask) for help. | asking
+Q: What are you afraid ______? | of
+
+@allergic-to|allergic|to|alerjisi olan|əˈlɜːdʒɪk|ılörcik|allergy: alerji
+K: be + allergic + to + isim
+D: Bir maddeye karşı alerjisi olmaktır. Şakayla "bir şeyden hiç hoşlanmamak" anlamında da kullanılır: *He's allergic to hard work.*
+S: I'm allergic **to** nuts. | Kuruyemişe alerjim var.
+S: She's allergic **to** cats. | Kedilere alerjisi var.
+S: Are you allergic **to** anything? | Herhangi bir şeye alerjin var mı?
+S: He's allergic **to** penicillin. | Penisiline alerjisi var.
+S: My son is allergic **to** milk. | Oğlumun süte alerjisi var.
+S: I'm not allergic **to** eggs. | Yumurtaya alerjim yok.
+S: Many people are allergic **to** pollen. | Pek çok kişinin polene alerjisi var.
+S: He's allergic **to** hard work. | Çalışmaya alerjisi var. (şaka)
+M: ~~allergic of~~ ya da ~~allergic from~~ değil, **allergic to**.
+M: İsim hali **allergy** + to: *I have an allergy to nuts.*
+R: sensitive-to-about | sensitive to | -e hassas | My skin is sensitive to the sun.
+R: immune-to | immune to | -e karşı bağışık | She's immune to the virus.
+B: Please let us know if any guests are allergic to certain foods. | Lütfen misafirlerden herhangi birinin belirli yiyeceklere alerjisi varsa bize bildirin.
+B: Is anyone allergic to anything on the menu? | Menüdeki bir şeye alerjisi olan var mı?
+Q: I'm allergic ______ cats. | to
+Q: Are you ______ to any medicine? | allergic
+Q: She has an ______ to nuts. | allergy
+
+@amazed-at-by|amazed|at / by|hayran kalmış, şaşkına dönmüş|əˈmeɪzd|ımeyzd|amaze: hayrete düşürmek; amazing: harika, inanılmaz; amazement: hayret
+K: be + amazed + at / by + isim
+D: Bir şeye çok şaşırmak, hayran kalmaktır. **amazed** kişinin hissini, **amazing** ise şeyin özelliğini anlatır.
+P: at | Gördüğünüz, duyduğunuz bir şeye şaşırmak | I was amazed at the view. | Manzaraya hayran kaldım.
+P: by | Bir şeyin etkisiyle şaşkına dönmek (özellikle edilgen yapıda) | We were amazed by her talent. | Yeteneğine hayran kaldık.
+S: I was amazed **at** how fast he learned. | Ne kadar hızlı öğrendiğine şaşırdım.
+S: She was amazed **by** the size of the city. | Şehrin büyüklüğü karşısında şaşkına döndü.
+S: You'll be amazed **at** the results. | Sonuçlara hayran kalacaksın.
+S: We were amazed **by** his kindness. | Nezaketine hayran kaldık.
+S: Everyone was amazed **at** the news. | Herkes habere çok şaşırdı.
+S: I'm amazed **by** how much you've improved. | Ne kadar geliştiğine hayranım.
+S: Were you amazed **at** the price? | Fiyata şaşırdın mı?
+S: The audience was amazed **by** the show. | Seyirciler gösteriye hayran kaldı.
+M: **amazed** (şaşkın) ile **amazing** (inanılmaz) karıştırılır: *I'm amazed* (Şaşkınım), *It's amazing* (Muhteşem).
+M: ~~amazed about~~ pek kullanılmaz; **at** ya da **by** tercih edin.
+R: astonished-at-by | astonished at / by | -e hayret etmiş | I was astonished at his answer.
+R: surprised-at-by | surprised at / by | -e şaşırmış | She was surprised by the gift.
+R: impressed-with | impressed with | -den etkilenmiş | We're impressed with your work.
+B: Our clients are amazed by the speed of our service. | Müşterilerimiz hizmetimizin hızına hayran kalıyor.
+B: I was amazed at how well the team handled the crisis. | Ekibin krizi ne kadar iyi yönettiğine hayran kaldım.
+Q: I was amazed ______ the beautiful view. | at
+Q: The film was ______ (amaze). | amazing
+Q: We were amazed ______ his talent. | by
+
+@annoyed-with-about-at|annoyed|with / about / at|sinirli, canı sıkkın|əˈnɔɪd|ınoyd|annoy: sinirlendirmek; annoying: sinir bozucu; annoyance: sıkıntı
+K: be / get + annoyed + with / at + kişi · about + şey
+D: Bir kişiye ya da duruma sinirlenmek, canı sıkılmaktır. **angry** kadar güçlü değildir; hafif sinirlilik anlatır.
+P: with | Bir **kişiye** sinirlenmek | I'm annoyed with my brother. | Kardeşime sinirliyim.
+P: about | Bir **konuya, duruma** sinirlenmek | She's annoyed about the delay. | Gecikmeye canı sıkıldı.
+P: at | Kişi ya da durum (özellikle anlık tepki) | He was annoyed at the noise. | Gürültüye sinirlendi.
+S: I'm a bit annoyed **with** you. | Sana biraz sinirliyim.
+S: She was annoyed **about** the mistake. | Hata yüzünden canı sıkıldı.
+S: Don't get annoyed **with** me! | Bana sinirlenme!
+S: He's annoyed **at** himself for forgetting. | Unuttuğu için kendine kızgın.
+S: Are you annoyed **about** something? | Bir şeye mi canın sıkıldı?
+S: They were annoyed **about** the change of plans. | Plan değişikliğine sinirlendiler.
+S: I got annoyed **at** the long wait. | Uzun beklemeye sinirlendim.
+S: What are you annoyed **about**? | Neye sinirlendin?
+M: **annoyed** (sinirli) ile **annoying** (sinir bozucu) karıştırılır: *I'm annoyed. This noise is annoying.*
+M: ~~annoyed to someone~~ değil, **annoyed with someone**.
+R: angry-with-about | angry with / about | -e kızgın | I'm angry about the delay.
+R: fed-up-with | fed up with | -den bıkmış | I'm fed up with the traffic.
+R: upset-about | upset about | -e üzgün | He's upset about the news.
+B: The customer was annoyed about the late reply. | Müşterinin geç cevap yüzünden canı sıkılmıştı.
+B: I understand you're annoyed with the service, and I apologise. | Hizmetten memnun olmadığınızı anlıyorum, özür dilerim.
+Q: Don't be annoyed ______ me. It wasn't my fault! | with
+Q: She was annoyed ______ the long delay. | about
+Q: This noise is really ______ (annoy). | annoying
+
+@anxious-about-to|anxious|about / to|endişeli; bir şeyi yapmaya can atan|ˈæŋkʃəs|enkşıs|anxiety: kaygı; anxiously: endişeyle
+K: be + anxious + about + isim / -ing · be + anxious + to + fiil
+D: **anxious about** bir şey için endişelenmek, **anxious to** ise bir şeyi yapmayı çok istemek, sabırsızlanmak demektir. Edat anlamı değiştirir.
+P: about | Bir şey için **endişeli** olmak | She's anxious about the exam. | Sınav için endişeli.
+P: to | Bir şeyi yapmaya **can atmak** (+ fiil) | We're anxious to hear from you. | Sizden haber almayı sabırsızlıkla bekliyoruz.
+S: I'm anxious **about** my interview tomorrow. | Yarınki mülakatım için endişeliyim.
+S: He's anxious **to** start his new job. | Yeni işine başlamak için sabırsızlanıyor.
+S: Don't be anxious **about** the results. | Sonuçlar için endişelenme.
+S: She was anxious **about** flying alone. | Tek başına uçmaktan endişeliydi.
+S: We're anxious **to** find a solution. | Bir çözüm bulmaya can atıyoruz.
+S: Are you anxious **about** something? | Bir şey için endişeli misin?
+S: Parents are anxious **about** their children's safety. | Ebeveynler çocuklarının güvenliği için endişeli.
+S: I'm anxious **to** see the new design. | Yeni tasarımı görmek için sabırsızlanıyorum.
+M: **anxious to** + fiil "sabırsızlanmak" demektir, "endişelenmek" değil: *I'm anxious to meet you.* (Seninle tanışmak için sabırsızlanıyorum.)
+M: ~~anxious for the exam~~ yerine **anxious about the exam** deyin.
+R: nervous-of-about | nervous about | -den gergin | I'm nervous about the presentation.
+R: eager-for | eager for / to | -e hevesli | She's eager to learn.
+R: - | worried about | -den endişeli | He's worried about money.
+B: We are anxious to receive your feedback. | Geri bildiriminizi almak için sabırsızlanıyoruz.
+B: The investors are anxious about the falling sales. | Yatırımcılar düşen satışlar konusunda endişeli.
+Q: I'm anxious ______ the test results. | about
+Q: We're anxious ______ start the project. | to
+Q: She felt ______ before the interview. | anxious
+
+@appreciated-for|appreciated|for|takdir edilen, değeri bilinen|əˈpriːʃieɪtɪd|ıpriişieytıd|appreciate: takdir etmek; appreciation: takdir; appreciative: minnettar
+K: be / feel + appreciated + for + isim / -ing
+D: Yaptığınız bir şey için takdir edilmek, değerinizin bilinmesidir. Takdir edilen şey **for** ile gelir.
+S: She is appreciated **for** her hard work. | Çalışkanlığı için takdir ediliyor.
+S: I don't feel appreciated **for** what I do. | Yaptıklarım için takdir edildiğimi hissetmiyorum.
+S: He was appreciated **for** his honesty. | Dürüstlüğü için takdir edildi.
+S: Teachers should be appreciated **for** their efforts. | Öğretmenler çabaları için takdir edilmeli.
+S: Everyone wants to be appreciated **for** their ideas. | Herkes fikirleri için takdir edilmek ister.
+S: The team was appreciated **for** finishing early. | Ekip işi erken bitirdiği için takdir edildi.
+S: Were you appreciated **for** your help? | Yardımın için takdir edildin mi?
+S: She's appreciated **for** her calm attitude. | Sakin tavrı için takdir ediliyor.
+M: Fiil olarak **appreciate** nesneyi doğrudan alır: ~~I appreciate for your help~~ değil, **I appreciate your help**.
+M: ~~appreciated about~~ değil, **appreciated for**.
+R: grateful-to | grateful to / for | -e minnettar | I'm grateful for your support.
+R: thankful-to-for | thankful for | -e müteşekkir | We're thankful for your help.
+B: Your support is greatly appreciated. | Desteğiniz için çok teşekkür ederiz.
+B: Employees who feel appreciated for their work stay longer. | Emeği takdir edilen çalışanlar şirkette daha uzun kalır.
+Q: She was appreciated ______ her hard work. | for
+Q: I really ______ your help. (fiil) | appreciate
+Q: Any feedback would be greatly ______. | appreciated
+
+@ashamed-of|ashamed|of|utanmış, utanan|əˈʃeɪmd|ışeymd|shame: utanç; shameful: utanç verici
+K: be / feel + ashamed + of + isim / -ing · be + ashamed + to + fiil
+D: Yaptığınız ya da bağlı olduğunuz bir şeyden utanmaktır. Utanılan şey **of** ile gelir.
+S: I'm ashamed **of** what I said. | Söylediklerimden utanıyorum.
+S: You should be ashamed **of** yourself! | Kendinden utanmalısın!
+S: He's ashamed **of** his old clothes. | Eski kıyafetlerinden utanıyor.
+S: There's nothing to be ashamed **of**. | Utanılacak bir şey yok.
+S: She was ashamed **of** lying to her parents. | Ailesine yalan söylediği için utandı.
+S: Don't be ashamed **of** your accent. | Aksanından utanma.
+S: I'm not ashamed **of** my mistakes. | Hatalarımdan utanmıyorum.
+S: Are you ashamed **of** me? | Benden utanıyor musun?
+M: ~~ashamed from~~ değil, **ashamed of**.
+M: Mahcup olmak, utanıp kızarmak için **embarrassed** kullanılır: *I was embarrassed when I fell.* **ashamed** daha çok ahlaki bir utancı anlatır.
+R: proud-of | proud of | -den gurur duyan | I'm proud of you.
+R: guilty-of-about | guilty about | -den suçluluk duyan | I feel guilty about it.
+B: We are not ashamed of admitting our mistakes. | Hatalarımızı kabul etmekten utanmıyoruz.
+B: Nobody should be ashamed of asking for help at work. | Kimse işte yardım istemekten utanmamalı.
+Q: You should be ashamed ______ yourself. | of
+Q: There's nothing to be ______ of. | ashamed
+Q: He was ashamed of ______ (lie). | lying
+
+@associated-with|associated|with|ilişkili, bağlantılı|əˈsəʊsieɪtɪd|ısoşieytıd|associate: ilişkilendirmek; association: dernek, çağrışım
+K: be + associated + with + isim
+D: Bir şeyin başka bir şeyle bağlantılı olması ya da akla onu getirmesidir.
+S: Smoking is associated **with** lung cancer. | Sigara akciğer kanseriyle ilişkilendiriliyor.
+S: The colour red is associated **with** love. | Kırmızı renk aşkla ilişkilendirilir.
+S: I don't want to be associated **with** that company. | O şirketle adımın anılmasını istemiyorum.
+S: What do you associate **with** summer? | Yazı neyle ilişkilendirirsin?
+S: There are many risks associated **with** this plan. | Bu planla ilgili pek çok risk var.
+S: His name is associated **with** success. | Adı başarıyla özdeşleşmiş.
+S: Stress is often associated **with** poor sleep. | Stres genellikle kötü uykuyla ilişkilendirilir.
+S: The costs associated **with** moving are high. | Taşınmayla ilgili masraflar yüksek.
+M: ~~associated to~~ yerine **associated with** kullanın.
+M: Fiil olarak: **associate A with B** (A'yı B ile ilişkilendirmek).
+R: connected-to | connected to / with | -e bağlı | The two problems are connected.
+R: related-to | related to | ile ilgili | Is this related to our project?
+B: Please list all costs associated with the project. | Lütfen projeyle ilgili tüm masrafları listeleyin.
+B: We don't want our brand to be associated with low quality. | Markamızın düşük kaliteyle anılmasını istemiyoruz.
+Q: Smoking is associated ______ heart disease. | with
+Q: What risks are ______ with this investment? | associated
+Q: I associate this song ______ my childhood. | with

@@ -1,0 +1,172 @@
+@accept|accept|kabul etmek|əkˈsept|ıksept|accept – accepted – accepted|acceptance: kabul; acceptable: kabul edilebilir; unacceptable: kabul edilemez
+D: Size teklif edilen, verilen ya da yaşanan bir şeye "evet" demektir: bir teklifi, daveti, özrü ya da bir gerçeği kabul etmek.
+C: accept **an offer** | teklifi kabul etmek | She accepted the job offer. | İş teklifini kabul etti.
+C: accept **an invitation** | daveti kabul etmek | We're happy to accept your invitation. | Davetinizi memnuniyetle kabul ediyoruz.
+C: accept **an apology** | özrü kabul etmek | I accept your apology. | Özrünü kabul ediyorum.
+C: accept **responsibility** | sorumluluğu üstlenmek | The company accepted full responsibility for the delay. | Şirket gecikmenin tüm sorumluluğunu üstlendi.
+C: accept **credit cards** | kredi kartı kabul etmek | Do you accept credit cards? | Kredi kartı geçiyor mu?
+C: accept **the terms** | şartları kabul etmek | Please read and accept the terms and conditions. | Lütfen şartları ve koşulları okuyup kabul edin.
+C: accept **criticism** | eleştiriyi kabul etmek | A good manager can accept criticism. | İyi bir yönetici eleştiriyi kabul edebilir.
+C: accept **the fact that …** | …-dığı gerçeğini kabullenmek | You have to accept the fact that things change. | Her şeyin değiştiği gerçeğini kabullenmelisin.
+M: **accept** ile **except** karıştırılır: *except* "hariç" demektir. *Everyone came except Ali.* (Ali hariç herkes geldi.)
+M: Birinin fikrine katılmak için **agree** kullanılır: ~~I accept with you~~ değil, **I agree with you**.
+B: We are pleased to accept your proposal. | Teklifinizi kabul etmekten memnuniyet duyarız.
+B: Unfortunately, we cannot accept returns after 30 days. | Maalesef 30 günden sonra iade kabul edemiyoruz.
+Q: I'm sorry. Please accept my ______. | apology
+Q: Do you accept ______ cards? | credit
+Q: He finally accepted ______ for the mistake. | responsibility
+
+@add|add|eklemek|æd|ed|add – added – added|addition: ekleme, ilave; additional: ek, ilave
+D: Bir şeyin üstüne başka bir şey koymak, toplamı artırmak ya da bir konuşmaya söz eklemektir.
+C: add **salt** | tuz eklemek | Add a little salt to the soup. | Çorbaya biraz tuz ekle.
+C: add **a comment** | yorum eklemek | Feel free to add a comment below. | Aşağıya yorum eklemekten çekinmeyin.
+C: add **value** | değer katmak | Good design adds value to a product. | İyi tasarım ürüne değer katar.
+C: add **up** | toplamak, mantıklı gelmek | His story doesn't add up. | Anlattıkları birbirini tutmuyor.
+C: add **someone to a list** | birini listeye eklemek | Can you add me to the mailing list? | Beni e-posta listesine ekler misin?
+C: add **a feature** | özellik eklemek | We added a new feature to the app. | Uygulamaya yeni bir özellik ekledik.
+C: add **to the cost** | maliyeti artırmak | Shipping will add to the cost. | Kargo maliyeti artıracak.
+C: add **that …** | …-dığını da eklemek | She added that the meeting was cancelled. | Toplantının iptal edildiğini de ekledi.
+M: Konuşmada söz eklemek için **add** yeterlidir: *I'd like to add something.* (Bir şey eklemek istiyorum.) ~~add on something~~ denmez.
+B: Is there anything you'd like to add? | Eklemek istediğiniz bir şey var mı?
+B: Please add the new figures to the report. | Lütfen yeni rakamları rapora ekleyin.
+Q: Could you ______ me to the email list? | add
+Q: The numbers don't add ______. | up
+Q: A strong brand adds ______ to a company. | value
+
+@admit|admit|kabul etmek, itiraf etmek|ədˈmɪt|ıdmit|admit – admitted – admitted|admission: itiraf, giriş, kabul
+D: Bir hatayı ya da gerçeği istemeyerek de olsa kabul etmek, itiraf etmektir. Bir yere girişe izin vermek anlamı da vardır.
+C: admit **a mistake** | hatayı kabul etmek | It's not easy to admit a mistake. | Bir hatayı kabul etmek kolay değil.
+C: admit **defeat** | yenilgiyi kabul etmek | We're not ready to admit defeat. | Yenilgiyi kabul etmeye hazır değiliz.
+C: admit **the truth** | gerçeği itiraf etmek | He finally admitted the truth. | Sonunda gerçeği itiraf etti.
+C: admit **that …** | …-dığını kabul etmek | I admit that I was wrong. | Yanıldığımı kabul ediyorum.
+C: admit **doing something** | bir şeyi yaptığını itiraf etmek | She admitted taking the money. | Parayı aldığını itiraf etti.
+C: **be admitted to hospital** | hastaneye kaldırılmak | He was admitted to hospital last night. | Dün gece hastaneye kaldırıldı.
+C: **be admitted to a university** | üniversiteye kabul edilmek | She was admitted to Oxford. | Oxford'a kabul edildi.
+C: **I have to admit …** | kabul etmeliyim ki … | I have to admit, the food was great. | Kabul etmeliyim, yemek harikaydı.
+M: **admit**'ten sonra fiil gelirse -ing alır: ~~He admitted to steal~~ değil, **He admitted stealing**.
+M: **accept** bir teklifi kabul etmektir, **admit** ise bir hatayı ya da gerçeği itiraf etmektir.
+B: The company admitted that the product had a defect. | Şirket üründe kusur olduğunu kabul etti.
+B: Only ticket holders will be admitted. | Yalnızca bilet sahipleri içeri alınacaktır.
+Q: He refused to admit his ______. | mistake
+Q: She admitted ______ (break) the window. | breaking
+Q: I have to ______, you were right. | admit
+
+@advertise|advertise|reklam yapmak, ilan vermek|ˈædvətaɪz|edvıtayz|advertise – advertised – advertised|advertisement (ad): reklam, ilan; advertising: reklamcılık; advertiser: reklam veren
+D: Bir ürünü, hizmeti ya da iş ilanını insanlara duyurmak için reklam yapmak veya ilan vermektir.
+C: advertise **a product** | bir ürünün reklamını yapmak | They advertise their products on TV. | Ürünlerinin reklamını televizyonda yapıyorlar.
+C: advertise **a job / a position** | iş ilanı vermek | We advertised the position online. | Pozisyon için internette ilan verdik.
+C: advertise **on social media** | sosyal medyada reklam vermek | Many small businesses advertise on social media. | Birçok küçük işletme sosyal medyada reklam veriyor.
+C: advertise **in a newspaper** | gazeteye ilan vermek | They advertised the flat in a local newspaper. | Daireyi yerel bir gazetede ilan ettiler.
+C: advertise **for staff** | eleman ilanı vermek | The hotel is advertising for staff. | Otel eleman arıyor (ilan veriyor).
+C: **widely advertised** | geniş çapta duyurulmuş | The event was widely advertised. | Etkinlik geniş çapta duyuruldu.
+C: advertise **a service** | bir hizmeti tanıtmak | We need to advertise our new service. | Yeni hizmetimizi tanıtmamız gerekiyor.
+C: advertise **a sale** | indirimi duyurmak | The shop is advertising a big sale. | Mağaza büyük bir indirimi duyuruyor.
+M: İsim hali **advertisement** ya da kısaca **ad / advert**'tir: ~~I saw an advertise~~ değil, **I saw an ad**.
+B: We plan to advertise the vacancy next week. | Açık pozisyonu gelecek hafta ilan etmeyi planlıyoruz.
+B: Our budget for advertising has been reduced. | Reklam bütçemiz azaltıldı.
+Q: The company advertised the ______ on LinkedIn. | job
+Q: I saw an ______ for a new phone. | ad
+Q: Small shops often advertise ______ social media. | on
+
+@advise|advise|tavsiye etmek, öğüt vermek|ədˈvaɪz|ıdvayz|advise – advised – advised|advice: tavsiye (isim); adviser / advisor: danışman; advisable: tavsiye edilir
+D: Birine ne yapması gerektiği konusunda fikir ya da öneri vermektir. Resmî yazılarda "bilgilendirmek" anlamında da kullanılır.
+C: advise **someone to do something** | birine bir şey yapmasını tavsiye etmek | The doctor advised me to rest. | Doktor dinlenmemi tavsiye etti.
+C: advise **against something** | bir şeye karşı uyarmak | I'd advise against signing it. | İmzalamamanı tavsiye ederim.
+C: advise **a client** | müşteriye danışmanlık vermek | She advises clients on tax matters. | Müşterilere vergi konularında danışmanlık veriyor.
+C: **strongly advise** | şiddetle tavsiye etmek | We strongly advise you to book early. | Erken rezervasyon yapmanızı şiddetle tavsiye ederiz.
+C: advise **caution** | dikkatli olmayı öğütlemek | Experts advise caution with this investment. | Uzmanlar bu yatırımda dikkatli olmayı öğütlüyor.
+C: **be well advised to …** | …-sanız iyi olur | You'd be well advised to check the contract. | Sözleşmeyi kontrol etseniz iyi olur.
+C: advise **someone of something** | birini bir konuda bilgilendirmek | Please advise us of any changes. | Lütfen bizi değişikliklerden haberdar edin.
+C: **legal advice** | hukuki tavsiye | You should get legal advice. | Hukuki destek almalısınız.
+M: **advise** fiildir (sonu "z" sesiyle), **advice** isimdir (sonu "s" sesiyle): *I advise you to go.* / *Thanks for the advice.*
+M: **advice** sayılamaz: ~~an advice~~ ya da ~~advices~~ değil, **a piece of advice** ya da **some advice**.
+B: Please advise if the date is suitable. | Tarihin uygun olup olmadığını lütfen bildirin.
+B: Our consultants will advise you on the best option. | Danışmanlarımız size en iyi seçenek konusunda yol gösterecek.
+Q: The doctor advised me ______ drink more water. | to
+Q: Can you give me some ______? | advice
+Q: I'd advise ______ taking that job. | against
+
+@afford|afford|parası yetmek, karşılayabilmek|əˈfɔːd|ıford|afford – afforded – afforded|affordable: uygun fiyatlı
+D: Bir şeyi satın almaya ya da yapmaya paranızın, zamanınızın veya imkânınızın yetmesidir. Çoğunlukla **can / can't** ile kullanılır.
+C: **can't afford** a car | araba almaya gücü yetmemek | I can't afford a new car right now. | Şu an yeni bir araba almaya param yetmez.
+C: afford **to do something** | bir şeyi yapmaya gücü yetmek | We can't afford to lose this client. | Bu müşteriyi kaybetmeyi göze alamayız.
+C: afford **the rent** | kirayı karşılayabilmek | They can barely afford the rent. | Kirayı zar zor ödüyorlar.
+C: afford **the time** | zaman ayırabilmek | I can't afford the time to travel. | Seyahat etmeye zaman ayıramam.
+C: **can afford to wait** | beklemeyi göze alabilmek | We can afford to wait a few weeks. | Birkaç hafta beklemeyi göze alabiliriz.
+C: afford **a holiday** | tatile parası yetmek | We couldn't afford a holiday this year. | Bu yıl tatile paramız yetmedi.
+C: **can't afford to miss** | kaçırmayı göze alamamak | This is a deal you can't afford to miss. | Bu kaçırılmayacak bir fırsat.
+C: **affordable housing** | uygun fiyatlı konut | The city needs more affordable housing. | Şehrin daha fazla uygun fiyatlı konuta ihtiyacı var.
+M: **afford**'dan sonra fiil gelirse **to** alır: ~~I can't afford buying it~~ değil, **I can't afford to buy it**.
+B: We can't afford to make mistakes at this stage. | Bu aşamada hata yapmayı göze alamayız.
+B: Our goal is to offer affordable prices. | Amacımız uygun fiyatlar sunmak.
+Q: I can't afford ______ buy a house. | to
+Q: The company can't afford ______ lose this contract. | to
+Q: They offer ______ prices for students. | affordable
+
+@approve|approve|onaylamak|əˈpruːv|ıpruuv|approve – approved – approved|approval: onay; disapprove: onaylamamak
+D: Bir planı, bütçeyi ya da isteği resmî olarak kabul etmek, onaylamaktır. **approve of** ise birinin davranışını doğru bulmak demektir.
+C: approve **a budget** | bütçeyi onaylamak | The board approved the budget. | Yönetim kurulu bütçeyi onayladı.
+C: approve **a plan** | planı onaylamak | The manager approved our plan. | Müdür planımızı onayladı.
+C: approve **a request** | talebi onaylamak | Your leave request has been approved. | İzin talebiniz onaylandı.
+C: approve **a loan** | krediyi onaylamak | The bank approved the loan. | Banka krediyi onayladı.
+C: approve **a design** | tasarımı onaylamak | The client approved the final design. | Müşteri son tasarımı onayladı.
+C: **officially approved** | resmî olarak onaylanmış | The product is officially approved for sale. | Ürünün satışı resmî olarak onaylandı.
+C: approve **of someone / something** | birini/bir şeyi onaylamak, uygun bulmak | My parents don't approve of my job. | Ailem işimi onaylamıyor.
+C: **get approval** | onay almak | We need to get approval from head office. | Merkezden onay almamız gerekiyor.
+M: Resmî onay için **approve something**, kişisel görüş için **approve of something** kullanılır.
+B: The contract must be approved by both parties. | Sözleşme her iki tarafça onaylanmalıdır.
+B: Once the invoice is approved, we'll make the payment. | Fatura onaylanınca ödemeyi yapacağız.
+Q: The bank ______ my loan. | approved
+Q: She doesn't approve ______ smoking. | of
+Q: We are waiting for ______ from the manager. | approval
+
+@authorize|authorize|yetki vermek, izin vermek|ˈɔːθəraɪz|oothırayz|authorize – authorized – authorized|authorization: yetki, izin; authority: yetki, otorite; unauthorized: izinsiz
+D: Birine bir şeyi yapma yetkisi vermek ya da bir işleme resmî izin vermektir. İngiliz İngilizcesinde **authorise** diye de yazılır.
+C: authorize **a payment** | ödemeye onay vermek | Only the manager can authorize payments. | Ödemelere yalnızca müdür onay verebilir.
+C: authorize **someone to do something** | birini bir şeyi yapmaya yetkilendirmek | I authorized him to sign on my behalf. | Benim adıma imza atması için onu yetkilendirdim.
+C: authorize **a transaction** | işlemi onaylamak | The bank didn't authorize the transaction. | Banka işlemi onaylamadı.
+C: authorize **access** | erişim izni vermek | IT must authorize access to the system. | Sisteme erişim iznini BT vermeli.
+C: **authorized dealer** | yetkili satıcı | Buy only from an authorized dealer. | Yalnızca yetkili satıcıdan alın.
+C: **authorized personnel** | yetkili personel | Authorized personnel only. | Yalnızca yetkili personel girebilir.
+C: authorize **the use of** | kullanımına izin vermek | They authorized the use of company cars. | Şirket araçlarının kullanımına izin verdiler.
+C: **unauthorized access** | izinsiz erişim | We detected unauthorized access to the account. | Hesaba izinsiz erişim tespit ettik.
+M: **authorize** resmî bir yetkilendirmedir; günlük izin için **allow** ya da **let** kullanılır: *My mum let me go.*
+B: Who is authorized to approve this expense? | Bu harcamayı onaylamaya kim yetkili?
+B: Please authorize the payment by Friday. | Lütfen ödemeye cumaya kadar onay verin.
+Q: Only managers can ______ refunds. | authorize
+Q: Entry for authorized ______ only. | personnel
+Q: We noticed ______ access to the server. | unauthorized
+
+@avoid|avoid|kaçınmak, uzak durmak|əˈvɔɪd|ıvoyd|avoid – avoided – avoided|avoidable: önlenebilir; unavoidable: kaçınılmaz
+D: İstenmeyen bir şeyle karşılaşmamak için ondan uzak durmak ya da onu önlemektir.
+C: avoid **a mistake** | hatadan kaçınmak | Check twice to avoid mistakes. | Hata yapmamak için iki kez kontrol et.
+C: avoid **traffic** | trafikten kaçınmak | Leave early to avoid traffic. | Trafiğe girmemek için erken çık.
+C: avoid **a problem** | bir sorunu önlemek | Good planning helps avoid problems. | İyi planlama sorunları önlemeye yardım eder.
+C: avoid **eye contact** | göz göze gelmekten kaçınmak | He avoided eye contact with me. | Benimle göz göze gelmekten kaçındı.
+C: avoid **doing something** | bir şeyi yapmaktan kaçınmak | Try to avoid eating late at night. | Gece geç saatte yemek yemekten kaçın.
+C: avoid **delays** | gecikmeleri önlemek | Order now to avoid delays. | Gecikme yaşamamak için şimdi sipariş verin.
+C: avoid **the question** | sorudan kaçmak | The minister avoided the question. | Bakan soruyu geçiştirdi.
+C: **at all costs** avoid | ne pahasına olursa olsun kaçınmak | We must avoid a strike at all costs. | Grevden ne pahasına olursa olsun kaçınmalıyız.
+M: **avoid**'den sonra fiil -ing alır: ~~avoid to eat~~ değil, **avoid eating**.
+B: To avoid confusion, please use the new form. | Karışıklık olmaması için lütfen yeni formu kullanın.
+B: We want to avoid any extra costs. | Ek maliyetlerden kaçınmak istiyoruz.
+Q: Leave early to avoid ______. | traffic
+Q: Try to avoid ______ (drink) coffee at night. | drinking
+Q: He avoided eye ______ during the interview. | contact
+
+@borrow|borrow|ödünç almak|ˈbɒrəʊ|borou|borrow – borrowed – borrowed|borrower: borç alan
+D: Bir şeyi geri vermek üzere birinden almaktır. Ödünç vermek ise **lend**'dir.
+C: borrow **money** | borç para almak | Can I borrow some money? | Biraz borç para alabilir miyim?
+C: borrow **a book** | kitap ödünç almak | I borrowed this book from the library. | Bu kitabı kütüphaneden ödünç aldım.
+C: borrow **something from someone** | birinden bir şey ödünç almak | She borrowed a pen from me. | Benden bir kalem ödünç aldı.
+C: borrow **the car** | arabayı ödünç almak | Can I borrow the car tonight? | Bu akşam arabayı alabilir miyim?
+C: borrow **from the bank** | bankadan borç almak | They borrowed from the bank to open the shop. | Dükkânı açmak için bankadan borç aldılar.
+C: borrow **an idea** | bir fikri ödünç almak | We borrowed the idea from a Japanese company. | Fikri bir Japon şirketinden aldık.
+C: borrow **heavily** | çok fazla borçlanmak | The company borrowed heavily last year. | Şirket geçen yıl çok borçlandı.
+C: borrow **a word** | bir kelimeyi başka dilden almak | English borrowed many words from French. | İngilizce Fransızcadan birçok kelime almıştır.
+M: **borrow** ödünç almak, **lend** ödünç vermektir: ~~Can you borrow me your pen?~~ değil, **Can you lend me your pen?** ya da **Can I borrow your pen?**
+B: The company needs to borrow money to expand. | Şirketin büyümek için borç alması gerekiyor.
+B: Can I borrow you for a minute? | Bir dakikanızı alabilir miyim?
+Q: Can I ______ your umbrella? | borrow
+Q: She borrowed a book ______ her friend. | from
+Q: Can you ______ me 20 dollars? | lend

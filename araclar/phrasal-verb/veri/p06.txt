@@ -1,0 +1,233 @@
+@pull-together|pull together|el ele vermek, birlikte çalışmak; toparlamak|pul tıgedhır|pull together – pulled together – pulled together|Ekip anlamında nesne almaz; "toparlamak" anlamında ayrılabilir: *pull a report together*|together
+D: Zor bir durumda bir grubun el ele vermesi, birlikte çalışmasıdır. Bilgileri ya da kaynakları bir araya getirip bir şey hazırlamak ve **pull yourself together** kalıbıyla "kendini toparlamak" anlamları da vardır.
+A: **el ele vermek, birlikte çalışmak** | The team pulled together to meet the deadline. | Ekip son tarihe yetişmek için el ele verdi.
+A: **(bilgileri) bir araya getirip hazırlamak** | Can you pull together a report? | Bir rapor hazırlayabilir misin?
+A: **pull yourself together: kendini toparlamak** | Pull yourself together! | Kendini topla!
+N: "El ele vermek" anlamında nesne almaz: *We pulled together.* "Hazırlamak" anlamında ayrılabilir: *pull the data together*, **pull it together**.
+S: In difficult times, we have to **pull together**. | Zor zamanlarda el ele vermeliyiz.
+S: The whole town **pulled together** after the flood. | Selden sonra bütün kasaba el ele verdi.
+S: I'll **pull together** some ideas for the meeting. | Toplantı için birkaç fikir toparlayacağım.
+S: Can you **pull** the numbers **together** by Friday? | Rakamları cuma gününe kadar derleyebilir misin?
+S: Come on, **pull** yourself **together**! | Hadi, kendini topla!
+S: If we **pull together**, we can win. | El ele verirsek kazanabiliriz.
+S: She **pulled together** a great presentation in one day. | Bir günde harika bir sunum hazırladı.
+S: It took him a while to **pull** himself **together**. | Kendini toparlaması biraz zaman aldı.
+M: "Kendini toparlamak" için dönüşlü zamir gerekir: ~~pull together~~ değil, **pull yourself together**.
+M: **put together** (bir araya getirmek, monte etmek) ile anlamı yakındır.
+R: team-up | team up | güçlerini birleştirmek | We teamed up with them.
+R: pitch-in | pitch in | yardıma koşmak | Everyone pitched in.
+R: get-along | get along | iyi geçinmek | They get along well.
+B: The team pulled together and delivered the project on time. | Ekip el ele verdi ve projeyi zamanında teslim etti.
+B: Could you pull together a summary of last month's sales? | Geçen ayın satışlarının bir özetini hazırlayabilir misiniz?
+Q: We need to pull ______ as a team. | together
+Q: Pull ______ together and stop crying. (kendini) | yourself
+Q: She pulled ______ a report in two hours. | together
+
+@put-off|put off|ertelemek; (hevesini) kaçırmak|put of|put off – put off – put off (düzensiz)|Evet: *put off the meeting* / *put the meeting off*; zamirle **put it off**|off|off-putting (itici)
+D: Bir şeyi daha sonraya ertelemek ya da birinin bir şeye karşı hevesini kaçırmaktır.
+A: **ertelemek** | We had to put off the meeting until next week. | Toplantıyı gelecek haftaya ertelemek zorunda kaldık.
+A: **hevesini kaçırmak, soğutmak** | The smell put me off. | Koku beni soğuttu.
+N: Ayrılabilir: *put off the trip* / *put the trip off*. Zamir ortaya girer: **put it off**. Fiil gelirse **-ing**: *put off going*.
+S: Don't **put off** until tomorrow what you can do today. | Bugünün işini yarına bırakma.
+S: I keep **putting off** my dentist appointment. | Diş randevumu sürekli erteliyorum.
+S: The match was **put off** because of the snow. | Maç kar yüzünden ertelendi.
+S: Stop **putting** it **off**! | Ertelemeyi bırak!
+S: We've **put off** the decision until next month. | Kararı gelecek aya erteledik.
+S: The high price **put** many customers **off**. | Yüksek fiyat birçok müşterinin hevesini kaçırdı.
+S: I'm **putting off** cleaning the kitchen. | Mutfağı temizlemeyi erteliyorum.
+S: Don't let one bad experience **put** you **off**. | Tek bir kötü deneyim hevesini kaçırmasın.
+M: Fiil gelirse **-ing**: ~~put off to call~~ değil, **put off calling**.
+M: **put off** (ertelemek) ile **call off** (iptal etmek) karıştırılır.
+R: call-off | call off | iptal etmek | They called off the match.
+R: move-up | move up | öne almak | The meeting was moved up.
+B: Can we put off the call until Thursday? | Görüşmeyi perşembeye erteleyebilir miyiz?
+B: Long forms put customers off. | Uzun formlar müşterilerin hevesini kaçırıyor.
+Q: Let's put ______ the meeting until Monday. | off
+Q: Stop putting ______ off! (onu) | it
+Q: I keep putting off ______ (call) him. | calling
+
+@put-up-with|put up with|katlanmak, tahammül etmek|put ap wiθ|put up with – put up with – put up with (düzensiz)|Hayır, nesne her zaman sona gelir: *put up with the noise*, **put up with it**|up
+D: Hoş olmayan bir durumu, kişiyi ya da davranışı şikâyet etmeden kabullenmek, ona katlanmaktır.
+A: **katlanmak, tahammül etmek** | I can't put up with this noise any longer. | Bu gürültüye daha fazla katlanamam.
+N: Üç parçalı ve ayrılmaz: nesne her zaman sona gelir: *put up with him*, **put up with it** (~~put it up with~~ olmaz).
+S: How do you **put up with** him? | Ona nasıl katlanıyorsun?
+S: I won't **put up with** this behaviour. | Bu davranışa tahammül etmeyeceğim.
+S: We had to **put up with** a lot of noise from the builders. | İnşaatçıların çıkardığı çok gürültüye katlanmak zorunda kaldık.
+S: She **puts up with** a lot at work. | İş yerinde çok şeye katlanıyor.
+S: Why do you **put up with** it? | Buna neden katlanıyorsun?
+S: Thanks for **putting up with** me this week. | Bu hafta bana katlandığın için teşekkürler.
+S: I can't **put up with** the heat in summer. | Yazın sıcağa dayanamıyorum.
+S: Customers shouldn't have to **put up with** bad service. | Müşteriler kötü hizmete katlanmak zorunda kalmamalı.
+M: Ayrılmaz: ~~put up it with~~ değil, **put up with it**.
+M: Çekimi her üç halde de **put**: ~~putted up with~~ yok.
+R: deal-with | deal with | başa çıkmak | I'll deal with it.
+R: give-in | give in | pes etmek | She gave in.
+B: We shouldn't have to put up with constant delays from our supplier. | Tedarikçimizin sürekli gecikmelerine katlanmak zorunda olmamalıyız.
+B: Our customers won't put up with slow delivery. | Müşterilerimiz yavaş teslimata tahammül etmez.
+Q: I can't put up ______ his complaints. | with
+Q: How do you put ______ with the traffic? | up
+Q: Thanks for ______ up with me. (-ing) | putting
+
+@reach-out|reach out|iletişime geçmek, ulaşmak; yardım eli uzatmak|riiç aut|reach out – reached out – reached out|Hayır; kişi **to** ile gelir: *reach out to customers*|out|outreach (topluma ulaşma)
+D: Birine ulaşmak, iletişime geçmek ya da birine yardım eli uzatmaktır. İş İngilizcesinde e-postalarda çok sık kullanılır: *Feel free to reach out.*
+A: **iletişime geçmek, ulaşmak** | We need to reach out to potential customers. | Potansiyel müşterilere ulaşmamız gerekiyor.
+A: **yardım eli uzatmak, destek olmak** | Reach out to people in need. | İhtiyacı olanlara yardım eli uzat.
+N: Nesne doğrudan gelmez; kişi **to** ile gelir: *reach out to the team*.
+S: Feel free to **reach out** if you have any questions. | Sorunuz olursa çekinmeden bize ulaşın.
+S: I'll **reach out** to the client tomorrow. | Yarın müşteriyle iletişime geçeceğim.
+S: She **reached out** to an old friend for help. | Yardım için eski bir arkadaşına ulaştı.
+S: We're **reaching out** to new clients to grow our business. | İşimizi büyütmek için yeni müşterilere ulaşıyoruz.
+S: Thank you for **reaching out**. | Bize ulaştığınız için teşekkürler.
+S: Don't be afraid to **reach out** when you need support. | Desteğe ihtiyacın olduğunda birine ulaşmaktan çekinme.
+S: Has anyone **reached out** to the new team member? | Yeni ekip üyesiyle iletişime geçen oldu mu?
+S: The charity **reaches out** to homeless people. | Yardım kuruluşu evsizlere yardım eli uzatıyor.
+M: ~~reach out the client~~ değil, **reach out to the client**.
+M: **reach** tek başına "ulaşmak" (bir yere, hedefe) demektir: *We reached our target.* Kişiyle iletişim için **reach out to** ya da **contact**.
+R: call-back | call back | geri aramak | I'll call you back.
+R: follow-up | follow up | takip etmek | I'll follow up next week.
+B: Please don't hesitate to reach out if you need anything. | Bir şeye ihtiyacınız olursa lütfen bize ulaşmaktan çekinmeyin.
+B: Our sales team will reach out to you within 24 hours. | Satış ekibimiz 24 saat içinde sizinle iletişime geçecek.
+Q: Feel free to reach ______ if you have questions. | out
+Q: I'll reach out ______ the supplier. | to
+Q: Thanks for ______ out. (-ing) | reaching
+
+@roll-out|roll out|piyasaya sürmek, kullanıma sunmak|roul aut|roll out – rolled out – rolled out|Evet: *roll out the update* / *roll the update out*; zamirle **roll it out**|out|rollout (kullanıma sunma, yayılım)
+D: Yeni bir ürünü, hizmeti, sistemi ya da güncellemeyi aşamalı olarak kullanıma sunmak, piyasaya sürmektir.
+A: **piyasaya sürmek, kullanıma sunmak** | We're rolling out the new software next month. | Yeni yazılımı gelecek ay kullanıma sunuyoruz.
+N: Ayrılabilir: *roll out the product* / *roll the product out*. Zamir ortaya girer: **roll it out**.
+S: The company is **rolling out** a new app. | Şirket yeni bir uygulama piyasaya sürüyor.
+S: The update will be **rolled out** to all users. | Güncelleme tüm kullanıcılara sunulacak.
+S: When will you **roll out** the new prices? | Yeni fiyatları ne zaman uygulamaya koyacaksınız?
+S: They **rolled out** the service in three cities. | Hizmeti üç şehirde başlattılar.
+S: We'll **roll** it **out** slowly. | Bunu yavaş yavaş kullanıma sunacağız.
+S: The vaccine was **rolled out** across the country. | Aşı tüm ülkeye yayıldı.
+S: The **rollout** went smoothly. | Kullanıma sunma süreci sorunsuz geçti.
+S: Let's test it before we **roll** it **out**. | Kullanıma sunmadan önce test edelim.
+M: Zamir ortaya girer: ~~roll out it~~ değil, **roll it out**.
+M: Fiil iki kelime (**roll out**), isim tek kelime ya da tireli (**rollout / roll-out**).
+R: kick-off | kick off | başlatmak | The project kicked off.
+R: catch-on | catch on | tutmak | The app caught on.
+R: take-off | take off | hızla başarılı olmak | Sales took off.
+B: We'll roll out the new system in all branches by June. | Yeni sistemi haziran ayına kadar tüm şubelerde kullanıma sunacağız.
+B: The rollout of the new product was a success. | Yeni ürünün piyasaya sürülmesi başarılı oldu.
+Q: They're rolling ______ a new feature. | out
+Q: We'll roll ______ out next week. (onu) | it
+Q: The new policy was ______ out in May. (3. hal) | rolled
+
+@run-by|run by|(fikir almak için) danışmak, sunmak|ran bay|run by – ran by – run by (düzensiz)|Evet, nesne ortaya girer: *run the idea by someone*, **run it by me**|by
+D: Bir fikri, planı ya da kararı kesinleştirmeden önce birinin görüşünü almak için ona anlatmaktır.
+A: **(görüş almak için) danışmak, fikir sormak** | I'll run this by the team before finalizing it. | Bunu kesinleştirmeden önce ekibe danışacağım.
+N: Yapı: **run** + şey + **by** + kişi: *run an idea by my boss*, **run it by her**. Şey her zaman ortaya girer.
+S: Can I **run** something **by** you? | Sana bir şey danışabilir miyim?
+S: Let me **run** it **by** my manager first. | Önce müdürüme bir sorayım.
+S: I **ran** the idea **by** a few friends. | Fikri birkaç arkadaşıma danıştım.
+S: You should **run** that **by** a lawyer. | Bunu bir avukata danışmalısın.
+S: **Run** it **by** me before you send it. | Göndermeden önce bana bir göster.
+S: She **ran** her plan **by** the team. | Planını ekibe danıştı.
+S: Did you **run** this **by** the client? | Bunu müşteriye sordun mu?
+S: I'll **run** a few names **by** you. | Sana birkaç isim söyleyeyim, ne düşündüğünü al.
+M: Şey ortaya girer: ~~run by my boss the idea~~ değil, **run the idea by my boss**.
+M: **run by** edilgen yapıda farklı anlamdadır: *The company is run by two sisters.* (Şirketi iki kız kardeş yönetiyor.)
+R: go-over | go over | gözden geçirmek | Let's go over it.
+R: bring-up | bring up | (konuyu) açmak | I'll bring it up.
+R: check-in | check in with | durum sormak | I'll check in with you.
+B: Let me run these numbers by finance before we confirm. | Onaylamadan önce bu rakamları finansa bir danışayım.
+B: Could I run a quick idea by you? | Size hızlıca bir fikir danışabilir miyim?
+Q: Can I run something ______ you? | by
+Q: Let me run ______ by my boss. (onu) | it
+Q: I ______ the idea by her yesterday. (geçmiş) | ran
+
+@run-into|run into|(sorunla) karşılaşmak; tesadüfen rastlamak|ran intu|run into – ran into – run into (düzensiz)|Hayır, nesne sona gelir: *run into problems*, **run into him**|into
+D: Beklenmedik bir sorunla karşılaşmak ya da birine tesadüfen rastlamaktır. Bir şeye çarpmak anlamı da vardır.
+A: **(sorun, zorluk) karşılaşmak** | We ran into some issues with the supplier. | Tedarikçiyle bazı sorunlar yaşadık.
+A: **(birine) tesadüfen rastlamak** | I ran into an old friend yesterday. | Dün eski bir arkadaşıma rastladım.
+A: **çarpmak** | The car ran into a tree. | Araba bir ağaca çarptı.
+N: Ayrılmaz: nesne **into**'dan sonra gelir: *run into trouble*, **run into her** (~~run her into~~ olmaz).
+S: We **ran into** problems with the new system. | Yeni sistemle sorunlar yaşadık.
+S: Guess who I **ran into** at the airport! | Havalimanında kime rastladım, tahmin et!
+S: If you **run into** any difficulties, call me. | Bir zorlukla karşılaşırsan beni ara.
+S: The project **ran into** money trouble. | Proje para sıkıntısına girdi.
+S: I hope I don't **run into** my ex. | Umarım eski sevgilime rastlamam.
+S: He **ran into** the door in the dark. | Karanlıkta kapıya çarptı.
+S: Did you **run into** any traffic? | Trafiğe takıldın mı?
+S: We **ran into** each other at the supermarket. | Süpermarkette karşılaştık.
+M: Geçmiş zaman **ran into**, üçüncü hali **run into**.
+M: Ayrılmaz: ~~run him into~~ değil, **run into him**.
+R: come-up | come up | (sorun) çıkmak | A problem came up.
+R: deal-with | deal with | ilgilenmek, başa çıkmak | We'll deal with it.
+R: turn-up | turn up | ortaya çıkmak | He turned up late.
+B: We ran into a few technical problems during the launch. | Lansman sırasında birkaç teknik sorunla karşılaştık.
+B: If you run into any issues, contact our support team. | Herhangi bir sorunla karşılaşırsanız destek ekibimize ulaşın.
+Q: We ran ______ some problems. | into
+Q: I ______ into my teacher at the mall. (geçmiş) | ran
+Q: The car ran into a ______. (ağaç) | tree
+
+@run-out|run out|tükenmek, bitmek|ran aut|run out – ran out – run out (düzensiz)|Hayır; biten şey **of** ile gelir: *run out of milk*|out
+D: Bir şeyin tükenmesi, bitmesidir. Kişi özne olunca biten şey **of** ile gelir: *We ran out of time.*
+A: **tükenmek, bitmek** | We ran out of milk this morning. | Bu sabah sütümüz bitti.
+A: **(süre) dolmak** | My visa runs out next month. | Vizemin süresi gelecek ay doluyor.
+N: Nesne almaz. Kişi özne ise biten şey **of** ile gelir: *I ran out of money.* Şey özne ise **of** gerekmez: *The money ran out.*
+S: We've **run out** of coffee. | Kahvemiz bitti.
+S: Time is **running out**. | Zaman daralıyor.
+S: I **ran out** of battery. | Şarjım bitti.
+S: The printer has **run out** of paper. | Yazıcının kâğıdı bitti.
+S: Hurry up! We're **running out** of time. | Acele et! Vaktimiz azalıyor.
+S: Our money **ran out** after two weeks. | Paramız iki hafta sonra bitti.
+S: Don't **run out** of ideas! | Fikirlerin tükenmesin!
+S: My patience is **running out**. | Sabrım tükeniyor.
+M: Kişi özne ise **of** unutulmaz: ~~I ran out milk~~ değil, **I ran out of milk**.
+M: Geçmiş zaman **ran out**, üçüncü hali **run out**: *We've run out.*
+R: cut-back | cut back | kısmak | We need to cut back.
+R: save-up | save up | biriktirmek | She's saving up.
+B: We're running out of stock, so please place your order soon. | Stoğumuz azalıyor, lütfen siparişinizi en kısa sürede verin.
+B: The contract runs out at the end of the year. | Sözleşmenin süresi yıl sonunda doluyor.
+Q: We've run out ______ sugar. | of
+Q: Time is running ______. | out
+Q: I ______ out of money last week. (geçmiş) | ran
+
+@run-up|run up|(borç, fatura) biriktirmek|ran ap|run up – ran up – run up (düzensiz)|Evet: *run up a bill* / *run a bill up*; zamirle **run it up**|up|run-up (öncesindeki dönem)
+D: Bir borcu, faturayı ya da masrafı farkında olmadan ya da hızla yükseltmek, biriktirmektir. İsim olarak **the run-up to** bir olayın hemen öncesindeki dönemi anlatır.
+A: **(borç, fatura) biriktirmek, kabartmak** | He ran up a large credit card bill. | Büyük bir kredi kartı borcu biriktirdi.
+A: **the run-up to: (bir olayın) öncesindeki dönem** | Sales rise in the run-up to New Year. | Yılbaşı öncesinde satışlar artar.
+N: Ayrılabilir: *run up debts* / *run debts up*. Nesne genellikle **up**'tan sonra gelir.
+S: She **ran up** a huge phone bill. | Çok yüksek bir telefon faturası biriktirdi.
+S: The company **ran up** debts of two million. | Şirket iki milyonluk borç biriktirdi.
+S: Be careful not to **run up** debt on your card. | Kartında borç biriktirmemeye dikkat et.
+S: We **ran up** a big bill at the restaurant. | Restoranda yüklü bir hesap çıkardık.
+S: How did you **run up** so much debt? | Bu kadar borcu nasıl biriktirdin?
+S: Prices go up in the **run-up** to the holidays. | Tatil öncesinde fiyatlar artar.
+S: They **ran up** costs without checking the budget. | Bütçeye bakmadan masrafları kabarttılar.
+S: He's **run up** debts with several banks. | Birkaç bankaya borç biriktirdi.
+M: Geçmiş zaman **ran up**, üçüncü hali **run up**.
+M: **run up** (borç biriktirmek) ile **pay off** (borcu kapatmak) zıt anlamlıdır.
+R: pay-off | pay off | (borcu) kapatmak | I paid off my loan.
+R: take-out | take out | (kredi) çekmek | She took out a loan.
+R: write-off | write off | (borcu) silmek | They wrote off the debt.
+B: The department ran up high travel costs last quarter. | Departman geçen çeyrekte yüksek seyahat masrafları çıkardı.
+B: Demand always rises in the run-up to Christmas. | Noel öncesinde talep her zaman artar.
+Q: He ran ______ a big bill. | up
+Q: Sales increase in the run-______ to the holidays. | up
+Q: The opposite of "run up a debt" is "pay it ______". | off
+
+@save-up|save up|para biriktirmek|seyv ap|save up – saved up – saved up|Nesnesiz ya da **for** ile: *save up for a car*; nesneyle: *save up money*|up|savings (birikim)
+D: Belirli bir şeyi almak için zaman içinde para biriktirmektir.
+A: **(bir amaç için) para biriktirmek** | She's saving up for a new office space. | Yeni bir ofis alanı için para biriktiriyor.
+N: Genellikle nesnesiz ya da **for** ile: *I'm saving up for a holiday.* Miktar nesne olarak gelebilir: *save up 10,000 TL*.
+S: I'm **saving up** for a new laptop. | Yeni bir dizüstü bilgisayar için para biriktiriyorum.
+S: We **saved up** for two years to buy a car. | Araba almak için iki yıl para biriktirdik.
+S: How long will it take to **save up** enough money? | Yeterli parayı biriktirmek ne kadar sürer?
+S: She's **saving up** to travel around the world. | Dünyayı gezmek için para biriktiriyor.
+S: Kids should learn to **save up**. | Çocuklar para biriktirmeyi öğrenmeli.
+S: I've **saved up** 5,000 lira. | 5.000 lira biriktirdim.
+S: Are you **saving up** for anything special? | Özel bir şey için mi para biriktiriyorsun?
+S: They're **saving up** for their wedding. | Düğünleri için para biriktiriyorlar.
+M: ~~save up to a car~~ değil, **save up for a car** (amaç fiilse **save up to buy**).
+M: **save** tek başına "kurtarmak" ya da "kaydetmek" anlamına da gelir: *save a file*.
+R: set-aside | set aside | ayırmak | Set aside some money.
+R: cut-back | cut back | kısmak | We need to cut back.
+R: dip-into | dip into | (birikimden) harcamak | We dipped into our savings.
+B: Many small business owners save up for years before starting. | Birçok küçük işletme sahibi işe başlamadan önce yıllarca para biriktirir.
+B: We're saving up to open a second branch. | İkinci bir şube açmak için para biriktiriyoruz.
+Q: I'm saving ______ for a holiday. | up
+Q: She's saving up ______ a new car. | for
+Q: We have some ______ in the bank. (birikim) | savings

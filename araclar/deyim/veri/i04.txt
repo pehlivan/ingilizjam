@@ -1,0 +1,246 @@
+@dont-count-your-chickens|don't count your chickens before they hatch|bir şey kesinleşmeden ona güvenip plan yapma|dount kaunt yor çikınz bifor dey heç|civcivlerini yumurtadan çıkmadan sayma|dereyi görmeden paçaları sıvama, ayıyı vurmadan postunu satma|günlük konuşma; atasözü, sık sık kısaltılır: **Don't count your chickens.**
+D: Henüz gerçekleşmemiş bir sonuca güvenip ona göre plan yapmamak gerektiğini söyleyen bir atasözüdür. Türkçedeki "dereyi görmeden paçaları sıvama" ile aynı öğüdü verir.
+O: Bir çiftçi tavuğunun altındaki yumurtaları sayıp kaç civcivi olacağını hesaplayabilir ama hepsi yumurtadan çıkmayabilir. Ezop masallarına dayanan çok eski bir öğüttür.
+K: Don't count your chickens before they hatch. | Don't count your chickens before they hatch; wait for the results. | Dereyi görmeden paçaları sıvama; sonuçları bekle.
+K: Don't count your chickens. (kısa hali) | I'd love to get the job, but I won't count my chickens. | İşi almayı çok isterim ama şimdiden sevinmeyeceğim.
+S: **Don't count your chickens before they hatch**; the deal isn't signed yet. | Dereyi görmeden paçaları sıvama; anlaşma henüz imzalanmadı.
+S: I think I passed, but I **won't count my chickens**. | Sanırım geçtim ama şimdiden sevinmeyeceğim.
+S: She's already spending the bonus. She **shouldn't count her chickens**. | İkramiyeyi şimdiden harcıyor. Ayıyı vurmadan postunu satmamalı.
+S: We're winning 2-0, but **let's not count our chickens**. | 2-0 öndeyiz ama erken sevinmeyelim.
+S: My dad always said, "**Don't count your chickens before they hatch.**" | Babam hep "Dereyi görmeden paçaları sıvama" derdi.
+S: He **counted his chickens** too early and lost everything. | Erken sevindi ve her şeyini kaybetti.
+S: The interview went well, but **don't count your chickens**. | Mülakat iyi geçti ama erken sevinme.
+S: **Don't count your chickens**; the bank hasn't approved the loan yet. | Erken sevinme; banka krediyi henüz onaylamadı.
+M: İyelik özneye uyar: **I won't count my chickens**, **she counted her chickens**.
+M: **hatch** (yumurtadan çıkmak) fiildir; ~~before they hatched~~ yerine genelde geniş zaman kullanılır.
+R: - | sell the bear's skin before catching it | ayıyı vurmadan postunu satmak | Don't sell the skin before you catch the bear.
+R: cross-that-bridge-when-you-come-to-it | cross that bridge when you come to it | o köprüye gelince geçmek | We'll cross that bridge when we come to it.
+B: The client seems interested, but let's not count our chickens before the contract is signed. | Müşteri ilgili görünüyor ama sözleşme imzalanmadan erken sevinmeyelim.
+B: Don't count your chickens; the investors haven't confirmed yet. | Erken sevinme; yatırımcılar henüz onaylamadı.
+Q: Don't count your ______ before they hatch. | chickens
+Q: Don't count your chickens before they ______. | hatch
+Q: I won't count ______ chickens. (benim) | my
+
+@apples-and-oranges|comparing apples to oranges|birbiriyle kıyaslanamayacak iki şeyi kıyaslamak|kımperring eplz tu orınciz|elmalarla portakalları kıyaslamak|armutla elmayı karıştırmak, kıyaslanamaz şeyleri kıyaslamak|günlük konuşma ve iş hayatı; **apples and oranges** diye de kullanılır
+D: Tamamen farklı, ortak ölçüsü olmayan iki şeyi karşılaştırmaktır. *It's apples and oranges* = Bunlar kıyaslanamaz, ikisi çok farklı.
+K: compare apples to oranges | You're comparing apples to oranges. | Kıyaslanamayacak şeyleri kıyaslıyorsun.
+K: It's apples and oranges. | Cats and dogs? It's apples and oranges. | Kedi ve köpek mi? İkisi bambaşka şeyler.
+K: like comparing apples and oranges | It's like comparing apples and oranges. | Armutla elmayı kıyaslamak gibi.
+S: Comparing London and Bodrum is **comparing apples to oranges**. | Londra ile Bodrum'u kıyaslamak armutla elmayı kıyaslamak gibi.
+S: You can't compare these two jobs; **it's apples and oranges**. | Bu iki işi kıyaslayamazsın; ikisi bambaşka.
+S: That's **comparing apples to oranges**. | Bu kıyaslanamaz şeyleri kıyaslamak.
+S: Comparing a phone and a laptop is **like comparing apples and oranges**. | Telefonla dizüstünü kıyaslamak armutla elmayı kıyaslamak gibi.
+S: The two reports use different data, so it's **apples and oranges**. | İki rapor farklı veriler kullanıyor, kıyaslanamazlar.
+S: Don't **compare apples to oranges**. | Kıyaslanamayacak şeyleri kıyaslama.
+S: Her first book and her second are **apples and oranges**. | İlk kitabı ile ikincisi bambaşka şeyler.
+S: Comparing kids of different ages is **comparing apples to oranges**. | Farklı yaştaki çocukları kıyaslamak doğru değil.
+M: Hep çoğul: **apples** ve **oranges**.
+M: İngiliz İngilizcesinde **chalk and cheese** benzer anlamda kullanılır.
+R: - | chalk and cheese | (İngiliz) tamamen farklı | They're like chalk and cheese.
+R: like-two-peas-in-a-pod | like two peas in a pod | (tam tersi) tıpatıp aynı | They're like two peas in a pod.
+B: Comparing this year's sales with 2020 is comparing apples to oranges. | Bu yılın satışlarını 2020 ile kıyaslamak doğru bir kıyas değil.
+B: The two offers are apples and oranges; one includes support, the other doesn't. | İki teklif kıyaslanamaz; biri destek içeriyor, diğeri içermiyor.
+Q: You're comparing apples to ______. | oranges
+Q: It's apples ______ oranges. | and
+Q: Comparing ______ to oranges. | apples
+
+@the-whole-nine-yards|the whole nine yards|her şey, tamamı, bütün takımıyla|dı houl nayn yaadz|bütün dokuz yarda|ne varsa hepsi, tam takım, eksiksiz|günlük konuşma; samimi
+D: Bir şeyin tamamı, eksiksiz hali demektir. Genelde bir listenin sonunda "ve geri kalan her şey" anlamında kullanılır: *music, food, dancing, the whole nine yards*.
+O: Kökeni tartışmalıdır. Bir açıklamaya göre II. Dünya Savaşı'nda uçaklardaki makineli tüfek mermi şeridi dokuz yarda uzunluğundaydı ve "bütün mermiyi atmak" demekti.
+K: the whole nine yards | They had food, music, the whole nine yards. | Yemek, müzik, ne ararsan vardı.
+K: go the whole nine yards | We went the whole nine yards for the party. | Parti için her şeyi eksiksiz yaptık.
+S: The wedding had a band, fireworks, **the whole nine yards**. | Düğünde orkestra, havai fişek, ne ararsan vardı.
+S: She bought a tent, sleeping bags, **the whole nine yards**. | Çadır, uyku tulumu, tam takım aldı.
+S: If we do it, let's go **the whole nine yards**. | Yapacaksak eksiksiz yapalım.
+S: The hotel offered a spa, a pool, **the whole nine yards**. | Otelde spa, havuz, her şey vardı.
+S: He told me **the whole nine yards** about his trip. | Gezisini en ince ayrıntısına kadar anlattı.
+S: They redesigned the kitchen, new floors, **the whole nine yards**. | Mutfağı yeniden tasarladılar, yeni zemin, tam takım.
+S: We got the full package, **the whole nine yards**. | Tam paketi aldık, eksiksiz.
+S: The course includes videos, tests, **the whole nine yards**. | Kursta videolar, testler, her şey var.
+M: **yards** çoğuldur: ~~the whole nine yard~~ denmez.
+M: Sayı sabittir; ~~the whole ten yards~~ olmaz.
+R: - | the works | her şey, tam takım | A burger with the works, please.
+R: go-the-extra-mile | go the extra mile | fazlasını yapmak | She went the extra mile.
+B: The launch had press, influencers, the whole nine yards. | Lansmanda basın, fenomenler, ne ararsan vardı.
+B: The package includes setup, training, support, the whole nine yards. | Paket kurulum, eğitim, destek, her şeyi içeriyor.
+Q: Food, music, the whole nine ______. | yards
+Q: The whole ______ yards. | nine
+Q: The ______ nine yards. | whole
+
+@a-storm-in-a-teacup|a storm in a teacup|önemsiz bir şey için gereksiz büyük bir kızgınlık ya da telaş|ı storm in ı tiikap|çay fincanında fırtına|bir bardak suda fırtına koparmak, pireyi deve yapmak|günlük konuşma; İngiliz İngilizcesi; Amerikan karşılığı **a tempest in a teapot**
+D: Aslında küçük ve önemsiz olan bir konu yüzünden çıkan büyük tartışma ya da telaştır. Türkçedeki "bir bardak suda fırtına koparmak" ile birebir aynıdır.
+K: a storm in a teacup | It was just a storm in a teacup. | Bir bardak suda fırtınaydı sadece.
+K: a tempest in a teapot (Amerikan) | The scandal was a tempest in a teapot. | Skandal bir bardak suda fırtınaydı.
+S: Their argument was just **a storm in a teacup**. | Tartışmaları sadece bir bardak suda fırtınaydı.
+S: Don't worry, it's **a storm in a teacup**. | Merak etme, önemsiz bir mesele.
+S: The media made it big, but it was **a storm in a teacup**. | Medya büyüttü ama bir bardak suda fırtınaydı.
+S: By Monday, the whole thing was forgotten. **A storm in a teacup**. | Pazartesiye kadar her şey unutulmuştu. Bir bardak suda fırtına.
+S: I think this is **a storm in a teacup**. | Bence bu pireyi deve yapmak.
+S: The office drama turned out to be **a storm in a teacup**. | Ofisteki gerginlik önemsiz bir şey çıktı.
+S: The fight between the neighbours was **a storm in a teacup**. | Komşular arasındaki kavga bir bardak suda fırtınaydı.
+S: Politicians called the criticism **a storm in a teacup**. | Siyasetçiler eleştiriyi bir bardak suda fırtına olarak nitelendirdi.
+M: Edat **in**'dir: ~~a storm on a teacup~~ denmez.
+M: **teacup** tek kelimedir.
+R: - | make a mountain out of a molehill | pireyi deve yapmak | Don't make a mountain out of a molehill.
+R: bent-out-of-shape | bent out of shape | boş yere sinirlenmek | Don't get bent out of shape.
+B: The complaint was a storm in a teacup; the client is happy now. | Şikâyet bir bardak suda fırtınaydı; müşteri şimdi memnun.
+B: Let's not turn this into a storm in a teacup. | Bunu bir bardak suda fırtınaya çevirmeyelim.
+Q: It was a storm in a ______. | teacup
+Q: A ______ in a teacup. | storm
+Q: (Amerikan) A tempest in a ______. | teapot
+
+@cut-someone-some-slack|cut someone some slack|birine karşı anlayışlı olmak, üstüne gitmemek|kat samvan sam slek|birine biraz gevşeklik kesmek|biraz hoşgörülü olmak, yüklenmemek, kusura bakmamak|günlük konuşma; samimi
+D: Birinin hatalarına ya da eksiklerine karşı daha anlayışlı davranmak, onu çok sert yargılamamaktır. Çoğu zaman *Cut him some slack, he's new* gibi biri savunulurken söylenir.
+O: Denizcilikten gelir. Halatı biraz gevşetmek (slack) gerginliği azaltır.
+K: cut + kişi + some slack | Cut her some slack; she's tired. | Ona biraz anlayış göster; yorgun.
+K: cut + kişi + a little slack | Cut me a little slack. | Biraz anlayışlı ol bana.
+S: **Cut him some slack**; it's his first week. | Ona yüklenme; daha ilk haftası.
+S: Can you **cut me some slack**? I'm doing my best. | Biraz anlayışlı olur musun? Elimden geleni yapıyorum.
+S: The teacher **cut us some slack** on the deadline. | Öğretmen teslim tarihinde bize biraz esneklik tanıdı.
+S: You should **cut yourself some slack**. | Kendine biraz daha anlayışlı davranmalısın.
+S: Her parents never **cut her any slack**. | Ailesi ona hiç hoşgörü göstermedi.
+S: **Cut her some slack**; she's been ill. | Ona yüklenme; hastaydı.
+S: I'll **cut you some slack** this time. | Bu seferlik kusuruna bakmayacağım.
+S: The boss doesn't **cut anyone any slack**. | Patron kimseye göz açtırmıyor.
+M: Olumsuzda **any** kullanılır: **He didn't cut me any slack.**
+M: Kişi ortaya girer: ~~cut some slack to him~~ değil, **cut him some slack**.
+R: - | give someone a break | birine bir şans vermek | Give me a break!
+R: give-someone-a-hard-time | give someone a hard time | (tam tersi) birine zorluk çıkarmak | Don't give her a hard time.
+B: Let's cut the new intern some slack; he's still learning. | Yeni stajyere biraz anlayışlı olalım; hâlâ öğreniyor.
+B: The client cut us some slack after the system outage. | Sistem kesintisinden sonra müşteri bize biraz esneklik tanıdı.
+Q: Cut him some ______. | slack
+Q: She didn't cut me ______ slack. | any
+Q: ______ her some slack. | Cut
+
+@its-not-rocket-science|it's not rocket science|o kadar da zor değil|its not rakıt sayıns|roket bilimi değil|o kadar da zor değil, uzay bilimi değil ya|günlük konuşma; samimi
+D: Bir şeyin anlaşılmasının ya da yapılmasının çok zor olmadığını söylemek için kullanılır. Roket bilimi çok karmaşık sayıldığı için "bu o kadar zor değil" demektir.
+K: It's not rocket science. | Cooking rice? It's not rocket science. | Pilav yapmak mı? Uzay bilimi değil ya.
+K: You don't need to be a rocket scientist to + fiil | You don't need to be a rocket scientist to use it. | Kullanmak için dahi olmana gerek yok.
+S: Come on, **it's not rocket science**. | Hadi ama, o kadar da zor değil.
+S: Using this app **isn't rocket science**. | Bu uygulamayı kullanmak çok zor değil.
+S: Saving money **isn't rocket science**: spend less than you earn. | Para biriktirmek zor değil: kazandığından az harca.
+S: **It's not rocket science**, just follow the instructions. | Zor bir şey değil, sadece talimatları takip et.
+S: Learning the past tense **isn't rocket science**. | Geçmiş zamanı öğrenmek çok zor değil.
+S: You **don't need to be a rocket scientist** to fix this. | Bunu tamir etmek için dahi olmana gerek yok.
+S: Good customer service **isn't rocket science**. | İyi müşteri hizmeti çok zor bir şey değil.
+S: I know **it's not rocket science**, but I still can't do it. | Zor olmadığını biliyorum ama yine de yapamıyorum.
+M: Genelde olumsuz kullanılır; ~~It's rocket science~~ nadiren ve ironik söylenir.
+M: Benzer ifade: **It's not brain surgery** (beyin cerrahisi değil).
+R: piece-of-cake | piece of cake | çocuk oyuncağı | The exam was a piece of cake.
+R: - | it's not brain surgery | o kadar zor değil | Relax, it's not brain surgery.
+B: Updating the website isn't rocket science; we can do it in-house. | Web sitesini güncellemek çok zor değil; şirket içinde yapabiliriz.
+B: Keeping customers happy isn't rocket science: listen to them. | Müşterileri memnun tutmak zor değil: onları dinleyin.
+Q: It's not rocket ______. | science
+Q: It's not ______ science. | rocket
+Q: You don't need to be a rocket ______. | scientist
+
+@you-can-say-that-again|you can say that again|kesinlikle katılıyorum, çok doğru söyledin|yu kın sey dät ıgen|bunu tekrar söyleyebilirsin|aynen öyle, çok haklısın, ağzına sağlık|günlük konuşma; samimi
+D: Birinin söylediğine tamamen katıldığınızı göstermenin samimi yoludur. Gerçekten "tekrar söyle" anlamına gelmez.
+K: You can say that again! | "It's hot today." "You can say that again!" | "Bugün çok sıcak." "Aynen öyle!"
+K: You said it! (benzer) | "That was a long meeting." "You said it!" | "Uzun bir toplantıydı." "Çok haklısın!"
+S: "This traffic is terrible." "**You can say that again**!" | "Bu trafik berbat." "Aynen öyle!"
+S: "She's a great cook." "**You can say that again**." | "Çok iyi yemek yapıyor." "Kesinlikle."
+S: "We need a holiday." "**You can say that again**!" | "Tatile ihtiyacımız var." "Çok haklısın!"
+S: "That test was hard." "**You can say that again**." | "O sınav zordu." "Hem de nasıl."
+S: "Prices are going up." "**You can say that again**!" | "Fiyatlar artıyor." "Sorma!"
+S: "He talks too much." "Oh, **you can say that again**." | "Çok konuşuyor." "Ah, aynen öyle."
+S: "Mondays are tough." "**You can say that again**!" | "Pazartesiler zor." "Kesinlikle!"
+S: "It was a long day." "**You can say that again**." | "Uzun bir gündü." "Hem de ne uzun."
+M: Gerçek anlamda tekrar istemek için **Could you say that again?** kullanılır, bu deyim değildir.
+M: Vurgu genelde **that** kelimesindedir.
+R: - | tell me about it | sorma, aynen | "It's cold." "Tell me about it!"
+R: - | I couldn't agree more | tamamen katılıyorum | I couldn't agree more.
+B: "We need more staff." "You can say that again!" | "Daha fazla personele ihtiyacımız var." "Kesinlikle!"
+B: "This quarter was tough." "You can say that again." | "Bu çeyrek zordu." "Hem de nasıl."
+Q: You can say that ______! | again
+Q: You can ______ that again! | say
+Q: (Benzer) You ______ it! | said
+
+@bent-out-of-shape|bent out of shape|boş yere çok sinirlenmiş, bozulmuş|bent aut ıv şeyp|şekli bozulmuş, eğilmiş|sinirlenmek, bozulmak, kafaya takmak|günlük konuşma; Amerikan İngilizcesi, samimi
+D: Önemsiz bir şey yüzünden çok kızmak, alınmak ya da üzülmektir. Genelde **get bent out of shape** kalıbında ve "boş yere" vurgusuyla kullanılır.
+K: get bent out of shape | Don't get bent out of shape. | Boş yere sinirlenme.
+K: get bent out of shape about/over + bir şey | He got bent out of shape about a small mistake. | Küçük bir hata yüzünden çok sinirlendi.
+S: Don't get **bent out of shape**; it was just a joke. | Bozulma; sadece şakaydı.
+S: He gets **bent out of shape** over nothing. | Hiç yoktan sinirlenir.
+S: She was **bent out of shape** because I was five minutes late. | Beş dakika geç kaldım diye çok bozuldu.
+S: Why are you so **bent out of shape**? | Neden bu kadar sinirlisin?
+S: My dad got **bent out of shape** about the phone bill. | Babam telefon faturası yüzünden çok sinirlendi.
+S: Customers get **bent out of shape** when deliveries are late. | Teslimatlar geç kalınca müşteriler sinirlenir.
+S: There's no need to get **bent out of shape** about it. | Bunu kafana takmana gerek yok.
+S: I didn't want to get **bent out of shape**, so I stayed calm. | Sinirlenmek istemedim, sakin kaldım.
+M: **get** ile kullanılır: **get bent out of shape**.
+M: Samimi bir ifadedir; resmî yazıda **upset** kullanılır.
+R: a-storm-in-a-teacup | a storm in a teacup | bir bardak suda fırtına | It's a storm in a teacup.
+R: hit-the-roof | hit the roof | tepesi atmak | Dad hit the roof.
+B: Don't get bent out of shape over one bad review. | Tek bir kötü yorum yüzünden bozulma.
+B: The manager got bent out of shape about the typo in the report. | Müdür rapordaki yazım hatası yüzünden çok sinirlendi.
+Q: Don't get bent out of ______. | shape
+Q: He got bent out of shape ______ nothing. | over
+Q: Don't get ______ out of shape. | bent
+
+@a-picture-is-worth-a-thousand-words|a picture is worth a thousand words|bir resim bin kelimeye bedeldir|ı pikçır iz vörs ı tauzınd vördz|bir resim bin kelimeye değer|bir resim bin söze bedeldir|günlük konuşma, sunum ve reklam dili; atasözü
+D: Bir görüntünün uzun bir açıklamadan daha etkili ve hızlı bilgi verebileceğini söyler. Türkçedeki karşılığıyla birebir aynıdır.
+O: 1900'lerin başında Amerika'da gazete ve reklamcılık dünyasında yaygınlaştı.
+K: A picture is worth a thousand words. | Show them the chart; a picture is worth a thousand words. | Grafiği göster; bir resim bin söze bedeldir.
+K: as they say, a picture is worth a thousand words | As they say, a picture is worth a thousand words. | Derler ya, bir resim bin söze bedeldir.
+S: Add a photo to your post. **A picture is worth a thousand words**. | Paylaşımına bir fotoğraf ekle. Bir resim bin söze bedeldir.
+S: This graph shows it all. **A picture is worth a thousand words**. | Bu grafik her şeyi gösteriyor. Bir resim bin söze bedeldir.
+S: I can't describe the view. **A picture is worth a thousand words**. | Manzarayı anlatamam. Bir resim bin söze bedeldir.
+S: Use images in your slides, because **a picture is worth a thousand words**. | Slaytlarında görsel kullan, çünkü bir resim bin söze bedeldir.
+S: Her face said everything. **A picture is worth a thousand words**. | Yüzü her şeyi anlatıyordu. Bir resim bin söze bedeldir.
+S: As they say, **a picture is worth a thousand words**. | Derler ya, bir resim bin söze bedeldir.
+S: The before-and-after photos prove that **a picture is worth a thousand words**. | Öncesi ve sonrası fotoğrafları, bir resmin bin söze bedel olduğunu kanıtlıyor.
+S: In marketing, **a picture is worth a thousand words**. | Pazarlamada bir resim bin söze bedeldir.
+M: **worth** fiil değildir; **is worth** şeklinde kullanılır: ~~a picture worths~~ denmez.
+M: **words** çoğuldur: **a thousand words**.
+R: actions-speak-louder-than-words | actions speak louder than words | icraat sözden önemlidir | Actions speak louder than words.
+B: Include a product demo video; a picture is worth a thousand words. | Ürün tanıtım videosu ekleyin; bir resim bin söze bedeldir.
+B: One clear chart is better than ten pages. A picture is worth a thousand words. | Tek net bir grafik on sayfadan iyidir. Bir resim bin söze bedeldir.
+Q: A picture is worth a thousand ______. | words
+Q: A picture is ______ a thousand words. | worth
+Q: A ______ is worth a thousand words. | picture
+
+@raining-cats-and-dogs|it's raining cats and dogs|bardaktan boşanırcasına yağmur yağıyor|its reyning kets ınd dogz|kediler ve köpekler yağıyor|bardaktan boşanırcasına yağıyor, sağanak|günlük konuşma; samimi
+D: Çok şiddetli yağmur yağdığını anlatmak için kullanılır. Türkçedeki "bardaktan boşanırcasına" ile aynıdır.
+O: Kökeni kesin bilinmez. Bir rivayete göre eski İngiltere'de sağanak yağmurda sokaklardaki hayvanlar sele kapılır, sanki gökten düşmüş gibi görünürmüş.
+K: It's raining cats and dogs. | Take an umbrella; it's raining cats and dogs. | Şemsiye al; bardaktan boşanırcasına yağıyor.
+K: rain cats and dogs | It rained cats and dogs all night. | Bütün gece sağanak yağdı.
+S: Take an umbrella; **it's raining cats and dogs**. | Şemsiye al; bardaktan boşanırcasına yağıyor.
+S: **It rained cats and dogs** all weekend. | Bütün hafta sonu sağanak yağdı.
+S: We can't go out; **it's raining cats and dogs**. | Dışarı çıkamayız; sağanak yağıyor.
+S: **It was raining cats and dogs** when we landed. | İndiğimizde bardaktan boşanırcasına yağıyordu.
+S: The forecast says **it'll rain cats and dogs** tomorrow. | Hava durumuna göre yarın sağanak yağacak.
+S: I got soaked because **it was raining cats and dogs**. | Bardaktan boşanırcasına yağıyordu, sırılsıklam oldum.
+S: **It's raining cats and dogs**, so the match is cancelled. | Sağanak yağıyor, bu yüzden maç iptal.
+S: Look outside! **It's raining cats and dogs**! | Dışarı bak! Bardaktan boşanırcasına yağıyor!
+M: Sıra sabittir: ~~raining dogs and cats~~ denmez.
+M: Özne hep **it**'tir: **It's raining cats and dogs.**
+R: - | pour down | sağanak yağmak | It's pouring down.
+R: under-the-weather | under the weather | keyifsiz | I'm under the weather.
+B: It's raining cats and dogs, so let's move the meeting online. | Sağanak yağıyor, toplantıyı çevrim içi yapalım.
+B: Deliveries are late because it's raining cats and dogs in Istanbul. | İstanbul'da sağanak olduğu için teslimatlar gecikiyor.
+Q: It's raining cats and ______. | dogs
+Q: It's raining ______ and dogs. | cats
+Q: It ______ cats and dogs all night. (rain, geçmiş) | rained
+
+@give-someone-a-hard-time|give someone a hard time|birine zorluk çıkarmak, takılmak ya da eleştirmek|giv samvan ı haad taym|birine zor bir zaman vermek|birinin başının etini yemek, zorluk çıkarmak, takılmak|günlük konuşma
+D: İki anlamı vardır: Birine sürekli zorluk çıkarmak, eleştirmek ya da onu şakayla işletmek, ona takılmak. Bağlamdan anlaşılır.
+K: give + kişi + a hard time | Don't give him a hard time. | Ona zorluk çıkarma.
+K: give + kişi + a hard time about + bir şey | They gave me a hard time about my haircut. | Saçım yüzünden bana takıldılar.
+S: My boss **gives me a hard time** about being late. | Patronum geç kalmam konusunda başımın etini yiyor.
+S: Don't **give her a hard time**; she's new. | Ona zorluk çıkarma; yeni.
+S: The kids **gave the teacher a hard time**. | Çocuklar öğretmene zor anlar yaşattı.
+S: My friends **gave me a hard time** about my new hat. | Arkadaşlarım yeni şapkama takıldılar.
+S: Customs **gave us a hard time** at the airport. | Havalimanında gümrük bize zorluk çıkardı.
+S: Are you **giving me a hard time**? | Bana takılıyor musun?
+S: He's always **giving his brother a hard time**. | Hep kardeşine takılır.
+S: I'm only **giving you a hard time**. I'm joking. | Sadece sana takılıyorum. Şaka yapıyorum.
+M: Kişi ortaya girer: ~~give a hard time to him~~ yerine **give him a hard time** daha doğaldır.
+M: **have a hard time** farklıdır: "zorlanmak" demektir. *I'm having a hard time.*
+R: im-having-a-hard-time | I'm having a hard time | zorlanıyorum | I'm having a hard time with this.
+R: cut-someone-some-slack | cut someone some slack | (tam tersi) anlayışlı olmak | Cut him some slack.
+B: The client gave us a hard time about the delay. | Müşteri gecikme yüzünden bize zor anlar yaşattı.
+B: Don't give the new team a hard time; they're still learning. | Yeni ekibe zorluk çıkarmayın; hâlâ öğreniyorlar.
+Q: Don't give him a hard ______. | time
+Q: They gave me a hard time ______ my hat. | about
+Q: My boss ______ me a hard time. (give, geçmiş) | gave

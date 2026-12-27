@@ -1,0 +1,240 @@
+@take-off|take off|kalkmak (uçak); hızla başarılı olmak; çıkarmak (kıyafet)|teyk of|take off – took off – taken off (düzensiz)|"Çıkarmak" anlamında ayrılabilir: *take off your shoes* / **take them off**; diğer anlamlarda nesne almaz|off|take-off (kalkış)
+D: Uçağın kalkması, bir işin ya da ürünün hızla başarılı olması ya da bir kıyafeti çıkarmaktır. İş dilinde izin almak anlamı da vardır: *take a day off*.
+A: **(uçak) kalkmak** | The plane took off on time. | Uçak zamanında kalktı.
+A: **hızla başarılı olmak, patlama yapmak** | The business really took off after the rebranding. | Marka yenilemesinden sonra iş gerçekten patlama yaptı.
+A: **(kıyafet) çıkarmak** | Please take off your shoes. | Lütfen ayakkabılarınızı çıkarın.
+N: "Çıkarmak" anlamında ayrılabilir: *take off your coat* / *take your coat off*, **take it off**. "Kalkmak" ve "başarılı olmak" anlamlarında nesne almaz.
+S: Our flight **takes off** at 8 am. | Uçağımız sabah 8'de kalkıyor.
+S: Her career **took off** after the film. | Kariyeri o filmden sonra uçuşa geçti.
+S: **Take off** your jacket and sit down. | Ceketini çıkar ve otur.
+S: Online sales **took off** last year. | Online satışlar geçen yıl patlama yaptı.
+S: I'm **taking** Friday **off**. | Cuma günü izin alıyorum.
+S: The idea never really **took off**. | Fikir hiçbir zaman tam tutmadı.
+S: Please **take** your hat **off** inside. | Lütfen içeride şapkanı çıkar.
+S: We were nervous during **take-off**. | Kalkış sırasında gergindik.
+M: Zamir ortaya girer: ~~take off it~~ değil, **take it off**.
+M: Geçmiş zaman **took off**, üçüncü hali **taken off**.
+R: catch-on | catch on | tutmak | The trend caught on.
+R: roll-out | roll out | piyasaya sürmek | We rolled out the app.
+R: turn-around | turn around | durumu düzeltmek | They turned it around.
+B: Sales took off after we launched the mobile app. | Mobil uygulamayı başlattıktan sonra satışlar patlama yaptı.
+B: I'd like to take next Monday off. | Gelecek pazartesi izin almak istiyorum.
+Q: The plane took ______ an hour late. | off
+Q: Please take ______ off. (onu) | it
+Q: The business really ______ off last year. (geçmiş) | took
+
+@take-on|take on|üstlenmek; işe almak|teyk on|take on – took on – taken on (düzensiz)|Evet: *take on more work* / *take more work on*; zamirle **take it on**|on
+D: Bir sorumluluğu, işi ya da görevi üstlenmek, yeni personel işe almak ya da biriyle mücadeleye girmektir.
+A: **(iş, sorumluluk) üstlenmek** | She's taken on too much work. | Çok fazla iş üstlendi.
+A: **işe almak** | The company is taking on new employees. | Şirket yeni çalışanlar alıyor.
+A: **(rakiple) mücadeleye girmek** | They're ready to take on the big companies. | Büyük şirketlerle mücadeleye hazırlar.
+N: Ayrılabilir: *take on staff* / *take staff on*. Zamir ortaya girer: **take it on**, **take them on**.
+S: I can't **take on** any more projects. | Daha fazla proje üstlenemem.
+S: We're **taking on** two new designers. | İki yeni tasarımcı işe alıyoruz.
+S: She **took on** the role of team leader. | Ekip lideri rolünü üstlendi.
+S: Are you ready to **take on** more responsibility? | Daha fazla sorumluluk almaya hazır mısın?
+S: Don't **take on** too much at once. | Bir anda çok fazla şey üstlenme.
+S: He **took** it **on** without complaining. | Şikâyet etmeden üstlendi.
+S: The small team **took on** a global brand. | Küçük ekip küresel bir markayla rekabete girdi.
+S: We **took** him **on** as an intern. | Onu stajyer olarak işe aldık.
+M: Geçmiş zaman **took on**: ~~taked on~~ yok.
+M: **take on** (üstlenmek) ile **take over** (devralmak) karıştırılır.
+R: take-over | take over | devralmak | He took over the company.
+R: step-up | step up | sorumluluk almak | She stepped up.
+R: look-after | look after | ilgilenmek | She looks after the interns.
+B: We're taking on more staff for the busy season. | Yoğun sezon için daha fazla personel alıyoruz.
+B: I'd be happy to take on this project. | Bu projeyi üstlenmekten memnuniyet duyarım.
+Q: She took ______ extra work this month. | on
+Q: The company is taking ______ new staff. | on
+Q: He ______ on the role last year. (geçmiş) | took
+
+@take-out|take out|(kredi) çekmek; (para) çekmek; çıkarmak|teyk aut|take out – took out – taken out (düzensiz)|Evet: *take out a loan* / *take a loan out*; zamirle **take it out**|out|takeout (ABD: paket yemek)
+D: Bir kredi, sigorta ya da abonelik almak, bankadan para çekmek ya da bir şeyi bir yerden çıkarmaktır. Birini yemeğe çıkarmak anlamı da vardır.
+A: **(kredi, sigorta) almak, çekmek** | She took out a loan to start her business. | İşini kurmak için kredi çekti.
+A: **(bankadan) para çekmek** | I need to take out some cash. | Biraz nakit çekmem lazım.
+A: **dışarı çıkarmak; (yemeğe) götürmek** | He took me out for dinner. | Beni akşam yemeğine çıkardı.
+N: Ayrılabilir: *take out a loan* / *take a loan out*. Zamir ortaya girer: **take it out**, **take me out**.
+S: We **took out** a mortgage to buy the house. | Evi almak için konut kredisi çektik.
+S: Did you **take out** travel insurance? | Seyahat sigortası yaptırdın mı?
+S: I **took out** 500 lira from the ATM. | Bankamatikten 500 lira çektim.
+S: Can you **take out** the rubbish? | Çöpü çıkarabilir misin?
+S: Let me **take** you **out** for lunch. | Seni öğle yemeğine çıkarayım.
+S: **Take** your phone **out** of your pocket. | Telefonunu cebinden çıkar.
+S: Many students **take out** loans for university. | Birçok öğrenci üniversite için kredi çekiyor.
+S: Let's get **takeout** tonight. | Bu akşam paket yemek söyleyelim.
+M: Zamir ortaya girer: ~~take out it~~ değil, **take it out**.
+M: Kredi için ~~get out a loan~~ değil, **take out a loan**.
+R: pay-off | pay off | (borcu) kapatmak | I paid off my loan.
+R: run-up | run up | (borç) biriktirmek | He ran up a bill.
+R: dip-into | dip into | (birikimden) harcamak | We dipped into savings.
+B: The company took out a loan to buy new machinery. | Şirket yeni makineler almak için kredi çekti.
+B: We recommend taking out insurance for all shipments. | Tüm gönderiler için sigorta yaptırmanızı öneririz.
+Q: She took ______ a loan to buy a car. | out
+Q: Can you take the rubbish ______? | out
+Q: He took me ______ for dinner. | out
+
+@take-over|take over|devralmak, kontrolü ele almak|teyk ouvır|take over – took over – taken over (düzensiz)|Evet: *take over the company* / *take the company over*; zamirle **take it over**|over|takeover (devralma, şirket satın alma)
+D: Bir işin, görevin ya da şirketin kontrolünü ve sorumluluğunu devralmaktır. Şirket satın alımları için de kullanılır.
+A: **(görev, sorumluluk) devralmak** | He will take over as manager next month. | Gelecek ay müdürlük görevini devralacak.
+A: **(şirketi) satın almak, kontrolünü ele geçirmek** | A big company took over our firm. | Büyük bir şirket firmamızı satın aldı.
+N: Ayrılabilir: *take over the business* / *take the business over*, **take it over**. Görev unvanıyla **as**: *take over as CEO*. Kimden devralındığı **from** ile gelir.
+S: Who will **take over** when you leave? | Sen gidince işi kim devralacak?
+S: She **took over** the team in January. | Ekibi ocak ayında devraldı.
+S: Can you **take over** for a few minutes? | Birkaç dakikalığına devralabilir misin?
+S: The company was **taken over** by a Japanese firm. | Şirket bir Japon firması tarafından satın alındı.
+S: He **took over** from his father. | İşi babasından devraldı.
+S: Don't let fear **take over**. | Korkunun seni ele geçirmesine izin verme.
+S: I'll **take over** the driving after lunch. | Öğle yemeğinden sonra direksiyona ben geçerim.
+S: The **takeover** was announced yesterday. | Şirketin satın alındığı dün duyuruldu.
+M: **take over** (devralmak) ile **take on** (üstlenmek) karıştırılır.
+M: Fiil iki kelime (**take over**), isim tek kelime (**takeover**).
+R: hand-over | hand over | devretmek | She handed over the project.
+R: take-on | take on | üstlenmek | He took on more work.
+R: step-in | step in | yerine geçmek | She stepped in for him.
+B: Mr Demir will take over as Sales Director from 1 March. | Demir Bey 1 Mart'tan itibaren satış direktörlüğünü devralacak.
+B: The takeover will make us the biggest company in the sector. | Bu satın alma bizi sektörün en büyük şirketi yapacak.
+Q: Who will take ______ when the boss retires? | over
+Q: She took over ______ team leader. | as
+Q: The firm was taken over ______ a bigger company. | by
+
+@team-up|team up|güçlerini birleştirmek, ortaklık kurmak|tiim ap|team up – teamed up – teamed up|Hayır; ortak **with** ile gelir|up
+D: Bir amaç için başka bir kişi ya da kurumla bir araya gelmek, güçlerini birleştirmektir.
+A: **güçlerini birleştirmek, birlikte çalışmak** | We teamed up with another department for the project. | Proje için başka bir departmanla güçlerimizi birleştirdik.
+N: Nesne almaz; ortak **with** ile gelir: *team up with a partner*. Amaç **to + fiil**: *team up to win*.
+S: Two brands **teamed up** to create a new product. | İki marka yeni bir ürün yaratmak için güçlerini birleştirdi.
+S: Let's **team up** for this assignment. | Bu ödev için takım olalım.
+S: She **teamed up** with a friend to open a café. | Bir kafe açmak için bir arkadaşıyla ortak oldu.
+S: We're **teaming up** with a local school. | Yerel bir okulla iş birliği yapıyoruz.
+S: Why don't you **team up** with Ali? | Neden Ali ile birlikte çalışmıyorsun?
+S: The two singers **teamed up** on a new song. | İki şarkıcı yeni bir şarkı için bir araya geldi.
+S: If we **team up**, we can win. | Güçlerimizi birleştirirsek kazanabiliriz.
+S: They **teamed up** against the competition. | Rakiplere karşı birlik oldular.
+M: ~~team up the company~~ değil, **team up with the company**.
+M: **team up** genellikle eşit iki tarafın iş birliğini anlatır; ekip içindeki yardım için **pitch in**.
+R: pull-together | pull together | el ele vermek | The team pulled together.
+R: get-along | get along | iyi anlaşmak | They get along well.
+R: back-up | back up | desteklemek | Can you back me up?
+B: We've teamed up with a logistics company to offer faster delivery. | Daha hızlı teslimat sunmak için bir lojistik firmasıyla iş birliği yaptık.
+B: Marketing and sales should team up on this campaign. | Pazarlama ve satış bu kampanyada birlikte çalışmalı.
+Q: We teamed ______ with a local partner. | up
+Q: Let's team up ______ them. | with
+Q: The two companies ______ up last year. (geçmiş) | teamed
+
+@think-through|think through|iyice düşünmek, enine boyuna düşünmek|θink θruu|think through – thought through – thought through (düzensiz)|Evet: *think through the plan* / *think the plan through*; zamirle **think it through**|through
+D: Bir kararı ya da planı tüm yönleriyle, olası sonuçlarıyla birlikte dikkatlice düşünmektir. Yakın anlamlı **think over** da "üzerinde düşünmek, karar vermeden önce bir süre düşünmek" demektir.
+A: **enine boyuna düşünmek, tüm yönleriyle değerlendirmek** | Let's think through the risks before we proceed. | Devam etmeden önce riskleri enine boyuna düşünelim.
+A: **think over: (karar vermeden önce) üzerinde düşünmek** | I'll think over your offer. | Teklifin üzerinde düşüneceğim.
+N: Ayrılabilir: *think through the problem* / *think the problem through*. Zamir ortaya girer: **think it through**, **think it over**.
+S: Did you **think** it **through**? | Bunu iyice düşündün mü?
+S: The plan wasn't **thought through**. | Plan iyi düşünülmemişti.
+S: I need some time to **think** it **over**. | Üzerinde düşünmek için biraz zamana ihtiyacım var.
+S: Let's **think through** all the options. | Bütün seçenekleri enine boyuna düşünelim.
+S: She **thought** the decision **through** carefully. | Kararı dikkatlice düşündü.
+S: **Think** it **over** and call me tomorrow. | Düşün ve yarın beni ara.
+S: We need to **think through** the costs. | Maliyetleri iyice düşünmemiz gerekiyor.
+S: It's a well-**thought-through** idea. | İyi düşünülmüş bir fikir.
+M: Geçmiş zaman **thought through**: ~~thinked through~~ yok.
+M: Zamir ortaya girer: ~~think through it~~ değil, **think it through**.
+R: go-over | go over | gözden geçirmek | Let's go over it.
+R: figure-out | figure out | çözmek | I figured it out.
+R: map-out | map out | ayrıntılı planlamak | We mapped it out.
+B: Let's think through the risks before signing the contract. | Sözleşmeyi imzalamadan önce riskleri enine boyuna düşünelim.
+B: Thank you for the offer. I'll think it over and get back to you. | Teklif için teşekkürler. Üzerinde düşünüp size döneceğim.
+Q: Have you thought it ______? | through
+Q: I'll think ______ over and call you. (onu) | it
+Q: The plan wasn't ______ through. (3. hal) | thought
+
+@track-down|track down|izini bulmak, bulup çıkarmak|trek daun|track down – tracked down – tracked down|Evet: *track down the parcel* / *track the parcel down*; zamirle **track it down**|down
+D: Uzun bir araştırma ya da arama sonucunda birini ya da bir şeyi bulmaktır.
+A: **izini bulmak, bulup çıkarmak** | We need to track down the missing shipment. | Kayıp gönderinin izini bulmamız gerekiyor.
+N: Ayrılabilir: *track down the file* / *track the file down*. Zamir ortaya girer: **track it down**, **track him down**.
+S: The police **tracked down** the thief. | Polis hırsızın izini buldu.
+S: I finally **tracked down** that old photo. | Sonunda o eski fotoğrafı buldum.
+S: Can you **track down** the invoice from March? | Mart ayının faturasını bulabilir misin?
+S: It took weeks to **track** him **down**. | Onu bulmak haftalar sürdü.
+S: We're trying to **track down** the cause of the problem. | Sorunun kaynağını bulmaya çalışıyoruz.
+S: She **tracked down** her old school friends online. | Eski okul arkadaşlarını internette buldu.
+S: I'll **track** it **down** for you. | Senin için bulurum.
+S: The book is hard to **track down**. | Kitabı bulmak zor.
+M: Zamir ortaya girer: ~~track down it~~ değil, **track it down**.
+M: **track** tek başına "takip etmek" demektir: *track your order* (siparişini takip et).
+R: find-out | find out | öğrenmek | I found out the truth.
+R: look-into | look into | araştırmak | We'll look into it.
+R: turn-up | turn up | ortaya çıkmak | The file turned up.
+B: Our team tracked down the missing order and sent it today. | Ekibimiz kayıp siparişi buldu ve bugün gönderdi.
+B: Can you track down the contact details for their CEO? | Genel müdürlerinin iletişim bilgilerini bulabilir misin?
+Q: We tracked ______ the missing package. | down
+Q: It took days to track ______ down. (onu, erkek) | him
+Q: You can ______ your order online. (takip etmek) | track
+
+@turn-around|turn around|(durumu) tersine çevirmek, düzeltmek; arkasını dönmek|törn ıraund|turn around – turned around – turned around|Evet: *turn the company around*; zamirle **turn it around**|around|turnaround (toparlanma; işlem süresi)
+D: Kötü giden bir durumu, işi ya da şirketi düzeltip başarıya çevirmek ya da fiziksel olarak arkasını dönmektir. İngiliz İngilizcesinde **turn round** da denir.
+A: **(kötü durumu) tersine çevirmek, düzeltmek** | The team turned the project around after initial delays. | Ekip ilk gecikmelerden sonra projeyi düzlüğe çıkardı.
+A: **arkasını dönmek, geri dönmek** | Turn around and look at me. | Arkanı dön ve bana bak.
+N: "Düzeltmek" anlamında nesne genellikle ortaya girer: **turn the business around**, **turn it around**. "Arkasını dönmek" nesne almaz.
+S: The new CEO **turned the company around**. | Yeni genel müdür şirketi toparladı.
+S: We can still **turn** this **around**. | Bunu hâlâ tersine çevirebiliriz.
+S: She **turned around** and smiled. | Arkasını dönüp gülümsedi.
+S: It took two years to **turn** the business **around**. | İşi toparlamak iki yıl sürdü.
+S: Things **turned around** after the new manager came. | Yeni müdür gelince işler düzeldi.
+S: We had to **turn around** because of the snow. | Kar yüzünden geri dönmek zorunda kaldık.
+S: Can we **turn** our sales **around** this quarter? | Bu çeyrekte satışlarımızı toparlayabilir miyiz?
+S: The **turnaround** time is three days. | İşlem süresi üç gün.
+M: Zamir ortaya girer: ~~turn around it~~ değil, **turn it around**.
+M: İsim **turnaround** "toparlanma" ya da "işlem/teslim süresi" anlamına gelir.
+R: pull-off | pull off | (zor bir işi) başarmak | They pulled it off.
+R: take-off | take off | hızla başarılı olmak | Sales took off.
+B: The new strategy turned our sales around in six months. | Yeni strateji satışlarımızı altı ayda toparladı.
+B: Our turnaround time for orders is 48 hours. | Siparişler için işlem süremiz 48 saattir.
+Q: The new manager turned the company ______. | around
+Q: We can still turn ______ around. (onu) | it
+Q: What's the ______ time for this order? (isim) | turnaround
+
+@turn-down|turn down|reddetmek; (sesi) kısmak|törn daun|turn down – turned down – turned down|Evet: *turn down the offer* / *turn the offer down*; zamirle **turn it down**|down
+D: Bir teklifi, isteği ya da daveti reddetmek ya da sesin, ısının seviyesini düşürmektir.
+A: **reddetmek** | She turned down the job offer. | İş teklifini reddetti.
+A: **(ses, ısı) kısmak** | Can you turn down the music? | Müziğin sesini kısabilir misin?
+N: Ayrılabilir: *turn down the offer* / *turn the offer down*. Zamir ortaya girer: **turn it down**, **turn him down**.
+S: Why did you **turn down** the invitation? | Daveti neden geri çevirdin?
+S: Please **turn** the TV **down**. | Lütfen televizyonun sesini kıs.
+S: The bank **turned down** my loan application. | Banka kredi başvurumu reddetti.
+S: I can't **turn down** such a good offer. | Böyle iyi bir teklifi geri çeviremem.
+S: He asked her out, but she **turned** him **down**. | Ona çıkma teklif etti ama kız onu reddetti.
+S: Could you **turn down** the heating? | Kaloriferi kısabilir misin?
+S: Our proposal was **turned down**. | Teklifimiz reddedildi.
+S: It's too loud. **Turn** it **down**! | Çok yüksek. Sesini kıs!
+M: Zamir ortaya girer: ~~turn down it~~ değil, **turn it down**.
+M: Karşıtı **turn up** (sesi açmak): *Turn up the volume.*
+R: back-down | back down | geri adım atmak | They backed down.
+R: give-in | give in | pes etmek | She gave in.
+R: turn-up | turn up | (sesi) açmak; ortaya çıkmak | Turn up the music.
+B: Unfortunately, the client turned down our proposal. | Maalesef müşteri teklifimizi reddetti.
+B: She turned down a job at a bigger company. | Daha büyük bir şirketteki işi geri çevirdi.
+Q: He turned ______ the job offer. | down
+Q: The music is too loud. Turn ______ down! (onu) | it
+Q: Our application was ______ down. (3. hal) | turned
+
+@turn-out|turn out|… olduğu ortaya çıkmak, sonuçlanmak; katılmak|törn aut|turn out – turned out – turned out|"Sonuçlanmak" anlamında nesne almaz; ışık için ayrılabilir: *turn out the light*|out|turnout (katılım)
+D: Bir şeyin sonunda belirli bir şekilde sonuçlanması ya da beklenmedik bir gerçeğin ortaya çıkmasıdır. Bir etkinliğe katılmak ve ışığı kapatmak anlamları da vardır.
+A: **… olduğu ortaya çıkmak, sonuçlanmak** | The project turned out to be a success. | Projenin başarılı olduğu ortaya çıktı.
+A: **(etkinliğe) katılmak, gelmek** | Thousands turned out for the concert. | Konsere binlerce kişi geldi.
+A: **(ışığı) kapatmak** | Turn out the lights when you leave. | Çıkarken ışıkları kapat.
+N: "Sonuçlanmak" anlamında nesne almaz; sık kalıplar: **turn out to be**, **it turned out that …**, *turn out well*.
+S: Everything **turned out** fine in the end. | Sonunda her şey yolunda gitti.
+S: It **turned out** that he was right. | Onun haklı olduğu ortaya çıktı.
+S: The weather **turned out** to be lovely. | Hava çok güzel çıktı.
+S: How did the party **turn out**? | Parti nasıl geçti?
+S: The new employee **turned out** to be very good. | Yeni çalışanın çok iyi olduğu ortaya çıktı.
+S: A lot of people **turned out** to vote. | Çok sayıda insan oy kullanmaya geldi.
+S: It didn't **turn out** the way we planned. | Planladığımız gibi sonuçlanmadı.
+S: Voter **turnout** was very high. | Seçime katılım çok yüksekti.
+M: "… olduğu ortaya çıktı" için **turned out to be** + isim/sıfat: ~~turned out being~~ değil, **turned out to be**.
+M: **turn out** (sonuçlanmak) ile **turn up** (gelmek, ortaya çıkmak) karıştırılır.
+R: turn-up | turn up | ortaya çıkmak, gelmek | He turned up late.
+R: bring-about | bring about | yol açmak | It brought about change.
+R: pay-off | pay off | karşılığını vermek | It paid off.
+B: The campaign turned out to be our most successful ever. | Kampanyanın şimdiye kadarki en başarılı kampanyamız olduğu ortaya çıktı.
+B: It turned out that the error was in the supplier's system. | Hatanın tedarikçinin sisteminde olduğu ortaya çıktı.
+Q: The plan turned ______ well. | out
+Q: It turned out ______ be a great idea. | to
+Q: It turned out ______ she was right. | that

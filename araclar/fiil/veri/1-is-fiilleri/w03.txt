@@ -1,0 +1,170 @@
+@complain|complain|şikâyet etmek|kəmˈpleɪn|kımpleyn|complain – complained – complained|complaint: şikâyet
+D: Bir şeyden memnun olmadığını söylemek ya da resmî olarak şikâyette bulunmaktır.
+C: complain **about something** | bir şeyden şikâyet etmek | He always complains about the weather. | Hep havadan şikâyet ediyor.
+C: complain **to someone** | birine şikâyet etmek | I complained to the manager. | Müdüre şikâyet ettim.
+C: complain **about the service** | hizmetten şikâyet etmek | Several customers complained about the service. | Birkaç müşteri hizmetten şikâyet etti.
+C: complain **of a pain** | ağrıdan yakınmak | She complained of a headache. | Baş ağrısından yakındı.
+C: **constantly complain** | sürekli şikâyet etmek | He constantly complains about his job. | Sürekli işinden şikâyet ediyor.
+C: **make a complaint** | şikâyette bulunmak | I'd like to make a complaint. | Şikâyette bulunmak istiyorum.
+C: **handle a complaint** | şikâyeti ele almak | Our team handles complaints within 24 hours. | Ekibimiz şikâyetleri 24 saat içinde ele alır.
+C: **can't complain** | şikâyetçi değilim, idare eder | How's business? Can't complain. | İşler nasıl? Şikâyetçi değilim.
+M: Şikâyet edilen şey için **about**, şikâyet edilen kişi için **to** kullanılır: *complain to the manager about the noise*.
+M: İsim hali **complaint**'tir: ~~a complain~~ değil, **a complaint**.
+B: We take every complaint seriously. | Her şikâyeti ciddiye alıyoruz.
+B: The client complained about the late delivery. | Müşteri geç teslimattan şikâyet etti.
+Q: She complained ______ the noise. | about
+Q: I want to make a ______. | complaint
+Q: How are things? I can't ______. | complain
+
+@complete|complete|tamamlamak|kəmˈpliːt|kımpliit|complete – completed – completed|completion: tamamlanma; completely: tamamen
+D: Bir işi bitirmek ya da eksiksiz hale getirmektir. Sıfat olarak "tam, eksiksiz" anlamına gelir.
+C: complete **a project** | projeyi tamamlamak | We completed the project on time. | Projeyi zamanında tamamladık.
+C: complete **a form** | form doldurmak | Please complete this form. | Lütfen bu formu doldurun.
+C: complete **a course** | kursu tamamlamak | She completed a course in accounting. | Muhasebe kursunu tamamladı.
+C: complete **a task** | görevi tamamlamak | Each task must be completed by Friday. | Her görev cumaya kadar tamamlanmalı.
+C: complete **the order** | siparişi tamamlamak | Click here to complete your order. | Siparişinizi tamamlamak için buraya tıklayın.
+C: complete **a degree** | diploma almak, bölümü bitirmek | He completed his degree in 2020. | Bölümünü 2020'de bitirdi.
+C: **successfully complete** | başarıyla tamamlamak | All students successfully completed the test. | Tüm öğrenciler testi başarıyla tamamladı.
+C: **a complete waste of time** | tam bir zaman kaybı | That meeting was a complete waste of time. | O toplantı tam bir zaman kaybıydı.
+M: Form doldurmak için **complete a form** ya da **fill in a form** denir; ~~fill a form~~ eksik olur.
+B: The work will be completed by the end of the month. | İş ay sonuna kadar tamamlanacak.
+B: Please complete the attached form and return it. | Lütfen ekteki formu doldurup geri gönderin.
+Q: Please ______ the form in English. | complete
+Q: The project was completed on ______. | time
+Q: The meeting was a complete ______ of time. | waste
+
+@confirm|confirm|onaylamak, teyit etmek|kənˈfɜːm|kınförm|confirm – confirmed – confirmed|confirmation: onay, teyit
+D: Bir bilginin doğru olduğunu ya da bir planın kesinleştiğini resmî olarak bildirmektir.
+C: confirm **a booking** | rezervasyonu teyit etmek | Please confirm your booking by email. | Lütfen rezervasyonunuzu e-postayla teyit edin.
+C: confirm **an appointment** | randevuyu teyit etmek | I'm calling to confirm my appointment. | Randevumu teyit etmek için arıyorum.
+C: confirm **the date** | tarihi kesinleştirmek | Can you confirm the date of the meeting? | Toplantı tarihini teyit edebilir misiniz?
+C: confirm **an order** | siparişi onaylamak | We'll confirm your order within an hour. | Siparişinizi bir saat içinde onaylayacağız.
+C: confirm **receipt of** | alındığını teyit etmek | Please confirm receipt of this email. | Lütfen bu e-postanın size ulaştığını teyit edin.
+C: confirm **that …** | …-dığını doğrulamak | The bank confirmed that the money had arrived. | Banka paranın geldiğini doğruladı.
+C: **officially confirm** | resmî olarak doğrulamak | The company officially confirmed the news. | Şirket haberi resmî olarak doğruladı.
+C: **confirmation email** | onay e-postası | You'll receive a confirmation email. | Bir onay e-postası alacaksınız.
+M: İş e-postalarında **Could you please confirm …?** kibar ve çok yaygın bir kalıptır.
+B: Could you please confirm the delivery date? | Teslimat tarihini teyit edebilir misiniz?
+B: I can confirm that the payment was made yesterday. | Ödemenin dün yapıldığını teyit edebilirim.
+Q: I'm calling to ______ my reservation. | confirm
+Q: Please confirm ______ of the documents. | receipt
+Q: Check your inbox for a ______ email. | confirmation
+
+@consider|consider|düşünmek, göz önünde bulundurmak|kənˈsɪdə|kınsidır|consider – considered – considered|consideration: değerlendirme, düşünce; considerable: hatırı sayılır
+D: Bir şeyi karar vermeden önce dikkatle düşünmek, değerlendirmek ya da bir şeyi belli bir şekilde görmektir.
+C: consider **an offer** | teklifi değerlendirmek | We'll consider your offer carefully. | Teklifinizi dikkatle değerlendireceğiz.
+C: consider **the options** | seçenekleri değerlendirmek | Let's consider all the options. | Tüm seçenekleri değerlendirelim.
+C: consider **doing something** | bir şeyi yapmayı düşünmek | Have you considered working abroad? | Yurt dışında çalışmayı düşündün mü?
+C: **seriously consider** | ciddi ciddi düşünmek | I'm seriously considering a career change. | Kariyer değişikliğini ciddi ciddi düşünüyorum.
+C: consider **someone for a position** | birini bir pozisyon için değerlendirmek | She is being considered for the manager role. | Müdürlük pozisyonu için değerlendiriliyor.
+C: consider **the costs** | maliyetleri hesaba katmak | You need to consider the costs. | Maliyetleri hesaba katmalısın.
+C: **all things considered** | her şey göz önüne alındığında | All things considered, it was a good year. | Her şey göz önüne alındığında iyi bir yıldı.
+C: **take into consideration** | dikkate almak | We'll take your comments into consideration. | Yorumlarınızı dikkate alacağız.
+M: **consider**'dan sonra fiil -ing alır: ~~consider to move~~ değil, **consider moving**.
+B: Thank you for considering our proposal. | Teklifimizi değerlendirdiğiniz için teşekkür ederiz.
+B: We are considering opening a new office. | Yeni bir ofis açmayı düşünüyoruz.
+Q: Have you considered ______ (learn) Spanish? | learning
+Q: All things ______, it was a success. | considered
+Q: We'll take your feedback into ______. | consideration
+
+@convince|convince|ikna etmek|kənˈvɪns|kınvins|convince – convinced – convinced|convincing: ikna edici; convinced: emin, ikna olmuş
+D: Birini bir şeyin doğru olduğuna inandırmak ya da bir şeyi yapmaya razı etmektir.
+C: convince **someone to do something** | birini bir şeyi yapmaya ikna etmek | I convinced him to come with us. | Onu bizimle gelmeye ikna ettim.
+C: convince **someone of something** | birini bir şeye inandırmak | She convinced me of her plan. | Planına beni inandırdı.
+C: convince **a client** | müşteriyi ikna etmek | It wasn't easy to convince the client. | Müşteriyi ikna etmek kolay olmadı.
+C: convince **the board** | yönetim kurulunu ikna etmek | We need data to convince the board. | Yönetim kurulunu ikna etmek için veriye ihtiyacımız var.
+C: **try to convince** | ikna etmeye çalışmak | Don't try to convince me. | Beni ikna etmeye çalışma.
+C: **fully convinced** | tamamen emin | I'm not fully convinced. | Tam olarak ikna olmadım.
+C: **a convincing argument** | ikna edici bir argüman | He made a convincing argument. | İkna edici bir argüman sundu.
+C: convince **yourself** | kendini inandırmak | She convinced herself that everything was fine. | Her şeyin yolunda olduğuna kendini inandırdı.
+M: Fikrin değil, kişinin ikna edildiğini söyleriz: ~~I convinced the idea~~ değil, **I convinced him**.
+B: Our results should convince investors. | Sonuçlarımız yatırımcıları ikna etmeli.
+B: I'm convinced this is the right decision. | Bunun doğru karar olduğuna eminim.
+Q: I convinced my boss ______ give me a day off. | to
+Q: That's a very ______ argument. | convincing
+Q: I'm still not ______. | convinced
+
+@count|count|saymak|kaʊnt|kaunt|count – counted – counted|countless: sayısız; counter: tezgâh, sayaç
+D: Sayıları sırayla söylemek, bir şeyin kaç tane olduğunu bulmak ya da önemli olmak / geçerli sayılmaktır.
+C: count **to ten** | ona kadar saymak | Count to ten before you answer. | Cevap vermeden önce ona kadar say.
+C: count **the money** | parayı saymak | She counted the money twice. | Parayı iki kez saydı.
+C: count **on someone** | birine güvenmek | You can count on me. | Bana güvenebilirsin.
+C: count **the days** | günleri saymak | I'm counting the days until my holiday. | Tatilime kadar günleri sayıyorum.
+C: **every minute counts** | her dakika önemli | Hurry up, every minute counts! | Acele et, her dakika önemli!
+C: **lose count** | sayıyı şaşırmak | I've lost count of how many times he called. | Kaç kez aradığını unuttum.
+C: count **towards** | …-a dahil olmak/sayılmak | This exam counts towards your final grade. | Bu sınav final notuna sayılıyor.
+C: **That doesn't count.** | O sayılmaz. | You looked at the answer! That doesn't count. | Cevaba baktın, o sayılmaz!
+M: "Birine güvenmek, ona bel bağlamak" için **count on someone** kullanılır; ~~count to someone~~ yanlış olur.
+B: Can we count on your support? | Desteğinize güvenebilir miyiz?
+B: Every customer counts. | Her müşteri önemlidir.
+Q: You can always count ______ me. | on
+Q: Hurry! Every second ______. | counts
+Q: I've lost ______ of the emails I sent. | count
+
+@decide|decide|karar vermek|dɪˈsaɪd|disayd|decide – decided – decided|decision: karar; decisive: kararlı, belirleyici
+D: Seçenekleri düşündükten sonra birini seçmek, bir sonuca varmaktır.
+C: decide **to do something** | bir şeyi yapmaya karar vermek | We decided to open a new branch. | Yeni bir şube açmaya karar verdik.
+C: decide **on something** | bir şeyde karar kılmak | Have you decided on a date? | Bir tarihte karar kıldınız mı?
+C: decide **between** | arasında karar vermek | I can't decide between these two. | Bu ikisi arasında karar veremiyorum.
+C: decide **against** | yapmamaya karar vermek | They decided against the merger. | Birleşmeden vazgeçtiler.
+C: **make a decision** | karar vermek | We need to make a decision today. | Bugün bir karar vermemiz gerekiyor.
+C: **finally decide** | sonunda karar vermek | She finally decided to accept the offer. | Sonunda teklifi kabul etmeye karar verdi.
+C: decide **whether** | …-ıp …-mayacağına karar vermek | We haven't decided whether to go. | Gidip gitmeyeceğimize karar vermedik.
+C: **a tough decision** | zor bir karar | It was a tough decision. | Zor bir karardı.
+M: "Karar vermek" için **make a decision** denir; ~~do a decision~~ ya da ~~give a decision~~ değil.
+B: The board will decide next week. | Yönetim kurulu gelecek hafta karar verecek.
+B: We need to make a decision about the budget. | Bütçe hakkında bir karar vermemiz gerekiyor.
+Q: Have you decided ______ a name for the company? | on
+Q: We need to ______ a decision. | make
+Q: They decided ______ buying the house. | against
+
+@decrease|decrease|azalmak, azaltmak|dɪˈkriːs|dikriis|decrease – decreased – decreased|decrease: azalma (isim, vurgu başta: /ˈdiːkriːs/)
+D: Sayıca, miktarca ya da derece olarak düşmek veya düşürmektir. Grafik ve rapor dilinde çok kullanılır.
+C: decrease **in price** | fiyatı düşmek | Oil has decreased in price. | Petrolün fiyatı düştü.
+C: decrease **by 10%** | %10 azalmak | Sales decreased by 10% last month. | Satışlar geçen ay %10 azaldı.
+C: decrease **from … to …** | …-dan …-a düşmek | Costs decreased from 5,000 to 3,000. | Maliyetler 5.000'den 3.000'e düştü.
+C: decrease **the risk** | riski azaltmak | Exercise decreases the risk of heart disease. | Egzersiz kalp hastalığı riskini azaltır.
+C: **a sharp decrease** | keskin bir düşüş | There was a sharp decrease in demand. | Talepte keskin bir düşüş oldu.
+C: **gradually decrease** | yavaş yavaş azalmak | The noise gradually decreased. | Gürültü yavaş yavaş azaldı.
+C: **a decrease in** | …-da azalma | We saw a decrease in complaints. | Şikâyetlerde azalma gördük.
+C: decrease **costs** | maliyetleri düşürmek | The new system will decrease costs. | Yeni sistem maliyetleri düşürecek.
+M: Rakamlarla **by** farkı, **to** ise ulaşılan noktayı gösterir: *decreased by 5%* (5 puan azaldı) / *decreased to 5%* (%5'e düştü).
+B: Our expenses decreased by 15% this quarter. | Bu çeyrekte giderlerimiz %15 azaldı.
+B: The aim is to decrease waiting times. | Amaç bekleme sürelerini azaltmak.
+Q: Profits decreased ______ 20%. | by
+Q: There was a sharp ______ in sales. | decrease
+Q: The price decreased from 10 ______ 8 euros. | to
+
+@deliver|deliver|teslim etmek|dɪˈlɪvə|dilivır|deliver – delivered – delivered|delivery: teslimat
+D: Bir ürünü ya da mektubu adrese götürmek, söz verilen bir işi ya da sonucu ortaya koymaktır. Konuşma veya sunum yapmak anlamı da vardır.
+C: deliver **a package** | paket teslim etmek | The courier delivered the package this morning. | Kurye paketi bu sabah teslim etti.
+C: deliver **on time** | zamanında teslim etmek | We always deliver on time. | Her zaman zamanında teslim ederiz.
+C: deliver **results** | sonuç getirmek | The new manager delivered great results. | Yeni müdür harika sonuçlar getirdi.
+C: deliver **a presentation** | sunum yapmak | She delivered an excellent presentation. | Mükemmel bir sunum yaptı.
+C: deliver **a speech** | konuşma yapmak | The CEO delivered a speech at the event. | Genel müdür etkinlikte bir konuşma yaptı.
+C: deliver **on a promise** | sözünü yerine getirmek | The company didn't deliver on its promise. | Şirket sözünü yerine getirmedi.
+C: deliver **to the door** | kapıya teslim etmek | We deliver to your door for free. | Kapınıza ücretsiz teslim ediyoruz.
+C: **free delivery** | ücretsiz teslimat | Free delivery on orders over 50 euros. | 50 euro üzeri siparişlerde ücretsiz teslimat.
+M: İsim hali **delivery**'dir: *The delivery is late.* (Teslimat gecikti.)
+B: When can you deliver the goods? | Malları ne zaman teslim edebilirsiniz?
+B: We need a supplier who can deliver quality. | Kaliteyi teslim edebilecek bir tedarikçiye ihtiyacımız var.
+Q: Can you deliver the order ______ Friday? | by
+Q: The team delivered excellent ______. | results
+Q: Orders over 100 euros get free ______. | delivery
+
+@develop|develop|geliştirmek, gelişmek|dɪˈveləp|divelıp|develop – developed – developed|development: gelişme, geliştirme; developer: geliştirici; developing: gelişmekte olan
+D: Bir şeyi zamanla daha büyük, daha iyi ya da daha ileri hale getirmektir. Yeni bir ürün ya da fikir ortaya çıkarmak anlamı da vardır.
+C: develop **a product** | ürün geliştirmek | We're developing a new product. | Yeni bir ürün geliştiriyoruz.
+C: develop **skills** | becerileri geliştirmek | This course helps you develop new skills. | Bu kurs yeni beceriler geliştirmenize yardım eder.
+C: develop **a strategy** | strateji geliştirmek | We need to develop a marketing strategy. | Bir pazarlama stratejisi geliştirmemiz gerekiyor.
+C: develop **a plan** | plan geliştirmek | The team developed a five-year plan. | Ekip beş yıllık bir plan geliştirdi.
+C: develop **software** | yazılım geliştirmek | They develop software for banks. | Bankalar için yazılım geliştiriyorlar.
+C: develop **a habit** | alışkanlık edinmek | Try to develop a habit of reading. | Okuma alışkanlığı edinmeye çalış.
+C: develop **a relationship** | ilişki geliştirmek | We developed a good relationship with them. | Onlarla iyi bir ilişki geliştirdik.
+C: **fully developed** | tam gelişmiş | The idea isn't fully developed yet. | Fikir henüz tam olgunlaşmadı.
+M: Vurgu ikinci hecededir: "di-VE-lıp". "Developed country" gelişmiş ülke, "developing country" gelişmekte olan ülke demektir.
+B: We're developing a new training programme. | Yeni bir eğitim programı geliştiriyoruz.
+B: The project is still in development. | Proje hâlâ geliştirme aşamasında.
+Q: I want to ______ my English skills. | develop
+Q: They develop ______ for mobile phones. | software
+Q: The app is still in ______. | development

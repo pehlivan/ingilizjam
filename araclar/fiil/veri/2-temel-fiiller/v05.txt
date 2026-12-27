@@ -1,0 +1,162 @@
+@talk|talk|konuşmak, sohbet etmek|tɔːk|took|talk – talked – talked|talk (konuşma, sunum) · talkative (konuşkan)
+D: Biriyle sohbet etmek, karşılıklı konuşmaktır. **l** harfi okunmaz. [speak](/blog/speak/) daha resmî ya da tek taraflı konuşmalarda, **talk** ise günlük sohbette tercih edilir.
+C: talk **to / with** | biriyle konuşmak | Can I talk to you? | Seninle konuşabilir miyim?
+C: talk **about** | hakkında konuşmak | Let's talk about the weekend. | Hafta sonu hakkında konuşalım.
+C: talk **on the phone** | telefonda konuşmak | She talks on the phone for hours. | Saatlerce telefonda konuşur.
+C: talk **business** | iş konuşmak | Let's not talk business at dinner. | Yemekte iş konuşmayalım.
+C: talk **nonsense** | saçmalamak | Stop talking nonsense. | Saçmalamayı bırak.
+C: talk **too much** | çok konuşmak | He talks too much. | Çok konuşuyor.
+C: talk **it over** | etraflıca konuşmak | Let's talk it over tomorrow. | Yarın etraflıca konuşalım.
+C: talk **someone into** | birini ikna etmek | She talked me into coming. | Beni gelmeye ikna etti.
+M: Kişiyle konuşurken **to / with** gerekir: ~~talk him~~ değil, **talk to him**.
+M: Dil için **speak** kullanılır: ~~talk English~~ değil, **speak English**.
+K: [speak](/blog/speak/) dil ve resmî konuşmalar için, **talk** sohbet için: *speak English* / *talk to a friend*.
+B: Can we talk about the contract? | Sözleşme hakkında konuşabilir miyiz?
+B: I'll talk to my manager and get back to you. | Müdürümle konuşup size dönüş yapacağım.
+Q: Can I talk ______ you? | to
+Q: Let's talk ______ the plan. | about
+Q: She ______ me into coming. (geçmiş) | talked
+
+@turn|turn|dönmek, çevirmek; (bir yaşa) girmek|tɜːrn|törn|turn – turned – turned|turn (sıra, dönüş)
+D: Bir yöne dönmek ya da bir şeyi çevirmektir. Ayrıca "olmak, dönüşmek" (*turn red*) ve "bir yaşa basmak" (*turn 30*) anlamlarında kullanılır. İsim olarak "sıra" demektir: *It's your turn.*
+A: dönmek | Turn left at the bank. | Bankadan sola dön.
+A: (renk, durum) olmak | The leaves turned yellow. | Yapraklar sarardı.
+A: (yaş) girmek | She turned 30 yesterday. | Dün 30 yaşına girdi.
+C: turn **left / right** | sola / sağa dönmek | Turn right at the lights. | Işıklardan sağa dön.
+C: turn **on** | açmak (cihaz) | Turn on the light, please. | Işığı aç lütfen.
+C: turn **off** | kapatmak (cihaz) | Turn off your phone. | Telefonunu kapat.
+C: turn **around** | geri dönmek, arkasını dönmek | Turn around and look. | Arkanı dön ve bak.
+C: turn **red** | kızarmak | He turned red with anger. | Öfkeden kıpkırmızı oldu.
+C: turn **into** | -e dönüşmek | The rain turned into snow. | Yağmur kara dönüştü.
+C: turn **the page** | sayfayı çevirmek | Please turn the page. | Lütfen sayfayı çevirin.
+C: turn **down** | (sesi) kısmak; reddetmek | Turn the music down. | Müziğin sesini kıs.
+M: Cihazlar için **turn on / off**: ~~open the TV~~ yerine **turn on the TV**.
+M: Yaş için **turn + sayı**: **I turned 25** (~~I became 25 years~~ yerine).
+B: Let's turn to the next item on the agenda. | Gündemdeki bir sonraki maddeye geçelim.
+B: The company turned a profit this year. | Şirket bu yıl kâra geçti.
+Q: Turn ______ the light, please. (aç) | on
+Q: She ______ 30 last week. (geçmiş) | turned
+Q: The rain turned ______ snow. | into
+
+@start|start|başlamak, başlatmak|stɑːrt|staart|start – started – started|start (başlangıç) · starter (başlangıç yemeği)
+D: Bir eylemi ya da süreci başlatmaktır. [begin](/blog/begin/) ile aynı anlamdadır ama günlük konuşmada daha yaygındır. Makine ve araçlar için sadece **start** kullanılır.
+C: start **work** | işe başlamak | I start work at 9. | İşe 9'da başlıyorum.
+C: start **a business** | iş kurmak | She started her own business. | Kendi işini kurdu.
+C: start **the car** | arabayı çalıştırmak | The car won't start. | Araba çalışmıyor.
+C: start **again** | yeniden başlamak | Let's start again. | Yeniden başlayalım.
+C: start **a family** | çocuk sahibi olmak | They want to start a family. | Çocuk sahibi olmak istiyorlar.
+C: start **a conversation** | sohbet başlatmak | He started a conversation with me. | Benimle sohbet başlattı.
+C: start **to rain** | yağmur başlamak | It started to rain. | Yağmur başladı.
+C: start **from scratch** | sıfırdan başlamak | We had to start from scratch. | Sıfırdan başlamak zorunda kaldık.
+M: Saat için **at**, gün için **on**: **start at 9**, **start on Monday**.
+M: **start + -ing** ve **start to + fiil** ikisi de doğrudur: *start working / start to work*.
+B: When can you start? | Ne zaman işe başlayabilirsiniz?
+B: Let's start with the sales figures. | Satış rakamlarıyla başlayalım.
+Q: I ______ work at 9. | start
+Q: It ______ to rain. (geçmiş) | started
+Q: She started her own ______. (iş) | business
+
+@show|show|göstermek|ʃoʊ|şou|show – showed – shown (düzensiz)|show (gösteri, dizi)
+D: Bir şeyi birinin görmesini sağlamak, göstermek ya da öğretmektir. Araştırma ve raporlarda "ortaya koymak" anlamında da kullanılır: *The data shows…*
+A: göstermek | Show me your ticket. | Biletini göster.
+A: öğretmek, göstermek | Can you show me how to do it? | Nasıl yapıldığını gösterir misin?
+A: ortaya koymak | The study shows that sleep is important. | Araştırma uykunun önemli olduğunu gösteriyor.
+C: show **someone around** | gezdirmek | Let me show you around. | Sizi gezdireyim.
+C: show **interest** | ilgi göstermek | He showed interest in the job. | İşe ilgi gösterdi.
+C: show **the way** | yolu göstermek | Can you show me the way? | Bana yolu gösterir misin?
+C: show **respect** | saygı göstermek | Show respect to your elders. | Büyüklerine saygı göster.
+C: show **up** | gelmek, ortaya çıkmak | He didn't show up. | Gelmedi.
+C: show **off** | hava atmak | Stop showing off! | Hava atmayı bırak!
+C: show **your ID** | kimliğini göstermek | Please show your ID. | Lütfen kimliğinizi gösterin.
+C: show **results** | sonuç göstermek | The new plan is showing results. | Yeni plan sonuç vermeye başladı.
+M: Üçüncü hali **shown**'dır (bazen **showed**): ~~showen~~ denmez.
+M: **show + kişi + şey**: **Show me the photo** (~~show to me the photo~~ değil).
+B: The figures show a 10% increase. | Rakamlar %10'luk bir artışı gösteriyor.
+B: Let me show you our new product. | Size yeni ürünümüzü göstereyim.
+Q: Can you ______ me the way? | show
+Q: He didn't show ______. (gelmedi) | up
+Q: Let me show you ______. (gezdirmek) | around
+
+@hear|hear|duymak|hɪr|hiır|hear – heard – heard (düzensiz)|hearing (işitme; duruşma)
+D: Sesleri kulakla algılamaktır; kendiliğinden, istemeden olur. Dikkatle dinlemek için **listen** kullanılır. Ayrıca "haber almak" anlamına gelir: *I heard you got a new job.*
+A: duymak | Can you hear me? | Beni duyabiliyor musun?
+A: haber almak, duymak | I heard about the accident. | Kazayı duydum.
+C: hear **a noise** | ses duymak | I heard a noise outside. | Dışarıda bir ses duydum.
+C: hear **from** | -den haber almak | I haven't heard from him. | Ondan haber almadım.
+C: hear **about** | hakkında duymak | Did you hear about the new rule? | Yeni kuralı duydun mu?
+C: hear **the news** | haberi duymak | I was happy to hear the news. | Haberi duyduğuma sevindim.
+C: hear **clearly** | net duymak | I can't hear you clearly. | Seni net duyamıyorum.
+C: hear **a voice** | bir ses duymak | I heard a voice behind me. | Arkamda bir ses duydum.
+C: hear **that** | …-dığını duymak | I hear that you're moving. | Taşınacağını duydum.
+C: hear **someone out** | birini sonuna kadar dinlemek | Please hear me out. | Lütfen beni sonuna kadar dinle.
+M: Şimdiki zamanda kullanılmaz: ~~I'm hearing you~~ değil, **I can hear you**.
+M: **heard** /hɜːrd/ "hörd" okunur.
+K: **hear** (duymak) ile **listen** (dinlemek): *I heard a song. / I listen to music.*
+B: We look forward to hearing from you. | Sizden haber almayı bekliyoruz.
+B: I'm sorry to hear about the delay. | Gecikmeyi duyduğuma üzüldüm.
+Q: Can you ______ me? | hear
+Q: I haven't heard ______ him. | from
+Q: I ______ a noise last night. (geçmiş) | heard
+
+@play|play|oynamak; çalmak (müzik aleti)|pleɪ|pley|play – played – played|player (oyuncu) · play (oyun, piyes)
+D: Oyun oynamak, spor yapmak ya da bir müzik aleti çalmaktır. Ayrıca bir filmde ya da oyunda rol almak anlamına da gelir.
+A: oynamak | The kids are playing outside. | Çocuklar dışarıda oynuyor.
+A: çalmak (alet, müzik) | She plays the piano. | Piyano çalıyor.
+A: rol oynamak | He played Hamlet. | Hamlet'i oynadı.
+C: play **football** | futbol oynamak | We play football on Sundays. | Pazarları futbol oynarız.
+C: play **the guitar** | gitar çalmak | I can play the guitar. | Gitar çalabiliyorum.
+C: play **games** | oyun oynamak | He plays games all day. | Bütün gün oyun oynuyor.
+C: play **music** | müzik çalmak | Play some music! | Biraz müzik aç!
+C: play **a role** | rol oynamak | Price plays a big role. | Fiyat büyük rol oynuyor.
+C: play **safe** | riske girmemek | Let's play it safe. | Riske girmeyelim.
+C: play **cards** | kâğıt oynamak | Let's play cards. | Kâğıt oynayalım.
+C: play **a trick on** | birine oyun etmek | They played a trick on me. | Bana bir oyun ettiler.
+M: Sporlarda **the** kullanılmaz (**play football**), müzik aletlerinde kullanılır (**play the piano**).
+M: Spor için **do** değil **play**: ~~do football~~ değil, **play football**. (Ama **do yoga**, **go swimming**.)
+B: Communication plays a key role in our success. | Başarımızda iletişim kilit rol oynuyor.
+B: Let's play it safe and wait for the results. | Riske girmeyelim ve sonuçları bekleyelim.
+Q: She plays ______ piano. | the
+Q: We play ______ every weekend. (futbol) | football
+Q: Price plays a big ______. | role
+
+@run|run|koşmak; yönetmek; çalışmak|rʌn|ran|run – ran – run (düzensiz)|runner (koşucu) · running (koşu)
+D: Hızlı hareket etmek (koşmak) temel anlamıdır. Ayrıca bir işi yönetmek (*run a company*), bir makinenin ya da otobüsün çalışması ve bir şeyin akması anlamlarında kullanılır.
+A: koşmak | I run every morning. | Her sabah koşarım.
+A: yönetmek, işletmek | She runs a small café. | Küçük bir kafe işletiyor.
+A: (araç, makine) çalışmak | The buses run every 10 minutes. | Otobüsler 10 dakikada bir çalışıyor.
+C: run **a business** | iş yönetmek | He runs his own business. | Kendi işini yönetiyor.
+C: run **late** | geç kalmak, gecikmek | Sorry, I'm running late. | Kusura bakma, gecikiyorum.
+C: run **out of** | tükenmek, bitmek | We've run out of milk. | Sütümüz bitti.
+C: run **a marathon** | maraton koşmak | She ran a marathon last year. | Geçen yıl maraton koştu.
+C: run **away** | kaçmak | The dog ran away. | Köpek kaçtı.
+C: run **a test** | test yapmak | Let's run a test. | Bir test yapalım.
+C: run **in the family** | ailede olmak | Talent runs in the family. | Yetenek ailede var.
+C: run **for** | aday olmak | He's running for mayor. | Belediye başkanlığına aday.
+M: Geçmiş zamanı **ran**, üçüncü hali **run**'dır: ~~runned~~ denmez.
+M: **running** çift n ile yazılır.
+B: I'm running late; I'll be there in 10 minutes. | Gecikiyorum; 10 dakikaya oradayım.
+B: She runs the marketing department. | Pazarlama departmanını yönetiyor.
+Q: Sorry, I'm ______ late. (run, -ing) | running
+Q: We've run ______ of coffee. | out
+Q: He ______ a marathon last year. (geçmiş) | ran
+
+@move|move|hareket etmek; taşınmak|muːv|muuv|move – moved – moved|movement (hareket) · move (hamle, taşınma)
+D: Bir yerden başka bir yere hareket etmek ya da bir şeyi hareket ettirmektir. Ayrıca ev ya da şehir değiştirmek (taşınmak) ve duygusal olarak etkilemek anlamlarında kullanılır.
+A: hareket etmek, kıpırdamak | Don't move! | Kıpırdama!
+A: taşınmak | We moved to Izmir last year. | Geçen yıl İzmir'e taşındık.
+A: duygulandırmak | The film really moved me. | Film beni çok duygulandırdı.
+C: move **house** | taşınmak | We're moving house next month. | Gelecek ay taşınıyoruz.
+C: move **to** | -e taşınmak | She moved to London. | Londra'ya taşındı.
+C: move **in** | (yeni eve) yerleşmek | When are you moving in? | Ne zaman taşınıyorsun?
+C: move **out** | (evden) çıkmak | They moved out last week. | Geçen hafta evden çıktılar.
+C: move **forward** | ilerlemek | Let's move forward with the plan. | Planla ilerleyelim.
+C: move **the meeting** | toplantıyı kaydırmak | Can we move the meeting to Friday? | Toplantıyı cumaya kaydırabilir miyiz?
+C: move **on** | devam etmek, geçmek | Let's move on to the next topic. | Bir sonraki konuya geçelim.
+C: move **fast** | hızlı hareket etmek | Things are moving fast. | İşler hızlı ilerliyor.
+M: Taşınılan yer **to** ile: ~~move in Ankara~~ değil, **move to Ankara**.
+M: **move** /muːv/ "muuv" okunur, "mov" değil.
+B: Can we move the call to 3 p.m.? | Görüşmeyi saat 3'e kaydırabilir miyiz?
+B: Let's move forward with option B. | B seçeneğiyle ilerleyelim.
+Q: We ______ to Izmir in 2020. (geçmiş) | moved
+Q: Let's move ______ to the next topic. | on
+Q: Don't ______! (kıpırdama) | move

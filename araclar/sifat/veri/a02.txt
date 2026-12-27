@@ -1,0 +1,216 @@
+@astonished-at-by|astonished|at / by|hayretler içinde, çok şaşırmış|əˈstɒnɪʃt|ıstonişt|astonish: hayrete düşürmek; astonishing: hayret verici; astonishment: hayret
+K: be + astonished + at / by + isim · be + astonished + to + fiil
+D: Çok büyük bir şaşkınlık yaşamaktır; **surprised**'dan daha güçlüdür.
+P: at | Bir şeyi görüp duyunca hayret etmek | I was astonished at his rudeness. | Kabalığına hayret ettim.
+P: by | Bir şeyin etkisiyle şaşkına dönmek | She was astonished by the news. | Haber karşısında şaşkına döndü.
+S: We were astonished **at** the price. | Fiyata hayret ettik.
+S: I'm astonished **by** your progress. | Gelişimine hayret ediyorum.
+S: Everyone was astonished **at** his decision. | Herkes kararına hayret etti.
+S: She was astonished **by** how calm he was. | Ne kadar sakin olduğuna şaşkına döndü.
+S: You'll be astonished **at** what you can do. | Neler yapabileceğine hayret edeceksin.
+S: The scientists were astonished **by** the results. | Bilim insanları sonuçlar karşısında hayrete düştü.
+S: I was astonished **to** see him there. | Onu orada görünce hayret ettim.
+S: Weren't you astonished **at** the news? | Habere hayret etmedin mi?
+M: **astonished** (şaşkın) ile **astonishing** (hayret verici) karıştırılır: *The view was astonishing. I was astonished.*
+M: ~~astonished from~~ değil, **astonished at / by**.
+R: amazed-at-by | amazed at / by | -e hayran kalmış | I was amazed at the view.
+R: surprised-at-by | surprised at / by | -e şaşırmış | We were surprised by the result.
+R: shocked-by | shocked by | -den şok olmuş | She was shocked by the news.
+B: The board was astonished at the size of the loss. | Yönetim kurulu zararın büyüklüğüne hayret etti.
+B: We were astonished by the positive response to the campaign. | Kampanyaya gelen olumlu tepki karşısında şaşkına döndük.
+Q: I was astonished ______ his answer. | at
+Q: The results were ______ (astonish). | astonishing
+Q: She was astonished ______ see him. | to
+
+@attached-to|attached|to|bağlı, düşkün; ekli|əˈtætʃt|ıteçt|attach: eklemek, iliştirmek; attachment: bağlılık, ek (e-posta)
+K: be / get + attached + to + isim
+D: Birine ya da bir şeye duygusal olarak bağlanmaktır. Fiziksel olarak "bir şeye takılı, ekli" anlamına da gelir.
+S: I'm very attached **to** my grandmother. | Büyükanneme çok bağlıyım.
+S: Children get attached **to** their toys. | Çocuklar oyuncaklarına bağlanır.
+S: Don't get too attached **to** this house. | Bu eve çok bağlanma.
+S: She's attached **to** her old car. | Eski arabasına bağlı.
+S: The label is attached **to** the box. | Etiket kutuya takılı.
+S: He became attached **to** the dog. | Köpeğe bağlandı.
+S: Are you attached **to** this city? | Bu şehre bağlı mısın?
+S: Please find the document attached **to** this email. | Belge bu e-postaya eklidir.
+M: ~~attached with~~ değil, **attached to**.
+M: E-postada **Please find attached the report** ya da **The report is attached** kalıpları kullanılır.
+R: fond-of | fond of | -e düşkün | She's fond of her cat.
+R: connected-to | connected to | -e bağlı | The printer is connected to the laptop.
+B: Please find the invoice attached. | Fatura ektedir.
+B: There are no conditions attached to the offer. | Teklife bağlı herhangi bir şart yok.
+Q: She is very attached ______ her family. | to
+Q: Please find the file ______ to this email. | attached
+Q: Don't get too ______ to things. | attached
+
+@aware-of|aware|of|farkında, haberdar|əˈweə|ıweır|awareness: farkındalık; unaware: habersiz
+K: be + aware + of + isim / -ing · be + aware + that + cümle
+D: Bir şeyin farkında olmak, bir şeyi bilmektir.
+S: Are you aware **of** the risks? | Risklerin farkında mısın?
+S: I'm aware **of** the problem. | Sorunun farkındayım.
+S: She wasn't aware **of** the change. | Değişiklikten haberi yoktu.
+S: We're fully aware **of** the situation. | Durumun tamamen farkındayız.
+S: He's not aware **of** what he's doing. | Ne yaptığının farkında değil.
+S: As far as I'm aware, the meeting is at ten. | Bildiğim kadarıyla toplantı saat onda.
+S: Be aware **of** pickpockets in the city centre. | Şehir merkezinde yankesicilere dikkat edin.
+S: I wasn't aware **that** you were here. | Burada olduğunun farkında değildim.
+M: ~~aware about~~ yaygındır ama doğru ve standart olan **aware of**'dur.
+M: Cümle gelirse **of** kullanılmaz: ~~aware of that he left~~ değil, **aware that he left**.
+R: conscious-of | conscious of | -in bilincinde | She's conscious of her weight.
+R: - | familiar with | -e aşina | Are you familiar with this software?
+B: Please be aware of the new security rules. | Lütfen yeni güvenlik kurallarına dikkat edin.
+B: We are aware of the issue and are working on a solution. | Sorunun farkındayız ve bir çözüm üzerinde çalışıyoruz.
+Q: Are you aware ______ the new rules? | of
+Q: I wasn't aware ______ he was ill. | that
+Q: As far as I'm ______, nothing has changed. | aware
+
+@bad-at|bad|at|kötü, beceriksiz|bæd|bed|badly: kötü şekilde; worse: daha kötü; worst: en kötü
+K: be + bad + at + isim / -ing
+D: Bir konuda ya da işte becerisiz, kötü olmaktır. Karşıtı **good at**'tir.
+S: I'm bad **at** maths. | Matematikte kötüyüm.
+S: He's really bad **at** remembering names. | İsimleri hatırlamakta gerçekten kötü.
+S: She's not bad **at** tennis. | Teniste fena değil.
+S: I'm terrible **at** cooking. | Yemek yapmakta berbatım.
+S: Are you bad **at** saying no? | Hayır demekte zorlanır mısın?
+S: We're bad **at** planning ahead. | Önceden plan yapmakta kötüyüz.
+S: He was bad **at** sports as a child. | Çocukken sporda kötüydü.
+S: Why am I so bad **at** this? | Bu konuda neden bu kadar kötüyüm?
+M: ~~bad in maths~~ değil, **bad at maths**.
+M: Edattan sonra fiil **-ing** alır: *bad at swimming* (~~bad at swim~~ değil).
+M: Sağlık için **bad for** kullanılır: *Sugar is bad for you.*
+R: im-good-at | good at | -de iyi | I'm good at languages.
+R: terrible-at | terrible at | -de berbat | He's terrible at singing.
+R: slow-at | slow at | -de yavaş | She's slow at reading.
+B: I'm bad at managing my time, so I use a planner. | Zamanımı yönetmekte kötüyüm, bu yüzden ajanda kullanıyorum.
+B: Many companies are bad at listening to their customers. | Birçok şirket müşterilerini dinlemekte başarısız.
+Q: I'm bad ______ remembering birthdays. | at
+Q: She's bad at ______ (swim). | swimming
+Q: Too much coffee is bad ______ you. | for
+
+@based-on|based|on|-e dayanan, -den uyarlanan; -de bulunan|beɪst|beyst|base: temel, merkez; basic: temel; basis: esas
+K: be + based + on + isim · be + based + in + yer
+D: Bir şeyin başka bir şeye dayanması ya da ondan uyarlanmasıdır. Bir şirketin ya da kişinin merkezinin bir yerde olması için **based in** kullanılır.
+S: The film is based **on** a true story. | Film gerçek bir hikâyeye dayanıyor.
+S: Our prices are based **on** quality. | Fiyatlarımız kaliteye dayanıyor.
+S: The decision was based **on** facts. | Karar gerçeklere dayanıyordu.
+S: What is your opinion based **on**? | Görüşün neye dayanıyor?
+S: The game is based **on** a famous book. | Oyun ünlü bir kitaptan uyarlandı.
+S: Salaries are based **on** experience. | Maaşlar deneyime göre belirlenir.
+S: The company is based **in** London. | Şirketin merkezi Londra'da.
+S: This recipe is based **on** my grandmother's. | Bu tarif büyükannemin tarifine dayanıyor.
+M: ~~based in a true story~~ değil, **based on a true story**. Yer için ise **based in**: *based in Istanbul*.
+M: ~~basing on~~ yerine **based on** kullanın: *Based on the data, ...*
+R: derived-from | derived from | -den türetilmiş | The word is derived from Latin.
+R: related-to | related to | ile ilgili | Is this related to the budget?
+B: Based on the latest figures, sales are up 10%. | Son rakamlara göre satışlar %10 arttı.
+B: We are a small design studio based in Izmir. | İzmir merkezli küçük bir tasarım stüdyosuyuz.
+Q: The movie is based ______ a novel. | on
+Q: Our company is based ______ Ankara. | in
+Q: ______ on the report, we need more staff. | Based
+
+@beneficial-to|beneficial|to|yararlı, faydalı|ˌbenɪˈfɪʃl|benifişıl|benefit: fayda, yarar; benefit from: -den faydalanmak
+K: be + beneficial + to / for + isim
+D: Birine ya da bir şeye yararlı olmaktır. **to** ve **for** ikisi de kullanılır; **to** daha resmidir.
+S: Exercise is beneficial **to** your health. | Egzersiz sağlığına yararlıdır.
+S: The new law will be beneficial **to** small businesses. | Yeni yasa küçük işletmelere faydalı olacak.
+S: Fresh air is beneficial **to** children. | Temiz hava çocuklara iyi gelir.
+S: This deal is beneficial **to** both sides. | Bu anlaşma iki taraf için de faydalı.
+S: Is coffee beneficial **to** your brain? | Kahve beyne faydalı mı?
+S: Learning a language is beneficial **for** your career. | Dil öğrenmek kariyerin için faydalıdır.
+S: The changes weren't beneficial **to** everyone. | Değişiklikler herkese yaramadı.
+S: Sleep is highly beneficial **to** memory. | Uyku hafızaya çok faydalıdır.
+M: ~~beneficial on~~ değil, **beneficial to / for**.
+M: Fiil kalıbı: **benefit from** something (-den faydalanmak): *You'll benefit from this course.*
+R: - | good for | -e iyi gelen | Walking is good for you.
+R: suitable-for | suitable for | -e uygun | This job is suitable for beginners.
+B: This partnership will be beneficial to both companies. | Bu ortaklık iki şirket için de faydalı olacak.
+B: Flexible working hours are beneficial to productivity. | Esnek çalışma saatleri verimliliğe katkı sağlar.
+Q: Vegetables are beneficial ______ your health. | to
+Q: You'll ______ from this training. (fiil) | benefit
+Q: This agreement is ______ to both of us. | beneficial
+
+@bored-with|bored|with|sıkılmış|bɔːd|bood|boring: sıkıcı; boredom: can sıkıntısı; bore: sıkmak
+K: be / get + bored + with / of + isim / -ing
+D: Bir şeyden sıkılmaktır. **with** ve **of** ikisi de doğrudur; günlük dilde **bored of** da çok yaygındır.
+S: I'm bored **with** this game. | Bu oyundan sıkıldım.
+S: She got bored **with** her job. | İşinden sıkıldı.
+S: Aren't you bored **with** the same food? | Aynı yemekten sıkılmadın mı?
+S: The kids are bored **with** staying at home. | Çocuklar evde kalmaktan sıkıldı.
+S: He never gets bored **with** football. | Futboldan hiç sıkılmaz.
+S: I'm bored **of** waiting. | Beklemekten sıkıldım.
+S: We were bored **with** the film after ten minutes. | On dakika sonra filmden sıkıldık.
+S: Are you bored **with** me? | Benden sıkıldın mı?
+M: **bored** (sıkılmış) ile **boring** (sıkıcı) karıştırılır: *I'm bored* (Canım sıkılıyor), *I'm boring* (Ben sıkıcı biriyim)!
+M: ~~bored from~~ değil, **bored with / of**.
+R: fed-up-with | fed up with | -den bıkmış | I'm fed up with this weather.
+R: tired-of | tired of | -den yorulmuş, bıkmış | I'm tired of his excuses.
+R: sick-of | sick of | -den usanmış | We're sick of waiting.
+B: Customers get bored with long presentations. | Müşteriler uzun sunumlardan sıkılır.
+B: If staff get bored with routine tasks, productivity drops. | Çalışanlar rutin işlerden sıkılırsa verimlilik düşer.
+Q: I'm bored ______ this TV show. | with
+Q: The lesson was really ______ (bore). | boring
+Q: He's bored ______ waiting. | of
+
+@brilliant-at|brilliant|at|çok iyi, harika|ˈbrɪliənt|briliınt|brilliance: parlaklık, deha; brilliantly: harika bir şekilde
+K: be + brilliant + at + isim / -ing
+D: Bir konuda çok iyi, çok yetenekli olmaktır. İngiliz İngilizcesinde "harika!" anlamında ünlem olarak da kullanılır: *Brilliant!*
+S: She's brilliant **at** maths. | Matematikte çok iyi.
+S: He's brilliant **at** solving problems. | Sorun çözmekte harika.
+S: My sister is brilliant **at** drawing. | Kız kardeşim çizimde çok iyi.
+S: You're brilliant **at** this! | Bu işte harikasın!
+S: They're brilliant **at** making people laugh. | İnsanları güldürmekte harikalar.
+S: I'm not brilliant **at** sport, but I enjoy it. | Sporda çok iyi değilim ama keyif alıyorum.
+S: Is she brilliant **at** languages? | Dillerde çok iyi mi?
+S: He was brilliant **at** chess as a child. | Çocukken satrançta çok iyiydi.
+M: ~~brilliant in maths~~ değil, **brilliant at maths**.
+M: Edattan sonra fiil **-ing** alır: *brilliant at cooking*.
+R: im-good-at | good at | -de iyi | He's good at tennis.
+R: excellent-at | excellent at | -de mükemmel | She's excellent at public speaking.
+R: talented-at | talented at | -de yetenekli | He's talented at music.
+B: Our designer is brilliant at understanding what clients want. | Tasarımcımız müşterilerin ne istediğini anlamakta harika.
+B: She's brilliant at negotiating good deals. | İyi anlaşmalar yapmakta harika.
+Q: He's brilliant ______ football. | at
+Q: She's brilliant at ______ (write) stories. | writing
+Q: You finished early? ______! | Brilliant
+
+@busy-with|busy|with|meşgul, yoğun|ˈbɪzi|bizi|business: iş, şirket; busily: telaşla
+K: be + busy + with + isim · be + busy + -ing
+D: Bir işle uğraşmak, meşgul olmaktır. İsimle **busy with**, fiille doğrudan **busy + -ing** kullanılır.
+S: I'm busy **with** a project right now. | Şu an bir projeyle meşgulüm.
+S: She's busy **with** the kids. | Çocuklarla meşgul.
+S: He was busy **with** his homework all evening. | Bütün akşam ödeviyle meşguldü.
+S: Are you busy **with** something? | Bir şeyle meşgul müsün?
+S: We're busy **with** the new office. | Yeni ofisle uğraşıyoruz.
+S: They've been busy **with** customers all day. | Bütün gün müşterilerle meşguldüler.
+S: Sorry, I'm busy **with** a call. | Kusura bakma, bir görüşmedeyim.
+S: The team is busy preparing the report. | Ekip raporu hazırlamakla meşgul.
+M: Fiil gelirse **with** kullanılmaz: ~~busy with preparing~~ değil, **busy preparing**.
+M: ~~busy about~~ yerine **busy with** deyin.
+R: i-was-busy | I was busy + -ing | -mekle meşguldüm | I was busy cooking.
+R: - | occupied with | ile meşgul | He's occupied with paperwork.
+B: The whole team is busy with year-end reports. | Bütün ekip yıl sonu raporlarıyla meşgul.
+B: I'm busy with a client at the moment. Can I call you back? | Şu an bir müşteriyle ilgileniyorum. Sizi geri arayabilir miyim?
+Q: She's busy ______ her studies. | with
+Q: I'm busy ______ (write) an email. | writing
+Q: Are you ______ with something right now? | busy
+
+@capable-of|capable|of|yapabilecek, kapasitesi olan|ˈkeɪpəbl|keypıbıl|capability: yetenek, kapasite; capacity: kapasite; incapable: aciz
+K: be + capable + of + isim / -ing
+D: Bir şeyi yapabilecek yetenekte ya da kapasitede olmaktır. **capable** + **to** değil, **of + -ing** gelir.
+S: She's capable **of** doing this job. | Bu işi yapabilecek kapasitede.
+S: I know you're capable **of** more. | Daha fazlasını yapabileceğini biliyorum.
+S: He's not capable **of** lying. | Yalan söyleyemez.
+S: This car is capable **of** reaching 250 km/h. | Bu araba saatte 250 km'ye ulaşabilir.
+S: Are you capable **of** working under pressure? | Baskı altında çalışabilir misin?
+S: They're capable **of** anything. | Her şeyi yapabilirler.
+S: The machine is capable **of** printing 100 pages a minute. | Makine dakikada 100 sayfa basabilir.
+S: I didn't think he was capable **of** such kindness. | Böyle bir nezakete sahip olabileceğini düşünmemiştim.
+M: ~~capable to do~~ değil, **capable of doing**. (Ama **able to do** doğrudur.)
+M: ~~capable for~~ değil, **capable of**.
+R: - | able to | -ebilmek | She's able to speak three languages.
+R: qualified-for | qualified for | -e uygun nitelikte | He's qualified for the job.
+B: Our new system is capable of handling twice as many orders. | Yeni sistemimiz iki kat sipariş işleyebilir.
+B: We need someone capable of leading a team. | Bir ekibi yönetebilecek birine ihtiyacımız var.
+Q: She's capable ______ running the company. | of
+Q: He's capable of ______ (solve) the problem. | solving
+Q: I'm not ______ of lying to you. | capable

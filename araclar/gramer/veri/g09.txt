@@ -1,0 +1,369 @@
+@@ 35|adjectives-order|Sıfatlar ve sıfat sırası|İngilizcede sıfatlar ve sıfat sırası (adjectives) konu anlatımı|İngilizce sıfatlar nasıl kullanılır? Sıfatın yeri, be ve duyu fiilleriyle sıfat, birden fazla sıfatın sırası (opinion, size, age, colour...), hatalar ve alıştırma.
+Sıfatlar isimleri niteler: *a **big** house, a **beautiful** day*. İngilizcede sıfatlar Türkçede olduğu gibi ismin önüne gelir ve **değişmez**: tekil, çoğul, eril, dişil fark etmez. Kavanoz'da edatlarıyla birlikte 110 sıfat yazısı da var (örneğin [afraid of](/blog/afraid-of/)); bu ders kurallara odaklanıyor.
+
+> **Kısaca:** Sıfat isimden **önce** gelir (*a red car*) ya da **be** ve duyu fiillerinden **sonra** gelir (*The car is red. It looks nice.*). Sıfatlar çoğul olmaz: ~~reds cars~~. Birden fazla sıfatın belli bir sırası vardır.
+
+## Sıfatın yeri
+
+- **İsimden önce:** *a **new** phone*, *an **interesting** book*
+- **be'den sonra:** *The phone is **new**.*
+- **Duyu ve durum fiillerinden sonra:** look, seem, feel, sound, smell, taste, get, become
+  - *You **look tired**.* (Yorgun görünüyorsun.)
+  - *That **sounds great**!* (Harika görünüyor!)
+  - *It's **getting cold**.* (Hava soğuyor.)
+
+> **Dikkat:** Bu fiillerden sonra zarf değil **sıfat** gelir: ~~You look tiredly~~ → **You look tired**. ~~It smells well~~ → **It smells good**.
+
+## Sıfatlar değişmez
+
+- ~~bigs houses~~ → **big houses**
+- ~~a news good~~ → **good news**
+
+## Birden fazla sıfat: doğru sıra
+
+Ana dili İngilizce olanlar bu sırayı farkında olmadan kullanır. Yanlış sıra kulağa garip gelir.
+
+| Sıra | Tür | Örnek |
+|---|---|---|
+| 1 | Görüş (opinion) | beautiful, nice, ugly |
+| 2 | Boyut (size) | big, small, tall |
+| 3 | Yaş (age) | old, new, young |
+| 4 | Şekil (shape) | round, square |
+| 5 | Renk (colour) | red, blue, black |
+| 6 | Köken (origin) | Turkish, Italian |
+| 7 | Malzeme (material) | wooden, leather, cotton |
+| 8 | Amaç (purpose) | sleeping (bag), running (shoes) |
+
+- a **beautiful old Turkish** carpet (güzel eski bir Türk halısı)
+- a **small black leather** bag (küçük siyah deri bir çanta)
+- **nice new running** shoes (güzel yeni koşu ayakkabıları)
+
+> **İpucu:** Ezberlemek için kısaltma: **OSASCOMP** (Opinion, Size, Age, Shape, Colour, Origin, Material, Purpose). Pratikte bir isimden önce iki-üç sıfattan fazlası nadiren kullanılır.
+
+## İsim + edat kalıplı sıfatlar
+
+Birçok sıfat belli bir edatla kullanılır: *afraid **of***, *good **at***, *interested **in***, *responsible **for***. Bunları Kavanoz'daki sıfat yazılarında edatlarıyla birlikte bulabilirsiniz.
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~a car red~~ → **a red car**.
+- ~~a leather black small bag~~ → **a small black leather bag**.
+- ~~I feel myself good~~ → **I feel good**.
+- ~~It tastes well~~ → **It tastes good**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. You look **tired**. (Yorgun görünüyorsun.)
+2. You look **great**. (Harika görünüyorsun.)
+3. It sounds **interesting**. (İlginç görünüyor.)
+4. It smells **delicious**. (Nefis kokuyor.)
+5. I feel **better**. (Daha iyi hissediyorum.)
+6. It's getting **late**. (Geç oluyor.)
+7. She bought a **lovely red** dress. (Hoş, kırmızı bir elbise aldı.)
+8. We have a **big new** office. (Büyük, yeni bir ofisimiz var.)
+
+## İş İngilizcesinde
+
+- That **sounds reasonable**. (Mantıklı görünüyor.)
+- We offer **high-quality Turkish cotton** products. (Yüksek kaliteli Türk pamuğu ürünler sunuyoruz.)
+- The results look **promising**. (Sonuçlar umut verici görünüyor.)
+Q: You look ______. (happy / happily) | happy
+Q: She has ______ hair. (black long) | long black
+Q: This soup tastes ______. (good / well) | good
+Q: I bought a ______ table. (wooden, round, small) | small round wooden
+Q: That sounds ______! (great / greatly) | great
+L: comparative-superlative | Karşılaştırma ve üstünlük
+L: ed-ing-adjectives | -ed mi, -ing mi?
+L: afraid-of | afraid of: edatlı sıfat örneği
+
+@@ 36|comparative-superlative|Karşılaştırma ve üstünlük: -er, -est, more, most|Comparative ve superlative: İngilizcede karşılaştırma ve üstünlük sıfatları|Comparative ve superlative nasıl yapılır? -er / -est, more / most kuralları, düzensiz sıfatlar (good, bad, far), than, as ... as, the ... the, hatalar ve alıştırma.
+İki şeyi karşılaştırmak için **comparative** (daha), bir grubun en üstününü söylemek için **superlative** (en) kullanılır. Türkçede *daha* ve *en* kelimeleri yeterli; İngilizcede ise sıfatın uzunluğuna göre farklı kurallar vardır.
+
+> **Kısaca:** Kısa sıfatlar **-er / the -est** alır (cheap → cheaper → the cheapest). Uzun sıfatlar **more / the most** alır (expensive → more expensive → the most expensive). Karşılaştırmada **than** kullanılır.
+
+## Kurallar tablosu
+
+| Sıfat | Comparative | Superlative |
+|---|---|---|
+| Tek heceli: **+er / +est** | cheap → **cheaper** | **the cheapest** |
+| -e ile bitenler: **+r / +st** | nice → **nicer** | **the nicest** |
+| Sesli + sessiz: son harf ikilenir | big → **bigger**, hot → **hotter** | **the biggest** |
+| -y ile bitenler: **-ier / -iest** | easy → **easier**, happy → **happier** | **the easiest** |
+| İki ve daha fazla heceli: **more / most** | expensive → **more expensive** | **the most expensive** |
+
+## Düzensiz sıfatlar
+
+| Sıfat | Comparative | Superlative |
+|---|---|---|
+| good | **better** | **the best** |
+| bad | **worse** | **the worst** |
+| far | **farther / further** | **the farthest / furthest** |
+| many / much | **more** | **the most** |
+| little | **less** | **the least** |
+
+## Cümle kalıpları
+
+- **than** ile: *My car is **older than** yours.* (Arabam seninkinden eski.)
+- **the ... in / of** ile: *It's **the tallest** building **in** the city.* (Şehirdeki en yüksek bina.)
+- **as ... as** (eşitlik): *She's **as tall as** her mother.* (Annesi kadar uzun.) / *It's **not as cheap as** I thought.* (Düşündüğüm kadar ucuz değil.)
+- **much / a lot / a bit** + comparative: *much **better***, *a bit **cheaper***
+- **the ... the ...**: ***The sooner, the better**.* (Ne kadar erken o kadar iyi.)
+- **gittikçe**: *It's getting **colder and colder**.* / ***more and more** expensive*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~more cheaper~~ → **cheaper**. İkisi birden kullanılmaz.
+- ~~gooder~~ → **better**. ~~the most good~~ → **the best**.
+- ~~bigger from me~~ → **bigger than me**.
+- ~~the most beautiful of the world~~ → **in the world**.
+- ~~more easy~~ → **easier**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. This one is **cheaper**. (Bu daha ucuz.)
+2. This one is **better**. (Bu daha iyi.)
+3. This one is **more comfortable**. (Bu daha rahat.)
+4. This is **the best** option. (Bu en iyi seçenek.)
+5. This is **the most popular** model. (Bu en popüler model.)
+6. It's **not as good as** the old one. (Eskisi kadar iyi değil.)
+7. It's **much faster than** before. (Eskisinden çok daha hızlı.)
+8. **The more** you practise, **the better** you get. (Ne kadar çok pratik yaparsan o kadar iyi olursun.)
+
+## İş İngilizcesinde
+
+- Our new model is **lighter and more efficient**. (Yeni modelimiz daha hafif ve daha verimli.)
+- This was **our best** year **ever**. (Bu şimdiye kadarki en iyi yılımızdı.)
+- Costs were **higher than** expected. (Maliyetler beklenenden yüksekti.)
+Q: My brother is ______ than me. (old) | older
+Q: This is the ______ film I've ever seen. (bad) | worst
+Q: Today is ______ than yesterday. (hot) | hotter
+Q: It's the most ______ city in Turkey. (crowded) | crowded
+Q: She's as tall ______ her father. | as
+Q: English is ______ than Chinese. (easy) | easier
+L: adjectives-order | Sıfatlar ve sıfat sırası
+L: better-late-than-never | Better late than never: içinde "better" geçen deyim
+
+@@ 37|ed-ing-adjectives|-ed mi, -ing mi? (bored / boring)|-ed ve -ing ile biten sıfatlar: bored mı, boring mi?|Bored ve boring farkı nedir? -ed ve -ing ile biten sıfatlar: interested / interesting, tired / tiring, excited / exciting gibi çiftler, Türklerin sık yaptığı hata ve alıştırma.
+**I'm boring** ile **I'm bored** arasında büyük fark vardır: biri "Ben sıkıcıyım", diğeri "Sıkıldım" demektir. Bu, Türklerin en sık yaptığı ve en komik sonuçlar doğuran hatalardan biridir.
+
+> **Kısaca:** **-ed** sıfatlar kişinin **hissettiği** duyguyu anlatır (*I'm bored* = sıkıldım). **-ing** sıfatlar o duyguya **sebep olan** şeyi anlatır (*The film is boring* = film sıkıcı).
+
+## Mantık
+
+- The film is **boring**. → Film sıkıyor (sebep).
+- I'm **bored**. → Ben sıkılıyorum (sonuç, duygu).
+
+## Sık kullanılan çiftler
+
+| -ed (hissettiğim) | -ing (sebep olan) |
+|---|---|
+| bored (sıkılmış) | boring (sıkıcı) |
+| interested (ilgili) | interesting (ilginç) |
+| tired (yorgun) | tiring (yorucu) |
+| excited (heyecanlı) | exciting (heyecan verici) |
+| surprised (şaşırmış) | surprising (şaşırtıcı) |
+| confused (kafası karışmış) | confusing (kafa karıştırıcı) |
+| disappointed (hayal kırıklığına uğramış) | disappointing (hayal kırıklığı yaratan) |
+| embarrassed (utanmış) | embarrassing (utandırıcı) |
+| relaxed (rahatlamış) | relaxing (rahatlatıcı) |
+| worried (endişeli) | worrying (endişe verici) |
+| annoyed (sinirlenmiş) | annoying (sinir bozucu) |
+| amazed (hayran kalmış) | amazing (muhteşem) |
+| frightened (korkmuş) | frightening (korkutucu) |
+| satisfied (memnun) | satisfying (tatmin edici) |
+
+## Kişiler için -ing
+
+Kişi için **-ing** sıfat kullanırsak, o kişinin başkalarında bu duyguyu yarattığını söyleriz:
+
+- He's **boring**. (O sıkıcı biri.)
+- She's **interesting**. (O ilginç biri.)
+- My boss is **annoying**. (Patronum sinir bozucu.)
+
+## Edatlarla -ed sıfatlar
+
+- **interested in**: I'm interested **in** art.
+- **bored with / of**: I'm bored **with** this job.
+- **excited about**: We're excited **about** the trip.
+- **worried about**: I'm worried **about** the exam.
+- **surprised at / by**: I was surprised **by** the news.
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I'm boring~~ (sıkıldım demek isterken) → **I'm bored**.
+- ~~I'm very interesting in history~~ → **I'm very interested in history**.
+- ~~The trip was very tired~~ → **The trip was very tiring**.
+- ~~I'm exciting!~~ → **I'm excited!**
+- ~~I'm confusing~~ → **I'm confused**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I'm **bored**. (Sıkıldım.)
+2. I'm **tired**. (Yorgunum.)
+3. I'm **excited**. (Heyecanlıyım.)
+4. I'm **confused**. (Kafam karıştı.)
+5. The lesson was **boring**. (Ders sıkıcıydı.)
+6. The trip was **tiring**. (Yolculuk yorucuydu.)
+7. The news is **surprising**. (Haber şaşırtıcı.)
+8. That's **amazing**! (Bu muhteşem!)
+
+## İş İngilizcesinde
+
+- We're **excited** to announce our new product. (Yeni ürünümüzü duyurmaktan heyecan duyuyoruz.)
+- The results were **disappointing**. (Sonuçlar hayal kırıklığı yarattı.)
+- Customers are **satisfied** with the service. (Müşteriler hizmetten memnun.)
+Q: This book is really ______. (interest) | interesting
+Q: I'm ______ in learning Japanese. (interest) | interested
+Q: The match was so ______! (excite) | exciting
+Q: I was ______ by his answer. (surprise) | surprised
+Q: After the long trip, we were very ______. (tire) | tired
+L: adjectives-order | Sıfatlar ve sıfat sırası
+L: excited-about | excited about
+L: bored-with | bored with
+L: keen-on | keen on: "-e hevesli"
+
+@@ 38|adverbs|Zarflar ve sıklık zarfları|Zarflar (adverbs) konu anlatımı: -ly zarfları, sıklık zarfları ve zarfların yeri|İngilizcede zarf nedir? Sıfattan -ly ile zarf yapma, düzensiz zarflar (good–well, fast, hard), sıklık zarfları (always, never), zarfın cümledeki yeri ve alıştırma.
+Zarflar fiili, sıfatı ya da başka bir zarfı niteler: **nasıl, ne zaman, ne sıklıkla, ne kadar**. Türkçede genelde *-ca / -ce* ya da *-arak* ile karşılanır: *yavaş**ça***, *dikkatli**ce***.
+
+> **Kısaca:** Çoğu zarf sıfata **-ly** eklenerek yapılır (slow → slowly). Sıfat ismi, zarf fiili niteler: *a **careful** driver* / *He drives **carefully**.* Sıklık zarfları fiilden önce, be'den sonra gelir.
+
+## Sıfattan zarf yapma
+
+| Kural | Örnek |
+|---|---|
+| Çoğu sıfat **+ly** | quick → quickly, careful → carefully, slow → slowly |
+| -y → **-ily** | easy → easily, happy → happily |
+| -le → **-ly** | gentle → gently, simple → simply |
+| -ic → **-ically** | basic → basically, automatic → automatically |
+
+## Düzensiz zarflar
+
+| Sıfat | Zarf | Dikkat |
+|---|---|---|
+| good | **well** | She speaks English **well**. ~~good~~ |
+| fast | **fast** | He drives **fast**. ~~fastly~~ |
+| hard | **hard** | I work **hard**. (*hardly* = neredeyse hiç!) |
+| late | **late** | I got up **late**. (*lately* = son zamanlarda) |
+| early | **early** | We arrived **early**. |
+
+## Sıfat mı, zarf mı?
+
+- She is a **good** singer. (İsmi niteliyor → sıfat)
+- She sings **well**. (Fiili niteliyor → zarf)
+- It's **really** expensive. (Sıfatı niteliyor → zarf)
+
+## Sıklık zarfları
+
+| %100 | | | | | %0 |
+|---|---|---|---|---|---|
+| always | usually | often | sometimes | rarely / seldom | never |
+
+**Yeri:** Ana fiilden **önce**, **be**'den ve yardımcı fiilden **sonra**:
+
+- I **always** drink tea. (Hep çay içerim.)
+- She is **never** late. (Asla geç kalmaz.)
+- I have **often** thought about it. (Bunu sık sık düşündüm.)
+
+**sometimes** cümle başına da gelebilir: ***Sometimes** I work from home.*
+
+## Derece zarfları
+
+**very, really, quite, too, extremely, a bit**: *very good, quite expensive, a bit tired*.
+
+## Zarfların sırası
+
+Birden fazla zarf varsa genelde: **nasıl → nerede → ne zaman**. *She sang **beautifully at the concert last night**.*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~She speaks English very good~~ → **very well**.
+- ~~I always am late~~ → **I am always late**.
+- ~~I go always~~ → **I always go**.
+- ~~He works hardly~~ (çok çalışır demek isterken) → **He works hard**. *hardly* = neredeyse hiç.
+- ~~Drive careful~~ → **Drive carefully**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. Please speak **slowly**. (Lütfen yavaş konuşun.)
+2. Please drive **carefully**. (Lütfen dikkatli sür.)
+3. She speaks English **fluently**. (İngilizceyi akıcı konuşuyor.)
+4. I **usually** walk to work. (Genelde işe yürüyerek giderim.)
+5. I **never** eat breakfast. (Hiç kahvaltı yapmam.)
+6. He **rarely** complains. (Nadiren şikâyet eder.)
+7. I **hardly** slept last night. (Dün gece neredeyse hiç uyumadım.)
+8. You did it **really well**! (Gerçekten çok iyi yaptın!)
+
+## İş İngilizcesinde
+
+- We **usually** reply within 24 hours. (Genellikle 24 saat içinde cevap veririz.)
+- The project is going **well**. (Proje iyi gidiyor.)
+- Please read the contract **carefully**. (Lütfen sözleşmeyi dikkatlice okuyun.)
+Q: He plays the guitar very ______. (good) | well
+Q: Please drive ______. (careful) | carefully
+Q: I ______ late. (am / always) | am always
+Q: She works very ______. (hard) | hard
+Q: I'm tired. I ______ slept last night. (neredeyse hiç) | hardly
+L: present-simple | Geniş zaman ve sıklık zarfları
+L: how-often-do-you | How often do you kalıbı
+L: conjunctive-adverbs | Bağlaç görevli zarflar
+
+@@ 39|too-enough|Too ve enough|Too ve enough farkı: "çok fazla" ve "yeterince" demek|Too ve enough nasıl kullanılır? Too + sıfat, sıfat + enough, enough + isim, too much / too many, too ve very farkı, to ve for ile kullanım, hatalar ve alıştırma.
+**too** "gereğinden fazla, aşırı", **enough** "yeterince" demektir. İkisi de bir şeyin yapılıp yapılamayacağını anlatmak için sık kullanılır ve Türkçeye birebir çevrilmeleri bazen zordur.
+
+> **Kısaca:** **too + sıfat** (too hot = fazla sıcak). **sıfat + enough** (big enough = yeterince büyük). **enough + isim** (enough time = yeterli zaman). Ardından **to + fiil** ya da **for + kişi** gelebilir.
+
+## too
+
+- **too + sıfat / zarf:** *It's **too expensive**.* (Fazla pahalı.) / *You're driving **too fast**.*
+- **too much + sayılamayan:** *There's **too much** sugar.* (Çok fazla şeker var.)
+- **too many + sayılabilen çoğul:** *There are **too many** people.* (Çok fazla insan var.)
+
+## too ve very farkı
+
+- *It's **very** hot, but I can drink it.* (Çok sıcak ama içebilirim.)
+- *It's **too** hot. I can't drink it.* (Fazla sıcak, içemem.)
+
+**too** olumsuz bir sonuç ima eder: bir sorun vardır.
+
+## enough
+
+- **sıfat / zarf + enough:** *Is it **big enough**?* (Yeterince büyük mü?) / *You're not working **hard enough**.*
+- **enough + isim:** *We have **enough time**.* (Yeterli zamanımız var.) / *Do you have **enough money**?*
+- Tek başına: *That's **enough**!* (Yeter!)
+
+## to ve for ile
+
+- ***too** + sıfat + **to** + fiil:* *He's **too young to** drive.* (Araba kullanmak için çok genç.)
+- *sıfat + **enough to** + fiil:* *She's **old enough to** travel alone.* (Yalnız seyahat edecek yaşta.)
+- ***for** + kişi:* *This box is **too heavy for me**.* (Bu kutu benim için fazla ağır.) / *Is the room **big enough for** four people?*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~enough big~~ → **big enough**. Sıfattan sonra.
+- ~~too much hot~~ → **too hot**. Sıfattan önce sadece **too**.
+- ~~It's too delicious!~~ (övgü) → **It's very / really delicious!** *too* olumsuzluk ima eder.
+- ~~too many money~~ → **too much money**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. It's **too late**. (Çok geç.)
+2. It's **too expensive** for me. (Benim için fazla pahalı.)
+3. It's **too far** to walk. (Yürümek için çok uzak.)
+4. There's **too much** traffic. (Çok fazla trafik var.)
+5. I have **too many** emails. (Çok fazla e-postam var.)
+6. It's **not big enough**. (Yeterince büyük değil.)
+7. We don't have **enough** chairs. (Yeterli sandalyemiz yok.)
+8. Are you **warm enough**? (Yeterince sıcak mı, üşümüyor musun?)
+
+## İş İngilizcesinde
+
+- The deadline is **too tight**. (Teslim süresi çok dar.)
+- We don't have **enough** resources for this project. (Bu proje için yeterli kaynağımız yok.)
+- The proposal is **detailed enough** to present. (Teklif sunulacak kadar ayrıntılı.)
+Q: This coffee is ______ hot to drink. | too
+Q: Is the room big ______ for us? | enough
+Q: There are too ______ cars in the city. | many
+Q: I don't have ______ money to buy it. | enough
+Q: You're too ______ to watch this film. (young) | young
+L: infinitives-2 | Infinitive 2: too ve enough ile to
+L: much-many-a-lot-of | Much, many, a lot of

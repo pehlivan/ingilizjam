@@ -1,0 +1,169 @@
+@reduce|reduce|azaltmak, düşürmek|rɪˈdjuːs|ridyuus|reduce – reduced – reduced|reduction: azalma, indirim
+D: Bir şeyin miktarını, boyutunu ya da fiyatını küçültmektir.
+C: reduce **costs** | maliyetleri düşürmek | We need to reduce costs by 10%. | Maliyetleri %10 düşürmemiz gerekiyor.
+C: reduce **prices** | fiyatları indirmek | All shoes are reduced by 30%. | Tüm ayakkabılarda %30 indirim var.
+C: reduce **waste** | israfı azaltmak | The new system helps reduce waste. | Yeni sistem israfı azaltmaya yardım ediyor.
+C: reduce **the risk** | riski azaltmak | A healthy diet reduces the risk of illness. | Sağlıklı beslenme hastalık riskini azaltır.
+C: reduce **stress** | stresi azaltmak | Yoga can reduce stress. | Yoga stresi azaltabilir.
+C: reduce **emissions** | emisyonları azaltmak | The company aims to reduce emissions. | Şirket emisyonları azaltmayı hedefliyor.
+C: reduce **from … to …** | …-dan …-a düşürmek | They reduced the price from 50 to 40 euros. | Fiyatı 50'den 40 euroya düşürdüler.
+C: **significantly reduce** | önemli ölçüde azaltmak | The new process significantly reduced errors. | Yeni süreç hataları önemli ölçüde azalttı.
+M: **reduce** nesne alır: *We reduced the price.* Kendiliğinden azalan şeyler için **decrease** ya da **fall** daha doğal olur: *Prices fell.*
+B: Our goal is to reduce delivery times. | Hedefimiz teslim sürelerini kısaltmak.
+B: We can offer a 10% reduction for large orders. | Büyük siparişler için %10 indirim sunabiliriz.
+Q: We must ______ our energy use. | reduce
+Q: The price was reduced ______ 100 to 80 dollars. | from
+Q: There's a 20% ______ on all items. | reduction
+
+@refuse|refuse|reddetmek|rɪˈfjuːz|rifyuuz|refuse – refused – refused|refusal: ret
+D: Bir şeyi yapmayı ya da kabul etmeyi istememek, hayır demektir.
+C: refuse **to do something** | bir şeyi yapmayı reddetmek | He refused to answer the question. | Soruyu cevaplamayı reddetti.
+C: refuse **an offer** | teklifi geri çevirmek | She refused the job offer. | İş teklifini geri çevirdi.
+C: refuse **permission** | izin vermemek | The city refused permission for the building. | Belediye bina için izin vermedi.
+C: refuse **entry** | girişe izin vermemek | He was refused entry to the club. | Kulübe girişine izin verilmedi.
+C: refuse **help** | yardımı reddetmek | She refused all help. | Her türlü yardımı reddetti.
+C: refuse **payment** | ödemeyi reddetmek | The client refused payment. | Müşteri ödeme yapmayı reddetti.
+C: **flatly refuse** | kesinlikle reddetmek | He flatly refused to sign. | İmzalamayı kesinlikle reddetti.
+C: **an offer you can't refuse** | reddedilemeyecek bir teklif | It's an offer you can't refuse. | Reddedilemeyecek bir teklif.
+M: **refuse** bir şeyi yapmayı ya da almayı istememektir; bir fikri ya da başvuruyu resmî olarak geri çevirmek için **reject** daha uygundur.
+B: The supplier refused to lower the price. | Tedarikçi fiyatı düşürmeyi reddetti.
+B: Unfortunately, we must refuse your request. | Maalesef talebinizi geri çevirmek zorundayız.
+Q: He refused ______ help me. | to
+Q: She was ______ entry to the building. | refused
+Q: It was an offer I couldn't ______. | refuse
+
+@reject|reject|reddetmek, geri çevirmek|rɪˈdʒekt|ricekt|reject – rejected – rejected|rejection: ret
+D: Bir teklifi, başvuruyu, fikri ya da ürünü resmî olarak kabul etmemektir.
+C: reject **an offer** | teklifi reddetmek | The union rejected the offer. | Sendika teklifi reddetti.
+C: reject **an application** | başvuruyu reddetmek | My visa application was rejected. | Vize başvurum reddedildi.
+C: reject **a proposal** | öneriyi reddetmek | The board rejected the proposal. | Yönetim kurulu öneriyi reddetti.
+C: reject **an idea** | fikri reddetmek | They rejected the idea immediately. | Fikri hemen reddettiler.
+C: reject **a claim** | talebi reddetmek | The insurance company rejected my claim. | Sigorta şirketi talebimi reddetti.
+C: reject **a candidate** | adayı elemek | We rejected three candidates. | Üç adayı eledik.
+C: reject **a product** | ürünü kabul etmemek | Faulty products are rejected. | Kusurlu ürünler kabul edilmez.
+C: **completely reject** | tamamen reddetmek | We completely reject these claims. | Bu iddiaları tamamen reddediyoruz.
+M: **reject** resmî bir kelimedir. Bir daveti kibarca geri çevirirken **decline** daha naziktir: *I'm afraid I have to decline.*
+B: We regret that your application has been rejected. | Başvurunuzun reddedildiğini üzülerek bildiririz.
+B: The client rejected the first design. | Müşteri ilk tasarımı beğenmedi.
+Q: His proposal was ______ by the committee. | rejected
+Q: Don't be afraid of ______. | rejection
+Q: The bank ______ my loan application. | rejected
+
+@remind|remind|hatırlatmak|rɪˈmaɪnd|rimaynd|remind – reminded – reminded|reminder: hatırlatma
+D: Birinin bir şeyi unutmamasını sağlamak ya da birine başka bir şeyi/kişiyi hatırlatmaktır.
+C: remind **someone to do something** | birine bir şeyi yapmayı hatırlatmak | Remind me to call the bank. | Bankayı aramamı hatırlat.
+C: remind **someone about something** | birine bir şeyi hatırlatmak | I reminded him about the meeting. | Ona toplantıyı hatırlattım.
+C: remind **someone of someone** | birine birini hatırlatmak | You remind me of my brother. | Bana kardeşimi hatırlatıyorsun.
+C: remind **someone that …** | birine …-dığını hatırlatmak | Let me remind you that the office closes at 5. | Ofisin saat 5'te kapandığını hatırlatayım.
+C: **gently remind** | nazikçe hatırlatmak | I'd like to gently remind you about the invoice. | Faturayı nazikçe hatırlatmak isterim.
+C: **send a reminder** | hatırlatma göndermek | We'll send you a reminder before the event. | Etkinlikten önce size bir hatırlatma göndereceğiz.
+C: **a friendly reminder** | dostane hatırlatma | Just a friendly reminder: the deadline is tomorrow. | Küçük bir hatırlatma: son tarih yarın.
+C: **That reminds me …** | Aklıma gelmişken … | That reminds me, did you pay the rent? | Aklıma gelmişken, kirayı ödedin mi?
+M: **remind** ile **remember** karıştırılır: **remember** kendiniz hatırlarsınız, **remind** başkasına hatırlatırsınız. ~~Remember me to call him~~ değil, **Remind me to call him**.
+B: This is a reminder that your payment is due on Friday. | Ödemenizin cuma günü yapılması gerektiğini hatırlatırız.
+B: Could you remind the team about the deadline? | Ekibe son tarihi hatırlatabilir misiniz?
+Q: Please ______ me to buy milk. | remind
+Q: She reminds me ______ my mother. | of
+Q: We'll send you a ______ email. | reminder
+
+@remove|remove|kaldırmak, çıkarmak|rɪˈmuːv|rimuuv|remove – removed – removed|removal: kaldırma, taşınma
+D: Bir şeyi bir yerden almak, silmek ya da ortadan kaldırmaktır.
+C: remove **a stain** | lekeyi çıkarmak | How do I remove a coffee stain? | Kahve lekesini nasıl çıkarırım?
+C: remove **from a list** | listeden çıkarmak | Please remove me from the mailing list. | Lütfen beni e-posta listesinden çıkarın.
+C: remove **a file** | dosyayı silmek | Don't remove any files from this folder. | Bu klasörden hiçbir dosyayı silme.
+C: remove **barriers** | engelleri kaldırmak | The new law removes trade barriers. | Yeni yasa ticari engelleri kaldırıyor.
+C: remove **your shoes** | ayakkabılarını çıkarmak | Please remove your shoes. | Lütfen ayakkabılarınızı çıkarın.
+C: remove **doubt** | şüpheyi gidermek | The test results removed all doubt. | Test sonuçları tüm şüpheyi giderdi.
+C: **be removed from office** | görevden alınmak | The director was removed from office. | Müdür görevden alındı.
+C: **easily removed** | kolayca çıkarılabilir | The cover can be easily removed. | Kapak kolayca çıkarılabilir.
+M: Giysiler için günlük dilde **take off** daha yaygındır: *Take off your coat.* **remove** daha resmîdir.
+B: Please remove my name from your database. | Lütfen adımı veri tabanınızdan silin.
+B: We've removed the old product from our website. | Eski ürünü web sitemizden kaldırdık.
+Q: How can I ______ this stain? | remove
+Q: Please remove me ______ the list. | from
+Q: Please remove your shoes = please take ______ your shoes. | off
+
+@reply|reply|cevap vermek, yanıtlamak|rɪˈplaɪ|riplay|reply – replied – replied|reply: cevap (isim)
+D: Bir mesaja, mektuba ya da soruya yazılı veya sözlü cevap vermektir.
+C: reply **to an email** | e-postaya cevap vermek | Please reply to my email. | Lütfen e-postama cevap verin.
+C: reply **to a message** | mesaja cevap vermek | She didn't reply to my message. | Mesajıma cevap vermedi.
+C: reply **quickly** | hızlı cevap vermek | Thanks for replying so quickly. | Bu kadar hızlı cevap verdiğiniz için teşekkürler.
+C: reply **that …** | …-dığını söyleyerek cevap vermek | He replied that he was busy. | Meşgul olduğunu söyledi.
+C: **reply all** | herkese yanıtla | Don't click "reply all". | "Herkese yanıtla"ya basma.
+C: **in reply to** | …-a cevaben | In reply to your email, … | E-postanıza cevaben, …
+C: **a quick reply** | hızlı cevap | I'd appreciate a quick reply. | Hızlı bir cevap verirseniz memnun olurum.
+C: **no reply** | cevap yok | I called twice but there was no reply. | İki kez aradım ama cevap yoktu.
+M: **reply**'dan sonra **to** gelir: ~~reply my email~~ değil, **reply to my email**. Ama **answer** doğrudan nesne alır: *answer my email*.
+B: I look forward to your reply. | Cevabınızı bekliyorum.
+B: Sorry for the late reply. | Geç cevap için kusura bakmayın.
+Q: Please reply ______ this email by Monday. | to
+Q: Sorry for the late ______. | reply
+Q: In ______ to your question, … | reply
+
+@resign|resign|istifa etmek|rɪˈzaɪn|rizayn|resign – resigned – resigned|resignation: istifa
+D: İşinizden ya da görevinizden kendi isteğinizle ayrılmaktır.
+C: resign **from a job** | işten istifa etmek | She resigned from her job last month. | Geçen ay işinden istifa etti.
+C: resign **as** | … görevinden istifa etmek | He resigned as CEO. | Genel müdürlük görevinden istifa etti.
+C: resign **for personal reasons** | kişisel nedenlerle istifa etmek | She resigned for personal reasons. | Kişisel nedenlerle istifa etti.
+C: **forced to resign** | istifaya zorlanmak | The minister was forced to resign. | Bakan istifaya zorlandı.
+C: **hand in your resignation** | istifa mektubunu vermek | I handed in my resignation today. | Bugün istifa mektubumu verdim.
+C: **resignation letter** | istifa mektubu | How do I write a resignation letter? | İstifa mektubu nasıl yazılır?
+C: resign **with immediate effect** | derhal geçerli olmak üzere istifa etmek | He resigned with immediate effect. | Derhal geçerli olmak üzere istifa etti.
+C: **be resigned to** | …-ı kabullenmiş olmak | She's resigned to working late. | Geç saate kadar çalışmayı kabullenmiş.
+M: Okunuşu "rizayn"dır; "g" okunmaz. Günlük konuşmada **quit** da çok kullanılır: *I quit my job.*
+B: I am writing to formally resign from my position. | Görevimden resmî olarak istifa ettiğimi bildirmek için yazıyorum.
+B: Please accept my resignation. | Lütfen istifamı kabul edin.
+Q: He resigned ______ his job last week. | from
+Q: She handed in her ______. | resignation
+Q: The manager was forced to ______. | resign
+
+@respond|respond|yanıt vermek, tepki vermek|rɪˈspɒnd|rispond|respond – responded – responded|response: yanıt, tepki; responsive: duyarlı, hızlı yanıt veren
+D: Bir soruya, mesaja ya da duruma cevap vermek veya tepki göstermektir. **reply**'a göre daha resmîdir.
+C: respond **to an email** | e-postaya yanıt vermek | We respond to all emails within 24 hours. | Tüm e-postalara 24 saat içinde yanıt veriyoruz.
+C: respond **to a request** | talebe yanıt vermek | Thank you for responding to our request. | Talebimize yanıt verdiğiniz için teşekkürler.
+C: respond **to criticism** | eleştiriye tepki vermek | How did he respond to the criticism? | Eleştiriye nasıl tepki verdi?
+C: respond **quickly** | hızlı tepki vermek | The team responded quickly to the problem. | Ekip soruna hızlı müdahale etti.
+C: respond **to treatment** | tedaviye yanıt vermek | The patient is responding well to treatment. | Hasta tedaviye iyi yanıt veriyor.
+C: respond **to customer needs** | müşteri ihtiyaçlarına cevap vermek | We must respond to customer needs. | Müşteri ihtiyaçlarına cevap vermeliyiz.
+C: **in response to** | …-a yanıt olarak | In response to your question, … | Sorunuza yanıt olarak, …
+C: **response time** | yanıt süresi | Our average response time is two hours. | Ortalama yanıt süremiz iki saat.
+M: **respond**'dan sonra **to** gelir: ~~respond the email~~ değil, **respond to the email**.
+B: We will respond to your enquiry as soon as possible. | Sorunuza en kısa sürede yanıt vereceğiz.
+B: Thank you for your quick response. | Hızlı yanıtınız için teşekkürler.
+Q: Please respond ______ this message. | to
+Q: Thank you for your quick ______. | response
+Q: The patient is responding well ______ the medicine. | to
+
+@return|return|geri dönmek, iade etmek|rɪˈtɜːn|ritörn|return – returned – returned|return: dönüş, iade, getiri (isim)
+D: Bir yere geri gelmek ya da bir şeyi geri vermek, iade etmektir.
+C: return **home** | eve dönmek | She returned home after ten years. | On yıl sonra eve döndü.
+C: return **a product** | ürünü iade etmek | Can I return this jacket? | Bu ceketi iade edebilir miyim?
+C: return **a call** | geri aramak | I'm returning your call. | Aramanıza dönüyorum.
+C: return **to work** | işe dönmek | He returned to work after his holiday. | Tatilden sonra işe döndü.
+C: return **a favour** | iyiliğe karşılık vermek | Thanks! I'll return the favour. | Teşekkürler! Bu iyiliğini ödeyeceğim.
+C: return **the money** | parayı geri vermek | They returned the money within a week. | Parayı bir hafta içinde geri verdiler.
+C: **return ticket** | gidiş-dönüş bilet | A return ticket to London, please. | Londra'ya gidiş-dönüş bir bilet, lütfen.
+C: **return on investment** | yatırım getirisi | What's the return on investment? | Yatırım getirisi nedir?
+M: **return** zaten "geri" anlamı taşır: ~~return back~~ değil, sadece **return**.
+B: Items can be returned within 30 days. | Ürünler 30 gün içinde iade edilebilir.
+B: I'll return your call after the meeting. | Toplantıdan sonra sizi geri arayacağım.
+Q: Can I ______ these shoes? | return
+Q: A ______ ticket to Paris, please. | return
+Q: Thanks for your help. I'll return the ______. | favour
+
+@rise|rise|yükselmek, artmak|raɪz|rayz|rise – rose – risen (düzensiz)|rise: artış, zam (İngiliz İng., isim)
+D: Kendiliğinden yukarı çıkmak ya da bir miktarın artmasıdır. Nesne almaz.
+C: **prices rise** | fiyatlar artar | Prices rose by 4% last year. | Fiyatlar geçen yıl %4 arttı.
+C: rise **sharply** | keskin biçimde artmak | Costs rose sharply in 2022. | Maliyetler 2022'de keskin biçimde arttı.
+C: rise **steadily** | istikrarlı şekilde artmak | Sales have risen steadily. | Satışlar istikrarlı şekilde arttı.
+C: rise **to** | …-a çıkmak | Unemployment rose to 10%. | İşsizlik %10'a çıktı.
+C: **the sun rises** | güneş doğar | The sun rises in the east. | Güneş doğudan doğar.
+C: rise **to the challenge** | zorluğa göğüs germek | The team rose to the challenge. | Ekip zorluğun üstesinden geldi.
+C: **a pay rise** | maaş zammı | I got a 5% pay rise. | %5 maaş zammı aldım.
+C: **on the rise** | artışta | Online shopping is on the rise. | Online alışveriş artışta.
+M: **rise** nesne almaz, **raise** alır: *Prices rose.* / *They raised prices.* Çekimi düzensizdir: **rise – rose – risen**.
+B: Demand is expected to rise next year. | Talebin gelecek yıl artması bekleniyor.
+B: Our profits rose by 12% this quarter. | Kârımız bu çeyrekte %12 arttı.
+Q: House prices ______ by 8% last year. | rose
+Q: Electric cars are on the ______. | rise
+Q: Inflation has ______ to 6%. | risen

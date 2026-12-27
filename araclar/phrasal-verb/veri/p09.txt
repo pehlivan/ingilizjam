@@ -1,0 +1,145 @@
+@turn-up|turn up|ortaya çıkmak, gelmek; (sesi) açmak|törn ap|turn up – turned up – turned up|"Ortaya çıkmak" anlamında nesne almaz; ses için ayrılabilir: *turn up the music* / **turn it up**|up
+D: Beklenmedik şekilde ortaya çıkmak, bir yere gelmek ya da kaybolan bir şeyin bulunmasıdır. Ses ya da ısıyı artırmak anlamı da vardır.
+A: **(beklenmedik şekilde) gelmek, ortaya çıkmak** | He turned up late to the meeting. | Toplantıya geç geldi.
+A: **(kayıp bir şey) bulunmak** | The missing files turned up in the archive. | Kayıp dosyalar arşivde bulundu.
+A: **(ses, ısı) açmak, artırmak** | Turn up the volume! | Sesi aç!
+N: "Gelmek, bulunmak" anlamında nesne almaz: *She didn't turn up.* "Sesi açmak" anlamında ayrılabilir: *turn up the radio* / **turn it up**.
+S: Only five people **turned up** to the party. | Partiye sadece beş kişi geldi.
+S: Don't worry, your keys will **turn up**. | Merak etme, anahtarların bir yerden çıkar.
+S: He **turned up** at my door at midnight. | Gece yarısı kapımda belirdi.
+S: Can you **turn up** the heating? | Kaloriferi açabilir misin?
+S: She didn't **turn up** for work today. | Bugün işe gelmedi.
+S: My phone **turned up** under the sofa. | Telefonum koltuğun altından çıktı.
+S: I love this song. **Turn** it **up**! | Bu şarkıya bayılıyorum. Sesini aç!
+S: Something always **turns up**. | Her zaman bir şey çıkar.
+M: **turn up** (gelmek) ile **turn out** (sonuçlanmak) karıştırılır.
+M: Zamir ortaya girer: ~~turn up it~~ değil, **turn it up**.
+R: turn-down | turn down | (sesi) kısmak; reddetmek | Turn it down.
+R: come-up | come up | (beklenmedik şekilde) çıkmak | Something came up.
+R: track-down | track down | bulup çıkarmak | We tracked it down.
+B: The missing invoice turned up in the wrong folder. | Kayıp fatura yanlış klasörde çıktı.
+B: The supplier didn't turn up for the meeting. | Tedarikçi toplantıya gelmedi.
+Q: He turned ______ two hours late. | up
+Q: Please turn ______ up. I can't hear it. (onu) | it
+Q: The opposite of "turn up the music" is "turn it ______". | down
+
+@work-out|work out|çözüm bulmak, hesaplamak; iyi gitmek; spor yapmak|wörk aut|work out – worked out – worked out|Çözmek/hesaplamak anlamında ayrılabilir: *work out a solution* / **work it out**|out|workout (antrenman)
+D: Bir sorunun çözümünü bulmak, bir şeyi hesaplamak ya da anlamaktır. Bir şeyin iyi sonuçlanması ve spor yapmak anlamlarında da çok kullanılır.
+A: **(çözüm) bulmak, çözmek, hesaplamak** | We need to work out a solution to this problem. | Bu soruna bir çözüm bulmamız gerekiyor.
+A: **iyi gitmek, yolunda gitmek** | Don't worry, it'll work out. | Merak etme, yoluna girer.
+A: **spor yapmak** | I work out three times a week. | Haftada üç kez spor yapıyorum.
+N: "Çözmek, hesaplamak" anlamında ayrılabilir: *work out the cost* / *work the cost out*, **work it out**. "İyi gitmek" ve "spor yapmak" anlamlarında nesne almaz.
+S: Can you **work out** how much we owe? | Ne kadar borcumuz olduğunu hesaplayabilir misin?
+S: I'm sure we can **work** it **out**. | Eminim bir çözüm buluruz.
+S: Things didn't **work out** between them. | Aralarında işler yolunda gitmedi.
+S: She **works out** at the gym every morning. | Her sabah spor salonunda çalışıyor.
+S: I can't **work out** what he means. | Ne demek istediğini anlayamıyorum.
+S: Everything **worked out** in the end. | Sonunda her şey yoluna girdi.
+S: We **worked out** a plan together. | Birlikte bir plan hazırladık.
+S: I hope the new job **works out** for you. | Umarım yeni iş senin için iyi gider.
+M: Zamir ortaya girer: ~~work out it~~ değil, **work it out**.
+M: Fiil iki kelime (**work out**), isim tek kelime (**workout**): *a 30-minute workout*.
+R: figure-out | figure out | anlamak, çözmek | I figured it out.
+R: sort-out | sort out | halletmek | Let's sort it out.
+R: come-up-with | come up with | (fikir) bulmak | She came up with a plan.
+B: Let's work out the details at our next meeting. | Ayrıntıları bir sonraki toplantıda netleştirelim.
+B: We worked out that the new system saves us 20 hours a week. | Yeni sistemin bize haftada 20 saat kazandırdığını hesapladık.
+Q: We'll work ______ a solution. | out
+Q: Don't worry. It'll all work ______. | out
+Q: I'm sure we can work ______ out. (onu) | it
+
+@wrap-up|wrap up|bitirmek, toparlamak; (paket) sarmak; sıkı giyinmek|rep ap|wrap up – wrapped up – wrapped up|Evet: *wrap up the meeting* / *wrap the meeting up*; zamirle **wrap it up**|up|wrap-up (özet, kapanış)
+D: Bir toplantıyı, işi ya da projeyi bitirmek, toparlamaktır. Hediyeyi paketlemek ve soğukta sıkı giyinmek anlamları da vardır. **w** okunmaz: "rep".
+A: **bitirmek, toparlamak** | Let's wrap up the meeting with a summary. | Toplantıyı bir özetle bitirelim.
+A: **(hediye) paketlemek, sarmak** | I need to wrap up these presents. | Bu hediyeleri paketlemem lazım.
+A: **sıkı giyinmek** | Wrap up warm; it's cold outside. | Sıkı giyin, dışarısı soğuk.
+N: Ayrılabilir: *wrap up the project* / *wrap the project up*. Zamir ortaya girer: **wrap it up**. Nesnesiz de olur: *Let's wrap up.*
+S: OK, let's **wrap** it **up** for today. | Tamam, bugünlük bu kadar.
+S: We should **wrap up** the project by Friday. | Projeyi cuma gününe kadar bitirmeliyiz.
+S: Can you **wrap** this **up** as a gift? | Bunu hediye paketi yapabilir misiniz?
+S: To **wrap up**, here are the main points. | Toparlamak gerekirse, ana noktalar şunlar.
+S: **Wrap up** warm before you go out. | Dışarı çıkmadan önce sıkı giyin.
+S: The meeting **wrapped up** at five. | Toplantı saat beşte sona erdi.
+S: We're **wrapping up** the year with a party. | Yılı bir partiyle kapatıyoruz.
+S: She was **wrapped up** in her work. | Kendini işine kaptırmıştı.
+M: Geçmiş zamanda **p** iki kez yazılır: **wrapped up**.
+M: **w** okunmaz: **wrap** "rep" diye okunur; **rap** (müzik) ile aynı sesi verir.
+R: kick-off | kick off | başlatmak | Let's kick off.
+R: move-on | move on | sonraki konuya geçmek | Let's move on.
+R: carry-out | carry out | gerçekleştirmek | We carried it out.
+B: To wrap up, I'd like to thank everyone for their hard work. | Toparlamak gerekirse, herkese emekleri için teşekkür etmek istiyorum.
+B: We're hoping to wrap up negotiations this week. | Müzakereleri bu hafta tamamlamayı umuyoruz.
+Q: Let's wrap ______ the meeting. | up
+Q: It's cold. Wrap ______ warm! | up
+Q: The opposite of "wrap up" (a meeting) is "kick ______". | off
+
+@write-down|write down|not almak, yazmak|rayt daun|write down – wrote down – written down (düzensiz)|Evet: *write down the number* / *write the number down*; zamirle **write it down**|down
+D: Unutmamak için bir şeyi kâğıda ya da bir yere not etmektir. **write** tek başına "yazmak" demektir; **write down** ise not almak, kaydetmek anlamını vurgular.
+A: **not almak, yazıp kaydetmek** | Please write down the instructions. | Lütfen talimatları not alın.
+N: Ayrılabilir: *write down the address* / *write the address down*. Zamir ortaya girer: **write it down**.
+S: Let me **write down** your phone number. | Telefon numaranı not alayım.
+S: **Write** it **down** so you don't forget. | Unutmamak için not al.
+S: I **wrote down** everything she said. | Söylediği her şeyi not aldım.
+S: Did you **write down** the address? | Adresi not aldın mı?
+S: **Write down** three goals for this year. | Bu yıl için üç hedef yaz.
+S: I always **write** new words **down** in a notebook. | Yeni kelimeleri hep bir deftere yazarım.
+S: Can you **write** that **down** for me? | Bunu benim için yazabilir misin?
+S: The teacher asked us to **write down** the answers. | Öğretmen cevapları yazmamızı istedi.
+M: Zamir ortaya girer: ~~write down it~~ değil, **write it down**.
+M: Geçmiş zaman **wrote down**, üçüncü hali **written down**.
+R: write | write | yazmak | I'll write you an email.
+R: draw-up | draw up | (belge) hazırlamak | We drew up a contract.
+R: write-off | write off | (borcu) silmek | They wrote off the debt.
+B: Please write down any questions and we'll answer them at the end. | Lütfen sorularınızı not alın, sonunda cevaplayacağız.
+B: I've written down the key points from the meeting. | Toplantıdaki önemli noktaları not aldım.
+Q: Write ______ the date, please. | down
+Q: Write ______ down before you forget. (onu) | it
+Q: I ______ down his number. (geçmiş) | wrote
+
+@write-off|write off|(borcu, zararı) silmek, zarar yazmak; gözden çıkarmak|rayt of|write off – wrote off – written off (düzensiz)|Evet: *write off the debt* / *write the debt off*; zamirle **write it off**|off|write-off (zarar yazılan şey; hurdaya çıkan araç)
+D: Muhasebede tahsil edilemeyen bir borcu silmek ya da bir şeyi zarar olarak kaydetmektir. Birini ya da bir şeyi başarısız sayıp gözden çıkarmak anlamında da kullanılır.
+A: **(borcu) silmek, zarar yazmak** | The company wrote off the bad debt. | Şirket tahsil edilemeyen borcu sildi.
+A: **gözden çıkarmak, başarısız saymak** | Don't write him off yet. | Onu henüz gözden çıkarma.
+A: **(aracı) hurdaya çıkarmak** | The car was written off after the accident. | Araba kazadan sonra pert oldu.
+N: Ayrılabilir: *write off the loan* / *write the loan off*. Zamir ortaya girer: **write it off**, **write him off**.
+S: The bank **wrote off** millions in bad loans. | Banka milyonlarca liralık batık krediyi sildi.
+S: Everyone **wrote** him **off**, but he won. | Herkes onu gözden çıkarmıştı ama kazandı.
+S: We had to **write off** the old equipment. | Eski ekipmanı zarar yazmak zorunda kaldık.
+S: Don't **write off** the idea too quickly. | Fikri hemen gözden çıkarma.
+S: My car was **written off** in the crash. | Arabam kazada pert oldu.
+S: The debt was **written off** last year. | Borç geçen yıl silindi.
+S: Can we **write** this **off** as a business expense? | Bunu iş gideri olarak yazabilir miyiz?
+S: Some experts **wrote off** the company too early. | Bazı uzmanlar şirketi çok erken gözden çıkardı.
+M: Zamir ortaya girer: ~~write off it~~ değil, **write it off**.
+M: **write off** (silmek) ile **write down** (not almak) karıştırılır.
+R: pay-off | pay off | (borcu) kapatmak | I paid off the loan.
+R: run-up | run up | (borç) biriktirmek | He ran up debts.
+R: write-down | write down | not almak | Write it down.
+B: We wrote off 50,000 dollars in unpaid invoices. | 50.000 dolarlık ödenmemiş faturayı zarar yazdık.
+B: Training costs can be written off as business expenses. | Eğitim masrafları iş gideri olarak düşülebilir.
+Q: The company wrote ______ the debt. | off
+Q: Don't write ______ off yet. He can still win. (onu, erkek) | him
+Q: The car was ______ off after the accident. (3. hal) | written
+
+@zero-in-on|zero in on|-e odaklanmak, hedef almak|ziırou in on|zero in on – zeroed in on – zeroed in on|Hayır, nesne her zaman sona gelir: *zero in on the problem*|zero
+D: Nişan alır gibi, bir şeye ya da belirli bir hedefe tüm dikkatini vermek, odaklanmaktır.
+A: **-e odaklanmak, hedef almak** | We need to zero in on our target audience. | Hedef kitlemize odaklanmamız gerekiyor.
+N: Üç parçalı ve ayrılmaz: nesne her zaman **on**'dan sonra gelir: *zero in on the cause*, **zero in on it**.
+S: Let's **zero in on** the main problem. | Ana soruna odaklanalım.
+S: The doctors **zeroed in on** the cause of the pain. | Doktorlar ağrının nedenine odaklandı.
+S: We need to **zero in on** what customers really want. | Müşterilerin gerçekten ne istediğine odaklanmamız gerekiyor.
+S: The camera **zeroed in on** her face. | Kamera yüzüne odaklandı.
+S: The report **zeroes in on** three key areas. | Rapor üç ana alana odaklanıyor.
+S: Investors are **zeroing in on** green energy. | Yatırımcılar yeşil enerjiye yöneliyor.
+S: Can we **zero in on** the costs? | Maliyetlere odaklanabilir miyiz?
+S: The police **zeroed in on** a suspect. | Polis bir şüpheliye odaklandı.
+M: Ayrılmaz: ~~zero the problem in on~~ değil, **zero in on the problem**.
+M: Resmi yazışmada **focus on** daha nötr bir alternatiftir.
+R: look-into | look into | araştırmak | Let's look into it.
+R: break-down | break down | parçalara ayırmak | Let's break it down.
+R: figure-out | figure out | çözmek | We figured it out.
+B: Our campaign will zero in on young professionals. | Kampanyamız genç profesyonelleri hedef alacak.
+B: Let's zero in on the three biggest risks. | En büyük üç riske odaklanalım.
+Q: We need to zero ______ on the key issue. | in
+Q: Let's zero in ______ our biggest customers. | on
+Q: The report ______ in on costs. (geniş zaman, 3. tekil) | zeroes

@@ -1,0 +1,159 @@
+@give|give|vermek|ɡɪv|giv|give – gave – given (düzensiz)|gift (hediye) · giver (veren)
+D: Bir şeyi birine vermek, sunmaktır. **give + kişi + şey** ya da **give + şey + to + kişi** şeklinde kullanılır. Ayrıca bir eylemi gerçekleştirmek anlamında da kullanılır: *give a speech* (konuşma yapmak).
+C: give **a present** | hediye vermek | He gave me a present. | Bana bir hediye verdi.
+C: give **advice** | tavsiye vermek | Can you give me some advice? | Bana biraz tavsiye verebilir misin?
+C: give **a presentation** | sunum yapmak | I'm giving a presentation tomorrow. | Yarın sunum yapıyorum.
+C: give **someone a call** | birini aramak | Give me a call later. | Sonra beni ara.
+C: give **a hand** | yardım etmek | Can you give me a hand? | Bana yardım eder misin?
+C: give **an example** | örnek vermek | Let me give you an example. | Size bir örnek vereyim.
+C: give **permission** | izin vermek | My boss gave me permission. | Patronum bana izin verdi.
+C: give **up** | vazgeçmek, bırakmak | Don't give up! | Pes etme!
+M: Geçmiş zamanı **gave**, üçüncü hali **given**'dır: ~~gived~~ denmez.
+M: Şey önce gelirse **to** gerekir: **give it to me** (~~give it me~~ standart değildir).
+B: Could you give me more information about the price? | Fiyat hakkında daha fazla bilgi verebilir misiniz?
+B: She gave a great presentation. | Harika bir sunum yaptı.
+Q: Can you give me a ______? (yardım) | hand
+Q: He ______ me a book. (geçmiş) | gave
+Q: Don't give ______! (vazgeçmek) | up
+
+@tell|tell|söylemek, anlatmak|tel|tel|tell – told – told (düzensiz)|-
+D: Birine bir bilgi vermek, bir şey anlatmaktır. [say](/blog/say/) fiilinden farklı olarak doğrudan kişiyi nesne alır: *Tell me.* Ayrıca **tell someone to + fiil** yapısıyla "birine bir şey yapmasını söylemek" anlamına gelir.
+A: söylemek, anlatmak | Tell me your name. | Bana adını söyle.
+A: (yapmasını) söylemek | She told me to wait. | Bana beklememi söyledi.
+A: ayırt etmek (tell the difference) | I can't tell them apart. | Onları birbirinden ayıramıyorum.
+C: tell **the truth** | doğruyu söylemek | Always tell the truth. | Her zaman doğruyu söyle.
+C: tell **a lie** | yalan söylemek | He told a lie. | Yalan söyledi.
+C: tell **a story** | hikâye anlatmak | Tell me a story, Dad! | Bana bir hikâye anlat baba!
+C: tell **a joke** | fıkra anlatmak | She told a funny joke. | Komik bir fıkra anlattı.
+C: tell **the time** | saati söylemek | Can you tell me the time? | Saati söyleyebilir misin?
+C: tell **the difference** | farkı anlamak | I can't tell the difference. | Farkı anlayamıyorum.
+C: tell **someone about** | birine …-den bahsetmek | Tell me about your trip. | Bana gezini anlat.
+C: tell **the way** | yolu tarif etmek | Can you tell me the way to the station? | İstasyonun yolunu tarif eder misiniz?
+M: **tell** kişiden önce **to** almaz: ~~tell to me~~ değil, **tell me**.
+M: Geçmiş zamanı **told**'dur: ~~telled~~ denmez.
+K: [say](/blog/say/) + söz / **tell** + kişi: *He said hello.* / *He told me a secret.*
+B: Please tell me if you have any questions. | Sorunuz olursa lütfen bana söyleyin.
+B: Can you tell me more about the role? | Bana pozisyon hakkında daha fazla bilgi verebilir misiniz?
+Q: Always tell the ______. (doğru) | truth
+Q: She ______ me to wait. (geçmiş) | told
+Q: Tell ______ about your trip. (bana) | me
+
+@work|work|çalışmak; işe yaramak|wɜːrk|vörk|work – worked – worked|worker (işçi, çalışan) · work (iş) · workplace (iş yeri)
+D: Bir işte görev yapmak, çaba harcamak demektir. Ayrıca bir makinenin çalışması ya da bir planın işe yaraması anlamında da kullanılır: *It works!*
+A: çalışmak (işte) | I work in a bank. | Bir bankada çalışıyorum.
+A: (makine) çalışmak | The printer doesn't work. | Yazıcı çalışmıyor.
+A: işe yaramak | The plan worked! | Plan işe yaradı!
+C: work **hard** | çok çalışmak | She works very hard. | Çok çalışıyor.
+C: work **from home** | evden çalışmak | I work from home on Fridays. | Cumaları evden çalışıyorum.
+C: work **for** | -de çalışmak (şirket) | He works for a big company. | Büyük bir şirkette çalışıyor.
+C: work **as** | olarak çalışmak | She works as a nurse. | Hemşire olarak çalışıyor.
+C: work **together** | birlikte çalışmak | Let's work together. | Birlikte çalışalım.
+C: work **overtime** | fazla mesai yapmak | I worked overtime this week. | Bu hafta fazla mesai yaptım.
+C: work **on** | üzerinde çalışmak | I'm working on a new project. | Yeni bir proje üzerinde çalışıyorum.
+C: work **out** | spor yapmak; çözmek | I work out every morning. | Her sabah spor yapıyorum.
+M: Meslek için **as** kullanılır: ~~I work like a teacher~~ değil, **I work as a teacher**.
+M: **work** (iş) sayılamaz: ~~a work~~ yerine **a job**: *I found a new job.*
+B: We work closely with our clients. | Müşterilerimizle yakın çalışıyoruz.
+B: Does Tuesday work for you? | Salı size uyar mı?
+Q: She works ______ a nurse. | as
+Q: I work ______ home on Fridays. | from
+Q: The plan ______! (geçmiş) | worked
+
+@try|try|denemek; çalışmak (çabalamak)|traɪ|tray|try (tries) – tried – tried|try (deneme) · trial (deneme, dava)
+D: Bir şeyi yapmak için çaba göstermek (çalışmak) ya da bir şeyin nasıl olduğunu görmek için denemektir. **try to + fiil** "…-maya çalışmak", **try + -ing** "…-mayı denemek (bakalım işe yarayacak mı)" anlamındadır.
+A: çabalamak, …-maya çalışmak | I'm trying to sleep. | Uyumaya çalışıyorum.
+A: denemek, tadına bakmak | Try this cake! | Bu keki dene!
+C: try **your best** | elinden geleni yapmak | Try your best. | Elinden geleni yap.
+C: try **again** | tekrar denemek | Don't worry, try again. | Merak etme, tekrar dene.
+C: try **on** | (kıyafet) denemek | Can I try on these shoes? | Bu ayakkabıları deneyebilir miyim?
+C: try **hard** | çok çabalamak | He tried hard but failed. | Çok çabaladı ama başaramadı.
+C: try **something new** | yeni bir şey denemek | Let's try something new. | Yeni bir şey deneyelim.
+C: try **to understand** | anlamaya çalışmak | Try to understand me. | Beni anlamaya çalış.
+C: try **the food** | yemeği tatmak | You must try the local food. | Yöresel yemekleri mutlaka tatmalısın.
+C: give it **a try** | bir denemek | Why not give it a try? | Neden bir denemiyorsun?
+M: Geçmiş zamanı **tried**'dır (y → i): ~~tryed~~ denmez.
+M: Konuşma dilinde **try and** de duyulur ama yazıda **try to** tercih edilir.
+B: We'll try to deliver by Friday. | Cuma'ya kadar teslim etmeye çalışacağız.
+B: Try restarting your computer. | Bilgisayarınızı yeniden başlatmayı deneyin.
+Q: I ______ to call you yesterday. (geçmiş) | tried
+Q: Can I try ______ this jacket? | on
+Q: Try your ______. (elinden geleni) | best
+
+@ask|ask|sormak; istemek|æsk|aask|ask – asked – asked|-
+D: Bir bilgi öğrenmek için soru sormak ya da birinden bir şey istemektir. **ask someone to + fiil** "birinden bir şey yapmasını istemek", **ask for** "bir şey talep etmek" demektir.
+A: sormak | Can I ask a question? | Bir soru sorabilir miyim?
+A: istemek, rica etmek | She asked me to help her. | Benden ona yardım etmemi istedi.
+A: davet etmek (ask out) | He asked her out. | Onu dışarı davet etti.
+C: ask **a question** | soru sormak | May I ask a question? | Bir soru sorabilir miyim?
+C: ask **for help** | yardım istemek | Don't be afraid to ask for help. | Yardım istemekten korkma.
+C: ask **for advice** | tavsiye istemek | I asked my teacher for advice. | Öğretmenimden tavsiye istedim.
+C: ask **the way** | yol sormak | Let's ask the way. | Yolu soralım.
+C: ask **someone to** | birinden …-mesini istemek | Ask him to call me. | Ondan beni aramasını iste.
+C: ask **about** | hakkında sormak | She asked about you. | Seni sordu.
+C: ask **for a raise** | zam istemek | I'm going to ask for a raise. | Zam isteyeceğim.
+C: ask **permission** | izin istemek | You should ask permission first. | Önce izin istemelisin.
+M: Kişiye sorarken **to** gelmez: ~~ask to him~~ değil, **ask him**.
+M: Bir şey talep ederken **for** gerekir: ~~ask help~~ değil, **ask for help**.
+M: Okunuşta **-sk** sesleri birlikte söylenir: "aks" değil, "aask".
+B: If you have any questions, feel free to ask. | Sorunuz olursa çekinmeden sorun.
+B: The client asked for a discount. | Müşteri indirim istedi.
+Q: Can I ______ a question? | ask
+Q: Don't be afraid to ask ______ help. | for
+Q: She ______ me to wait. (geçmiş) | asked
+
+@need|need|ihtiyaç duymak, gerekmek|niːd|niid|need – needed – needed|need (ihtiyaç) · needy (muhtaç)
+D: Bir şeye ihtiyacı olmak ya da bir şeyi yapmak zorunda olmaktır. **need + isim** (…-e ihtiyacım var) ve **need to + fiil** (…-mam gerek) şeklinde kullanılır.
+C: need **help** | yardıma ihtiyaç duymak | Do you need help? | Yardıma ihtiyacın var mı?
+C: need **time** | zamana ihtiyaç duymak | I need more time. | Daha fazla zamana ihtiyacım var.
+C: need **to go** | gitmesi gerekmek | I need to go now. | Şimdi gitmem gerek.
+C: need **a break** | molaya ihtiyaç duymak | I really need a break. | Gerçekten molaya ihtiyacım var.
+C: need **money** | paraya ihtiyaç duymak | We need more money for this. | Bunun için daha fazla paraya ihtiyacımız var.
+C: need **to talk** | konuşmak gerekmek | We need to talk. | Konuşmamız lazım.
+C: need **a hand** | yardım gerekmek | Do you need a hand? | Yardım lazım mı?
+C: need **sleep** | uykuya ihtiyaç duymak | You need more sleep. | Daha fazla uykuya ihtiyacın var.
+M: Fiilden önce **to** gerekir: ~~I need go~~ değil, **I need to go**.
+M: Olumsuzda **don't need to**: *You don't need to come.* (Gelmene gerek yok.)
+B: We need to discuss the budget. | Bütçeyi konuşmamız gerekiyor.
+B: Let me know if you need anything. | Bir şeye ihtiyacınız olursa haber verin.
+Q: I need ______ go now. | to
+Q: Do you ______ help? | need
+Q: You don't need ______ come. | to
+
+@feel|feel|hissetmek|fiːl|fiil|feel – felt – felt (düzensiz)|feeling (his, duygu)
+D: Bedensel ya da duygusal bir durumu yaşamak, hissetmektir. **feel + sıfat** (kendini … hissetmek) ve **feel like + -ing** (canı … istemek) yapıları çok kullanılır.
+A: hissetmek | I feel tired. | Yorgun hissediyorum.
+A: (dokunuşta) … gelmek | This fabric feels soft. | Bu kumaş yumuşak.
+A: canı istemek (feel like) | I feel like pizza. | Canım pizza istiyor.
+C: feel **good** | iyi hissetmek | I feel good today. | Bugün kendimi iyi hissediyorum.
+C: feel **sick** | midesi bulanmak, hasta hissetmek | I feel sick. | Midem bulanıyor.
+C: feel **like** | canı istemek | I don't feel like going out. | Dışarı çıkmak istemiyorum.
+C: feel **free** | çekinmemek | Feel free to call me. | Beni aramaktan çekinme.
+C: feel **sorry for** | -e üzülmek | I feel sorry for him. | Ona üzülüyorum.
+C: feel **at home** | evinde gibi hissetmek | Make yourself feel at home. | Kendini evinde hisset.
+C: feel **better** | daha iyi hissetmek | Do you feel better now? | Şimdi daha iyi misin?
+C: feel **nervous** | gergin hissetmek | I always feel nervous before exams. | Sınavlardan önce hep gergin olurum.
+M: **feel**'den sonra sıfat gelir: ~~I feel badly~~ değil, **I feel bad**.
+M: **feel like + -ing**: ~~I feel like go~~ değil, **I feel like going**.
+B: Feel free to contact me. | Benimle iletişime geçmekten çekinmeyin.
+B: How do you feel about the new plan? | Yeni plan hakkında ne düşünüyorsun?
+Q: I ______ tired today. | feel
+Q: Feel ______ to call me. | free
+Q: I don't feel like ______ out. (go) | going
+
+@become|become|olmak (dönüşmek)|bɪˈkʌm|bikam|become – became – become (düzensiz)|-
+D: Bir durumdan başka bir duruma geçmek, bir şey haline gelmektir. [be](/blog/be/) bir durumu, **become** ise bir değişimi anlatır: *She became a doctor.* (Doktor oldu.)
+C: become **a doctor** | doktor olmak | She became a doctor in 2015. | 2015'te doktor oldu.
+C: become **famous** | ünlü olmak | He became famous overnight. | Bir gecede ünlü oldu.
+C: become **friends** | arkadaş olmak | We became friends at school. | Okulda arkadaş olduk.
+C: become **popular** | popüler olmak | This app became very popular. | Bu uygulama çok popüler oldu.
+C: become **clear** | netleşmek | It became clear that he was lying. | Yalan söylediği netleşti.
+C: become **a reality** | gerçeğe dönüşmek | Our dream became a reality. | Hayalimiz gerçeğe dönüştü.
+C: become **more difficult** | daha zor hale gelmek | Life became more difficult. | Hayat daha zor hale geldi.
+C: become **interested in** | -e ilgi duymaya başlamak | I became interested in art. | Sanata ilgi duymaya başladım.
+M: Geçmiş zamanı **became**, üçüncü hali **become**'dır: ~~becomed~~ denmez.
+M: Günlük konuşmada **get** daha yaygındır: *get tired*, *get angry*. Meslek ve kalıcı değişimlerde **become**.
+B: The company became a market leader in five years. | Şirket beş yılda pazar lideri oldu.
+B: It's becoming more expensive to ship goods. | Mal göndermek giderek pahalılaşıyor.
+Q: She ______ a doctor last year. (geçmiş) | became
+Q: We became ______ at university. (arkadaş) | friends
+Q: It is ______ more difficult. (become, -ing) | becoming

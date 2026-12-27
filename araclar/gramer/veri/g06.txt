@@ -1,0 +1,309 @@
+@@ 24|auxiliary-verbs-be-do-have|Yardımcı fiiller: be, do, have|Yardımcı fiiller: be, do, have (auxiliary verbs) konu anlatımı|İngilizcede yardımcı fiiller nedir? Be, do ve have'in yardımcı fiil olarak kullanımı, olumsuz ve soru cümleleri, kısa cevaplar, vurgu için do, hatalar ve alıştırma.
+**be**, **do** ve **have** hem ana fiil hem de **yardımcı fiil** olarak kullanılır. Yardımcı fiil, ana fiile zaman, olumsuzluk ya da soru anlamı katar. Türkçede bunu eklerle yaparız; İngilizcede ise ayrı bir kelime gerekir.
+
+> **Kısaca:** **be** → continuous zamanlar ve passive (*I'm working, It was made*). **do** → geniş ve geçmiş zamanda olumsuz ve soru (*I don't know, Did you go?*). **have** → perfect zamanlar (*I've finished*).
+
+## be: continuous ve passive
+
+- Continuous: *She **is** sleeping.* / *They **were** waiting.*
+- Passive: *English **is** spoken here.* / *The car **was** stolen.*
+
+## do: olumsuz, soru ve vurgu
+
+Present simple ve past simple'da olumsuz ve soru için **do / does / did** kullanılır:
+
+| | Olumsuz | Soru |
+|---|---|---|
+| Present | I **don't** like it. / She **doesn't** know. | **Do** you like it? / **Does** she know? |
+| Past | I **didn't** see him. | **Did** you see him? |
+
+Vurgu için olumlu cümlede de **do** kullanılır: *I **do** like your idea!* (Fikrini gerçekten beğendim!) / ***Do** come in!* (Buyurun, girin lütfen!)
+
+## have: perfect zamanlar
+
+- *I **have** finished.* / *She **has** gone.* / *We **had** left.* / *They **will have** arrived.*
+
+## Ana fiil olarak be, do, have
+
+Aynı kelimeler ana fiil de olabilir; bu durumda olumsuz ve soru için **do** gerekir (be hariç):
+
+- *I **do** my homework.* → *I **don't do** my homework.*
+- *I **have** a car.* → *I **don't have** a car.* / ***Do** you **have** a car?*
+- *She **is** a doctor.* → *She **isn't** a doctor.* (be kendi kendine olumsuz olur.)
+
+## Kısa cevaplar
+
+Kısa cevapta sorudaki yardımcı fiil tekrar edilir:
+
+- ***Are** you ready? – Yes, I **am**.*
+- ***Do** you smoke? – No, I **don't**.*
+- ***Have** you eaten? – Yes, I **have**.*
+- ***Did** she call? – No, she **didn't**.*
+
+Ayrıca **So do I / Neither do I** (Ben de / Ben de değil): *I love tea. – **So do I**.* / *I can't swim. – **Neither can I**.*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I not like~~ → **I don't like**.
+- ~~Does she likes?~~ → **Does she like?**
+- ~~You are agree?~~ → **Do you agree?**
+- ~~Yes, I like.~~ (kısa cevap) → **Yes, I do.**
+- ~~I didn't went~~ → **I didn't go**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. **Do** you speak English? – Yes, I **do**.
+2. **Does** he work here? – No, he **doesn't**.
+3. **Did** you see the email? – Yes, I **did**.
+4. **Have** you met her? – No, I **haven't**.
+5. **Are** you coming? – Yes, I **am**.
+6. **Is** it raining? – No, it **isn't**.
+7. **Was** it expensive? – Yes, it **was**.
+8. **Has** the meeting started? – Not yet. (Henüz değil.)
+
+## İş İngilizcesinde
+
+- We **don't** have that information yet. (Bu bilgi henüz bizde yok.)
+- **Have** you **had** a chance to review it? (İnceleme fırsatınız oldu mu?)
+- I **do** understand your concern. (Endişenizi gerçekten anlıyorum.)
+Q: ______ you like Italian food? | Do
+Q: She ______ live here. (olumsuz) | doesn't
+Q: Have you finished? – Yes, I ______. | have
+Q: ______ they call you yesterday? | Did
+Q: I love jazz. – So ______ I. | do
+L: be-verb | Be fiili: am, is, are
+L: do | do ne demek?
+L: have | have ne demek?
+
+@@ 25|will-would-shall-should|Will / would, shall / should|Will, would, shall ve should farkı: kullanım ve örnekler|Will ve would farkı nedir? Shall ve should ne zaman kullanılır? Gelecek, kibar rica, teklif, tavsiye ve şart cümlelerinde kullanımları, hatalar ve alıştırma.
+Bu dört yardımcı fiil sık karıştırılır. **will / would** ve **shall / should** ikişer çift oluşturur: ikinci kelimeler hem geçmiş hem de daha kibar, daha varsayımsal hallerdir.
+
+> **Kısaca:** **will** gelecek ve söz; **would** kibar istek ve hayal (şart). **shall** teklif ve öneri sorusu (Shall I...?); **should** tavsiye ve beklenti.
+
+## will
+
+- Gelecek: *It **will** be sunny tomorrow.*
+- Söz ve anlık karar: *I**'ll** call you back.*
+- Rica: ***Will** you help me?*
+
+## would
+
+- **Kibar istek:** ***Would** you like some tea?* / *I**'d** like a coffee, please.*
+- **Kibar rica:** ***Would** you mind closing the door?*
+- **Hayal ve şart:** *If I had money, I **would** buy a boat.* (Param olsa tekne alırdım.)
+- **will'in geçmişi (dolaylı anlatım):** *He said he **would** come.* (Geleceğini söyledi.)
+- **Geçmişteki alışkanlık:** *We **would** play outside for hours.*
+
+## shall
+
+Bugün çoğunlukla **I / we** ile soru cümlesinde, **teklif ve öneri** için kullanılır:
+
+- ***Shall** I open the window?* (Pencereyi açayım mı?)
+- ***Shall** we go?* (Gidelim mi?)
+- *What time **shall** we meet?* (Kaçta buluşalım?)
+
+> **Not:** Amerikan İngilizcesinde *Should I...? / Do you want me to...?* daha yaygındır.
+
+## should
+
+- **Tavsiye:** *You **should** see a doctor.* (Doktora görünmelisin.)
+- **Beklenti:** *The package **should** arrive today.* (Paketin bugün gelmesi lazım.)
+- **Pişmanlık:** *I **should have** called.* (Aramalıydım.)
+
+## Karşılaştırma
+
+| Cümle | Anlam |
+|---|---|
+| **Will** you open the door? | Kapıyı açar mısın? (Doğrudan rica) |
+| **Would** you open the door? | Kapıyı açar mısınız? (Daha kibar) |
+| **Shall** I open the door? | Kapıyı açayım mı? (Teklif) |
+| **Should** I open the door? | Kapıyı açmalı mıyım? (Tavsiye isteme) |
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I would like to coffee~~ → **I would like a coffee** / **I'd like to have a coffee**.
+- ~~If I would have money~~ → **If I had money**. If'li tarafta would kullanılmaz.
+- ~~You should to go~~ → **You should go**.
+- ~~Shall you help me?~~ → **Will / Would you help me?**
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. **Shall** we start? (Başlayalım mı?)
+2. **Shall** I send you the file? (Dosyayı göndereyim mi?)
+3. **Would** you like a drink? (Bir şey içer misiniz?)
+4. I**'d** love to come. (Gelmeyi çok isterim.)
+5. **Would** you mind waiting? (Beklemenizde sakınca var mı?)
+6. You **should** try it. (Denemelisin.)
+7. It **should** be ready by noon. (Öğlene kadar hazır olmalı.)
+8. I **will** let you know. (Haber veririm.)
+
+## İş İngilizcesinde
+
+- **Shall** we schedule a call for next week? (Gelecek hafta bir görüşme ayarlayalım mı?)
+- I **would** appreciate your feedback. (Geri bildiriminiz için minnettar olurum.)
+- You **should** receive the invoice by email. (Faturayı e-postayla almanız gerekir.)
+Q: ______ I carry your bag? (teklif) | Shall
+Q: ______ you like some cake? | Would
+Q: You look ill. You ______ stay at home. | should
+Q: If I had time, I ______ help you. | would
+Q: He said he ______ call me later. (will'in geçmişi) | would
+L: would | would ne demek?
+L: should | should ne demek?
+L: do-you-want-me-to | Do you want me to: teklif kalıbı
+
+@@ 26|can-could-may-might-must|Can / could, may / might / must|Can, could, may, might ve must farkı: modal fiiller konu anlatımı|Modal fiiller nedir? Can, could, may, might ve must kullanımı: yetenek, izin, olasılık, zorunluluk ve tahmin. Karşılaştırmalı tablo, hatalar ve alıştırma.
+**Modal fiiller**, ana fiile yetenek, izin, olasılık ya da zorunluluk anlamı katan özel yardımcı fiillerdir. Hepsinin ortak kuralları vardır ve bir kez öğrenince hepsine uygulanır.
+
+> **Kısaca:** Modal + fiilin yalın hali (**to yok**). Üçüncü şahısta **-s yok**. Olumsuzda **not**, soruda modal başa gelir. **can / could** yetenek ve izin; **may / might** olasılık; **must** zorunluluk ve güçlü tahmin.
+
+## Ortak kurallar
+
+- ~~She can to swim~~ → **She can swim**.
+- ~~He musts go~~ → **He must go**.
+- ~~Do you can help?~~ → **Can you help?**
+- Olumsuz: **can't, couldn't, mustn't, might not, may not**
+
+## can / could
+
+| Anlam | can | could |
+|---|---|---|
+| Yetenek | I **can** swim. | I **could** swim when I was five. (geçmiş) |
+| İzin | **Can** I go? | **Could** I go? (daha kibar) |
+| Rica | **Can** you help me? | **Could** you help me? (daha kibar) |
+| Olasılık | It **can** be cold here. (genel) | It **could** rain later. (şu an için ihtimal) |
+
+## may / might
+
+İkisi de olasılık bildirir; **might** biraz daha zayıftır.
+
+- It **may** rain. (Yağmur yağabilir.)
+- She **might** be at home. (Evde olabilir; emin değilim.)
+- **May** I come in? (Girebilir miyim? Çok kibar izin)
+
+## must
+
+- **Zorunluluk (konuşanın kararı):** *I **must** call my mum.* (Annemi aramalıyım.)
+- **Yasak:** *You **mustn't** smoke here.* (Burada sigara içmemelisin.)
+- **Güçlü tahmin:** *You've been working all day. You **must** be tired.* (Yorgun olmalısın.)
+
+## Tahmin ölçeği
+
+Ne kadar emin olduğumuza göre seçeriz:
+
+- **must** be → %95 eminim (kesin öyle)
+- **may / might / could** be → %50 (olabilir)
+- **can't** be → %95 eminim ki değil (olamaz)
+
+*That **can't** be Ali. He's in London.* (O Ali olamaz. Londra'da.)
+
+## Geçmiş için: modal + have + V3
+
+- *She **must have** forgotten.* (Unutmuş olmalı.)
+- *He **might have** missed the bus.* (Otobüsü kaçırmış olabilir.)
+- *You **could have** told me!* (Bana söyleyebilirdin!)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I can to speak~~ → **I can speak**.
+- ~~I will can come~~ → **I'll be able to come**. İki modal yan yana gelmez.
+- ~~I musted go~~ → **I had to go**. must'ın geçmişi **had to**.
+- ~~mustn't~~ ile **don't have to** karışıyor: *mustn't* = yasak, *don't have to* = gerek yok.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I **can** help you. (Sana yardım edebilirim.)
+2. **Could** you help me? (Bana yardım edebilir misiniz?)
+3. I **couldn't** sleep last night. (Dün gece uyuyamadım.)
+4. It **might** be too late. (Çok geç olabilir.)
+5. **May** I ask a question? (Bir soru sorabilir miyim?)
+6. You **must** be joking! (Şaka yapıyor olmalısın!)
+7. It **can't** be true. (Bu doğru olamaz.)
+8. She **must have** left. (Gitmiş olmalı.)
+
+## İş İngilizcesinde
+
+- **Could** you send me the details? (Ayrıntıları gönderebilir misiniz?)
+- There **may** be a short delay. (Kısa bir gecikme olabilir.)
+- All employees **must** wear ID badges. (Tüm çalışanlar kimlik kartı takmalıdır.)
+Q: She ______ speak three languages. (yetenek) | can
+Q: ______ I borrow your pen, please? (kibar izin) | Could
+Q: Take an umbrella. It ______ rain. (olasılık) | might
+Q: You've worked all day. You ______ be tired. (güçlü tahmin) | must
+Q: That ______ be Ayşe. She's in Paris. (olamaz) | can't
+Q: I'll ______ able to help you tomorrow. | be
+L: can | can ne demek?
+L: could | could ne demek?
+L: might | might ne demek?
+L: must | must ne demek?
+
+@@ 27|have-to-must-should|Have to, must, should, had better|Have to, must, should ve had better farkı: zorunluluk ve tavsiye|Have to ve must farkı nedir? Mustn't ile don't have to arasındaki fark, should, ought to ve had better kullanımı, zorunluluk ve tavsiye bildirme, hatalar ve alıştırma.
+Zorunluluk ve tavsiye bildiren bu yapılar Türkçede çoğu zaman tek bir ekle karşılanır: **-malı / -meli**. İngilizcede ise anlam farkları vardır: kurala mı uyuyoruz, kendi kararımız mı, yoksa sadece tavsiye mi?
+
+> **Kısaca:** **must** konuşanın kendi kararı ya da resmî kural; **have to** dış zorunluluk. **mustn't** yasak, **don't have to** gerek yok. **should** tavsiye; **had better** güçlü tavsiye (yoksa kötü bir şey olur).
+
+## must ve have to
+
+| must | have to |
+|---|---|
+| Konuşanın kendi fikri: *I **must** lose weight.* (Kilo vermeliyim; ben öyle düşünüyorum.) | Dış zorunluluk: *I **have to** wear a uniform.* (Üniforma giymek zorundayım; kural.) |
+| Yazılı kurallar: *Passengers **must** wear seatbelts.* | Günlük konuşmada daha yaygın: *I **have to** go now.* |
+| Sadece şimdiki zaman | Her zamanda: *I **had to** wait.* / *You'**ll have to** wait.* |
+
+## mustn't ve don't have to: en önemli fark
+
+- **mustn't** = yasak, yapma: *You **mustn't** park here.* (Buraya park etmemelisin.)
+- **don't have to** = gerek yok, istersen yap: *You **don't have to** come.* (Gelmek zorunda değilsin.)
+
+## should ve ought to
+
+Tavsiye ve doğru olanı söylemek için:
+
+- You **should** drink more water. (Daha çok su içmelisin.)
+- You **shouldn't** work so hard. (Bu kadar çok çalışmamalısın.)
+- You **ought to** apologise. (Özür dilemelisin; daha resmî.)
+
+## had better
+
+**Güçlü tavsiye**; yapılmazsa kötü bir sonuç olacağı ima edilir. Kısaltması **'d better**.
+
+- You**'d better** hurry, or you'll miss the train. (Acele etsen iyi olur, yoksa treni kaçıracaksın.)
+- We**'d better not** be late. (Geç kalmasak iyi olur.)
+
+Ayrıntı için [you'd better](/blog/youd-better/) kalıbına bakın.
+
+## Güç sıralaması
+
+**must / have to** (zorunlu) → **had better** (yapmazsan sorun olur) → **should / ought to** (tavsiye) → **could** (bir seçenek)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~You mustn't come if you're busy~~ → **You don't have to come** if you're busy.
+- ~~I musted~~ → **I had to**.
+- ~~You had better to go~~ → **You'd better go**.
+- ~~Do I must...?~~ → **Do I have to...?** / **Must I...?**
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I **have to** work tomorrow. (Yarın çalışmak zorundayım.)
+2. I **had to** cancel the meeting. (Toplantıyı iptal etmek zorunda kaldım.)
+3. You **don't have to** pay. (Ödemek zorunda değilsin.)
+4. You **mustn't** tell anyone. (Kimseye söylememelisin.)
+5. You **should** call her. (Onu aramalısın.)
+6. You**'d better** leave now. (Şimdi çıksan iyi olur.)
+7. **Do** we **have to** book in advance? (Önceden rezervasyon yapmak zorunda mıyız?)
+8. I **must** remember to buy milk. (Süt almayı unutmamalıyım.)
+
+## İş İngilizcesinde
+
+- All visitors **must** sign in at reception. (Tüm ziyaretçiler resepsiyonda kayıt yaptırmalıdır.)
+- We **have to** finish this by Friday. (Bunu cumaya kadar bitirmek zorundayız.)
+- You **don't have to** reply today. (Bugün cevap vermek zorunda değilsiniz.)
+Q: You ______ smoke in the hospital. (yasak) | mustn't
+Q: It's Saturday. I ______ have to get up early. (gerek yok) | don't
+Q: Yesterday I ______ to work late. | had
+Q: You ______ better take a taxi. It's late. | had
+Q: You ______ see a dentist. (tavsiye) | should
+L: i-have-to | I have to kalıbı
+L: youd-better | You'd better
+L: you-should | You should
+L: must | must ne demek?
