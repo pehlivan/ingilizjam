@@ -1,0 +1,273 @@
+@two-left-feet|have two left feet|çok kötü dans etmek, beceriksiz olmak|hev tu left fiit|iki sol ayağı olmak|odun gibi dans etmek, ayakları birbirine dolanmak|günlük konuşma; esprili
+D: Dans etmeyi bilmeyen, hareketleri sakar ve beceriksiz olan biri için kullanılır. Genelde kişi kendisi için esprili şekilde söyler: *I have two left feet.*
+O: İki ayağınız da sol olsaydı yürümek ve dans etmek çok zor olurdu.
+K: have two left feet | I have two left feet. | Hiç dans edemem.
+K: dance like someone with two left feet | He dances like he has two left feet. | Odun gibi dans ediyor.
+S: Don't ask me to dance; I **have two left feet**. | Benden dans etmemi isteme; odun gibiyim.
+S: He **has two left feet** on the dance floor. | Dans pistinde ayakları birbirine dolanıyor.
+S: I used to **have two left feet**, but I took lessons. | Eskiden hiç dans edemezdim ama ders aldım.
+S: My dad **has two left feet**, but he loves dancing. | Babam hiç dans edemez ama dans etmeye bayılır.
+S: She thinks she **has two left feet**, but she's actually good. | Dans edemediğini düşünüyor ama aslında iyi.
+S: Football isn't for me. I **have two left feet**. | Futbol bana göre değil. Çok sakarım.
+S: Even people with **two left feet** can learn salsa. | Hiç dans edemeyenler bile salsa öğrenebilir.
+S: At the wedding, I proved I **have two left feet**. | Düğünde hiç dans edemediğimi kanıtladım.
+M: **feet** çoğuldur: ~~two left foot~~ denmez.
+M: Fiil genelde **have**'dir: **I have two left feet.**
+R: - | clumsy | sakar | I'm so clumsy today.
+R: - | all thumbs | elinden bir iş gelmeyen | I'm all thumbs with tools.
+B: I have two left feet, so I'll skip the dancing at the company party. | Hiç dans edemem, bu yüzden şirket partisinde dansı pas geçeceğim.
+B: The workshop is for beginners, even those with two left feet. | Atölye yeni başlayanlar, hatta hiç dans edemeyenler için.
+Q: I have two left ______. | feet
+Q: I have two ______ feet. | left
+Q: He ______ two left feet. | has
+
+@off-the-hook|off the hook|bir sorumluluktan, cezadan ya da zor durumdan kurtulmuş|of dı huk|kancadan çıkmış|paçayı kurtarmak, yırtmak, sorumluluktan kurtulmak|günlük konuşma; samimi
+D: Bir sorumluluktan, suçlamadan ya da tatsız bir görevden kurtulmaktır. **let someone off the hook** = birini kurtarmak, sorumluluktan muaf tutmak.
+O: Balıkçılıktan gelir. Oltanın kancasından kurtulan balık serbest kalır.
+K: be off the hook | You're off the hook. | Paçayı kurtardın.
+K: let + kişi + off the hook | I'll let you off the hook this time. | Bu seferlik seni affediyorum.
+K: get off the hook | He got off the hook easily. | Ucuz kurtuldu.
+S: You don't have to come tomorrow. You're **off the hook**. | Yarın gelmen gerekmiyor. Yırttın.
+S: The teacher **let me off the hook** for being late. | Öğretmen geç kaldığım için bana bir şey demedi.
+S: He thought he was **off the hook**, but the police called again. | Paçayı kurtardığını sandı ama polis tekrar aradı.
+S: Don't **let him off the hook** so easily. | Onu bu kadar kolay bırakma.
+S: She got **off the hook** because of a mistake in the paperwork. | Evraktaki bir hata yüzünden yırttı.
+S: I'm **off the hook** for the presentation. Ali will do it. | Sunumdan kurtuldum. Ali yapacak.
+S: The company won't be **off the hook** until it pays. | Şirket ödeyene kadar sorumluluktan kurtulmayacak.
+S: My phone's been ringing **off the hook** all day. | Telefonum bütün gün susmadı. (başka anlam: telefon durmadan çalmak)
+M: **ring off the hook** farklı bir anlamdır: telefonun durmadan çalması.
+M: **let someone off the hook** kalıbında kişi ortaya girer.
+R: - | get away with | yanına kâr kalmak | He got away with it.
+R: by-the-skin-of-your-teeth | by the skin of your teeth | kıl payı | We escaped by the skin of our teeth.
+B: The supplier won't be off the hook until the delivery problem is fixed. | Teslimat sorunu çözülene kadar tedarikçi sorumluluktan kurtulmayacak.
+B: Our phones have been ringing off the hook since the campaign started. | Kampanya başladığından beri telefonlarımız susmadı.
+Q: You're off the ______. | hook
+Q: I'll let you ______ the hook. | off
+Q: She ______ me off the hook. (let, geçmiş) | let
+
+@tie-the-knot|tie the knot|evlenmek|tay dı not|düğümü bağlamak|dünya evine girmek, evlenmek|günlük konuşma ve haber dili
+D: Evlenmek demektir. Özellikle haberlerde ve sohbette **marry** yerine daha renkli bir ifade olarak kullanılır.
+O: Bazı eski düğün geleneklerinde gelin ve damadın elleri bir kurdele ya da iple bağlanırdı. Bu bağ, evliliği simgelerdi.
+K: tie the knot | They tied the knot in June. | Haziranda evlendiler.
+K: tie the knot with + kişi | He tied the knot with his girlfriend. | Kız arkadaşıyla evlendi.
+K: plan to tie the knot | We plan to tie the knot next year. | Gelecek yıl evlenmeyi planlıyoruz.
+S: My sister is **tying the knot** next month. | Kız kardeşim gelecek ay evleniyor.
+S: They **tied the knot** after five years together. | Beş yıllık birlikteliğin ardından evlendiler.
+S: When are you two going to **tie the knot**? | Siz ikiniz ne zaman evleneceksiniz?
+S: The famous actor **tied the knot** in Bodrum. | Ünlü oyuncu Bodrum'da dünya evine girdi.
+S: We **tied the knot** on a beach. | Bir sahilde evlendik.
+S: He's not ready to **tie the knot** yet. | Henüz evlenmeye hazır değil.
+S: More couples are **tying the knot** later in life. | Daha fazla çift ileri yaşta evleniyor.
+S: They decided to **tie the knot** in a small ceremony. | Küçük bir törenle evlenmeye karar verdiler.
+M: **the knot** sabittir: ~~tie a knot~~ gerçek anlamda "düğüm atmak"tır.
+M: Kiminle evlenildiği **with** ile söylenir: **tie the knot with her**.
+R: - | get hitched | (samimi) evlenmek | They got hitched in Vegas.
+R: love-at-first-sight | love at first sight | ilk görüşte aşk | It was love at first sight.
+B: Our colleague Mehmet is tying the knot this weekend. | İş arkadaşımız Mehmet bu hafta sonu evleniyor.
+B: Congratulations on tying the knot! | Evliliğiniz kutlu olsun!
+Q: They tied the ______. | knot
+Q: They ______ the knot in June. (tie, geçmiş) | tied
+Q: He tied the knot ______ his girlfriend. | with
+
+@kick-the-can-down-the-road|kick the can down the road|bir sorunu çözmek yerine ileriye ertelemek|kik dı ken daun dı roud|kutuyu yolda ileri tekmelemek|sorunu sürüncemede bırakmak, topu taca atmak, ertelemek|iş hayatı, siyaset ve haber dili
+D: Zor bir karar ya da sorunla şimdi uğraşmak yerine onu sürekli ileriye ertelemektir. Sorun çözülmez, sadece büyür.
+O: Yolda bir teneke kutuya tekme atarsanız kutu biraz ileri gider ama hâlâ önünüzdedir. Yürüdükçe ona yeniden tekme atarsınız.
+K: kick the can down the road | Stop kicking the can down the road. | Sorunu ertelemeyi bırak.
+K: keep kicking the can down the road | They keep kicking the can down the road. | Sorunu sürekli erteliyorlar.
+S: The government keeps **kicking the can down the road** on reform. | Hükümet reformu sürekli erteliyor.
+S: We can't **kick the can down the road** forever. | Sorunu sonsuza kadar erteleyemeyiz.
+S: Don't **kick the can down the road**; fix it now. | Topu taca atma; şimdi çöz.
+S: They **kicked the can down the road** and the debt grew. | Sorunu ertelediler ve borç büyüdü.
+S: This decision just **kicks the can down the road**. | Bu karar sadece sorunu erteliyor.
+S: I'm tired of **kicking the can down the road** with my health. | Sağlık sorunumu sürekli ertelemekten yoruldum.
+S: The board **kicked the can down the road** until next year. | Yönetim kurulu konuyu gelecek yıla erteledi.
+S: Sooner or later, we'll have to stop **kicking the can down the road**. | Er ya da geç sorunu ertelemeyi bırakmamız gerekecek.
+M: **the can** ve **the road** sabittir.
+M: Genelde olumsuz ve eleştirel bir anlamı vardır.
+R: cross-that-bridge-when-you-come-to-it | cross that bridge when you come to it | o köprüye gelince geçmek | We'll cross that bridge when we come to it.
+R: - | put off | ertelemek | Don't put it off.
+B: If we kick the can down the road, the system problems will get worse. | Sorunu ertelersek sistem sorunları kötüleşir.
+B: Management can't keep kicking the can down the road on salaries. | Yönetim maaş konusunu sürekli erteleyemez.
+Q: Kick the can down the ______. | road
+Q: Kick the ______ down the road. | can
+Q: They keep ______ the can down the road. (kick) | kicking
+
+@take-a-rain-check|take a rain check|bir daveti şimdi kabul edememek ama sonra yapmayı önermek|teyk ı reyn çek|yağmur fişi almak|başka bahara bırakmak, sonraya ertelemek|günlük konuşma; kibar bir ret
+D: Bir teklifi ya da daveti şu an kabul edemediğinizi ama başka bir zaman memnuniyetle kabul edeceğinizi kibarca söylemenin yoludur. *Can I take a rain check?* = Başka zamana bıraksak olur mu?
+O: Amerika'da beyzbol maçları yağmur yüzünden iptal olunca seyircilere sonraki maç için geçerli bir fiş (rain check) verilirdi.
+K: take a rain check | Can I take a rain check? | Başka bahara bıraksak olur mu?
+K: take a rain check on + bir şey | I'll take a rain check on dinner. | Yemeği başka zamana bırakalım.
+S: I'm busy tonight. Can I **take a rain check**? | Bu akşam meşgulüm. Başka zamana bıraksak olur mu?
+S: I'll **take a rain check** on the drinks, thanks. | İçkiyi başka bir zamana bırakayım, teşekkürler.
+S: She **took a rain check** on the cinema. | Sinemayı başka bahara bıraktı.
+S: Sorry, I have to **take a rain check** on lunch. | Kusura bakma, öğle yemeğini ertelemem gerek.
+S: Can we **take a rain check**? I'm really tired. | Başka zamana bıraksak mı? Çok yorgunum.
+S: "Coffee later?" "I'll **take a rain check**." | "Sonra kahve?" "Başka zaman olsun."
+S: He asked if he could **take a rain check** on the meeting. | Toplantıyı ertelemeyi önerdi.
+S: Let's **take a rain check** and do it next week. | Sonraya bırakalım, gelecek hafta yapalım.
+M: **a** unutulmaz: ~~take rain check~~ değil.
+M: Ne ertelendiği **on** ile söylenir: **take a rain check on dinner**.
+R: - | another time | başka zaman | Maybe another time.
+R: kick-the-can-down-the-road | kick the can down the road | sorunu ertelemek | Stop kicking the can down the road.
+B: Could I take a rain check on today's call? Something urgent came up. | Bugünkü görüşmeyi ertelesek olur mu? Acil bir şey çıktı.
+B: I'll take a rain check on the team dinner, but have fun! | Ekip yemeğini başka bahara bırakayım, size iyi eğlenceler!
+Q: Can I take a rain ______? | check
+Q: I'll take a ______ check. | rain
+Q: I'll take a rain check ______ dinner. | on
+
+@on-pins-and-needles|on pins and needles|bir sonucu merakla ve endişeyle beklemek|on pinz ınd niidılz|toplu iğneler ve dikişler üstünde|diken üstünde, merakla, heyecan ve endişeyle|günlük konuşma; Amerikan İngilizcesi
+D: Önemli bir haberi ya da sonucu heyecan ve kaygıyla beklerken hissedilen gerginliği anlatır. Türkçedeki "diken üstünde olmak" ile aynıdır.
+O: Bir yerde uzun süre kıpırdamadan durunca uyuşan bacakta oluşan karıncalanma hissine İngilizcede "pins and needles" denir. Bu rahatsız ve huzursuz his, bekleme gerginliğine benzetilmiştir.
+K: be on pins and needles | I'm on pins and needles. | Diken üstündeyim.
+K: keep + kişi + on pins and needles | Don't keep me on pins and needles! | Beni meraktan çatlatma!
+S: I've been **on pins and needles** waiting for the results. | Sonuçları beklerken diken üstündeyim.
+S: We were **on pins and needles** during the final minutes. | Son dakikalarda diken üstündeydik.
+S: Don't keep me **on pins and needles**. Tell me! | Beni meraktan çatlatma. Söyle!
+S: She's **on pins and needles** about the job interview. | İş mülakatı için çok heyecanlı ve endişeli.
+S: The whole family was **on pins and needles** at the hospital. | Bütün aile hastanede diken üstündeydi.
+S: I'm **on pins and needles** until I hear from the bank. | Bankadan haber alana kadar içim içime sığmıyor.
+S: Fans were **on pins and needles** before the announcement. | Taraftarlar duyuru öncesi diken üstündeydi.
+S: He kept us **on pins and needles** for an hour. | Bizi bir saat boyunca meraktan çatlattı.
+M: İki kelime de çoğuldur: **pins and needles**.
+M: İngiliz İngilizcesinde aynı anlam için daha çok **on tenterhooks** kullanılır.
+R: walk-on-eggshells | walk on eggshells | birini kızdırmamak için çok dikkatli olmak | I'm walking on eggshells.
+R: - | on the edge of your seat | heyecandan yerinde duramamak | The film kept me on the edge of my seat.
+B: The team is on pins and needles waiting for the client's decision. | Ekip müşterinin kararını diken üstünde bekliyor.
+B: Investors were on pins and needles before the earnings report. | Yatırımcılar kâr raporu öncesi diken üstündeydi.
+Q: I'm on pins and ______. | needles
+Q: I'm on ______ and needles. | pins
+Q: Don't keep me ______ pins and needles. | on
+
+@sharp-as-a-tack|sharp as a tack / smart as a whip|çok zeki, hızlı kavrayan|şaap ez ı tek / smaart ez ı vip|raptiye kadar sivri / kırbaç kadar zeki|zehir gibi, çok zeki, kıvrak zekâlı|günlük konuşma; övgü bildirir
+D: Çok zeki, hızlı düşünen ve her şeyi çabuk anlayan biri için kullanılır. **smart as a whip** de aynı anlama gelir; ikisi birbirinin yerine kullanılabilir. Özellikle yaşlı ama zihni hâlâ çok açık kişiler için sık söylenir.
+O: Raptiyenin (tack) ucu çok sivridir. İngilizcede "sharp" hem "sivri" hem de "zeki" demektir. Kırbacın (whip) hızlı ve keskin şaklaması da çabuk zekâya benzetilir.
+K: (as) sharp as a tack | My grandma is sharp as a tack. | Büyükannemin aklı zehir gibi.
+K: (as) smart as a whip | That kid is smart as a whip. | O çocuk çok zeki.
+S: My grandfather is 90 but still **sharp as a tack**. | Dedem 90 yaşında ama aklı hâlâ zehir gibi.
+S: The new intern is **smart as a whip**. | Yeni stajyer çok zeki.
+S: She's **as sharp as a tack**; she notices everything. | Zehir gibi bir zekâsı var; her şeyi fark ediyor.
+S: Don't try to fool him; he's **sharp as a tack**. | Onu kandırmaya çalışma; çok zeki.
+S: Their daughter is **smart as a whip**. | Kızları çok zeki.
+S: Even after the long flight, she was **sharp as a tack**. | Uzun uçuştan sonra bile zihni çok açıktı.
+S: You need to be **sharp as a tack** to win this quiz. | Bu yarışmayı kazanmak için çok zeki olmalısın.
+S: He's **smart as a whip** but very lazy. | Çok zeki ama çok tembel.
+M: **a** unutulmaz: ~~sharp as tack~~ değil.
+M: Sadece zekâ için kullanılır; bıçak gibi keskin bir nesne için deyim olarak kullanılmaz.
+R: on-the-ball | on the ball | uyanık, işini bilen | She's really on the ball.
+R: - | quick-witted | hazırcevap, kıvrak zekâlı | He's very quick-witted.
+B: Our new analyst is sharp as a tack; she found the error in minutes. | Yeni analistimiz çok zeki; hatayı dakikalar içinde buldu.
+B: The CEO is smart as a whip and asks tough questions. | Genel müdür çok zeki ve zor sorular soruyor.
+Q: She's sharp as a ______. | tack
+Q: He's smart as a ______. | whip
+Q: She's ______ as a tack. | sharp
+
+@flat-as-a-pancake|flat as a pancake|dümdüz, tamamen düz|flet ez ı penkeyk|krep kadar düz|tepsi gibi dümdüz, yamyassı|günlük konuşma
+D: Bir yerin, nesnenin ya da şeyin tamamen düz, yassı olduğunu vurgulamak için kullanılır. Arazi, lastik ya da bozulan yiyecekler için sık söylenir.
+O: Pankek (krep) yassı ve dümdüzdür.
+K: (as) flat as a pancake | The land is flat as a pancake. | Arazi tepsi gibi dümdüz.
+S: The Netherlands is **flat as a pancake**. | Hollanda tepsi gibi dümdüz.
+S: My tyre is **flat as a pancake**. | Lastiğim yamyassı olmuş.
+S: The cake came out **flat as a pancake**. | Kek dümdüz çıktı, kabarmadı.
+S: This road is **as flat as a pancake**, perfect for cycling. | Bu yol dümdüz, bisiklet için mükemmel.
+S: After the truck drove over it, the can was **flat as a pancake**. | Kamyon üstünden geçince kutu yamyassı oldu.
+S: The sea was **flat as a pancake** this morning. | Bu sabah deniz çarşaf gibiydi.
+S: My hair is **flat as a pancake** in this weather. | Bu havada saçım dümdüz oluyor.
+S: The plains are **flat as a pancake** for miles. | Ovalar kilometrelerce dümdüz.
+M: **a** unutulmaz: ~~flat as pancake~~ değil.
+M: Fiziksel düzlük için kullanılır; ses ya da müzik için **flat** tek başına "detone" anlamına gelir.
+R: dead-as-a-doornail | dead as a doornail | tamamen ölü, bitmiş | The battery is dead as a doornail.
+R: - | flat out | tam gaz, son hızla | We worked flat out.
+B: The region is flat as a pancake, ideal for solar farms. | Bölge dümdüz; güneş enerjisi santralleri için ideal.
+B: Sales were flat as a pancake this quarter. | Bu çeyrekte satışlar yerinde saydı.
+Q: Flat as a ______. | pancake
+Q: The land is ______ as a pancake. | flat
+Q: Flat ______ a pancake. | as
+
+@actions-speak-louder-than-words|actions speak louder than words|yapılanlar söylenenlerden daha önemlidir|ekşınz spiik laudır dın vördz|eylemler kelimelerden daha yüksek sesle konuşur|icraat sözden önemlidir, söz uçar yazı kalır|günlük konuşma ve iş hayatı; atasözü
+D: Bir insanın gerçek niyetini ve karakterini sözleri değil, davranışları gösterir. Söz vermek kolaydır; önemli olan yapmaktır.
+K: Actions speak louder than words. | Don't tell me you're sorry. Actions speak louder than words. | Bana üzgün olduğunu söyleme. Davranışların konuşsun.
+K: as they say, actions speak louder than words | As they say, actions speak louder than words. | Derler ya, icraat sözden önemlidir.
+S: He says he'll change, but **actions speak louder than words**. | Değişeceğini söylüyor ama önemli olan yapmak.
+S: Don't just promise. **Actions speak louder than words**. | Sadece söz verme. Davranışların konuşsun.
+S: She never says "I love you," but **actions speak louder than words**. | Hiç "Seni seviyorum" demez ama davranışları her şeyi anlatıyor.
+S: The company says it cares about the environment, but **actions speak louder than words**. | Şirket çevreyi önemsediğini söylüyor ama söz değil icraat önemli.
+S: **Actions speak louder than words**, so show me. | Söz değil icraat, o yüzden göster bana.
+S: Remember: **actions speak louder than words**. | Unutma: davranışlar sözlerden önemlidir.
+S: His help during the move proved that **actions speak louder than words**. | Taşınmadaki yardımı, davranışların sözlerden önemli olduğunu kanıtladı.
+S: I believe **actions speak louder than words**. | Davranışların sözlerden daha çok şey anlattığına inanırım.
+M: Fiil çoğul özneye uyar: **actions speak** (~~actions speaks~~ değil).
+M: **louder** karşılaştırmadır: ~~more loud~~ denmez.
+R: a-picture-is-worth-a-thousand-words | a picture is worth a thousand words | bir resim bin söze bedeldir | A picture is worth a thousand words.
+R: - | walk the talk | söylediğini yapmak | Leaders must walk the talk.
+B: Customers don't believe promises; actions speak louder than words. | Müşteriler vaatlere inanmaz; icraat sözden önemlidir.
+B: As a manager, remember that actions speak louder than words. | Bir yönetici olarak, davranışların sözlerden önemli olduğunu unutma.
+Q: Actions speak louder than ______. | words
+Q: Actions ______ louder than words. | speak
+Q: Actions speak ______ than words. | louder
+
+@wear-your-heart-on-your-sleeve|wear your heart on your sleeve|duygularını açıkça göstermek|veır yor haat on yor sliiv|kalbini kolunda taşımak|duygularını saklayamamak, içi dışı bir olmak|günlük konuşma
+D: Duygularını saklamadan, herkesin görebileceği şekilde açıkça gösteren kişiler için kullanılır. Olumlu ya da olumsuz olabilir.
+O: Orta Çağ şövalye turnuvalarında şövalyeler sevdikleri kadının mendilini ya da kurdelesini kollarına bağlarmış. Böylece duyguları herkesin önündeymiş. Shakespeare'in Othello'sunda da geçer.
+K: wear your heart on your sleeve | She wears her heart on her sleeve. | Duygularını hiç saklamaz.
+K: not wear + iyelik + heart on + iyelik + sleeve | He doesn't wear his heart on his sleeve. | Duygularını pek belli etmez.
+S: She **wears her heart on her sleeve**; you always know how she feels. | Duygularını saklamaz; ne hissettiğini hep bilirsin.
+S: I tend to **wear my heart on my sleeve**. | Duygularımı açıkça gösteririm.
+S: He doesn't **wear his heart on his sleeve**, but he cares. | Duygularını belli etmez ama önemser.
+S: Artists often **wear their hearts on their sleeves**. | Sanatçılar genelde duygularını açıkça gösterir.
+S: It's OK to **wear your heart on your sleeve**. | Duygularını açıkça göstermekte sorun yok.
+S: In negotiations, don't **wear your heart on your sleeve**. | Pazarlıkta duygularını belli etme.
+S: The coach **wears his heart on his sleeve** on the sidelines. | Teknik direktör kenarda duygularını hiç saklamıyor.
+S: Her songs show that she **wears her heart on her sleeve**. | Şarkıları onun duygularını saklamadığını gösteriyor.
+M: İki iyelik de özneye uyar: **she wears her heart on her sleeve**.
+M: **sleeve** tekildir: ~~on her sleeves~~ denmez (çoğul özneyle **hearts on their sleeves** olabilir).
+R: - | an open book | açık kitap gibi, her şeyi belli | He's an open book.
+R: - | keep a poker face | duygularını belli etmemek | Keep a poker face.
+B: Good leaders don't always wear their hearts on their sleeves. | İyi liderler duygularını her zaman açıkça göstermez.
+B: He wears his heart on his sleeve, so the team trusts him. | Duygularını saklamadığı için ekip ona güveniyor.
+Q: She wears her heart on her ______. | sleeve
+Q: Wear your ______ on your sleeve. | heart
+Q: He ______ his heart on his sleeve. (wear, geniş zaman, o) | wears
+
+@better-late-than-never|better late than never|geç olsun, güç olmasın|betır leyt dın nevır|hiç olmamaktan geç olması iyidir|geç olsun güç olmasın|günlük konuşma; atasözü
+D: Bir şeyin geç de olsa yapılmasının, hiç yapılmamasından iyi olduğunu söyler. Türkçedeki "geç olsun güç olmasın" ile birebir aynıdır.
+K: Better late than never. | You're here! Better late than never. | Geldin! Geç olsun güç olmasın.
+K: It's better late than never. | I started learning English at 50. It's better late than never. | İngilizce öğrenmeye 50'de başladım. Geç olsun güç olmasın.
+S: The bus came an hour late, but **better late than never**. | Otobüs bir saat geç geldi ama geç olsun güç olmasın.
+S: He finally apologised. **Better late than never**. | Sonunda özür diledi. Geç olsun güç olmasın.
+S: I got my driving licence at 40. **Better late than never**! | Ehliyetimi 40'ında aldım. Geç olsun güç olmasın!
+S: **Better late than never**. Thanks for coming. | Geç olsun güç olmasın. Geldiğin için teşekkürler.
+S: The government finally acted. **Better late than never**. | Hükümet sonunda harekete geçti. Geç olsun güç olmasın.
+S: Happy belated birthday! **Better late than never**. | Geç de olsa doğum günün kutlu olsun! Geç olsun güç olmasın.
+S: She went back to university at 35. **Better late than never**. | 35 yaşında üniversiteye döndü. Geç olsun güç olmasın.
+S: It's **better late than never** to start saving. | Birikime geç de olsa başlamak hiç başlamamaktan iyidir.
+M: **than** (-den) ile **then** (sonra) karıştırılmamalı.
+M: Sabit kalıptır; ~~better later than never~~ denmez.
+R: better-safe-than-sorry | better safe than sorry | sonradan pişman olmaktansa önlem al | Better safe than sorry.
+R: - | at long last | en sonunda | At long last, the parcel arrived.
+B: The new policy took two years, but better late than never. | Yeni politika iki yıl sürdü ama geç olsun güç olmasın.
+B: We finally launched the app. Better late than never! | Uygulamayı sonunda yayınladık. Geç olsun güç olmasın!
+Q: Better late than ______. | never
+Q: Better ______ than never. | late
+Q: Better late ______ never. | than
+
+@better-safe-than-sorry|better safe than sorry|tedbirli olmak sonradan pişman olmaktan iyidir|betır seyf dın sori|üzgün olmaktansa güvende olmak daha iyi|tedbiri elden bırakma, sakınılan göze çöp batar|günlük konuşma ve iş hayatı; atasözü
+D: Risk almak yerine önlem almanın daha akıllıca olduğunu söyler. Biraz fazla dikkatli olmak, sonradan pişman olmaktan iyidir.
+K: Better safe than sorry. | Take an umbrella. Better safe than sorry. | Şemsiye al. Tedbirli olmakta fayda var.
+K: It's better to be safe than sorry. | It's better to be safe than sorry, so let's check again. | Sonradan pişman olmaktansa tekrar kontrol edelim.
+S: Take a jacket. **Better safe than sorry**. | Bir ceket al. Tedbirli olmakta fayda var.
+S: I backed up all my files. **Better safe than sorry**. | Bütün dosyalarımı yedekledim. Ne olur ne olmaz.
+S: **It's better to be safe than sorry**, so call the doctor. | Sonradan pişman olmaktansa doktoru ara.
+S: We left early. **Better safe than sorry**. | Erken çıktık. Ne olur ne olmaz.
+S: Lock the door twice; **better safe than sorry**. | Kapıyı iki kez kilitle; tedbiri elden bırakma.
+S: I bought travel insurance. **Better safe than sorry**! | Seyahat sigortası yaptırdım. Tedbirli olmakta fayda var!
+S: Check the contract again. **Better safe than sorry**. | Sözleşmeyi tekrar kontrol et. Sonra pişman olmayalım.
+S: Wear a helmet. **It's better to be safe than sorry**. | Kask tak. Sonradan pişman olmaktansa önlem al.
+M: Kısa hali fiilsizdir: **Better safe than sorry.** Uzun hali **It's better to be safe than sorry.**
+M: **safe** (güvenli) ile **save** (kurtarmak) karıştırılmamalı.
+R: better-late-than-never | better late than never | geç olsun güç olmasın | Better late than never.
+R: take-with-a-pinch-of-salt | take something with a pinch of salt | ihtiyatla yaklaşmak | Take it with a pinch of salt.
+B: Let's get legal to review it; better safe than sorry. | Hukuk ekibi incelesin; tedbirli olmakta fayda var.
+B: We keep extra stock in December. Better safe than sorry. | Aralıkta fazladan stok tutuyoruz. Ne olur ne olmaz.
+Q: Better safe than ______. | sorry
+Q: Better ______ than sorry. | safe
+Q: It's better to ______ safe than sorry. | be

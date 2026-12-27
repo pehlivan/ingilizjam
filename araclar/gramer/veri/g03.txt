@@ -1,0 +1,353 @@
+@@ 10|be-verb|Be fiili: am, is, are, was, were|Be fiili: am, is, are, was, were kullanımı (to be)|İngilizcede be fiili nedir? Am, is, are, was, were kullanımı, olumsuz ve soru halleri, kısaltmalar, Türklerin sık yaptığı hatalar ve alıştırma.
+**be** fiili İngilizcenin en temel fiilidir. Türkçede genelde ayrı bir kelimeyle değil, eklerle karşılanır: *Ben öğretmen**im***, *O yorgun**du***. İngilizcede ise cümlede bir fiil bulunmak zorundadır; fiil yoksa **be** kullanılır. Fiilin anlamları ve kalıpları için [be ne demek?](/blog/be/) yazısına da bakabilirsiniz.
+
+> **Kısaca:** Şimdiki zamanda **I am, he/she/it is, you/we/they are**. Geçmişte **I/he/she/it was, you/we/they were**. Olumsuzda **not** eklenir, soruda be başa gelir.
+
+## Şimdiki zaman: am, is, are
+
+| Özne | Olumlu | Kısa | Olumsuz | Soru |
+|---|---|---|---|---|
+| I | I am | I'm | I'm not | Am I...? |
+| he / she / it | she is | she's | she isn't | Is she...? |
+| you / we / they | they are | they're | they aren't | Are they...? |
+
+- **I'm** tired. (Yorgunum.)
+- **She's** a lawyer. (O avukat.)
+- **We aren't** ready. (Hazır değiliz.)
+- **Are** you from İzmir? (İzmirli misin?)
+
+## Geçmiş zaman: was, were
+
+| Özne | Olumlu | Olumsuz | Soru |
+|---|---|---|---|
+| I / he / she / it | was | wasn't | Was it...? |
+| you / we / they | were | weren't | Were you...? |
+
+- I **was** at home yesterday. (Dün evdeydim.)
+- The film **wasn't** good. (Film iyi değildi.)
+- **Were** you busy? (Meşgul müydün?)
+
+## be ne zaman kullanılır?
+
+- Kim ya da ne olduğumuzu söylerken: *I'm a student.*
+- Nasıl olduğumuzu söylerken: *I'm hungry.* (Açım.)
+- Yer: *She's at work.*
+- Yaş: *I'm 30.* (~~I have 30 years~~ değil!)
+- Saat, hava: *It's 5 o'clock. It's cold.*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I tired~~ → **I'm tired**. Fiilsiz cümle olmaz.
+- ~~I have 25 years old~~ → **I'm 25** / **I'm 25 years old**.
+- ~~I am agree~~ → **I agree**. *agree* zaten fiil.
+- ~~He don't hungry~~ → **He isn't hungry**.
+- ~~I'm boring~~ (sıkıldım demek isterken) → **I'm bored**. (*I'm boring* = Ben sıkıcıyım.)
+- ~~I'm afraid from dogs~~ → **I'm afraid of dogs**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I'm **ready**. (Hazırım.)
+2. I'm **at the office**. (Ofisteyim.)
+3. I'm **from Bursa**. (Bursalıyım.)
+4. I'm **30**. (30 yaşındayım.)
+5. I'm **a designer**. (Tasarımcıyım.)
+6. I'm **sorry**. (Özür dilerim.)
+7. I'm **not sure**. (Emin değilim.)
+8. I **was** late. (Geç kaldım.)
+
+## İş İngilizcesinde
+
+- **I'm** responsible for marketing. (Pazarlamadan sorumluyum.)
+- The meeting **was** very productive. (Toplantı çok verimliydi.)
+- **Are** you available on Monday? (Pazartesi müsait misiniz?)
+Q: My parents ______ teachers. | are
+Q: I ______ at home last night. | was
+Q: ______ she your sister? | Is
+Q: They ______ at the party yesterday. (olumsuz) | weren't
+Q: I ______ 28 years old. | am
+L: be | be ne demek?: anlamları ve kalıpları
+L: im | I'm: kendini tanıtma kalıbı
+L: auxiliary-verbs-be-do-have | Yardımcı fiiller: be, do, have
+
+@@ 11|action-state-verbs|Eylem fiilleri ve durum fiilleri|Eylem fiilleri ve durum fiilleri: action verbs ve stative verbs|Action verbs ve stative verbs farkı nedir? Hangi fiiller -ing almaz? Know, like, want, believe gibi durum fiilleri, iki anlamlı fiiller (think, have, see) ve alıştırma.
+Fiiller iki gruba ayrılır: bir hareketi, bir işi anlatan **eylem fiilleri** (run, write, eat) ve bir durumu, duyguyu, düşünceyi anlatan **durum fiilleri** (know, like, want). Bu ayrım önemlidir, çünkü durum fiilleri genelde **-ing** almaz.
+
+> **Kısaca:** Eylem fiilleri şimdiki zamanda **-ing** alır: *I'm working.* Durum fiilleri almaz: ~~I'm knowing~~ → **I know**.
+
+## Eylem fiilleri (action verbs)
+
+Yapılan, başlayıp biten işlerdir: **work, eat, run, write, talk, go, play, read, cook, drive**.
+
+- She **is cooking** now. (Şu an yemek yapıyor.)
+- I **write** emails every morning. (Her sabah e-posta yazarım.)
+
+## Durum fiilleri (stative verbs)
+
+| Grup | Fiiller |
+|---|---|
+| Düşünce | know, understand, believe, remember, forget, mean, realise |
+| Duygu | like, love, hate, prefer, want, need, wish |
+| Sahiplik | have (sahip olmak), own, belong |
+| Algı | see, hear, smell, taste, seem, look (görünmek) |
+| Diğer | be, cost, contain, depend, matter |
+
+- I **know** him. (Onu tanıyorum.) ~~I'm knowing him~~
+- She **wants** a new car. (Yeni bir araba istiyor.)
+- This bag **costs** 500 lira. (Bu çanta 500 lira.)
+- It **depends**. (Duruma göre değişir.)
+
+## İki anlamlı fiiller
+
+Bazı fiiller anlama göre hem durum hem eylem olabilir:
+
+| Fiil | Durum (-ing yok) | Eylem (-ing olabilir) |
+|---|---|---|
+| think | I **think** it's a good idea. (Bence...) | I'm **thinking** about it. (Düşünüyorum.) |
+| have | I **have** a car. (Sahibim.) | I'm **having** lunch. (Öğle yemeği yiyorum.) |
+| see | I **see** what you mean. (Anlıyorum.) | I'm **seeing** a client today. (Müşteriyle görüşüyorum.) |
+| taste | It **tastes** good. (Tadı güzel.) | He's **tasting** the soup. (Çorbayı tadıyor.) |
+
+> **Not:** Reklamdaki *I'm loving it* kalıbı bilinçli bir kural ihlalidir. Günlük dilde *I'm loving this weather* gibi kullanımlar duyulur ama standart hali **I love it**.
+
+## Türklerin en sık yaptığı hatalar
+
+Türkçede "biliyorum, anlıyorum, istiyorum" şimdiki zaman ekiyle söylenir; bu yüzden İngilizcede de -ing eklenir:
+
+- ~~I'm understanding~~ → **I understand**.
+- ~~I'm wanting a coffee~~ → **I want a coffee** / **I'd like a coffee**.
+- ~~Are you knowing him?~~ → **Do you know him?**
+- ~~It's depending~~ → **It depends**.
+
+## İş İngilizcesinde
+
+- I **understand** your concern. (Endişenizi anlıyorum.)
+- We **need** more time. (Daha fazla zamana ihtiyacımız var.)
+- We're **thinking** of opening a new office. (Yeni bir ofis açmayı düşünüyoruz.)
+Q: I ______ the answer. (know) | know
+Q: She ______ a shower right now. (have) | is having
+Q: I ______ you're right. (think, görüş) | think
+Q: This coat ______ too much. (cost) | costs
+Q: We ______ about moving to İzmir. (think, düşünme süreci) | are thinking
+L: present-continuous | Şimdiki zaman: present continuous
+L: im-thinking-of | I'm thinking of: "düşünüyorum" kalıbı
+L: know | know ne demek?
+
+@@ 12|present-simple|Geniş zaman: present simple|Geniş zaman (present simple) konu anlatımı: kuralı, kullanımı ve örnekleri|Present simple tense nedir, ne zaman kullanılır? Geniş zaman olumlu, olumsuz ve soru cümleleri, -s takısı, do / does, sıklık zarfları, hatalar ve alıştırma.
+**Present simple**, Türkçedeki geniş zamanın karşılığıdır: *Her gün çalış**ırım***, *Su 100 derecede kayn**ar***. Alışkanlıkları, rutinleri, genel gerçekleri ve kalıcı durumları anlatır.
+
+> **Kısaca:** Fiilin yalın hali kullanılır; **he / she / it** ile fiile **-s** eklenir. Olumsuz ve soruda **do / does** yardımcı fiili gelir.
+
+## Yapısı
+
+| | I / you / we / they | he / she / it |
+|---|---|---|
+| Olumlu | I **work** | she **works** |
+| Olumsuz | I **don't work** | she **doesn't work** |
+| Soru | **Do** you **work**? | **Does** she **work**? |
+| Kısa cevap | Yes, I do. / No, I don't. | Yes, she does. / No, she doesn't. |
+
+> **Dikkat:** **does** kullanınca fiil -s almaz: ~~Does she works?~~ → **Does she work?**
+
+## -s takısının yazımı
+
+- Çoğu fiil **+s**: work → works, play → plays
+- -s, -sh, -ch, -x, -o ile bitenler **+es**: watch → watches, go → goes, do → does
+- Sessiz harf + y **-ies**: study → studies, try → tries
+- Düzensiz: have → **has**
+
+## Ne zaman kullanılır?
+
+- **Alışkanlıklar, rutinler:** *I **drink** coffee every morning.*
+- **Genel gerçekler:** *The sun **rises** in the east.*
+- **Kalıcı durumlar:** *She **lives** in Ankara.* / *He **works** in a bank.*
+- **Tarifeler ve programlar:** *The train **leaves** at 7.* (Tren 7'de kalkıyor.)
+- **Duygu ve düşünceler:** *I **like** jazz.* / *I **think** so.*
+
+## Sıklık zarfları
+
+Geniş zamanla sık kullanılır ve genelde **fiilden önce**, **be fiilinden sonra** gelir:
+
+**always** (her zaman) → **usually** (genellikle) → **often** (sık sık) → **sometimes** (bazen) → **rarely** (nadiren) → **never** (asla)
+
+- I **usually** get up at 7. (Genelde 7'de kalkarım.)
+- She is **always** late. (Her zaman geç kalır.)
+- **How often** do you exercise? (Ne sıklıkla spor yaparsın?)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~He work in a bank~~ → **He works**. Üçüncü tekil şahısta -s unutulmasın.
+- ~~She don't like~~ → **She doesn't like**.
+- ~~Do he speak English?~~ → **Does he speak English?**
+- ~~I am work every day~~ → **I work every day**. Geniş zamanda be kullanılmaz.
+- ~~I go always~~ → **I always go**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I **work** from home on Fridays. (Cumaları evden çalışırım.)
+2. She **works** in marketing. (Pazarlamada çalışıyor.)
+3. We **don't work** on Sundays. (Pazarları çalışmayız.)
+4. **Do** you **work** here? (Burada mı çalışıyorsun?)
+5. **Does** he **work** full-time? (Tam zamanlı mı çalışıyor?)
+6. They **always** work late. (Hep geç saate kadar çalışırlar.)
+7. Where **do** you **work**? (Nerede çalışıyorsun?)
+8. My phone **doesn't work**. (Telefonum çalışmıyor.)
+
+## İş İngilizcesinde
+
+- Our company **produces** furniture. (Şirketimiz mobilya üretiyor.)
+- The office **opens** at 9. (Ofis 9'da açılır.)
+- We **don't accept** cash. (Nakit kabul etmiyoruz.)
+Q: She ______ coffee every morning. (drink) | drinks
+Q: ______ your brother live in İstanbul? | Does
+Q: I ______ eat meat. (olumsuz) | don't
+Q: He ______ English at school. (study) | studies
+Q: The train ______ at 8:15. (leave) | leaves
+Q: We ______ go to the cinema. (nadiren) | rarely
+L: present-continuous | Şimdiki zaman: present continuous
+L: how-often-do-you | How often do you: sıklık sorma kalıbı
+L: adverbs | Zarflar ve sıklık zarfları
+
+@@ 13|past-simple|Geçmiş zaman: past simple|Geçmiş zaman (past simple) konu anlatımı: kuralı, kullanımı ve örnekleri|Past simple tense nedir? İngilizce geçmiş zaman olumlu, olumsuz ve soru cümleleri, -ed takısı, düzensiz fiiller, did kullanımı, hatalar ve alıştırma.
+**Past simple**, geçmişte olmuş ve bitmiş olayları anlatır. Türkçedeki **-dı / -di** ekinin karşılığıdır: *Dün sinemaya git**tim***.
+
+> **Kısaca:** Düzenli fiillere **-ed** eklenir (work → worked). Düzensiz fiillerin geçmiş hali ezberlenir (go → went). Olumsuz ve soruda **did** kullanılır ve fiil yalın hale döner.
+
+## Yapısı
+
+| | Tüm özneler |
+|---|---|
+| Olumlu | I **worked** / I **went** |
+| Olumsuz | I **didn't work** / I **didn't go** |
+| Soru | **Did** you **work**? / **Did** you **go**? |
+| Kısa cevap | Yes, I did. / No, I didn't. |
+
+> **Dikkat:** **did** varken fiil geçmiş hale geçmez: ~~Did you went?~~ → **Did you go?** ~~I didn't saw~~ → **I didn't see**.
+
+## -ed takısının yazımı
+
+- Çoğu fiil **+ed**: work → worked, play → played
+- -e ile bitenler **+d**: live → lived, like → liked
+- Sessiz harf + y **-ied**: study → studied, try → tried
+- Kısa fiillerde son sessiz harf ikilenir: stop → stopped, plan → planned
+
+## -ed nasıl okunur?
+
+- **/t/**: worked, stopped, watched
+- **/d/**: played, lived, called
+- **/ɪd/** (-t ve -d ile bitenlerde): wanted, needed, started
+
+## Düzensiz fiiller
+
+En sık kullanılan fiillerin çoğu düzensizdir: go → **went**, have → **had**, do → **did**, see → **saw**, make → **made**, get → **got**, take → **took**, come → **came**, say → **said**, buy → **bought**. Tam liste için [düzensiz fiiller](/blog/irregular-verbs/) dersine bakın.
+
+## Ne zaman kullanılır?
+
+- Zamanı belli, bitmiş olaylar: *I **met** her **in 2019**.*
+- Geçmişte arka arkaya olan olaylar: *I **got up**, **had** breakfast and **left**.*
+- Geçmişteki alışkanlıklar: *We **walked** to school every day.*
+
+Sık kullanılan zaman ifadeleri: **yesterday, last week, two days ago, in 2010, when I was a child**.
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I goed~~ → **I went**.
+- ~~Did you saw it?~~ → **Did you see it?**
+- ~~I didn't went~~ → **I didn't go**.
+- ~~I was go~~ → **I went**. Geçmişte be + fiil yan yana gelmez.
+- ~~before two days~~ → **two days ago**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I **called** you yesterday. (Dün seni aradım.)
+2. We **went** to Bodrum last summer. (Geçen yaz Bodrum'a gittik.)
+3. She **bought** a new phone. (Yeni bir telefon aldı.)
+4. They **didn't come** to the party. (Partiye gelmediler.)
+5. **Did** you **finish** the report? (Raporu bitirdin mi?)
+6. What **did** you **do** at the weekend? (Hafta sonu ne yaptın?)
+7. I **met** him two years **ago**. (Onunla iki yıl önce tanıştım.)
+8. When **did** you **arrive**? (Ne zaman geldin?)
+
+## İş İngilizcesinde
+
+- We **signed** the contract last week. (Sözleşmeyi geçen hafta imzaladık.)
+- Sales **increased** by 15% in March. (Martta satışlar %15 arttı.)
+- **Did** you **receive** my email? (E-postamı aldınız mı?)
+Q: I ______ to the gym yesterday. (go) | went
+Q: She ______ in Paris for two years. (live) | lived
+Q: ______ you see the match last night? | Did
+Q: We didn't ______ the film. (like) | like
+Q: I met him three years ______. | ago
+Q: He ______ his phone at home. (leave) | left
+L: irregular-verbs | Düzensiz fiiller
+L: present-perfect-vs-past-simple | Present perfect mi, past simple mı?
+L: how-was | How was: "nasıldı?" kalıbı
+
+@@ 14|will-be-going-to|Gelecek zaman: will ve be going to|Gelecek zaman: will ve be going to farkı (future simple)|İngilizcede gelecek zaman nasıl kurulur? Will ve be going to farkı, şimdiki zamanla gelecek, anlık karar, plan ve tahmin, hatalar ve alıştırma.
+İngilizcede geleceği anlatmanın tek bir yolu yoktur. En sık kullanılan iki yapı **will** ve **be going to**'dur. Türkçede ikisi de çoğu zaman **-ecek / -acak** ile karşılanır, ama İngilizcede aralarında anlam farkı vardır.
+
+> **Kısaca:** Konuşurken verilen anlık kararlar, sözler ve tahminler için **will**. Önceden yapılmış planlar ve kanıta dayanan tahminler için **be going to**. Takvime girmiş kesin planlar için **şimdiki zaman**.
+
+## will
+
+| Olumlu | Olumsuz | Soru |
+|---|---|---|
+| I **will (I'll)** call you. | I **won't** be late. | **Will** you help me? |
+
+- **Anlık karar:** *The phone's ringing. I**'ll** get it.* (Telefon çalıyor, ben bakarım.)
+- **Söz:** *I**'ll** send it tomorrow.* (Yarın gönderirim.)
+- **Tahmin (fikir):** *I think it **will** rain.* (Bence yağmur yağacak.)
+- **Rica ve teklif:** ***Will** you open the window?* / *I**'ll** help you.*
+
+## be going to
+
+| Olumlu | Olumsuz | Soru |
+|---|---|---|
+| I'm **going to** buy a car. | I'm **not going to** go. | **Are** you **going to** come? |
+
+- **Plan, niyet:** *We**'re going to** move next year.* (Gelecek yıl taşınacağız; karar verdik.)
+- **Kanıta dayanan tahmin:** *Look at those clouds. It**'s going to** rain.* (Şu bulutlara bak, yağmur yağacak.)
+
+## Aynı cümle, iki anlam
+
+- *I**'ll** buy some milk.* → Şimdi karar verdim.
+- *I**'m going to** buy some milk.* → Daha önce karar verdim, plan.
+
+## Şimdiki zamanla gelecek
+
+Tarihi, saati, kişisi belli kesin planlar için **present continuous** kullanılır:
+
+- I**'m meeting** Ali at 6. (Saat 6'da Ali'yle buluşuyorum.)
+- We**'re flying** to London on Monday. (Pazartesi Londra'ya uçuyoruz.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I will to go~~ → **I will go**. will'den sonra **to** gelmez.
+- ~~I'm going to going~~ → **I'm going to go**.
+- ~~If it will rain, we stay home~~ → **If it rains, we'll stay home.** If'li cümlede will kullanılmaz.
+- ~~When I will finish, I'll call you~~ → **When I finish**, I'll call you.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I**'ll** call you later. (Seni sonra ararım.)
+2. I**'ll** have the fish, please. (Ben balık alayım lütfen.)
+3. I **won't** tell anyone. (Kimseye söylemem.)
+4. I'm **going to** learn Spanish. (İspanyolca öğreneceğim.)
+5. We're **going to** buy a house. (Ev alacağız.)
+6. It's **going to** be a busy week. (Yoğun bir hafta olacak.)
+7. I'm **meeting** the client tomorrow. (Yarın müşteriyle görüşüyorum.)
+8. **Will** you be at the office? (Ofiste olacak mısın?)
+
+## İş İngilizcesinde
+
+- I**'ll** get back to you by Friday. (Cumaya kadar size dönerim.)
+- We're **going to** launch the new product in May. (Yeni ürünü mayısta piyasaya süreceğiz.)
+- The meeting **will** start at 10. (Toplantı 10'da başlayacak.)
+Q: A: I'm thirsty. B: I ______ get you some water. (anlık karar) | will
+Q: Look at the sky! It's ______ to snow. | going
+Q: We're going ______ visit my parents this weekend. | to
+Q: I ______ be late, I promise. (olumsuz söz) | won't
+Q: I'm ______ the doctor at 3 tomorrow. (see, kesin randevu) | seeing
+Q: If it ______ tomorrow, we'll stay home. (rain) | rains
+L: will | will ne demek?
+L: im-gonna | I'm gonna: konuşma dilinde going to
+L: i-plan-to | I plan to: plan anlatma kalıbı

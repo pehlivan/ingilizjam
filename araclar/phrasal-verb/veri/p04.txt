@@ -1,0 +1,233 @@
+@go-over|go over|gözden geçirmek, üzerinden geçmek|gou ouvır|go over – went over – gone over (düzensiz)|Hayır, nesne sona gelir: *go over the report*, **go over it**|over
+D: Bir belgeyi, planı ya da konuyu dikkatlice incelemek, üzerinden geçmektir.
+A: **gözden geçirmek, incelemek** | Let's go over the report again. | Raporu bir kez daha gözden geçirelim.
+A: **(bir şeyi) tekrar anlatmak, açıklamak** | Can you go over the instructions again? | Talimatları tekrar anlatabilir misin?
+N: Ayrılmaz: nesne **over**'dan sonra gelir: *go over the details*, **go over it** (~~go it over~~ olmaz).
+S: I'll **go over** your essay tonight. | Bu akşam kompozisyonunu gözden geçireceğim.
+S: Let's **go over** the plan one more time. | Planın üzerinden bir kez daha geçelim.
+S: The teacher **went over** the exam answers. | Öğretmen sınav cevaplarının üzerinden geçti.
+S: Can we **go over** the numbers together? | Rakamları birlikte gözden geçirebilir miyiz?
+S: I **went over** it again and again. | Defalarca üzerinden geçtim.
+S: Please **go over** your work before you submit it. | Lütfen teslim etmeden önce çalışmanı kontrol et.
+S: We need to **go over** the contract carefully. | Sözleşmeyi dikkatlice incelememiz gerekiyor.
+S: Have you **gone over** the details? | Ayrıntıları gözden geçirdin mi?
+M: Ayrılmaz: ~~go it over~~ değil, **go over it**.
+M: Geçmiş zaman **went over**, üçüncü hali **gone over**.
+R: look-into | look into | araştırmak | We'll look into it.
+R: check-out | check out | incelemek | Check it out.
+R: think-through | think through | iyice düşünmek | Think it through.
+B: Let's go over the agenda before the meeting starts. | Toplantı başlamadan önce gündemin üzerinden geçelim.
+B: Could you go over the figures with me? | Rakamları benimle gözden geçirebilir misiniz?
+Q: Let's go ______ the main points again. | over
+Q: I ______ over the report last night. (geçmiş) | went
+Q: Please go over ______ carefully. (onu) | it
+
+@hammer-out|hammer out|(uzun görüşmeyle) anlaşmaya varmak|hemır aut|hammer out – hammered out – hammered out|Evet: *hammer out a deal* / *hammer a deal out*; zamirle **hammer it out**|out
+D: Uzun ve zorlu görüşmeler sonucunda bir anlaşmayı, planı ya da ayrıntıları netleştirmektir. Çekiçle şekil vermek gibi düşünün.
+A: **(uzun görüşmelerle) anlaşmaya varmak, netleştirmek** | We hammered out the details of the contract. | Sözleşmenin ayrıntılarını uzun görüşmelerle netleştirdik.
+N: Ayrılabilir: *hammer out an agreement* / *hammer an agreement out*. Zamir ortaya girer: **hammer it out**.
+S: The two sides **hammered out** a deal. | İki taraf bir anlaşmaya vardı.
+S: We spent hours **hammering out** the details. | Ayrıntıları netleştirmek için saatler harcadık.
+S: They're still **hammering out** the terms. | Hâlâ şartları görüşüyorlar.
+S: Let's meet tomorrow and **hammer** it **out**. | Yarın buluşup bunu netleştirelim.
+S: A new agreement was **hammered out** last night. | Dün gece yeni bir anlaşma sağlandı.
+S: The team **hammered out** a plan for next year. | Ekip gelecek yıl için bir plan ortaya çıkardı.
+S: It took weeks to **hammer out** a compromise. | Bir uzlaşma sağlamak haftalar sürdü.
+S: Can we **hammer out** a solution today? | Bugün bir çözüm üzerinde anlaşabilir miyiz?
+M: Zamir ortaya girer: ~~hammer out it~~ değil, **hammer it out**.
+M: **hammer out** uzun ve zor bir süreci anlatır; basit bir karar için **decide** ya da **agree** yeterlidir.
+R: iron-out | iron out | (küçük sorunları) gidermek | Let's iron out the details.
+R: come-to | come to | (anlaşmaya) varmak | We came to an agreement.
+R: settle-on | settle on | -de karar kılmak | We settled on a price.
+B: Our lawyers are hammering out the final details of the merger. | Avukatlarımız birleşmenin son ayrıntılarını netleştiriyor.
+B: We hammered out a new pricing structure with the distributor. | Distribütörle yeni bir fiyat yapısı üzerinde anlaştık.
+Q: They hammered ______ a deal after long talks. | out
+Q: Let's hammer ______ out tomorrow. (onu) | it
+Q: The details were ______ out last week. (3. hal) | hammered
+
+@hand-over|hand over|teslim etmek, devretmek|hend ouvır|hand over – handed over – handed over|Evet: *hand over the keys* / *hand the keys over*; zamirle **hand it over**|over|handover (devir, devir teslim)
+D: Bir şeyi elden ele vermek, teslim etmek ya da bir sorumluluğu, görevi başkasına devretmektir.
+A: **teslim etmek, vermek** | He handed over the keys. | Anahtarları teslim etti.
+A: **(görev, sorumluluk) devretmek** | She handed over the project to her colleague. | Projeyi iş arkadaşına devretti.
+N: Ayrılabilir: *hand over the documents* / *hand the documents over*. Zamir ortaya girer: **hand it over**. Kişi **to** ile gelir.
+S: Please **hand over** your passport. | Lütfen pasaportunuzu verin.
+S: I'll **hand over** my tasks before I go on holiday. | Tatile çıkmadan önce görevlerimi devredeceğim.
+S: **Hand** it **over**! | Ver onu bana!
+S: The old manager **handed over** to the new one. | Eski müdür görevi yenisine devretti.
+S: He **handed** the money **over** to the police. | Parayı polise teslim etti.
+S: When will you **hand over** the project? | Projeyi ne zaman teslim edeceksiniz?
+S: The company was **handed over** to his son. | Şirket oğluna devredildi.
+S: We had a short **handover** meeting. | Kısa bir devir teslim toplantısı yaptık.
+M: Zamir ortaya girer: ~~hand over it~~ değil, **hand it over**.
+M: Fiil iki kelime (**hand over**), isim tek kelime (**handover**).
+R: take-over | take over | devralmak | He took over as manager.
+R: drop-off | drop off | bırakmak | Drop off the package.
+B: I'll hand over my clients to Selin while I'm away. | Ben yokken müşterilerimi Selin'e devredeceğim.
+B: Please prepare handover notes for your replacement. | Lütfen yerinize gelecek kişi için devir notları hazırlayın.
+Q: Please hand ______ your ID card. | over
+Q: He handed the project over ______ his assistant. | to
+Q: We need a proper ______ before you leave. (isim) | handover
+
+@hold-out|hold out|direnmek, dayanmak; (daha iyisini) beklemek|hould aut|hold out – held out – held out (düzensiz)|"Direnmek" anlamında nesne almaz; beklenen şey **for** ile gelir|out|holdout (direnen kişi)
+D: Baskıya karşı direnmek, pes etmemek ya da daha iyi bir teklif için beklemektir. Bir şeyin (yiyecek, para) yetmesi anlamı da vardır.
+A: **direnmek, daha iyisini beklemek** | They're holding out for a higher price. | Daha yüksek bir fiyat için direniyorlar.
+A: **(stok, para) yetmek, dayanmak** | How long will our supplies hold out? | Stoklarımız ne kadar dayanır?
+A: **(elini) uzatmak** | He held out his hand. | Elini uzattı.
+N: "Direnmek" anlamında nesne almaz; istenen şey **for**, direnilen şey **against** ile gelir: *hold out for more money*, *hold out against the attack*.
+S: The workers are **holding out** for a better deal. | İşçiler daha iyi bir anlaşma için direniyor.
+S: I don't think I can **hold out** much longer. | Daha fazla dayanabileceğimi sanmıyorum.
+S: Our water won't **hold out** for long. | Suyumuz uzun süre yetmez.
+S: She **held out** her hand to greet me. | Beni selamlamak için elini uzattı.
+S: Should we accept the offer or **hold out**? | Teklifi kabul mü edelim yoksa daha iyisini mi bekleyelim?
+S: The team **held out** until the end. | Takım sonuna kadar direndi.
+S: I'm **holding out** for a job in my field. | Kendi alanımda bir iş için bekliyorum.
+S: They **held out** against the pressure. | Baskıya karşı direndiler.
+M: Geçmiş zaman **held out**: ~~holded out~~ yok.
+M: ~~hold out a better price~~ değil, **hold out for a better price**.
+R: give-in | give in | pes etmek | She finally gave in.
+R: back-down | back down | geri adım atmak | They backed down.
+B: The seller is holding out for a higher offer. | Satıcı daha yüksek bir teklif için bekliyor.
+B: We can't hold out much longer without new funding. | Yeni finansman olmadan daha fazla dayanamayız.
+Q: They're holding out ______ more money. | for
+Q: He ______ out his hand. (geçmiş) | held
+Q: How long can you hold ______? | out
+
+@iron-out|iron out|(küçük sorunları) gidermek, düzeltmek|ayın aut|iron out – ironed out – ironed out|Evet: *iron out the problems* / *iron the problems out*; zamirle **iron them out**|out
+D: Ütüyle kırışıklık giderir gibi, küçük sorunları, anlaşmazlıkları ya da pürüzleri gidermektir.
+A: **(küçük sorunları, pürüzleri) gidermek** | Let's iron out the details before we present the plan. | Planı sunmadan önce ayrıntılardaki pürüzleri giderelim.
+N: Ayrılabilir: *iron out the problems* / *iron the problems out*. Zamir ortaya girer: **iron them out**.
+S: We need to **iron out** a few problems first. | Önce birkaç sorunu gidermemiz gerekiyor.
+S: The bugs in the software have been **ironed out**. | Yazılımdaki hatalar giderildi.
+S: Let's meet and **iron out** our differences. | Buluşup aramızdaki farklılıkları giderelim.
+S: There are still some issues to **iron out**. | Hâlâ giderilmesi gereken bazı sorunlar var.
+S: We **ironed** them **out** in the meeting. | Bunları toplantıda hallettik.
+S: Can we **iron out** the details later? | Ayrıntıları sonra netleştirebilir miyiz?
+S: It took a week to **iron out** all the problems. | Bütün sorunları gidermek bir hafta sürdü.
+S: They're trying to **iron out** the misunderstanding. | Yanlış anlaşılmayı gidermeye çalışıyorlar.
+M: Okunuşu "ayrın" değil, **"ayın"**dır; **r** okunmaz (İngiliz İngilizcesi).
+M: **iron out** küçük pürüzler için kullanılır; büyük sorunlar için **sort out** ya da **solve** daha uygundur.
+R: hammer-out | hammer out | uzun görüşmelerle anlaşmak | We hammered out a deal.
+R: sort-out | sort out | halletmek | Let's sort it out.
+R: smooth-over | smooth over | (anlaşmazlığı) yatıştırmak | She smoothed things over.
+B: We're ironing out the final details of the contract. | Sözleşmenin son ayrıntılarını netleştiriyoruz.
+B: Any problems will be ironed out during the test phase. | Tüm sorunlar test aşamasında giderilecek.
+Q: Let's iron ______ the problems. | out
+Q: We ironed ______ out quickly. (onları) | them
+Q: The issues were ______ out. (3. hal) | ironed
+
+@kick-off|kick off|başlamak, başlatmak|kik of|kick off – kicked off – kicked off|Evet: *kick off the meeting* / *kick the meeting off*; zamirle **kick it off**|off|kick-off (başlangıç; maçın başlama vuruşu)
+D: Futboldaki başlama vuruşundan gelir; bir toplantıyı, etkinliği ya da projeyi başlatmak demektir. Günlük ve iş dilinde çok yaygındır.
+A: **başlamak, başlatmak** | The event kicked off with a speech. | Etkinlik bir konuşmayla başladı.
+N: Nesneyle ayrılabilir: *kick off the meeting* / *kick the meeting off*. Zamir ortaya girer: **kick it off**. Nesnesiz de olur: *The match kicks off at 8.*
+S: Let's **kick off** the meeting with a quick update. | Toplantıya kısa bir güncellemeyle başlayalım.
+S: The match **kicks off** at 9 pm. | Maç saat 21.00'de başlıyor.
+S: The project **kicked off** in January. | Proje ocak ayında başladı.
+S: Who wants to **kick** it **off**? | Kim başlamak ister?
+S: The festival **kicks off** this weekend. | Festival bu hafta sonu başlıyor.
+S: We **kicked off** the year with a big sale. | Yıla büyük bir indirimle başladık.
+S: Shall we **kick off**? | Başlayalım mı?
+S: We'll have a **kick-off** meeting on Monday. | Pazartesi bir başlangıç toplantısı yapacağız.
+M: Zamir ortaya girer: ~~kick off it~~ değil, **kick it off**.
+M: Fiil iki kelime (**kick off**), isim tireli (**kick-off**).
+R: set-up | set up | kurmak, başlatmak | She set up a company.
+R: roll-out | roll out | piyasaya sürmek | We're rolling out the product.
+R: wrap-up | wrap up | bitirmek | Let's wrap up the meeting.
+B: We'll kick off the project with a workshop. | Projeye bir çalıştayla başlayacağız.
+B: Let's schedule a kick-off call with the client. | Müşteriyle bir başlangıç görüşmesi ayarlayalım.
+Q: The meeting kicks ______ at ten. | off
+Q: Who wants to kick ______ off? (onu) | it
+Q: The opposite of "kick off" is "wrap ______". | up
+
+@lay-down|lay down|(kural) koymak, belirlemek; yere koymak|ley daun|lay down – laid down – laid down (düzensiz)|Evet: *lay down the rules* / *lay the rules down*; zamirle **lay it down**|down
+D: Kuralları, ilkeleri ya da talimatları resmi olarak belirlemek, koymaktır. Bir şeyi yere bırakmak anlamı da vardır.
+A: **(kural, ilke) koymak, belirlemek** | The manager laid down the ground rules. | Müdür temel kuralları belirledi.
+A: **(yere) bırakmak, koymak** | Lay down your weapons! | Silahlarınızı bırakın!
+N: Ayrılabilir: *lay down the rules* / *lay the rules down*. Zamir ortaya girer: **lay it down**.
+S: The law **lays down** strict rules for food safety. | Yasa gıda güvenliği için katı kurallar koyuyor.
+S: Let's **lay down** some guidelines. | Birkaç ilke belirleyelim.
+S: The company **laid down** a new dress code. | Şirket yeni bir kıyafet kuralı belirledi.
+S: My parents **laid down** the rules for the party. | Ailem parti için kuralları koydu.
+S: She **laid down** her bag on the table. | Çantasını masaya koydu.
+S: These standards were **laid down** in 2010. | Bu standartlar 2010'da belirlendi.
+S: You can't just **lay down** the law! | Öyle kafana göre kural koyamazsın!
+S: The soldiers **laid down** their arms. | Askerler silah bıraktı.
+M: **lay** (bir şeyi koymak) ile **lie** (uzanmak) karıştırılır: **lie down** = uzanmak; **lay down** = bir şeyi koymak/belirlemek.
+M: Geçmiş zaman **laid down**: ~~layed down~~ yok.
+R: lay-out | lay out | ayrıntılı açıklamak | She laid out the plan.
+R: set-out | set out | belirtmek, açıklamak | The rules are set out in the contract.
+R: draw-up | draw up | (belge) hazırlamak | They drew up the rules.
+B: The contract lays down clear payment terms. | Sözleşme açık ödeme koşulları belirliyor.
+B: Management laid down new rules for remote work. | Yönetim uzaktan çalışma için yeni kurallar belirledi.
+Q: The manager laid ______ the rules. | down
+Q: The rules were ______ down last year. (3. hal) | laid
+Q: I'm tired. I'm going to ______ down for a bit. (uzanmak) | lie
+
+@lay-out|lay out|ayrıntılı açıklamak; düzenlemek, sermek|ley aut|lay out – laid out – laid out (düzensiz)|Evet: *lay out the plan* / *lay the plan out*; zamirle **lay it out**|out|layout (düzen, yerleşim)
+D: Bir planı ya da fikri açık ve ayrıntılı şekilde anlatmak ya da bir şeyleri düzenli biçimde yerleştirmektir.
+A: **ayrıntılı açıklamak, ortaya koymak** | She laid out the plan for the new project. | Yeni projenin planını ayrıntılı şekilde anlattı.
+A: **düzenlemek, sermek, yerleştirmek** | Lay out the clothes on the bed. | Kıyafetleri yatağın üstüne ser.
+N: Ayrılabilir: *lay out the options* / *lay the options out*. Zamir ortaya girer: **lay it out**.
+S: Let me **lay out** the main points. | Ana noktaları açıklayayım.
+S: The report **lays out** three possible solutions. | Rapor üç olası çözümü ortaya koyuyor.
+S: She **laid out** the cards on the table. | Kartları masaya dizdi.
+S: Can you **lay** it **out** for me in simple terms? | Bunu bana basitçe açıklayabilir misin?
+S: The garden is beautifully **laid out**. | Bahçe çok güzel düzenlenmiş.
+S: He **laid out** his ideas clearly. | Fikirlerini açıkça ortaya koydu.
+S: I like the **layout** of the new office. | Yeni ofisin yerleşimini beğendim.
+S: The rules are **laid out** in the handbook. | Kurallar el kitabında ayrıntılı olarak yer alıyor.
+M: Zamir ortaya girer: ~~lay out it~~ değil, **lay it out**.
+M: Fiil iki kelime (**lay out**), isim tek kelime (**layout**).
+R: map-out | map out | ayrıntılı planlamak | We mapped out a strategy.
+R: set-out | set out | açıklamak, belirtmek | He set out his reasons.
+R: lay-down | lay down | (kural) koymak | They laid down the rules.
+B: In this presentation, I'll lay out our strategy for next year. | Bu sunumda gelecek yılki stratejimizi ayrıntılı olarak anlatacağım.
+B: The proposal lays out the costs and timeline clearly. | Teklif maliyetleri ve takvimi açıkça ortaya koyuyor.
+Q: Let me lay ______ the plan for you. | out
+Q: I like the ______ of this website. (isim) | layout
+Q: She ______ out the documents on the desk. (geçmiş) | laid
+
+@level-up|level up|seviye atlamak, gelişmek|levıl ap|level up – levelled up – levelled up (ABD: leveled up)|Nesneyle de kullanılır: *level up your skills*|up
+D: Video oyunlarından gelen ve bir seviye atlamak, becerilerini bir üst düzeye çıkarmak anlamına gelen günlük bir ifadedir.
+A: **seviye atlamak, bir üst seviyeye çıkmak** | She levelled up her skills with a leadership course. | Bir liderlik kursuyla becerilerini bir üst seviyeye taşıdı.
+N: Nesnesiz (*It's time to level up.*) ya da nesneyle (*level up your English*) kullanılır.
+S: Want to **level up** your English? | İngilizceni bir üst seviyeye taşımak ister misin?
+S: I **levelled up** in the game last night. | Dün gece oyunda seviye atladım.
+S: This course will help you **level up** your career. | Bu kurs kariyerini bir üst seviyeye taşımana yardımcı olacak.
+S: It's time to **level up**. | Seviye atlama zamanı.
+S: She **levelled up** quickly at her new job. | Yeni işinde hızla yükseldi.
+S: How can I **level up** my presentation skills? | Sunum becerilerimi nasıl geliştirebilirim?
+S: Our team **levelled up** this year. | Ekibimiz bu yıl seviye atladı.
+S: Reading every day helps you **level up**. | Her gün okumak gelişmene yardımcı olur.
+M: İngiliz İngilizcesinde **levelled**, Amerikan İngilizcesinde **leveled** yazılır.
+M: **level up** günlük bir ifadedir; resmi yazışmada **improve** ya da **develop** tercih edin.
+R: move-up | move up | yükselmek | He moved up to manager.
+R: build-up | build up | geliştirmek | Build up your skills.
+R: step-up | step up | sorumluluk almak; artırmak | She stepped up.
+B: Our training programme helps employees level up their skills. | Eğitim programımız çalışanların becerilerini bir üst seviyeye taşımasına yardımcı olur.
+B: It's time to level up our customer service. | Müşteri hizmetlerimizi bir üst seviyeye taşıma zamanı.
+Q: Do you want to level ______ your English? | up
+Q: He ______ up in the game. (geçmiş, İngiliz yazımı) | levelled
+Q: Reading helps you level ______ your vocabulary. | up
+
+@log-in|log in|(sisteme) giriş yapmak, oturum açmak|log in|log in – logged in – logged in|Hayır; sistem **to** ile gelir: *log in to the system*|in|login (giriş, kullanıcı adı)
+D: Kullanıcı adı ve şifreyle bir bilgisayar sistemine, uygulamaya ya da web sitesine giriş yapmaktır. **log on** da aynı anlamdadır.
+A: **giriş yapmak, oturum açmak** | Please log in to check your emails. | E-postalarınızı kontrol etmek için lütfen giriş yapın.
+N: Nesne almaz; sistem **to** ile gelir: *log in to your account* (Amerikan İngilizcesinde **log into** de yazılır). Çıkış için **log out**.
+S: I can't **log in** to my account. | Hesabıma giriş yapamıyorum.
+S: **Log in** with your email and password. | E-posta ve şifrenle giriş yap.
+S: You need to **log in** to see the results. | Sonuçları görmek için giriş yapman gerekiyor.
+S: Don't forget to **log out** when you finish. | İşin bitince çıkış yapmayı unutma.
+S: Someone **logged in** to my account from another country. | Biri hesabıma başka bir ülkeden giriş yaptı.
+S: Have you **logged in** yet? | Giriş yaptın mı?
+S: What are your **login** details? | Giriş bilgilerin neler?
+S: I **logged in** but the page didn't load. | Giriş yaptım ama sayfa yüklenmedi.
+M: Fiil iki kelime (**log in**), isim tek kelime (**login**): ~~I can't login~~ yerine **I can't log in**.
+M: ~~log in the system~~ değil, **log in to the system**.
+R: check-in | check in | (otel) giriş yapmak | We checked in at 3.
+R: set-up | set up | kurmak | Set up your account.
+R: shut-down | shut down | kapatmak | Shut down your computer.
+B: Log in to the portal to download your invoice. | Faturanızı indirmek için portala giriş yapın.
+B: Please don't share your login details with anyone. | Lütfen giriş bilgilerinizi kimseyle paylaşmayın.
+Q: I can't log ______ to my email. | in
+Q: Please log in ______ the system. | to
+Q: Remember to log ______ when you finish. | out

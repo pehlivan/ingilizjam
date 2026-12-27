@@ -1,0 +1,243 @@
+@light|light|yakmak (ateş, mum); aydınlatmak|laɪt|layt|light – lit / lighted – lit / lighted (düzensiz; çoğunlukla lit)|light (isim: ışık; sıfat: hafif, açık renk) · lighter (çakmak) · lighting (aydınlatma)
+D: Mum, ateş, sigara gibi şeyleri yakmak ve bir yeri aydınlatmak için kullanılır. İsim olarak **light** "ışık", sıfat olarak "hafif" ya da "açık renk" demektir. Lambayı açmak için **light** değil **turn on / switch on** kullanılır.
+A: yakmak | Can you light the candles? | Mumları yakar mısın?
+A: aydınlatmak | The room was lit by a single lamp. | Oda tek bir lambayla aydınlatılmıştı.
+C: light **a candle** | mum yakmak | We lit a candle for her. | Onun için bir mum yaktık.
+C: light **a fire** | ateş yakmak | Let's light a fire; it's cold. | Ateş yakalım; hava soğuk.
+C: light **a cigarette** | sigara yakmak | He lit a cigarette outside. | Dışarıda bir sigara yaktı.
+C: light **the stove** | ocağı yakmak | Light the stove and boil some water. | Ocağı yak ve biraz su kaynat.
+C: **well** lit | iyi aydınlatılmış | The car park is well lit. | Otopark iyi aydınlatılmış.
+C: **dimly** lit | loş | We sat in a dimly lit room. | Loş bir odada oturduk.
+C: light **up** | aydınlanmak, parlamak | Her face lit up when she saw him. | Onu görünce yüzü aydınlandı.
+C: **brightly** lit | ışıl ışıl | The streets were brightly lit for the festival. | Sokaklar festival için ışıl ışıldı.
+M: Lamba için ~~light the lamp~~ yerine **turn on the light** denir; **light** sadece alevle yakılan şeyler içindir.
+M: Geçmiş hâli genellikle **lit**'tir: ~~lighted~~ daha az yaygındır.
+B: Her eyes lit up when she opened the present. | Hediyeyi açınca gözleri parladı.
+B: The office is bright and well lit. | Ofis ferah ve iyi aydınlatılmış.
+Q: She ______ the candles on the cake. (geçmiş) | lit
+Q: His face lit ______ when he heard the news. | up
+Q: It's dark. Can you turn ______ the light? | on
+
+@melt|melt|erimek; eritmek|melt|melt|melt – melted – melted (bugün düzenli; molten sadece sıfat olarak)|molten (erimiş: molten lava) · melting (eriyen) · meltdown (çöküş, erime)
+D: Buzun, karın, çikolatanın ısıyla sıvı hâle gelmesi ya da bir şeyi eritmek demektir. Bugün tamamen düzenli çekilir (**melted**); eski V3 biçimi **molten** yalnızca sıfat olarak (*molten lava, molten metal*) kullanılır. Mecazi olarak **my heart melted** "içim eridi, çok duygulandım" demektir.
+A: erimek | The snow is melting. | Kar eriyor.
+A: eritmek | Melt the butter in a pan. | Tereyağını tavada erit.
+C: melt **butter** | tereyağı eritmek | Melt the butter and add the sugar. | Tereyağını erit ve şekeri ekle.
+C: melt **chocolate** | çikolata eritmek | Melt the chocolate slowly. | Çikolatayı yavaşça erit.
+C: **ice** melts | buz erir | The ice melted in the sun. | Buz güneşte eridi.
+C: **snow** melts | kar erir | The snow melts in spring. | Kar baharda erir.
+C: melt **away** | eriyip gitmek | My worries melted away. | Endişelerim eriyip gitti.
+C: **my heart** melted | içim eridi | When the puppy looked at me, my heart melted. | Köpek yavrusu bana bakınca içim eridi.
+C: melt **in your mouth** | ağızda erimek | This cake melts in your mouth. | Bu kek ağızda eriyor.
+C: **molten** lava | erimiş lav | Molten lava flowed down the hill. | Erimiş lav tepeden aşağı aktı.
+M: Fiil olarak ~~The ice has molten~~ değil, **The ice has melted** denir.
+M: "Erimek" (katıdan sıvıya) **melt**'tir; şekerin suda erimesi ise **dissolve**'dur.
+K: **melt** (ısıyla erimek: buz, tereyağı) · **dissolve** (sıvıda çözünmek: şeker, tuz).
+B: The ice cream melted before I could eat it. | Dondurma ben yiyemeden eridi.
+B: Our profits melted away because of rising costs. | Artan maliyetler yüzünden kârımız eriyip gitti.
+Q: The snowman ______ in the sun. (geçmiş) | melted
+Q: Volcanoes produce ______ rock. (erimiş) | molten
+Q: Sugar ______ in hot tea. (çözünmek) | dissolves
+
+@mislead|mislead|yanıltmak, yanlış yönlendirmek|ˌmɪsˈliːd|misliid|mislead – misled – misled (düzensiz)|misleading (yanıltıcı) · misled (yanıltılmış)
+D: Birine yanlış bilgi vererek ya da eksik bilgiyle onu yanlış düşünmeye itmek demektir; **mis-** (yanlış) + **lead** (yönlendirmek). Reklam, haber ve iş dünyasında **misleading information / advertising** (yanıltıcı bilgi / reklam) çok yaygındır.
+A: yanıltmak | The advert misled customers. | Reklam müşterileri yanılttı.
+A: (sıfat) misleading: yanıltıcı | The title is misleading. | Başlık yanıltıcı.
+C: mislead **the public** | kamuoyunu yanıltmak | The minister misled the public. | Bakan kamuoyunu yanılttı.
+C: mislead **customers** | müşterileri yanıltmak | Never mislead your customers. | Müşterilerini asla yanıltma.
+C: mislead **investors** | yatırımcıları yanıltmak | The company misled investors about its profits. | Şirket kârı konusunda yatırımcıları yanılttı.
+C: **deliberately** mislead | kasten yanıltmak | Did he deliberately mislead us? | Bizi kasten mi yanılttı?
+C: **misleading** information | yanıltıcı bilgi | The website contains misleading information. | Web sitesi yanıltıcı bilgi içeriyor.
+C: **misleading** advertising | yanıltıcı reklam | Misleading advertising is illegal. | Yanıltıcı reklam yasa dışıdır.
+C: **highly** misleading | son derece yanıltıcı | These figures are highly misleading. | Bu rakamlar son derece yanıltıcı.
+C: **feel** misled | yanıltılmış hissetmek | Many buyers felt misled. | Birçok alıcı yanıltılmış hissetti.
+M: Geçmiş hâli **misled**'dir: ~~misleaded~~ yanlıştır.
+M: Okunuşuna dikkat: **misled** "misled" diye okunur; "maysıld" değil.
+B: I'm sorry if my email misled you. | E-postam sizi yanılttıysa özür dilerim.
+B: The report gives a misleading picture of our sales. | Rapor satışlarımız hakkında yanıltıcı bir tablo çiziyor.
+Q: The salesman ______ us about the price. (geçmiş) | misled
+Q: This headline is very ______. | misleading
+Q: Don't try to ______ the customers. | mislead
+
+@mistake|mistake|(for) -i -e benzetmek, karıştırmak; yanlış anlamak|mɪˈsteɪk|misteyk|mistake – mistook – mistaken (düzensiz)|mistake (isim: hata) · mistaken (yanılmış, hatalı) · unmistakable (belirgin)
+D: İsim olarak **mistake** "hata" demektir ve çok yaygındır: **make a mistake**. Fiil olarak ise en çok **mistake A for B** (A'yı B sanmak) kalıbıyla kullanılır. **be mistaken** "yanılıyor olmak" anlamında kibar bir ifadedir: *If I'm not mistaken...* (Yanılmıyorsam...).
+A: (for) -i -e benzetmek, -i ... sanmak | I mistook him for his brother. | Onu kardeşi sandım.
+A: (be mistaken) yanılmak | You're mistaken; she left yesterday. | Yanılıyorsun; o dün gitti.
+C: mistake **someone for** | birini başkası sanmak | People often mistake me for my sister. | İnsanlar beni sık sık kız kardeşim sanıyor.
+C: **if I'm not** mistaken | yanılmıyorsam | If I'm not mistaken, the meeting is at 3. | Yanılmıyorsam toplantı saat 3'te.
+C: **easily** mistaken | kolayca karıştırılan | The two words are easily mistaken. | İki kelime kolayca karıştırılır.
+C: **no** mistaking | -i tanımamak imkânsız | There's no mistaking his voice. | Sesini tanımamak imkânsız.
+C: **make a** mistake | hata yapmak | Everyone makes mistakes. | Herkes hata yapar.
+C: **by** mistake | yanlışlıkla | I took your umbrella by mistake. | Yanlışlıkla senin şemsiyeni aldım.
+C: **big** mistake | büyük hata | Leaving that job was a big mistake. | O işten ayrılmak büyük bir hataydı.
+C: **mistaken** belief | yanlış inanç | It's a mistaken belief that carrots improve your eyesight. | Havucun görmeyi güçlendirdiği yanlış bir inançtır.
+M: "Hata yapmak" için ~~do a mistake~~ değil, **make a mistake** denir.
+M: Fiil olarak **mistake A for B** kullanılır: ~~I mistook him with his brother~~ değil, **for his brother**.
+B: Sorry, I mistook you for someone else. | Pardon, sizi başka biri sandım.
+B: I sent the email to the wrong person by mistake. | E-postayı yanlışlıkla yanlış kişiye gönderdim.
+Q: I ______ her for a famous actress. (geçmiş) | mistook
+Q: If I'm not ______, you're Ahmet's brother. | mistaken
+Q: Don't worry; everyone ______ mistakes. | makes
+
+@misunderstand|misunderstand|yanlış anlamak|ˌmɪsʌndəˈstænd|misandıstend|misunderstand – misunderstood – misunderstood (düzensiz)|misunderstanding (yanlış anlaşılma) · misunderstood (yanlış anlaşılmış)
+D: Birinin söylediğini ya da bir durumu yanlış anlamak demektir; **mis-** (yanlış) + **understand** (anlamak). Bu yüzden çekimi **understand** gibidir. **Don't misunderstand me** (Beni yanlış anlama) kibar bir açıklama girişidir.
+A: yanlış anlamak | I think you misunderstood me. | Sanırım beni yanlış anladın.
+A: (isim) misunderstanding: yanlış anlaşılma | It was just a misunderstanding. | Sadece bir yanlış anlaşılmaydı.
+C: misunderstand **the question** | soruyu yanlış anlamak | Sorry, I misunderstood the question. | Pardon, soruyu yanlış anladım.
+C: misunderstand **someone** | birini yanlış anlamak | Please don't misunderstand me. | Lütfen beni yanlış anlama.
+C: misunderstand **the situation** | durumu yanlış anlamak | They misunderstood the situation completely. | Durumu tamamen yanlış anladılar.
+C: **completely** misunderstand | tamamen yanlış anlamak | You've completely misunderstood. | Tamamen yanlış anlamışsın.
+C: **clear up a** misunderstanding | yanlış anlaşılmayı gidermek | Let's clear up this misunderstanding. | Bu yanlış anlaşılmayı giderelim.
+C: **there's been a** misunderstanding | bir yanlış anlaşılma olmuş | I think there's been a misunderstanding. | Sanırım bir yanlış anlaşılma olmuş.
+C: **feel** misunderstood | anlaşılmamış hissetmek | Teenagers often feel misunderstood. | Ergenler sıklıkla anlaşılmadıklarını hisseder.
+C: **easily** misunderstood | kolayca yanlış anlaşılan | Jokes in emails are easily misunderstood. | E-postalardaki şakalar kolayca yanlış anlaşılır.
+M: Geçmiş hâli **misunderstood**'dur: ~~misunderstanded~~ yanlıştır.
+M: "Yanlış anlama" için ~~Don't understand me wrong~~ değil, **Don't get me wrong** ya da **Don't misunderstand me** denir.
+B: Sorry, I misunderstood. I thought the meeting was tomorrow. | Pardon, yanlış anlamışım. Toplantının yarın olduğunu sanıyordum.
+B: To avoid misunderstandings, please confirm in writing. | Yanlış anlaşılmaları önlemek için lütfen yazılı olarak onaylayın.
+Q: I think you ______ what I said. (geçmiş) | misunderstood
+Q: It was all a big ______. (isim) | misunderstanding
+Q: Don't get me ______; I like your idea. | wrong
+
+@mow|mow|(çim) biçmek|məʊ|mou|mow – mowed – mown / mowed (düzensiz)|mower / lawnmower (çim biçme makinesi) · mown (biçilmiş)
+D: Çimi ya da otu makineyle veya tırpanla biçmek demektir. En yaygın kalıbı **mow the lawn**'dur (çimleri biçmek). V3 hâli olarak hem **mown** hem **mowed** kullanılır; sıfat olarak **freshly mown grass** (yeni biçilmiş çim) yaygındır.
+A: (çim) biçmek | I mow the lawn every Saturday. | Her cumartesi çimleri biçerim.
+A: (mow down) biçip geçmek, ezmek | The car mowed down two people. | Araba iki kişiyi ezip geçti.
+C: mow **the lawn** | çimleri biçmek | Can you mow the lawn this weekend? | Bu hafta sonu çimleri biçebilir misin?
+C: mow **the grass** | otları biçmek | The grass needs mowing. | Otların biçilmesi gerekiyor.
+C: **freshly mown** grass | yeni biçilmiş çim | I love the smell of freshly mown grass. | Yeni biçilmiş çimin kokusunu severim.
+C: **lawn**mower | çim biçme makinesi | Our lawnmower is broken. | Çim biçme makinemiz bozuk.
+C: mow **the field** | tarlayı biçmek | The farmer mowed the field. | Çiftçi tarlayı biçti.
+C: mow **down** | biçip geçmek | Soldiers were mown down by machine guns. | Askerler makineli tüfeklerle biçildi.
+C: **need** mowing | biçilmesi gerekmek | The garden really needs mowing. | Bahçenin gerçekten biçilmesi gerekiyor.
+C: **neatly** mown | düzgünce biçilmiş | The park has neatly mown lawns. | Parkın düzgünce biçilmiş çimenleri var.
+M: Çim biçmek için ~~cut the grass~~ da doğrudur ama **mow the lawn** en yaygın kalıptır; ~~mow the garden~~ doğal değildir.
+M: **mow** "mou" diye okunur; "mav" değil.
+B: My dad pays me to mow the lawn. | Babam çimleri biçmem için bana para veriyor.
+B: The hotel gardens are always neatly mown. | Otel bahçeleri her zaman düzgünce biçilmiş olur.
+Q: He ______ the lawn yesterday. (geçmiş) | mowed
+Q: I love the smell of freshly ______ grass. | mown
+Q: The grass is too long. It needs ______. | mowing
+
+@overdraw|overdraw|(hesaptan) bakiyeden fazla para çekmek|ˌəʊvəˈdrɔː|ouvıdroo|overdraw – overdrew – overdrawn (düzensiz)|overdraft (ek hesap, kredili mevduat) · overdrawn (eksiye düşmüş)
+D: Banka hesabındaki paradan daha fazlasını çekmek, hesabı eksiye düşürmek demektir. Çekimi **draw** gibidir. Gündelik dilde en çok **be overdrawn** (hesabı eksiye düşmek) ve **overdraft** (ek hesap) kullanılır.
+A: bakiyeden fazla para çekmek | I overdrew my account by £50. | Hesabımdan bakiyeden 50 sterlin fazla çektim.
+A: (be overdrawn) hesabı eksiye düşmek | I'm overdrawn again. | Hesabım yine eksiye düştü.
+C: overdraw **an account** | hesabı eksiye düşürmek | If you overdraw your account, you'll pay a fee. | Hesabını eksiye düşürürsen ücret ödersin.
+C: **be** overdrawn | hesabı eksiye düşmüş olmak | My account is overdrawn by £200. | Hesabım 200 sterlin eksiye düşmüş.
+C: **go** overdrawn | eksiye düşmek | Try not to go overdrawn. | Eksiye düşmemeye çalış.
+C: **overdraft** fee | ek hesap ücreti | The bank charged me an overdraft fee. | Banka benden ek hesap ücreti aldı.
+C: **overdraft** limit | ek hesap limiti | My overdraft limit is £500. | Ek hesap limitim 500 sterlin.
+C: **arranged** overdraft | onaylı ek hesap | I have an arranged overdraft with my bank. | Bankamda onaylı bir ek hesabım var.
+C: **pay off** an overdraft | ek hesap borcunu kapatmak | I want to pay off my overdraft. | Ek hesap borcumu kapatmak istiyorum.
+C: **interest on** an overdraft | ek hesap faizi | Interest on an overdraft is very high. | Ek hesap faizi çok yüksek.
+M: Çekimi **draw** gibidir: ~~overdrawed~~ değil, **overdrew – overdrawn**.
+M: "Hesabım eksiye düştü" için ~~My account is minus~~ değil, **My account is overdrawn** denir.
+B: Check your balance so you don't go overdrawn. | Eksiye düşmemek için bakiyeni kontrol et.
+B: The company used its overdraft to pay salaries. | Şirket maaşları ödemek için ek hesabını kullandı.
+Q: My account is £100 ______. | overdrawn
+Q: She ______ her account last month. (geçmiş) | overdrew
+Q: The bank charges a fee if you use your ______. (ek hesap) | overdraft
+
+@overhear|overhear|kulak misafiri olmak|ˌəʊvəˈhɪə(r)|ouvıhiır|overhear – overheard – overheard (düzensiz)|-
+D: Başkalarının konuşmasını, konuşmanın size yönelik olmadığı hâlde tesadüfen duymak demektir. Türkçedeki "kulak misafiri olmak" ifadesinin tam karşılığıdır. Çekimi **hear** gibidir. Kasten dinlemek ise **eavesdrop**'tur.
+A: kulak misafiri olmak | I overheard them talking about me. | Benim hakkımda konuştuklarına kulak misafiri oldum.
+A: (tesadüfen) duymak | Sorry, I couldn't help overhearing. | Kusura bakma, istemeden duydum.
+C: overhear **a conversation** | bir konuşmaya kulak misafiri olmak | I overheard a strange conversation on the bus. | Otobüste garip bir konuşmaya kulak misafiri oldum.
+C: overhear **someone saying** | birinin ... dediğini duymak | I overheard him saying he was leaving. | Ayrılacağını söylediğini duydum.
+C: **couldn't help** overhearing | istemeden duymak | I couldn't help overhearing your call. | Telefon görüşmenizi istemeden duydum.
+C: **accidentally** overhear | yanlışlıkla duymak | She accidentally overheard the news. | Haberi yanlışlıkla duydu.
+C: overhear **a phone call** | telefon görüşmesini duymak | I overheard part of his phone call. | Telefon görüşmesinin bir kısmını duydum.
+C: overhear **a remark** | bir sözü duymak | He overheard a rude remark about his work. | İşi hakkında kaba bir söz duydu.
+C: **be** overheard | duyulmak | Speak quietly so you won't be overheard. | Duyulmamak için sessiz konuş.
+C: overhear **gossip** | dedikodu duymak | I overheard some gossip in the office. | Ofiste bazı dedikodular duydum.
+M: Çekimi **hear** gibidir: ~~overheared~~ değil, **overheard**.
+M: Kasten dinlemek **eavesdrop**'tur; **overhear** tesadüfen duymaktır.
+K: **overhear** (tesadüfen duymak) · **eavesdrop** (gizlice dinlemek) · **hear** (duymak).
+B: Sorry, I couldn't help overhearing. Are you from Izmir too? | Kusura bakmayın, istemeden duydum. Siz de mi İzmirlisiniz?
+B: Be careful what you say on the train; you might be overheard. | Trende ne söylediğine dikkat et; duyulabilirsin.
+Q: I ______ two colleagues talking about the new manager. (geçmiş) | overheard
+Q: Sorry, I couldn't help ______. | overhearing
+Q: Let's go somewhere quieter where we won't be ______. | overheard
+
+@overtake|overtake|sollamak, geçmek; (duygu) ele geçirmek|ˌəʊvəˈteɪk|ouvıteyk|overtake – overtook – overtaken (düzensiz)|overtaking (sollama)
+D: Trafikte başka bir aracı sollamak ve bir rakibi (satışta, üretimde) geride bırakmak demektir. Çekimi **take** gibidir. Duyguların ya da olayların birini aniden etkilemesi için de kullanılır: *Fear overtook him.* Amerikan İngilizcesinde trafik için **pass** daha yaygındır.
+A: sollamak | Never overtake on a bend. | Virajda asla sollama yapma.
+A: geride bırakmak, geçmek | China overtook Japan as the world's second-largest economy. | Çin dünyanın ikinci büyük ekonomisi olarak Japonya'yı geçti.
+C: overtake **a car** | bir arabayı sollamak | He overtook three cars on the hill. | Yokuşta üç arabayı solladı.
+C: overtake **a lorry** | kamyonu sollamak | It's dangerous to overtake a lorry here. | Burada kamyonu sollamak tehlikeli.
+C: overtake **a rival** | rakibi geçmek | We overtook our main rival in sales. | Satışta ana rakibimizi geçtik.
+C: **no** overtaking | sollamak yasaktır | The sign says "No overtaking". | Tabelada "Sollamak yasaktır" yazıyor.
+C: **be** overtaken **by events** | olayların gerisinde kalmak | Our plan was overtaken by events. | Planımız olayların gerisinde kaldı.
+C: overtake **on the left** | soldan sollamak | In Turkey you overtake on the left. | Türkiye'de soldan sollanır.
+C: **fear** overtakes | korku ele geçirir | Panic overtook the crowd. | Kalabalığı panik sardı.
+C: overtake **in popularity** | popülerlikte geçmek | Online shopping has overtaken shops in popularity. | Online alışveriş popülerlikte mağazaları geçti.
+M: Çekimi **take** gibidir: ~~overtaked~~ değil, **overtook – overtaken**.
+M: "Devralmak, ele geçirmek (şirket)" **take over**'dır; **overtake** ile karıştırmayın.
+K: **overtake** (sollamak, geçmek) · **take over** (devralmak, kontrolü ele almak).
+B: Don't overtake here; you can't see what's coming. | Burada sollama; karşıdan ne geldiğini göremezsin.
+B: Mobile sales overtook desktop sales last year. | Mobil satışlar geçen yıl masaüstü satışlarını geçti.
+Q: A motorbike ______ us on the motorway. (geçmiş) | overtook
+Q: Electric cars may soon have ______ petrol cars. | overtaken
+Q: The sign says "No ______". | overtaking
+
+@preset|preset|önceden ayarlamak|ˌpriːˈset|priiset|preset – preset – preset (düzensiz)|preset (isim: hazır ayar, ön ayar) · set (ayarlamak)
+D: Bir cihazı, saati ya da ayarı önceden belirlemek demektir; **pre-** (önce) + **set** (ayarlamak). Çekimi **set** gibi, üç hâli de aynıdır. Teknoloji ve fotoğrafçılıkta isim olarak çok kullanılır: **presets** (hazır ayarlar, filtreler).
+A: önceden ayarlamak | You can preset the oven to start at 6. | Fırını saat 6'da çalışacak şekilde önceden ayarlayabilirsin.
+A: (isim) hazır ayar | This app has 20 photo presets. | Bu uygulamada 20 fotoğraf hazır ayarı var.
+C: preset **the timer** | zamanlayıcıyı önceden ayarlamak | Preset the timer for 30 minutes. | Zamanlayıcıyı 30 dakikaya önceden ayarla.
+C: preset **the temperature** | sıcaklığı önceden ayarlamak | The heating is preset to 21°C. | Kalorifer 21 dereceye önceden ayarlı.
+C: preset **radio stations** | radyo istasyonlarını kaydetmek | I preset my favourite radio stations. | En sevdiğim radyo istasyonlarını kaydettim.
+C: **preset** options | hazır seçenekler | Choose from the preset options. | Hazır seçeneklerden birini seç.
+C: **preset** limit | önceden belirlenmiş limit | The card has a preset spending limit. | Kartın önceden belirlenmiş bir harcama limiti var.
+C: **factory** preset | fabrika ayarı | Return to the factory preset. | Fabrika ayarına dön.
+C: **photo** presets | fotoğraf ön ayarları | She sells photo presets online. | İnternette fotoğraf ön ayarları satıyor.
+C: **preset** time | önceden ayarlanmış saat | The lights turn on at a preset time. | Işıklar önceden ayarlanmış bir saatte yanar.
+M: Geçmiş hâli de **preset**'tir: ~~presetted~~ yanlıştır.
+M: Gündelik konuşmada çoğu zaman **set** yeterlidir: **I set the alarm for 7**.
+B: The coffee machine is preset to start at 7 a.m. | Kahve makinesi sabah 7'de çalışacak şekilde ayarlı.
+B: Users can choose from five preset templates. | Kullanıcılar beş hazır şablondan birini seçebilir.
+Q: I ______ the oven before I left home. (geçmiş) | preset
+Q: Choose one of the ______ filters for your photo. (hazır) | preset
+Q: The thermostat is ______ to 20 degrees. | preset
+
+@prove|prove|kanıtlamak; (sonunda) ... olduğu ortaya çıkmak|pruːv|pruuv|prove – proved – proven / proved (düzensiz)|proof (kanıt) · proven (kanıtlanmış)
+D: Bir şeyin doğru olduğunu kanıtla göstermek demektir. **prove** + sıfat/isim kalıbı "sonunda ... olduğu ortaya çıkmak" anlamına gelir: *The task proved difficult.* V3 olarak **proved** ve **proven** ikisi de doğrudur; sıfat olarak **proven** tercih edilir (*a proven method*).
+A: kanıtlamak | Can you prove it? | Bunu kanıtlayabilir misin?
+A: (sonunda) olduğu ortaya çıkmak | The new system proved very useful. | Yeni sistemin çok faydalı olduğu ortaya çıktı.
+C: prove **a point** | haklılığını kanıtlamak | He worked hard to prove a point. | Haklılığını kanıtlamak için çok çalıştı.
+C: prove **someone wrong** | birinin haksız olduğunu kanıtlamak | She proved her critics wrong. | Eleştirmenlerinin haksız olduğunu kanıtladı.
+C: prove **your innocence** | masumiyetini kanıtlamak | He couldn't prove his innocence. | Masumiyetini kanıtlayamadı.
+C: prove **useful** | faydalı olduğu ortaya çıkmak | This book will prove useful. | Bu kitap faydalı olacak.
+C: prove **difficult** | zor olduğu ortaya çıkmak | Finding a flat proved difficult. | Daire bulmak zor çıktı.
+C: prove **yourself** | kendini kanıtlamak | New employees want to prove themselves. | Yeni çalışanlar kendini kanıtlamak ister.
+C: **proven** track record | kanıtlanmış başarı geçmişi | We want someone with a proven track record. | Kanıtlanmış başarı geçmişi olan birini istiyoruz.
+C: **scientifically** proven | bilimsel olarak kanıtlanmış | It's scientifically proven that exercise helps. | Egzersizin faydalı olduğu bilimsel olarak kanıtlanmış.
+M: "Kanıt" ismi **proof**'tur: ~~Do you have any prove?~~ değil, **Do you have any proof?**
+M: "Denemek, tadına bakmak" anlamında **prove** kullanılmaz; o **try** ya da **taste**'tir.
+K: **prove** (fiil: kanıtlamak) · **proof** (isim: kanıt) · **approve** (onaylamak).
+B: I'll prove that I can do this job. | Bu işi yapabileceğimi kanıtlayacağım.
+B: The candidate has a proven ability to lead teams. | Adayın ekip yönetme becerisi kanıtlanmış.
+Q: Can you ______ that you were at home? | prove
+Q: The test ______ more difficult than we expected. (geçmiş) | proved
+Q: Do you have any ______ of payment? (kanıt) | proof
+
+@quit|quit|bırakmak (iş, alışkanlık); vazgeçmek|kwɪt|kuit|quit – quit – quit (düzensiz; İngiliz İngilizcesinde quitted de görülür)|quitter (kolay pes eden kişi)
+D: Bir işten ayrılmak, sigarayı bırakmak ya da bir şeyi yarıda bırakmak için kullanılan gündelik bir fiildir. Bilgisayarda bir programı kapatmak da **quit**'tir. **quit + -ing** kalıbı "yapmayı bırakmak" anlamındadır.
+A: (işten) ayrılmak | She quit her job last month. | Geçen ay işinden ayrıldı.
+A: (alışkanlığı) bırakmak | I quit smoking two years ago. | İki yıl önce sigarayı bıraktım.
+C: quit **your job** | işi bırakmak | He quit his job to travel the world. | Dünyayı gezmek için işini bıraktı.
+C: quit **smoking** | sigarayı bırakmak | Quitting smoking was the best decision of my life. | Sigarayı bırakmak hayatımın en iyi kararıydı.
+C: quit **drinking** | içkiyi bırakmak | He quit drinking last year. | Geçen yıl içkiyi bıraktı.
+C: quit **school** | okulu bırakmak | She quit school at 16. | 16 yaşında okulu bıraktı.
+C: quit **a program** | programdan çıkmak | Save your work before you quit the program. | Programdan çıkmadan önce çalışmanı kaydet.
+C: **call it** quits | bırakmak, bu kadarı yeter demek | It's late; let's call it quits. | Geç oldu; bugünlük bu kadar.
+C: **never** quit | asla pes etmemek | Winners never quit. | Kazananlar asla pes etmez.
+C: quit **complaining** | şikâyet etmeyi bırakmak | Quit complaining and help me! | Şikâyet etmeyi bırak da bana yardım et!
+M: "Yapmayı bırakmak" için **-ing** kullanılır: ~~quit to smoke~~ değil, **quit smoking**.
+M: Geçmiş hâli **quit**'tir: ~~quitted~~ Amerikan İngilizcesinde kullanılmaz.
+B: I'm thinking of quitting my job and starting my own business. | İşimi bırakıp kendi işimi kurmayı düşünüyorum.
+B: Many employees quit because of poor management. | Birçok çalışan kötü yönetim yüzünden işi bırakıyor.
+Q: He ______ his job last week. | quit
+Q: My father quit ______ when I was born. (sigara) | smoking
+Q: It's midnight. Let's call it ______. | quits

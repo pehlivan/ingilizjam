@@ -1,0 +1,236 @@
+@carry-out|carry out|yürütmek, gerçekleştirmek|keri aut|carry out – carried out – carried out|Evet: *carry out the plan* / *carry the plan out*; zamirle **carry it out**|out
+D: Bir görevi, planı, araştırmayı ya da talimatı yerine getirmek, gerçekleştirmektir.
+A: **yürütmek, gerçekleştirmek, yapmak** | We carried out a survey. | Bir anket yaptık.
+A: **(talimat, emir) yerine getirmek** | Please carry out the instructions carefully. | Lütfen talimatları dikkatle uygulayın.
+N: Ayrılabilir: *carry out the test* / *carry the test out*. Zamir ortaya girer: **carry it out**. Uzun nesnelerde genellikle sona gelir.
+S: The research was **carried out** by a team of doctors. | Araştırma bir doktor ekibi tarafından yürütüldü.
+S: We need to **carry out** more tests. | Daha fazla test yapmamız gerekiyor.
+S: The plan was easy to make but hard to **carry out**. | Planı yapmak kolaydı ama uygulamak zordu.
+S: Who will **carry out** the repairs? | Onarımları kim yapacak?
+S: The soldiers **carried out** their orders. | Askerler emirleri yerine getirdi.
+S: We **carry out** safety checks every month. | Her ay güvenlik kontrolleri yapıyoruz.
+S: She **carried** it **out** perfectly. | Bunu kusursuz şekilde gerçekleştirdi.
+S: The work will be **carried out** next week. | Çalışma gelecek hafta yapılacak.
+M: Zamir ortaya girer: ~~carry out it~~ değil, **carry it out**.
+M: Geçmiş zamanda **y → i**: **carried out** (~~carryed out~~ değil).
+R: pull-off | pull off | (zor bir işi) başarmak | They pulled off the deal.
+R: follow-through | follow through | sonuna kadar götürmek | He followed through on his plan.
+B: We carried out a customer satisfaction survey last month. | Geçen ay bir müşteri memnuniyeti anketi yaptık.
+B: The audit will be carried out in March. | Denetim mart ayında yapılacak.
+Q: The study was carried ______ by experts. | out
+Q: We need to carry ______ out as soon as possible. (onu) | it
+Q: They ______ out the plan successfully. (geçmiş) | carried
+
+@catch-on|catch on|tutmak, popüler olmak; anlamak|keç on|catch on – caught on – caught on (düzensiz)|Hayır, nesne almaz|on
+D: Bir ürünün, fikrin ya da modanın tutması, yaygınlaşmasıdır. Günlük dilde "bir şeyi anlamak, çakmak" anlamına da gelir.
+A: **tutmak, popüler olmak** | The new app caught on quickly. | Yeni uygulama hızla tuttu.
+A: **anlamak, çakmak** | He's slow to catch on. | Geç anlar.
+N: Nesne almaz: *The idea caught on.* Neyi anladığınız **to** ile gelir: *She caught on to the joke.*
+S: Do you think this trend will **catch on**? | Sence bu trend tutar mı?
+S: Electric cars are really **catching on**. | Elektrikli arabalar gerçekten yaygınlaşıyor.
+S: The game never **caught on** in Europe. | Oyun Avrupa'da hiç tutmadı.
+S: It took me a while to **catch on**. | Anlamam biraz zaman aldı.
+S: The idea **caught on** among young people. | Fikir gençler arasında tuttu.
+S: She **caught on** to the trick immediately. | Numarayı hemen çaktı.
+S: Why didn't the product **catch on**? | Ürün neden tutmadı?
+S: Online shopping **caught on** fast. | Online alışveriş hızla yaygınlaştı.
+M: Geçmiş zaman **caught on**: ~~catched on~~ yok.
+M: **catch up** (yetişmek) ile karıştırmayın.
+R: take-off | take off | hızla başarılı olmak | The business took off.
+R: roll-out | roll out | piyasaya sürmek | We're rolling out the app.
+B: The new subscription model is catching on with customers. | Yeni abonelik modeli müşteriler arasında tutuyor.
+B: Remote work caught on quickly after 2020. | Uzaktan çalışma 2020'den sonra hızla yaygınlaştı.
+Q: The new fashion really caught ______. | on
+Q: It took him a long time to catch on ______ the joke. | to
+Q: The trend ______ on very quickly. (geçmiş) | caught
+
+@catch-up|catch up|yetişmek, açığı kapatmak; hasret gidermek|keç ap|catch up – caught up – caught up (düzensiz)|Hayır; kişi **with**, iş **on** ile gelir|up|catch-up (telafi, sohbet)
+D: Geride kaldığınız bir kişiye ya da işe yetişmek, açığı kapatmaktır. Uzun süredir görmediğiniz biriyle sohbet edip "hasret gidermek" anlamında da kullanılır.
+A: **yetişmek** | Go ahead, I'll catch up with you. | Sen git, ben sana yetişirim.
+A: **(geride kalan işi) telafi etmek** | I need to catch up on my emails. | E-postalarıma yetişmem lazım.
+A: **hasret gidermek, sohbet etmek** | Let's meet and catch up. | Buluşup hasret giderelim.
+N: Nesne doğrudan gelmez: kişi **with**, iş **on** ile gelir: *catch up with Ali*, *catch up on work*.
+S: Walk faster! I can't **catch up** with you. | Daha hızlı yürü! Sana yetişemiyorum.
+S: I have to **catch up** on some work this weekend. | Bu hafta sonu biraz iş telafi etmem lazım.
+S: It was great to **catch up** with you. | Seninle hasret gidermek harikaydı.
+S: He missed a week of school and needs to **catch up**. | Bir hafta okulu kaçırdı, açığı kapatması gerekiyor.
+S: Let's grab a coffee and **catch up**. | Bir kahve içip sohbet edelim.
+S: Our competitors are **catching up** with us. | Rakiplerimiz bize yetişiyor.
+S: I'm trying to **catch up** on sleep. | Uyku açığımı kapatmaya çalışıyorum.
+S: Have you **caught up** on the latest news? | Son haberleri takip edebildin mi?
+M: ~~catch up you~~ değil, **catch up with you**.
+M: Geçmiş zaman **caught up**: ~~catched up~~ yok.
+R: catch-on | catch on | tutmak, anlamak | The idea caught on.
+R: follow-up | follow up | takip etmek | I'll follow up tomorrow.
+B: Let's schedule a quick catch-up on Friday. | Cuma günü kısa bir durum toplantısı yapalım.
+B: I'm catching up on emails after my holiday. | Tatilden sonra e-postalarıma yetişmeye çalışıyorum.
+Q: You go ahead. I'll catch up ______ you later. | with
+Q: I need to catch up ______ my reading. | on
+Q: Let's meet for coffee and catch ______. | up
+
+@check-in|check in|giriş yapmak (otel, havalimanı)|çek in|check in – checked in – checked in|Çoğunlukla nesne almaz; yer **at**, otel **to / into** ile gelir|in|check-in (giriş işlemi)
+D: Otele, havalimanına ya da bir etkinliğe vardığınızda kaydınızı yaptırmak, giriş işlemini yapmaktır. Bir kişinin durumunu sormak için **check in with** da kullanılır.
+A: **(otel, havalimanı) giriş yapmak** | We checked in at 3 pm. | Saat 3'te giriş yaptık.
+A: **(birine) durumunu sormak, haber vermek** | I'll check in with you tomorrow. | Yarın sana bir haber veririm / durumu sorarım.
+N: Nesne almaz: *We checked in.* Yer **at** ile gelir: *check in at the hotel*. Bagaj için nesne alır: *check in your luggage*.
+S: What time can we **check in**? | Saat kaçta giriş yapabiliriz?
+S: Please **check in** at least two hours before your flight. | Lütfen uçuşunuzdan en az iki saat önce check-in yapın.
+S: We **checked in** at a small hotel near the beach. | Plaja yakın küçük bir otele giriş yaptık.
+S: Have you **checked in** online? | Online check-in yaptın mı?
+S: I'll **check in** with the team after lunch. | Öğle yemeğinden sonra ekiple durum değerlendirmesi yaparım.
+S: You can **check in** your bags here. | Bavullarınızı buradan teslim edebilirsiniz.
+S: **Check-in** opens at 2 pm. | Giriş işlemi saat 14.00'te başlar.
+S: Did you **check in** yet? | Giriş yaptın mı?
+M: ~~check in the hotel~~ yerine **check in at the hotel** ya da **check into the hotel**.
+M: Fiil iki kelime (**check in**), isim tireli (**check-in**).
+R: check-out | check out | çıkış yapmak; incelemek | We checked out this morning.
+R: log-in | log in | (sisteme) giriş yapmak | Please log in.
+B: Guests can check in from 2 pm. | Misafirler saat 14.00'ten itibaren giriş yapabilir.
+B: I'll check in with you on Thursday to see how the project is going. | Projenin nasıl gittiğini görmek için perşembe sana bir uğrarım.
+Q: We need to check ______ two hours before the flight. | in
+Q: I'll check in ______ you later to see how you're doing. | with
+Q: ______ time is 2 pm. (isim) | Check-in
+
+@check-out|check out|çıkış yapmak; incelemek, göz atmak|çek aut|check out – checked out – checked out|Evet (incelemek anlamında): *check out the website* / *check it out*|out|checkout (kasa; çıkış)
+D: Otelden ayrılırken çıkış işlemini yapmaktır. Günlük dilde "bir şeye göz atmak, incelemek" anlamında da çok kullanılır.
+A: **(otelden) çıkış yapmak** | We checked out this morning. | Bu sabah otelden çıkış yaptık.
+A: **göz atmak, incelemek** | Check out this new app! | Şu yeni uygulamaya bir bak!
+N: Otel anlamında nesne almaz; otel **of** ile gelir: *check out of the hotel*.
+N: "Göz atmak" anlamında ayrılabilir: *check out the menu* / **check it out**.
+S: What time do we have to **check out**? | Saat kaçta çıkış yapmamız gerekiyor?
+S: We **checked out** of the hotel at 11. | Otelden saat 11'de çıkış yaptık.
+S: You should **check out** this restaurant. | Bu restorana mutlaka bir göz at.
+S: **Check** it **out**! | Şuna bir bak!
+S: Can you **check out** the problem with the printer? | Yazıcıdaki soruna bir bakabilir misin?
+S: I'm going to **check out** the new shopping centre. | Yeni alışveriş merkezini gezmeye gideceğim.
+S: Please pay at the **checkout**. | Lütfen kasada ödeme yapın.
+S: The police are **checking out** his story. | Polis hikâyesini araştırıyor.
+M: Zamir ortaya girer: ~~check out it~~ değil, **check it out**.
+M: ~~check out from the hotel~~ yerine **check out of the hotel**.
+R: check-in | check in | giriş yapmak | We checked in at 3.
+R: look-into | look into | araştırmak | We'll look into it.
+B: Check out our new website for the latest offers. | En yeni teklifler için yeni web sitemize göz atın.
+B: Late checkout is available for an extra fee. | Ek ücretle geç çıkış yapılabilir.
+Q: We have to check ______ by 11 am. | out
+Q: This video is great. Check ______ out! | it
+Q: We checked out ______ the hotel early. | of
+
+@come-to|come to|(karara, anlaşmaya) varmak; tutmak (toplam)|kam tu|come to – came to – come to (düzensiz)|Hayır: *come to an agreement*|to
+D: Bir karara, sonuca ya da anlaşmaya varmaktır. Bir hesabın toplamının belli bir rakam etmesi ve bayılan birinin kendine gelmesi için de kullanılır.
+A: **(karar, anlaşma) varmak** | We came to an agreement. | Bir anlaşmaya vardık.
+A: **(toplam) tutmak, etmek** | The bill came to 800 TL. | Hesap 800 TL tuttu.
+A: **kendine gelmek** | When he came to, he was in hospital. | Kendine geldiğinde hastanedeydi.
+N: Ayrılmaz; nesne **to**'dan sonra gelir: *come to a decision*, *come to a conclusion*.
+S: We finally **came to** an agreement on the price. | Sonunda fiyat konusunda bir anlaşmaya vardık.
+S: Have you **come to** a decision yet? | Bir karara vardın mı?
+S: The total **comes to** 250 euros. | Toplam 250 euro ediyor.
+S: I **came to** the conclusion that he was right. | Onun haklı olduğu sonucuna vardım.
+S: It took hours to **come to** a compromise. | Bir uzlaşmaya varmak saatler sürdü.
+S: How much does it **come to**? | Toplam ne kadar tutuyor?
+S: When it **comes to** money, he's very careful. | İş paraya gelince çok dikkatlidir.
+S: She fainted, but **came to** after a minute. | Bayıldı ama bir dakika sonra kendine geldi.
+M: ~~come to agreement~~ değil, **come to an agreement** (artikel gerekir).
+M: **when it comes to** "-e gelince, söz konusu … olunca" anlamında çok kullanılan bir kalıptır.
+R: settle-on | settle on | -de karar kılmak | We settled on a price.
+R: hammer-out | hammer out | (uzun görüşmeyle) anlaşmaya varmak | We hammered out a deal.
+B: After two days of talks, we came to an agreement. | İki günlük görüşmeden sonra bir anlaşmaya vardık.
+B: The total cost comes to 12,000 dollars. | Toplam maliyet 12.000 dolar ediyor.
+Q: Did you come ______ a decision? | to
+Q: The total ______ to 50 dollars. (geçmiş) | came
+Q: When it ______ to cooking, she's the best. | comes
+
+@come-up|come up|gündeme gelmek; çıkmak (beklenmedik)|kam ap|come up – came up – come up (düzensiz)|Hayır, nesne almaz|up
+D: Bir konunun konuşmada gündeme gelmesi ya da beklenmedik bir durumun ortaya çıkmasıdır.
+A: **(konu) gündeme gelmek** | Your name came up in the meeting. | Toplantıda adın geçti.
+A: **(beklenmedik bir şey) çıkmak** | Something came up, so I can't come. | Bir şey çıktı, gelemiyorum.
+A: **yaklaşmak** | My birthday is coming up. | Doğum günüm yaklaşıyor.
+N: Nesne almaz: *A problem came up.* Kişi gerekiyorsa farklı yapı kullanılır: *She brought it up.* (konuyu o açtı)
+S: Sorry, something **came up** at work. | Kusura bakma, işte bir şey çıktı.
+S: The topic **came up** during lunch. | Konu öğle yemeğinde açıldı.
+S: If any problems **come up**, call me. | Bir sorun çıkarsa beni ara.
+S: The exams are **coming up** soon. | Sınavlar yaklaşıyor.
+S: Did the price **come up** in the discussion? | Görüşmede fiyat konusu açıldı mı?
+S: A great job opportunity **came up**. | Harika bir iş fırsatı çıktı.
+S: His name keeps **coming up**. | Adı sürekli geçiyor.
+S: We'll deal with it if it **comes up**. | Gündeme gelirse ilgileniriz.
+M: **come up** (kendiliğinden gündeme gelmek) ile **bring up** (biri tarafından gündeme getirilmek) karıştırılır.
+M: **come up with** (fikir bulmak) farklı bir phrasal verb'dür.
+R: bring-up | bring up | (konuyu) açmak | She brought up the issue.
+R: come-up-with | come up with | (fikir) bulmak | He came up with a plan.
+R: turn-up | turn up | ortaya çıkmak | The files turned up.
+B: I'm afraid something urgent has come up, so I need to reschedule. | Maalesef acil bir iş çıktı, toplantıyı ertelemem gerekiyor.
+B: The issue of pricing came up several times. | Fiyatlandırma konusu birkaç kez gündeme geldi.
+Q: Sorry, something came ______. I can't make it. | up
+Q: Her name ______ up in the meeting. (geçmiş) | came
+Q: The holidays are coming ______. | up
+
+@come-up-with|come up with|(fikir, çözüm) bulmak, ortaya atmak|kam ap wiθ|come up with – came up with – come up with (düzensiz)|Hayır, nesne her zaman sona gelir: *come up with an idea*|up
+D: Bir fikir, plan, çözüm ya da cevap bulmak, ortaya atmaktır. İş İngilizcesinde en sık kullanılan phrasal verb'lerden biridir.
+A: **(fikir, çözüm, plan) bulmak, ortaya atmak** | She came up with a great idea. | Harika bir fikir buldu.
+N: Üç parçalı ve ayrılmaz: nesne her zaman sona gelir: *come up with a solution*, **come up with it** (~~come it up with~~ olmaz).
+S: We need to **come up with** a solution fast. | Hızla bir çözüm bulmamız gerekiyor.
+S: Who **came up with** this name? | Bu ismi kim buldu?
+S: Can you **come up with** a better plan? | Daha iyi bir plan bulabilir misin?
+S: I couldn't **come up with** an answer. | Bir cevap bulamadım.
+S: She always **comes up with** creative ideas. | Hep yaratıcı fikirler ortaya atar.
+S: They **came up with** a new way to save money. | Para biriktirmenin yeni bir yolunu buldular.
+S: Let's **come up with** a list of questions. | Bir soru listesi hazırlayalım.
+S: How did you **come up with** that? | Bunu nasıl buldun?
+M: Ayrılmaz: ~~come up an idea with~~ değil, **come up with an idea**.
+M: **with**'i unutmayın: ~~come up a solution~~ değil, **come up with a solution**.
+R: figure-out | figure out | çözmek, anlamak | I figured out the answer.
+R: work-out | work out | çözüm bulmak | We worked out a plan.
+R: think-through | think through | iyice düşünmek | Think it through.
+B: The marketing team came up with a new campaign. | Pazarlama ekibi yeni bir kampanya hazırladı.
+B: We need to come up with ways to cut costs. | Maliyetleri düşürmenin yollarını bulmamız gerekiyor.
+Q: Who came up ______ this idea? | with
+Q: We have to come ______ with a plan. | up
+Q: She ______ up with a brilliant solution. (geçmiş) | came
+
+@cut-back|cut back|kısmak, azaltmak (harcama)|kat bek|cut back – cut back – cut back (düzensiz)|Nesne **on** ile gelir: *cut back on costs*; doğrudan nesneyle ayrılabilir: *cut costs back*|back|cutback (kesinti)
+D: Harcamaları ya da bir şeyin miktarını azaltmak, kısmaktır. Aynı anlamda **cut down (on)** de kullanılır; **cut down** daha çok kişisel alışkanlıklar (şeker, sigara) için tercih edilir.
+A: **(harcama, miktar) azaltmak, kısmak** | We need to cut back on spending. | Harcamaları kısmamız gerekiyor.
+A: **cut down (on): (alışkanlığı) azaltmak** | I'm trying to cut down on sugar. | Şekeri azaltmaya çalışıyorum.
+N: Genellikle **on** ile kullanılır: *cut back on costs*, *cut down on coffee*. Nesne almadan da olur: *We have to cut back.*
+S: The company is **cutting back** on staff. | Şirket personel sayısını azaltıyor.
+S: We've **cut back** on eating out. | Dışarıda yemeyi azalttık.
+S: You should **cut down** on coffee. | Kahveyi azaltmalısın.
+S: The government plans to **cut back** spending on defence. | Hükümet savunma harcamalarını kısmayı planlıyor.
+S: I've **cut down** on social media. | Sosyal medyayı azalttım.
+S: Times are hard; we all need to **cut back**. | Zor zamanlar; hepimizin kısması gerekiyor.
+S: Have you **cut down** on smoking? | Sigarayı azalttın mı?
+S: There have been big **cutbacks** in the health service. | Sağlık hizmetlerinde büyük kesintiler oldu.
+M: Çekimi her üç halde de **cut**: ~~cutted back~~ yok.
+M: **on**'u unutmayın: ~~cut back spending~~ da olur ama en yaygını **cut back on spending**.
+R: dip-into | dip into | (birikimden) harcamak | We dipped into our savings.
+R: save-up | save up | para biriktirmek | She's saving up for a car.
+B: We need to cut back on travel costs this quarter. | Bu çeyrekte seyahat masraflarını kısmamız gerekiyor.
+B: Many companies are cutting back on hiring. | Birçok şirket işe alımları azaltıyor.
+Q: We must cut back ______ expenses. | on
+Q: I'm trying to cut ______ on sugar. | down
+Q: The company announced job ______. (isim, kesintiler) | cutbacks
+
+@deal-with|deal with|ilgilenmek, halletmek, başa çıkmak|diil wiθ|deal with – dealt with – dealt with (düzensiz)|Hayır, nesne her zaman sona gelir: *deal with the problem*|deal
+D: Bir sorunla, bir durumla ya da bir kişiyle ilgilenmek, onu halletmek ya da onunla başa çıkmaktır.
+A: **ilgilenmek, halletmek** | I'll deal with it tomorrow. | Yarın hallederim.
+A: **başa çıkmak** | She deals with stress well. | Stresle iyi başa çıkar.
+A: **(konu) ele almak, işlemek** | The book deals with climate change. | Kitap iklim değişikliğini ele alıyor.
+N: Ayrılmaz: nesne her zaman **with**'ten sonra gelir: *deal with customers*, **deal with it** (~~deal it with~~ olmaz).
+S: I have a lot of emails to **deal with**. | İlgilenmem gereken çok e-posta var.
+S: Who **deals with** complaints here? | Burada şikâyetlerle kim ilgileniyor?
+S: Don't worry, I'll **deal with** it. | Merak etme, ben hallederim.
+S: How do you **deal with** difficult customers? | Zor müşterilerle nasıl başa çıkıyorsun?
+S: We need to **deal with** this problem now. | Bu sorunu şimdi halletmemiz gerekiyor.
+S: She's good at **dealing with** pressure. | Baskıyla başa çıkmakta iyidir.
+S: The article **deals with** education. | Makale eğitimi ele alıyor.
+S: The issue was **dealt with** quickly. | Sorun hızla halledildi.
+M: Geçmiş zaman **dealt** (/delt/): ~~dealed with~~ yok.
+M: Ayrılmaz: ~~deal the problem with~~ değil, **deal with the problem**.
+R: sort-out | sort out | çözmek, halletmek | Let's sort it out.
+R: look-after | look after | ilgilenmek, bakmak | She looks after the interns.
+R: put-up-with | put up with | katlanmak | I can't put up with it.
+B: Our support team deals with customer questions 24/7. | Destek ekibimiz müşteri sorularıyla 7/24 ilgileniyor.
+B: Thank you for dealing with this so quickly. | Bununla bu kadar hızlı ilgilendiğiniz için teşekkürler.
+Q: Can you deal ______ this problem? | with
+Q: The complaint was ______ with yesterday. (deal, 3. hal) | dealt
+Q: She is good at ______ with pressure. | dealing

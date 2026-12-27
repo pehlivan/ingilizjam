@@ -1,0 +1,169 @@
+@dismiss|dismiss|işten çıkarmak, göz ardı etmek|dɪsˈmɪs|dismis|dismiss – dismissed – dismissed|dismissal: işten çıkarma
+D: Birini resmî olarak işten çıkarmak, bir fikri önemsiz bularak reddetmek ya da birinin gitmesine izin vermektir.
+C: dismiss **an employee** | çalışanı işten çıkarmak | The company dismissed two employees. | Şirket iki çalışanı işten çıkardı.
+C: **be dismissed for** | … nedeniyle işten çıkarılmak | He was dismissed for misconduct. | Uygunsuz davranış nedeniyle işten çıkarıldı.
+C: dismiss **an idea** | bir fikri reddetmek | Don't dismiss the idea too quickly. | Fikri hemen reddetme.
+C: dismiss **a claim** | iddiayı reddetmek | The court dismissed the claim. | Mahkeme iddiayı reddetti.
+C: dismiss **a case** | davayı düşürmek | The judge dismissed the case. | Hâkim davayı düşürdü.
+C: dismiss **the class** | dersi bitirip öğrencileri göndermek | The teacher dismissed the class early. | Öğretmen dersi erken bitirdi.
+C: dismiss **something as …** | bir şeyi … diye geçiştirmek | They dismissed the report as nonsense. | Raporu saçmalık diye geçiştirdiler.
+C: **unfair dismissal** | haksız işten çıkarma | She sued the company for unfair dismissal. | Şirkete haksız işten çıkarma davası açtı.
+M: Günlük konuşmada işten çıkarmak için **fire** ya da **let go** daha yaygındır; **dismiss** resmî bir kelimedir.
+B: Employees can be dismissed for serious misconduct. | Çalışanlar ciddi kusurlu davranış nedeniyle işten çıkarılabilir.
+B: We shouldn't dismiss customer feedback. | Müşteri geri bildirimlerini göz ardı etmemeliyiz.
+Q: He was ______ for being late every day. | dismissed
+Q: Don't dismiss the ______ without thinking. | idea
+Q: She won a case for unfair ______. | dismissal
+
+@dispatch|dispatch|sevk etmek, göndermek|dɪˈspætʃ|dispeç|dispatch – dispatched – dispatched|dispatch: sevkiyat (isim)
+D: Bir ürünü ya da birini belli bir yere hızlıca göndermektir. Lojistik ve e-ticarette çok kullanılır.
+C: dispatch **an order** | siparişi sevk etmek | Your order has been dispatched. | Siparişiniz kargoya verildi.
+C: dispatch **goods** | malları sevk etmek | We dispatch goods within 24 hours. | Malları 24 saat içinde sevk ediyoruz.
+C: dispatch **the same day** | aynı gün göndermek | Orders before 2 pm are dispatched the same day. | Saat 14'ten önceki siparişler aynı gün gönderilir.
+C: dispatch **a technician** | teknisyen göndermek | We'll dispatch a technician tomorrow. | Yarın bir teknisyen göndereceğiz.
+C: dispatch **an ambulance** | ambulans göndermek | An ambulance was dispatched immediately. | Hemen bir ambulans gönderildi.
+C: **ready for dispatch** | sevkiyata hazır | The parcels are ready for dispatch. | Koliler sevkiyata hazır.
+C: **dispatch date** | sevk tarihi | What is the expected dispatch date? | Beklenen sevk tarihi nedir?
+C: **dispatch note** | sevk irsaliyesi | Please sign the dispatch note. | Lütfen sevk irsaliyesini imzalayın.
+M: **dispatch** "gönderildi" demektir, "teslim edildi" değil: *dispatched* (yola çıktı) → *delivered* (teslim edildi).
+B: We will email you when your order is dispatched. | Siparişiniz gönderildiğinde size e-posta atacağız.
+B: The goods were dispatched yesterday by courier. | Mallar dün kuryeyle gönderildi.
+Q: Your order has been ______. | dispatched
+Q: The boxes are ready for ______. | dispatch
+Q: We'll ______ an engineer to fix it. | dispatch
+
+@distribute|distribute|dağıtmak|dɪˈstrɪbjuːt|distribyuut|distribute – distributed – distributed|distribution: dağıtım; distributor: distribütör, dağıtıcı
+D: Bir şeyi birçok kişiye ya da yere paylaştırmak, ürünleri pazara ulaştırmaktır.
+C: distribute **products** | ürünleri dağıtmak | They distribute products across Europe. | Ürünleri Avrupa genelinde dağıtıyorlar.
+C: distribute **leaflets** | broşür dağıtmak | We distributed leaflets in the city centre. | Şehir merkezinde broşür dağıttık.
+C: distribute **food** | yiyecek dağıtmak | Volunteers distributed food to families. | Gönüllüler ailelere yiyecek dağıttı.
+C: distribute **the workload** | iş yükünü paylaştırmak | Let's distribute the workload fairly. | İş yükünü adil şekilde paylaştıralım.
+C: distribute **profits** | kârı dağıtmak | Profits are distributed to shareholders. | Kâr hissedarlara dağıtılır.
+C: **evenly distributed** | eşit dağıtılmış | The tasks are evenly distributed. | Görevler eşit dağıtılmış.
+C: distribute **copies** | kopya dağıtmak | Please distribute copies to the team. | Lütfen ekibe kopya dağıtın.
+C: **distribution network** | dağıtım ağı | We have a strong distribution network. | Güçlü bir dağıtım ağımız var.
+M: Vurgu ikinci hecededir: "dis-TRİ-byuut".
+B: We are looking for a partner to distribute our products in Turkey. | Ürünlerimizi Türkiye'de dağıtacak bir ortak arıyoruz.
+B: The report will be distributed to all managers. | Rapor tüm müdürlere dağıtılacak.
+Q: They distribute their ______ worldwide. | products
+Q: The work is evenly ______. | distributed
+Q: We need a new ______ in Germany. | distributor
+
+@divide|divide|bölmek, ayırmak|dɪˈvaɪd|divayd|divide – divided – divided|division: bölme, bölüm, departman
+D: Bir bütünü parçalara ayırmak, paylaştırmak ya da matematikte bölme işlemi yapmaktır.
+C: divide **into groups** | gruplara ayırmak | The teacher divided the class into groups. | Öğretmen sınıfı gruplara ayırdı.
+C: divide **something between** | … arasında paylaştırmak | We divided the money between us. | Parayı aramızda paylaştırdık.
+C: divide **by** | …-a bölmek | 20 divided by 4 is 5. | 20 bölü 4, 5 eder.
+C: divide **the work** | işi bölüşmek | Let's divide the work equally. | İşi eşit bölüşelim.
+C: divide **in half** | ikiye bölmek | Divide the cake in half. | Pastayı ikiye böl.
+C: **divided opinion** | bölünmüş görüş | Opinion is divided on this issue. | Bu konuda görüşler bölünmüş.
+C: divide **the costs** | masrafları bölüşmek | We'll divide the costs fifty-fifty. | Masrafları yarı yarıya bölüşeceğiz.
+C: **sales division** | satış bölümü | She works in the sales division. | Satış bölümünde çalışıyor.
+M: Parçalara ayırırken **into**, kişiler arasında paylaştırırken **between / among** kullanılır: *divide into three parts* / *divide among the team*.
+B: The company is divided into four regions. | Şirket dört bölgeye ayrılmış.
+B: We'll divide the budget between marketing and sales. | Bütçeyi pazarlama ve satış arasında paylaştıracağız.
+Q: Divide the students ______ two teams. | into
+Q: 10 divided ______ 2 is 5. | by
+Q: Opinion is ______ on the new plan. | divided
+
+@drop|drop|düşürmek, düşmek, bırakmak|drɒp|drop|drop – dropped – dropped|drop: düşüş, damla (isim)
+D: Bir şeyi elden düşürmek, bir değerin düşmesi, birini bir yere bırakmak ya da bir şeyden vazgeçmektir.
+C: drop **someone off** | birini bir yere bırakmak | Can you drop me off at the station? | Beni istasyona bırakabilir misin?
+C: drop **the price** | fiyatı düşürmek | They dropped the price by 20%. | Fiyatı %20 düşürdüler.
+C: **prices drop** | fiyatlar düşer | Prices usually drop after the holidays. | Fiyatlar genellikle tatilden sonra düşer.
+C: drop **by** | uğramak | Drop by the office if you have time. | Vaktin olursa ofise uğra.
+C: drop **an idea** | fikirden vazgeçmek | We dropped the idea after the meeting. | Toplantıdan sonra fikirden vazgeçtik.
+C: drop **a hint** | ima etmek | She dropped a hint about her birthday. | Doğum günü hakkında imada bulundu.
+C: drop **out** | bırakmak, ayrılmak | He dropped out of university. | Üniversiteyi bıraktı.
+C: **drop me a line** | bana bir satır yaz | Drop me a line when you arrive. | Varınca bana bir mesaj at.
+M: Geçmiş zamanda **p** ikilenir: **dropped** (~~droped~~ değil).
+B: Sales dropped sharply in the second quarter. | Satışlar ikinci çeyrekte keskin biçimde düştü.
+B: Feel free to drop me an email. | Bana e-posta atmaktan çekinmeyin.
+Q: Can you drop me ______ at the airport? | off
+Q: Sales ______ by 10% last year. | dropped
+Q: She dropped ______ of the course. | out
+
+@employ|employ|istihdam etmek, kullanmak|ɪmˈplɔɪ|imploy|employ – employed – employed|employee: çalışan; employer: işveren; employment: istihdam; unemployed: işsiz
+D: Birini ücret karşılığında çalıştırmak, işe almaktır. Resmî dilde bir yöntemi "kullanmak" anlamına da gelir.
+C: employ **staff** | personel çalıştırmak | The company employs 200 staff. | Şirket 200 personel çalıştırıyor.
+C: employ **someone as** | birini … olarak işe almak | They employed her as a designer. | Onu tasarımcı olarak işe aldılar.
+C: **be employed by** | … tarafından çalıştırılmak | He is employed by a bank. | Bir bankada çalışıyor.
+C: **full-time employment** | tam zamanlı iş | She is looking for full-time employment. | Tam zamanlı iş arıyor.
+C: **self-employed** | serbest çalışan | My brother is self-employed. | Kardeşim serbest çalışıyor.
+C: employ **a method** | bir yöntem kullanmak | We employ modern teaching methods. | Modern öğretim yöntemleri kullanıyoruz.
+C: **directly employ** | doğrudan istihdam etmek | The factory directly employs 500 people. | Fabrika doğrudan 500 kişiyi istihdam ediyor.
+C: **employment contract** | iş sözleşmesi | Please read your employment contract. | Lütfen iş sözleşmenizi okuyun.
+M: **employer** işveren, **employee** çalışandır. Sondaki **-ee** "işi yapılan kişi" anlamı verir.
+B: We currently employ over 50 people. | Şu anda 50'den fazla kişiyi istihdam ediyoruz.
+B: Are you employed or self-employed? | Bir yerde mi çalışıyorsunuz, yoksa serbest mi?
+Q: The company ______ 300 people. | employs
+Q: He works for himself. He is ______-employed. | self
+Q: Read your employment ______ carefully. | contract
+
+@encourage|encourage|teşvik etmek, cesaretlendirmek|ɪnˈkʌrɪdʒ|inkarıc|encourage – encouraged – encouraged|encouragement: teşvik, cesaret; encouraging: umut verici
+D: Birine bir şeyi yapması için cesaret ve destek vermek ya da bir şeyin olmasını kolaylaştırmaktır.
+C: encourage **someone to do something** | birini bir şeyi yapmaya teşvik etmek | My teacher encouraged me to speak more. | Öğretmenim beni daha çok konuşmaya teşvik etti.
+C: encourage **growth** | büyümeyi teşvik etmek | Low taxes encourage growth. | Düşük vergiler büyümeyi teşvik eder.
+C: encourage **investment** | yatırımı teşvik etmek | The government wants to encourage investment. | Hükümet yatırımı teşvik etmek istiyor.
+C: encourage **teamwork** | takım çalışmasını teşvik etmek | Open offices encourage teamwork. | Açık ofisler takım çalışmasını teşvik eder.
+C: **strongly encourage** | şiddetle teşvik etmek | We strongly encourage you to apply. | Başvurmanızı şiddetle öneririz.
+C: encourage **feedback** | geri bildirimi teşvik etmek | Good managers encourage feedback. | İyi yöneticiler geri bildirimi teşvik eder.
+C: **encouraging results** | umut verici sonuçlar | The first results are encouraging. | İlk sonuçlar umut verici.
+C: **words of encouragement** | cesaretlendirici sözler | Thanks for your words of encouragement. | Cesaretlendirici sözlerin için teşekkürler.
+M: **encourage someone to do** yapısında **to** unutulmamalı: ~~encourage me speak~~ değil, **encourage me to speak**.
+B: We encourage all employees to share their ideas. | Tüm çalışanları fikirlerini paylaşmaya teşvik ediyoruz.
+B: The sales figures are very encouraging. | Satış rakamları çok umut verici.
+Q: She encouraged me ______ apply for the job. | to
+Q: The results are very ______. | encouraging
+Q: Thanks for your ______. | encouragement
+
+@establish|establish|kurmak, tesis etmek|ɪˈstæblɪʃ|istebliş|establish – established – established|establishment: kuruluş, kurum
+D: Bir şirketi ya da kurumu kurmak, bir ilişkiyi veya kuralı yerleştirmek ya da bir gerçeği kanıtlamaktır.
+C: establish **a company** | şirket kurmak | The company was established in 1995. | Şirket 1995'te kuruldu.
+C: establish **a relationship** | ilişki kurmak | We want to establish a long-term relationship. | Uzun vadeli bir ilişki kurmak istiyoruz.
+C: establish **contact** | temas kurmak | We established contact with the supplier. | Tedarikçiyle temas kurduk.
+C: establish **rules** | kurallar koymak | Let's establish some ground rules. | Birkaç temel kural koyalım.
+C: establish **a reputation** | itibar kazanmak | She established a reputation as an expert. | Uzman olarak itibar kazandı.
+C: establish **the facts** | gerçekleri ortaya koymak | First, we need to establish the facts. | Önce gerçekleri ortaya koymamız gerekiyor.
+C: **well-established** | köklü | It's a well-established brand. | Köklü bir marka.
+C: establish **a presence** | varlık göstermek | We plan to establish a presence in Asia. | Asya'da varlık göstermeyi planlıyoruz.
+M: "Kuruluş yılı" için **established in …** ya da kısaca **est. 1995** yazılır; tabelalarda sık görürsünüz.
+B: Our company was established 20 years ago. | Şirketimiz 20 yıl önce kuruldu.
+B: We'd like to establish a partnership with you. | Sizinle bir ortaklık kurmak istiyoruz.
+Q: The firm was ______ in 2010. | established
+Q: It's important to establish ______ with new clients. | contact
+Q: Rolex is a well-______ brand. | established
+
+@estimate|estimate|tahmin etmek|ˈestɪmeɪt|estimeyt|estimate – estimated – estimated|estimate: tahmin, teklif (isim, /ˈestɪmət/); estimation: tahmin
+D: Bir miktarı, maliyeti ya da süreyi kesin bilmeden yaklaşık olarak hesaplamaktır.
+C: estimate **the cost** | maliyeti tahmin etmek | Can you estimate the cost? | Maliyeti tahmin edebilir misiniz?
+C: estimate **the time** | süreyi tahmin etmek | It's hard to estimate the time needed. | Gereken süreyi tahmin etmek zor.
+C: estimate **that …** | …-dığını tahmin etmek | Experts estimate that prices will rise. | Uzmanlar fiyatların artacağını tahmin ediyor.
+C: **roughly estimate** | kabaca tahmin etmek | I'd roughly estimate 500 visitors. | Kabaca 500 ziyaretçi tahmin ederim.
+C: **an estimated** number | tahmini sayı | An estimated 2,000 people attended. | Tahminen 2.000 kişi katıldı.
+C: **give an estimate** | fiyat/süre tahmini vermek | The builder gave us an estimate. | Usta bize bir fiyat tahmini verdi.
+C: **a rough estimate** | kaba tahmin | This is just a rough estimate. | Bu sadece kaba bir tahmin.
+C: **underestimate** | hafife almak | Don't underestimate the competition. | Rakipleri hafife alma.
+M: Fiil hali "estimeyt", isim hali "estimıt" diye okunur.
+B: Could you send us an estimate for the work? | İş için bize bir fiyat tahmini gönderebilir misiniz?
+B: We estimate that the project will take six months. | Projenin altı ay süreceğini tahmin ediyoruz.
+Q: Can you give me a rough ______? | estimate
+Q: Never ______ your competitors. | underestimate
+Q: An ______ 1,000 people came. | estimated
+
+@exchange|exchange|değiş tokuş etmek, takas etmek|ɪksˈtʃeɪndʒ|iksçeync|exchange – exchanged – exchanged|exchange: değişim, döviz (isim); exchange rate: döviz kuru
+D: Bir şeyi verip karşılığında başka bir şey almak; bir ürünü değiştirmek ya da bilgi, fikir paylaşmaktır.
+C: exchange **information** | bilgi alışverişi yapmak | We exchanged information about the project. | Proje hakkında bilgi alışverişinde bulunduk.
+C: exchange **ideas** | fikir alışverişi yapmak | The workshop is a chance to exchange ideas. | Atölye fikir alışverişi için bir fırsat.
+C: exchange **contact details** | iletişim bilgilerini paylaşmak | Let's exchange contact details. | İletişim bilgilerimizi paylaşalım.
+C: exchange **a product** | ürünü değiştirmek | Can I exchange this shirt for a bigger size? | Bu gömleği büyük bedenle değiştirebilir miyim?
+C: exchange **money** | döviz bozdurmak | Where can I exchange money? | Nerede döviz bozdurabilirim?
+C: exchange **emails** | e-postalaşmak | We exchanged emails last week. | Geçen hafta e-postalaştık.
+C: **in exchange for** | karşılığında | I helped him in exchange for English lessons. | İngilizce dersi karşılığında ona yardım ettim.
+C: **exchange rate** | döviz kuru | What's today's exchange rate? | Bugünkü döviz kuru nedir?
+M: Bir ürünü başkasıyla değiştirirken **exchange A for B** kalıbı kullanılır: *exchange it for a smaller one*.
+B: Items can be exchanged within 14 days. | Ürünler 14 gün içinde değiştirilebilir.
+B: It was great to exchange ideas with your team. | Ekibinizle fikir alışverişi yapmak harikaydı.
+Q: Can I exchange this ______ a different colour? | for
+Q: Let's exchange contact ______. | details
+Q: The exchange ______ is good today. | rate

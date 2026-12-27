@@ -1,0 +1,221 @@
+@delighted-at|delighted|at / with|çok memnun, sevinçli|dɪˈlaɪtɪd|dilaytıd|delight: büyük sevinç; delightful: hoş, keyifli
+K: be + delighted + at / with + isim · be + delighted + to + fiil
+D: Bir şeyden çok memnun olmak, çok sevinmektir. **happy**'den daha güçlü ve daha kibar bir ifadedir.
+P: at | Bir **habere, olaya** sevinmek | She was delighted at the news. | Habere çok sevindi.
+P: with | Bir **şeyden, sonuçtan** memnun olmak | We're delighted with our new home. | Yeni evimizden çok memnunuz.
+S: I'm delighted **at** your success. | Başarına çok sevindim.
+S: They were delighted **with** the gift. | Hediyeye çok sevindiler.
+S: She's delighted **at** the idea. | Fikre bayıldı.
+S: I'd be delighted **to** help. | Yardım etmekten mutluluk duyarım.
+S: We're delighted **with** the results. | Sonuçlardan çok memnunuz.
+S: He was delighted **at** the chance to travel. | Seyahat fırsatına çok sevindi.
+S: Are you delighted **with** your new car? | Yeni arabandan memnun musun?
+S: I'm delighted **to** meet you. | Tanıştığıma çok memnun oldum.
+M: Davete kibar cevap: **I'd be delighted** (Memnuniyetle). ~~I'm delighted for come~~ değil, **delighted to come**.
+M: ~~delighted from~~ değil, **delighted at / with**.
+R: pleased-with | pleased with | -den memnun | I'm pleased with your work.
+R: happy-about | happy about | -e mutlu | She's happy about the news.
+B: We are delighted to announce our new partnership. | Yeni ortaklığımızı duyurmaktan mutluluk duyuyoruz.
+B: The client was delighted with the final design. | Müşteri son tasarımdan çok memnun kaldı.
+Q: We're delighted ______ the results. | with
+Q: I'd be delighted ______ join you. | to
+Q: She was delighted ______ the good news. | at
+
+@derived-from|derived|from|-den türetilmiş, elde edilmiş|dɪˈraɪvd|dirayvd|derive: türetmek, elde etmek; derivative: türev
+K: be + derived + from + isim
+D: Bir şeyin başka bir kaynaktan gelmesi, ondan türetilmesi ya da elde edilmesidir.
+S: Many English words are derived **from** Latin. | Pek çok İngilizce kelime Latinceden türetilmiştir.
+S: This medicine is derived **from** a plant. | Bu ilaç bir bitkiden elde edilir.
+S: The name is derived **from** an old legend. | İsim eski bir efsaneden geliyor.
+S: Most of our income is derived **from** exports. | Gelirimizin çoğu ihracattan elde ediliyor.
+S: Plastic is derived **from** oil. | Plastik petrolden elde edilir.
+S: Where is this word derived **from**? | Bu kelime nereden türemiş?
+S: She derives great pleasure **from** her work. | İşinden büyük keyif alıyor.
+S: The data is derived **from** customer surveys. | Veriler müşteri anketlerinden elde edildi.
+M: ~~derived of~~ değil, **derived from**.
+M: Fiil olarak: **derive pleasure from** (-den keyif almak).
+R: based-on | based on | -e dayanan | The film is based on a book.
+R: - | comes from | -den gelmek | The word comes from French.
+B: Most of the company's revenue is derived from online sales. | Şirketin gelirinin çoğu online satışlardan elde ediliyor.
+B: These figures are derived from last year's report. | Bu rakamlar geçen yılın raporundan alındı.
+Q: The word is derived ______ Greek. | from
+Q: Sugar is ______ from sugar cane. | derived
+Q: He derives pleasure ______ helping others. | from
+
+@different-from|different|from|-den farklı|ˈdɪfrənt|difrınt|difference: fark; differ: farklı olmak; differently: farklı şekilde
+K: be + different + from + isim
+D: Bir şeyin başka bir şeyden farklı olmasıdır. Standart edat **from**'dur; İngiliz İngilizcesinde **to**, Amerikan İngilizcesinde **than** da duyulur.
+S: My brother is very different **from** me. | Kardeşim benden çok farklı.
+S: This city is different **from** what I expected. | Bu şehir beklediğimden farklı.
+S: How is British English different **from** American English? | İngiliz İngilizcesi Amerikan İngilizcesinden nasıl farklı?
+S: Our product is different **from** the others. | Ürünümüz diğerlerinden farklı.
+S: Today feels different **from** yesterday. | Bugün dünden farklı hissettiriyor.
+S: Is your job different **from** mine? | Senin işin benimkinden farklı mı?
+S: Life in the village is very different **from** life in the city. | Köy hayatı şehir hayatından çok farklı.
+S: She looks different **from** her photos. | Fotoğraflarından farklı görünüyor.
+M: Türkçede "-den farklı" dediğimiz için **from** doğru; ama ~~different of~~ ve ~~different with~~ yanlıştır.
+M: **different than** Amerikan İngilizcesinde yaygındır, sınavlarda **different from** daha güvenlidir.
+R: similar-to | similar to | -e benzer | My car is similar to yours.
+R: identical-to | identical to | -in aynısı | This copy is identical to the original.
+B: What makes your company different from your competitors? | Şirketinizi rakiplerinizden farklı kılan nedir?
+B: The final price was different from the quote. | Nihai fiyat tekliften farklıydı.
+Q: Her style is different ______ mine. | from
+Q: What's the ______ between them? (isim) | difference
+Q: Cats are very different ______ dogs. | from
+
+@disappointed-with|disappointed|with / in / about|hayal kırıklığına uğramış|ˌdɪsəˈpɔɪntɪd|disıpoyntıd|disappoint: hayal kırıklığına uğratmak; disappointing: hayal kırıklığı yaratan; disappointment: hayal kırıklığı
+K: be + disappointed + with / in + kişi, şey · about + durum
+D: Beklediğinizi bulamayıp hayal kırıklığına uğramaktır.
+P: with | Bir **şeyden ya da kişiden** hayal kırıklığı | I'm disappointed with the hotel. | Otelden hayal kırıklığına uğradım.
+P: in | Bir **kişiden** hayal kırıklığı (duygusal) | I'm disappointed in you. | Senden hayal kırıklığına uğradım.
+P: about | Bir **durum** hakkında | She's disappointed about the result. | Sonuç yüzünden hayal kırıklığına uğradı.
+S: We were disappointed **with** the service. | Hizmetten hayal kırıklığına uğradık.
+S: I'm really disappointed **in** him. | Ondan gerçekten hayal kırıklığına uğradım.
+S: She was disappointed **about** not getting the job. | İşi alamadığı için hayal kırıklığına uğradı.
+S: Don't be disappointed **with** yourself. | Kendinden hayal kırıklığına uğrama.
+S: Were you disappointed **with** the film? | Film seni hayal kırıklığına uğrattı mı?
+S: The fans are disappointed **with** the team. | Taraftarlar takımdan hayal kırıklığına uğradı.
+S: I'm disappointed **to** hear that. | Bunu duymak beni üzdü.
+S: He was disappointed **about** the cancelled trip. | İptal edilen gezi yüzünden hayal kırıklığına uğradı.
+M: **disappointed** (hayal kırıklığına uğramış) ile **disappointing** (hayal kırıklığı yaratan) karıştırılır: *The film was disappointing. I was disappointed.*
+M: ~~disappointed from~~ değil, **disappointed with / in**.
+R: upset-about | upset about | -e üzgün | She's upset about the news.
+R: sad-about | sad about | -e üzgün | I'm sad about leaving.
+B: We're sorry you were disappointed with our service. | Hizmetimizden memnun kalmadığınız için üzgünüz.
+B: The sales figures were disappointing this quarter. | Bu çeyrekte satış rakamları hayal kırıklığı yarattı.
+Q: I'm very disappointed ______ you. (kişi) | in
+Q: The results were ______ (disappoint). | disappointing
+Q: We were disappointed ______ the food. | with
+
+@doubtful-about|doubtful|about|şüpheli, emin olmayan|ˈdaʊtfl|dautfıl|doubt: şüphe; doubtless: şüphesiz
+K: be + doubtful + about / of + isim / -ing · It's doubtful + whether / that
+D: Bir şeyden emin olmamak, bir şeyin olacağından şüphe duymaktır.
+S: I'm doubtful **about** his story. | Hikâyesinden şüpheliyim.
+S: She's doubtful **about** taking the job. | İşi alıp almamakta kararsız.
+S: We're doubtful **about** the new plan. | Yeni plandan emin değiliz.
+S: It's doubtful **whether** he will come. | Gelip gelmeyeceği şüpheli.
+S: The doctors are doubtful **about** his recovery. | Doktorlar iyileşmesinden emin değil.
+S: Are you doubtful **about** the results? | Sonuçlardan şüphe mi ediyorsun?
+S: I was doubtful **at** first, but it worked. | Başta şüpheliydim ama işe yaradı.
+S: He's doubtful **of** success. | Başarıdan şüpheli.
+M: ~~doubtful for~~ değil, **doubtful about / of**.
+M: **doubt** okunurken **b** okunmaz: "daut".
+R: sure-of-about | sure about | -den emin | Are you sure about this?
+R: suspicious-of | suspicious of | -den şüphelenen | He's suspicious of strangers.
+R: pessimistic-about | pessimistic about | -e karamsar | She's pessimistic about the future.
+B: The investors are doubtful about the project's success. | Yatırımcılar projenin başarısından şüpheli.
+B: It's doubtful that we'll meet the deadline. | Son tarihe yetişmemiz şüpheli.
+Q: I'm doubtful ______ his plan. | about
+Q: It's ______ whether she'll agree. | doubtful
+Q: There's no ______ about it. (isim) | doubt
+
+@eager-for|eager|for / to|hevesli, istekli|ˈiːɡə|iigır|eagerly: hevesle; eagerness: heves
+K: be + eager + for + isim · be + eager + to + fiil
+D: Bir şeyi çok istemek, bir şeye hevesli olmaktır. İsimle **for**, fiille **to** kullanılır.
+P: for | Bir **şeyi** çok istemek | The fans are eager for news. | Hayranlar haber için sabırsızlanıyor.
+P: to | Bir şeyi **yapmaya** hevesli olmak | She's eager to learn. | Öğrenmeye hevesli.
+S: The kids are eager **for** the holidays. | Çocuklar tatil için sabırsızlanıyor.
+S: I'm eager **to** start. | Başlamak için sabırsızlanıyorum.
+S: He's eager **for** success. | Başarıya aç.
+S: We're eager **to** hear your ideas. | Fikirlerini duymayı çok istiyoruz.
+S: Everyone was eager **for** a change. | Herkes bir değişiklik istiyordu.
+S: She's eager **to** please her boss. | Patronunu memnun etmeye hevesli.
+S: Are you eager **to** travel again? | Tekrar seyahat etmeye hevesli misin?
+S: Investors are eager **for** more information. | Yatırımcılar daha fazla bilgi istiyor.
+M: Fiil gelirse **for** değil **to**: ~~eager for learn~~ değil, **eager to learn**.
+M: ~~eager about~~ pek kullanılmaz; **eager for / to** tercih edin.
+R: anxious-about-to | anxious to | -e can atan | We're anxious to start.
+R: keen-on | keen on | -e meraklı | She's keen on dancing.
+R: im-dying-to | I'm dying to | -mek için can atıyorum | I'm dying to see it.
+B: We're eager to work with you. | Sizinle çalışmak için sabırsızlanıyoruz.
+B: The market is eager for new products. | Pazar yeni ürünler bekliyor.
+Q: She's eager ______ learn English. | to
+Q: The students are eager ______ the results. | for
+Q: He ______ waited for her answer. (zarf) | eagerly
+
+@eligible-for|eligible|for|hak kazanan, uygun|ˈelɪdʒəbl|elicıbıl|eligibility: uygunluk, hak; ineligible: uygun olmayan
+K: be + eligible + for + isim · be + eligible + to + fiil
+D: Bir şeyi almak ya da yapmak için gerekli şartları taşımaktır: bir indirime, bir burs, bir oy hakkına uygun olmak.
+S: Are you eligible **for** a discount? | İndirime hakkın var mı?
+S: Students are eligible **for** free tickets. | Öğrenciler ücretsiz bilete hak kazanıyor.
+S: She isn't eligible **for** the scholarship. | Bursa uygun değil.
+S: You're eligible **to** vote at 18. | 18 yaşında oy kullanma hakkı kazanırsın.
+S: Who is eligible **for** this program? | Bu programa kimler başvurabilir?
+S: He became eligible **for** a pension last year. | Geçen yıl emekli maaşı almaya hak kazandı.
+S: Only members are eligible **to** apply. | Yalnızca üyeler başvurabilir.
+S: Check if you're eligible **for** a refund. | İade hakkın olup olmadığını kontrol et.
+M: ~~eligible to a discount~~ değil, **eligible for a discount**. Fiil gelirse **eligible to** + fiil.
+M: Okunuşu "eliyıbıl" değil, **"elicıbıl"**dir.
+R: qualified-for | qualified for | -e nitelikli | He's qualified for the job.
+R: suitable-for | suitable for | -e uygun | This is suitable for kids.
+B: Employees are eligible for a bonus after one year. | Çalışanlar bir yıl sonra prime hak kazanır.
+B: Orders over 500 TL are eligible for free shipping. | 500 TL üzeri siparişlerde kargo ücretsiz.
+Q: Are you eligible ______ the discount? | for
+Q: You're eligible ______ apply after six months. | to
+Q: Unfortunately, you are not ______ for a refund. | eligible
+
+@enthusiastic-about|enthusiastic|about|hevesli, istekli, coşkulu|ɪnˌθjuːziˈæstɪk|inθyuziestik|enthusiasm: heves, coşku; enthusiast: tutkun, meraklı
+K: be + enthusiastic + about + isim / -ing
+D: Bir şeye karşı büyük bir heves ve ilgi duymaktır.
+S: She's very enthusiastic **about** her new job. | Yeni işi konusunda çok hevesli.
+S: The kids are enthusiastic **about** the trip. | Çocuklar gezi için çok heyecanlı.
+S: I'm not very enthusiastic **about** the idea. | Fikir konusunda pek hevesli değilim.
+S: He's enthusiastic **about** learning Spanish. | İspanyolca öğrenmeye hevesli.
+S: Are you enthusiastic **about** the project? | Proje konusunda hevesli misin?
+S: The audience was enthusiastic **about** the show. | Seyirciler gösteriye coşkuyla tepki verdi.
+S: We're enthusiastic **about** working with you. | Sizinle çalışmak konusunda çok istekliyiz.
+S: Our teachers are enthusiastic **about** their subjects. | Öğretmenlerimiz derslerine tutkuyla bağlı.
+M: ~~enthusiastic for~~ değil, **enthusiastic about**.
+M: Fiil gelirse **-ing** alır: *enthusiastic about travelling*.
+R: excited-about | excited about | -e heyecanlı | I'm excited about the trip.
+R: eager-for | eager to | -e hevesli | She's eager to start.
+R: keen-on | keen on | -e meraklı | He's keen on photography.
+B: The team is enthusiastic about the new strategy. | Ekip yeni strateji konusunda çok hevesli.
+B: We're looking for candidates who are enthusiastic about technology. | Teknolojiye tutkulu adaylar arıyoruz.
+Q: She's enthusiastic ______ her studies. | about
+Q: He spoke with great ______. (isim) | enthusiasm
+Q: I'm not very enthusiastic about ______ (go) out tonight. | going
+
+@excellent-at|excellent|at|mükemmel, çok iyi|ˈeksələnt|eksılınt|excellence: mükemmellik; excel: üstün olmak, çok iyi olmak
+K: be + excellent + at + isim / -ing
+D: Bir konuda mükemmel, çok başarılı olmaktır.
+S: She's excellent **at** maths. | Matematikte mükemmel.
+S: He's excellent **at** dealing with people. | İnsanlarla ilgilenmekte çok iyi.
+S: Our chef is excellent **at** Italian food. | Şefimiz İtalyan mutfağında mükemmel.
+S: You're excellent **at** explaining things. | Bir şeyleri açıklamakta harikasın.
+S: Is he excellent **at** sports? | Sporda çok mu iyi?
+S: She was excellent **at** languages at school. | Okulda dillerde çok başarılıydı.
+S: They're excellent **at** customer service. | Müşteri hizmetlerinde mükemmeller.
+S: I'm not excellent **at** it, but I'm getting better. | Bu konuda mükemmel değilim ama gelişiyorum.
+M: ~~excellent in maths~~ değil, **excellent at maths**.
+M: Fiil olarak: **excel at / in** something: *She excels at tennis.*
+R: im-good-at | good at | -de iyi | He's good at drawing.
+R: brilliant-at | brilliant at | -de harika | She's brilliant at chess.
+R: skillful-at | skillful at | -de becerikli | He's skillful at negotiating.
+B: Our team is excellent at solving technical problems. | Ekibimiz teknik sorunları çözmekte mükemmeldir.
+B: She's excellent at building relationships with clients. | Müşterilerle ilişki kurmakta çok başarılı.
+Q: He's excellent ______ playing the piano. | at
+Q: She ______ at sports. (fiil, geniş zaman) | excels
+Q: The service here is ______! | excellent
+
+@excited-about|excited|about|heyecanlı|ɪkˈsaɪtɪd|iksaytıd|excite: heyecanlandırmak; exciting: heyecan verici; excitement: heyecan
+K: be / get + excited + about + isim / -ing · be + excited + to + fiil
+D: Güzel bir şey için heyecanlanmaktır. **nervous** gibi kaygı değil, olumlu bir heyecan anlatır.
+S: I'm so excited **about** the holiday! | Tatil için çok heyecanlıyım!
+S: The kids are excited **about** Christmas. | Çocuklar yılbaşı için heyecanlı.
+S: She's excited **about** starting university. | Üniversiteye başlayacağı için heyecanlı.
+S: What are you so excited **about**? | Neye bu kadar heyecanlandın?
+S: Don't get too excited **about** it. | Buna çok heyecanlanma.
+S: We're excited **to** announce our new course. | Yeni kursumuzu duyurmaktan heyecan duyuyoruz.
+S: Are you excited **about** the concert? | Konser için heyecanlı mısın?
+S: He wasn't excited **about** moving to a new city. | Yeni bir şehre taşınmak onu heyecanlandırmıyordu.
+M: **excited** (heyecanlı) ile **exciting** (heyecan verici) karıştırılır: *The match was exciting. I was excited.*
+M: ~~excited for~~ Amerikan İngilizcesinde duyulur ama standart olan **excited about**'tır.
+R: enthusiastic-about | enthusiastic about | -e hevesli | She's enthusiastic about art.
+R: im-looking-forward-to | I'm looking forward to | -i dört gözle bekliyorum | I'm looking forward to the weekend.
+R: nervous-of-about | nervous about | -den gergin | I'm nervous about the exam.
+B: We're excited about this new partnership. | Bu yeni ortaklık için heyecanlıyız.
+B: The whole team is excited to launch the product. | Bütün ekip ürünü piyasaya sürmek için heyecanlı.
+Q: I'm excited ______ my birthday party. | about
+Q: The game was really ______ (excite). | exciting
+Q: We're excited ______ meet you. | to

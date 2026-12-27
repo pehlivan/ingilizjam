@@ -1,0 +1,245 @@
+@bleed|bleed|kanamak|bliːd|bliid|bleed – bled – bled (düzensiz)|blood (kan) · bleeding (kanama) · bloody (kanlı)
+D: Yaradan kan gelmesi için kullanılır. Mecazi olarak bir şirketin sürekli para kaybetmesi (**bleed money**) ya da renklerin birbirine akması için de kullanılır.
+A: kanamak | My nose is bleeding. | Burnum kanıyor.
+A: (mecaz) sürekli kaybetmek | The company is bleeding cash. | Şirket sürekli para kaybediyor.
+C: bleed **heavily** | çok kanamak | The wound was bleeding heavily. | Yara çok kanıyordu.
+C: **nose** bleeds | burun kanar | My nose bleeds when it's hot. | Sıcakta burnum kanar.
+C: bleed **to death** | kan kaybından ölmek | Without help, he could have bled to death. | Yardım olmasa kan kaybından ölebilirdi.
+C: **start** bleeding | kanamaya başlamak | His finger started bleeding. | Parmağı kanamaya başladı.
+C: **stop** bleeding | kanaması durmak | Press here until it stops bleeding. | Kanama durana kadar buraya bastır.
+C: bleed **money** | sürekli para kaybetmek | The project is bleeding money. | Proje sürekli para kaybettiriyor.
+C: **gums** bleed | diş etleri kanar | My gums bleed when I brush my teeth. | Dişimi fırçalayınca diş etlerim kanıyor.
+C: **my heart** bleeds | yüreğim parçalanıyor | My heart bleeds for those families. | O aileler için yüreğim parçalanıyor.
+M: Geçmiş hâli **bled**'dir: ~~bleeded~~ denmez.
+M: **bleed** fiil, **blood** isimdir: ~~My finger is blood~~ değil, **My finger is bleeding**.
+K: **bleed** (kanamak, fiil) · **blood** (kan, isim) · **bloody** (kanlı; İngiliz argosunda "lanet").
+B: You're bleeding! Let me get a plaster. | Kanıyorsun! Sana bir yara bandı getireyim.
+B: The store was bleeding money, so they closed it. | Mağaza sürekli zarar ediyordu, bu yüzden kapattılar.
+Q: He cut his finger and it ______ a lot. (geçmiş) | bled
+Q: Press the cut until it stops ______. | bleeding
+Q: My nose sometimes ______ in summer. | bleeds
+
+@blow|blow|esmek; üflemek|bləʊ|blou|blow – blew – blown (düzensiz)|blow (isim: darbe) · blower (üfleyici) · hairdryer (saç kurutma makinesi)
+D: Rüzgârın esmesi, ağızla üflemek ve bir şeyin patlaması için kullanılır. Çok sayıda phrasal verb'i vardır: **blow up** (patlamak, şişirmek), **blow out** (üfleyerek söndürmek). İsim olarak **blow** "darbe, şok" anlamına gelir.
+A: (rüzgâr) esmek | The wind is blowing hard. | Rüzgâr sert esiyor.
+A: üflemek | Blow on your soup; it's hot. | Çorbana üfle; sıcak.
+C: blow **out the candles** | mumları üflemek | Make a wish and blow out the candles! | Bir dilek tut ve mumları üfle!
+C: blow **your nose** | burnunu silmek | Here's a tissue; blow your nose. | İşte mendil; burnunu sil.
+C: blow **a kiss** | öpücük göndermek | She blew him a kiss. | Ona bir öpücük gönderdi.
+C: blow **a whistle** | düdük çalmak | The referee blew the whistle. | Hakem düdüğü çaldı.
+C: blow **up a balloon** | balon şişirmek | Can you help me blow up these balloons? | Bu balonları şişirmeme yardım eder misin?
+C: **strong wind** blows | kuvvetli rüzgâr eser | A strong wind blew all night. | Bütün gece kuvvetli rüzgâr esti.
+C: blow **a chance** | bir fırsatı kaçırmak | I blew my chance to impress her. | Onu etkileme şansımı kaçırdım.
+C: blow **someone's mind** | birini çok şaşırtmak | That film blew my mind. | O film aklımı başımdan aldı.
+M: Geçmiş hâli **blew**, V3 hâli **blown**'dur: ~~blowed~~ denmez.
+M: "Burnunu silmek" için ~~clean your nose~~ değil, **blow your nose** denir.
+B: The wind blew my umbrella inside out. | Rüzgâr şemsiyemi ters çevirdi.
+B: We only have one chance with this client; let's not blow it. | Bu müşteriyle tek şansımız var; kaçırmayalım.
+Q: She ______ out the candles on her cake. (geçmiş) | blew
+Q: The roof was ______ off by the storm. | blown
+Q: Here, take a tissue and ______ your nose. | blow
+
+@breed|breed|yetiştirmek (hayvan); (hayvan) üremek|briːd|briid|breed – bred – bred (düzensiz)|breed (isim: cins, ırk) · breeder (yetiştirici) · breeding (yetiştirme; terbiye)
+D: Hayvan ya da bitki yetiştirmek ve hayvanların çiftleşip üremesi için kullanılır. İsim olarak **breed** "cins" demektir: *What breed is your dog?* Mecazi olarak bir şeye yol açmak anlamı da vardır: **Familiarity breeds contempt**.
+A: yetiştirmek | They breed horses on the farm. | Çiftlikte at yetiştiriyorlar.
+A: (hayvan) üremek | Rabbits breed quickly. | Tavşanlar hızlı ürer.
+A: (mecaz) yol açmak | Poverty breeds crime. | Yoksulluk suça yol açar.
+C: breed **dogs** | köpek yetiştirmek | My uncle breeds dogs. | Amcam köpek yetiştiriyor.
+C: breed **cattle** | büyükbaş hayvan yetiştirmek | The family has bred cattle for generations. | Aile nesillerdir büyükbaş hayvan yetiştiriyor.
+C: breed **in captivity** | esaret altında üremek | These birds rarely breed in captivity. | Bu kuşlar esaret altında nadiren ürer.
+C: **born and** bred | doğma büyüme | I'm a Londoner, born and bred. | Doğma büyüme Londralıyım.
+C: breed **mistrust** | güvensizlik doğurmak | Secrets breed mistrust. | Sırlar güvensizlik doğurur.
+C: **a new** breed **of** | yeni nesil, yeni tür | This is a new breed of smartphone. | Bu yeni nesil bir akıllı telefon.
+C: **rare** breed | nadir cins | They keep rare breeds of sheep. | Nadir koyun cinsleri besliyorlar.
+C: **breeding** ground | üreme alanı; yuva | The lake is a breeding ground for birds. | Göl kuşlar için bir üreme alanı.
+M: Geçmiş hâli **bred**'dir: ~~breeded~~ değil, **bred**.
+M: **bred** ile **bread** (ekmek) aynı okunur ama farklı yazılır.
+B: What breed is your cat? | Kedin hangi cins?
+B: A culture of blame breeds fear in the workplace. | Suçlama kültürü iş yerinde korku doğurur.
+Q: She ______ prize-winning dogs for years. (geçmiş) | bred
+Q: I'm from Istanbul, born and ______. | bred
+Q: What ______ is your dog? A poodle? | breed
+
+@burn|burn|yanmak; yakmak|bɜːn|börn|burn – burnt / burned – burnt / burned (düzensiz; Amerikan İngilizcesinde burned)|burn (isim: yanık) · burning (yanan) · sunburn (güneş yanığı)
+D: Ateşle yanmak ya da bir şeyi yakmak için kullanılır. Yemeği yakmak, güneşte yanmak ve kalori yakmak da **burn** ile anlatılır. İngiliz İngilizcesinde **burnt**, Amerikan İngilizcesinde **burned** daha yaygındır.
+A: yanmak | The house burned for hours. | Ev saatlerce yandı.
+A: yakmak | I burnt the toast. | Ekmeği yaktım.
+C: burn **calories** | kalori yakmak | Running burns a lot of calories. | Koşmak çok kalori yakar.
+C: burn **your hand** | elini yakmak | Careful! You'll burn your hand. | Dikkat! Elini yakacaksın.
+C: burn **the food** | yemeği yakmak | Sorry, I burnt the rice. | Kusura bakma, pilavı yaktım.
+C: burn **easily** | (güneşte) çabuk yanmak | I have fair skin and burn easily. | Açık tenim var, çabuk yanarım.
+C: burn **down** | yanıp kül olmak | The old factory burned down. | Eski fabrika yanıp kül oldu.
+C: burn **fuel** | yakıt yakmak | Older cars burn more fuel. | Eski arabalar daha çok yakıt yakar.
+C: burn **out** | tükenmişlik yaşamak | If you work like this, you'll burn out. | Böyle çalışırsan tükeneceksin.
+C: burn **the midnight oil** | gece geç saatlere kadar çalışmak | I burned the midnight oil before the exam. | Sınavdan önce gece geç saatlere kadar çalıştım.
+M: Elini yakmak için ~~fire your hand~~ değil, **burn your hand** denir.
+M: Hem **burnt** hem **burned** doğrudur; sıfat olarak **burnt** daha yaygındır: **burnt toast**.
+B: Use sunscreen, or you'll burn. | Güneş kremi sür, yoksa yanarsın.
+B: Many employees burn out because of long hours. | Pek çok çalışan uzun mesai yüzünden tükeniyor.
+Q: I ______ my finger on the hot pan. (geçmiş) | burnt / burned
+Q: Swimming ______ a lot of calories. | burns
+Q: The old house burned ______ in 1990. | down
+
+@burst|burst|patlamak; aniden ... -e başlamak|bɜːst|börst|burst – burst – burst (düzensiz)|burst (isim: patlama, ani artış)
+D: Balon, boru ya da lastiğin aniden patlaması için kullanılır. **burst into tears** (gözyaşlarına boğulmak) ve **burst out laughing** (kahkahayı patlatmak) gibi ani duygu ifadelerinde çok yaygındır. Üç hâli de aynıdır.
+A: patlamak | The balloon burst. | Balon patladı.
+A: (into / out) aniden başlamak | She burst into tears. | Gözyaşlarına boğuldu.
+C: burst **into tears** | gözyaşlarına boğulmak | When she heard the news, she burst into tears. | Haberi duyunca gözyaşlarına boğuldu.
+C: burst **out laughing** | kahkahayı patlatmak | We all burst out laughing. | Hepimiz kahkahayı patlattık.
+C: burst **into flames** | alev almak | The car burst into flames. | Araba alev aldı.
+C: burst **into the room** | odaya dalmak | He burst into the room without knocking. | Kapıyı çalmadan odaya daldı.
+C: **a pipe** bursts | boru patlar | A water pipe burst in the kitchen. | Mutfakta bir su borusu patladı.
+C: **a tyre** bursts | lastik patlar | The tyre burst on the motorway. | Lastik otoyolda patladı.
+C: **bursting with** energy | enerjiyle dolup taşmak | The kids are bursting with energy. | Çocuklar enerjiyle dolup taşıyor.
+C: **a** burst **of** applause | alkış tufanı | There was a burst of applause. | Bir alkış tufanı koptu.
+M: Geçmiş hâli de **burst**'tür: ~~bursted~~ yanlıştır.
+M: Ağlamaya başlamak için **into** kullanılır: ~~burst in tears~~ değil, **burst into tears**.
+B: I'm so full I could burst! | O kadar tokum ki patlayacağım!
+B: The team is bursting with new ideas. | Ekip yeni fikirlerle dolup taşıyor.
+Q: The balloon ______ when it touched the light. (geçmiş) | burst
+Q: She read the letter and burst ______ tears. | into
+Q: Everyone burst out ______ at his joke. | laughing
+
+@bust|bust|kırmak, bozmak (gündelik); baskın yapmak|bʌst|bast|bust – bust / busted – bust / busted (düzensiz; Amerikan İngilizcesinde busted)|bust (isim: büst; baskın; sıfat: iflas etmiş) · busted (bozuk, yakalanmış)
+D: Gündelik, argoya yakın bir fiildir. Bir şeyi kırmak ya da bozmak, polisin baskın yapması veya birini suçüstü yakalaması için kullanılır. **go bust** "iflas etmek" demektir.
+A: kırmak, bozmak | I bust my phone. | Telefonumu kırdım.
+A: yakalamak, baskın yapmak | The police busted the gang. | Polis çeteyi yakaladı.
+C: **go** bust | iflas etmek | The company went bust last year. | Şirket geçen yıl iflas etti.
+C: **get** busted | yakalanmak | He got busted for speeding. | Hız yaparken yakalandı.
+C: bust **a myth** | bir efsaneyi çürütmek | This article busts some common diet myths. | Bu yazı yaygın diyet efsanelerini çürütüyor.
+C: bust **the door open** | kapıyı kırıp açmak | The firemen bust the door open. | İtfaiyeciler kapıyı kırıp açtı.
+C: **drug** bust | uyuşturucu baskını | There was a big drug bust at the port. | Limanda büyük bir uyuşturucu baskını oldu.
+C: **budget** busting | bütçeyi aşan | That holiday was budget-busting! | O tatil bütçemizi aştı!
+C: **stress** buster | stres giderici | Yoga is a great stress buster. | Yoga harika bir stres gidericidir.
+C: bust **a move** | dans etmek (argo) | Come on, bust a move! | Hadi, dans et!
+M: Gündelik bir kelimedir; resmî e-postada ~~The printer is busted~~ yerine **The printer is broken** yazın.
+M: "İflas etmek" için ~~go to bust~~ değil, **go bust** denir.
+B: My laptop is bust; I need a new one. | Dizüstü bilgisayarım bozuk; yenisine ihtiyacım var.
+B: Many small shops went bust during the crisis. | Kriz sırasında pek çok küçük dükkân iflas etti.
+Q: The travel agency went ______ in 2020. | bust
+Q: He got ______ cheating on the exam. | busted / bust
+Q: This video ______ five popular myths about sleep. | busts
+
+@cast|cast|atmak, fırlatmak; (oyuncu) seçmek; (oy) kullanmak|kɑːst|kaast|cast – cast – cast (düzensiz)|cast (isim: oyuncu kadrosu; alçı) · broadcast (yayın) · forecast (tahmin)
+D: Edebi ve resmî bir "atmak" fiilidir; ama gündelik dilde belirli kalıplarda çok yaşar: **cast a vote** (oy kullanmak), **cast a shadow** (gölge düşürmek), **cast doubt** (şüphe uyandırmak). Film ve tiyatroda oyuncu seçmek de **cast**'tir; oyuncu kadrosuna **the cast** denir.
+A: atmak, fırlatmak | He cast the net into the sea. | Ağı denize attı.
+A: (oyuncu) seçmek | She was cast as the queen. | Kraliçe rolüne seçildi.
+C: cast **a vote** | oy kullanmak | Millions of people cast their votes. | Milyonlarca kişi oy kullandı.
+C: cast **a shadow** | gölge düşürmek | The tree cast a long shadow. | Ağaç uzun bir gölge düşürdü.
+C: cast **doubt on** | -e şüphe düşürmek | The new evidence casts doubt on his story. | Yeni kanıt onun hikâyesine şüphe düşürüyor.
+C: cast **a glance** | göz atmak | She cast a glance at the clock. | Saate bir göz attı.
+C: cast **light on** | -e ışık tutmak | The report casts light on the problem. | Rapor soruna ışık tutuyor.
+C: cast **a spell** | büyü yapmak | The witch cast a spell on him. | Cadı ona büyü yaptı.
+C: cast **an actor** | oyuncu seçmek | They cast a new actor in the main role. | Başrol için yeni bir oyuncu seçtiler.
+C: **in a** cast | alçıda | His leg is in a cast. | Bacağı alçıda.
+M: Geçmiş hâli de **cast**'tir: ~~casted~~ yanlıştır.
+M: Gündelik dilde "topu atmak" için **cast** değil **throw** kullanılır; **cast** daha çok kalıplarda geçer.
+B: The film has an amazing cast. | Filmin harika bir oyuncu kadrosu var.
+B: The audit cast doubt on the company's figures. | Denetim şirketin rakamlarına şüphe düşürdü.
+Q: She ______ her vote early this morning. (geçmiş) | cast
+Q: The tall building ______ a shadow over the park. | casts
+Q: These results cast ______ on the theory. | doubt
+
+@catch|catch|yakalamak; (otobüs vb.) yetişmek; (hastalık) kapmak|kætʃ|keç|catch – caught – caught (düzensiz)|catch (isim: yakalama; tuzak, püf noktası) · catchy (akılda kalıcı)
+D: Çok yönlü bir fiildir: havadaki topu tutmak, birini yakalamak, otobüse yetişmek, soğuk algınlığı kapmak ve söyleneni duymak/anlamak. İsim olarak **What's the catch?** "İşin içindeki tuzak ne?" demektir.
+A: yakalamak, tutmak | Catch the ball! | Topu tut!
+A: (araç) yetişmek | I need to catch the 8:15 train. | 8.15 trenine yetişmem lazım.
+A: (hastalık) kapmak | I caught a cold. | Soğuk algınlığı kaptım.
+A: (söyleneni) duymak, anlamak | Sorry, I didn't catch your name. | Pardon, adınızı tam duyamadım.
+C: catch **a bus** | otobüse yetişmek | I ran to catch the bus. | Otobüse yetişmek için koştum.
+C: catch **a cold** | soğuk algınlığı kapmak | Wear a coat or you'll catch a cold. | Mont giy yoksa üşütürsün.
+C: catch **fish** | balık tutmak | We caught three fish. | Üç balık tuttuk.
+C: catch **someone's attention** | birinin dikkatini çekmek | The ad caught my attention. | Reklam dikkatimi çekti.
+C: catch **fire** | alev almak | The kitchen caught fire. | Mutfak alev aldı.
+C: catch **your breath** | nefeslenmek | Let me catch my breath. | Bir nefesleneyim.
+C: catch **a thief** | hırsız yakalamak | The police caught the thief. | Polis hırsızı yakaladı.
+C: catch **up with** | yetişmek, arayı kapatmak | Go ahead, I'll catch up with you. | Sen git, ben sana yetişirim.
+M: Geçmiş hâli **caught**'tur: ~~catched~~ denmez.
+M: "Otobüse binmek/yetişmek" için **catch** doğaldır; ~~reach the bus~~ denmez.
+M: "Kaçırmak" **miss**'tir: *I missed the bus* (Otobüsü kaçırdım).
+B: Sorry, I didn't quite catch that. Could you repeat it? | Pardon, tam anlayamadım. Tekrar eder misiniz?
+B: Let's catch up next week over coffee. | Gelecek hafta bir kahve içip hasret giderelim.
+Q: I ______ a terrible cold last week. | caught
+Q: Hurry up or we won't ______ the train. | catch
+Q: Sorry, I didn't ______ your name. | catch
+
+@cling|cling|sıkıca tutunmak, yapışmak|klɪŋ|kling|cling – clung – clung (düzensiz)|clingy (yapışkan, aşırı bağımlı) · cling film (streç film)
+D: Bir şeye ya da birine sıkıca tutunmak, yapışmak anlamındadır. Mecazi olarak bir umuda, eski alışkanlığa ya da güce sıkı sıkıya sarılmayı da anlatır. Yiyecekleri sardığımız streç filme İngiltere'de **cling film** denir.
+A: sıkıca tutunmak | The child clung to his mother. | Çocuk annesine sıkıca sarıldı.
+A: (mecaz) sıkı sıkıya sarılmak | She clung to the hope that he was alive. | Onun yaşadığı umuduna sıkı sıkıya sarıldı.
+C: cling **to hope** | umuda tutunmak | We still cling to hope. | Hâlâ umuda tutunuyoruz.
+C: cling **to power** | iktidara yapışmak | The president clung to power for years. | Başkan yıllarca iktidara yapıştı.
+C: cling **to the past** | geçmişe takılı kalmak | Stop clinging to the past. | Geçmişe takılı kalmayı bırak.
+C: cling **tightly** | sımsıkı tutunmak | She clung tightly to the rope. | Halata sımsıkı tutundu.
+C: cling **together** | birbirine sarılmak | The kids clung together in the dark. | Çocuklar karanlıkta birbirine sarıldı.
+C: cling **to a belief** | bir inanca sarılmak | He clings to old beliefs. | Eski inançlara sarılıyor.
+C: **wet clothes** cling | ıslak giysiler yapışır | Her wet dress clung to her body. | Islak elbisesi vücuduna yapıştı.
+C: cling **on** | tutunmaya devam etmek | The team clung on to win 1–0. | Takım dayanarak 1–0 kazandı.
+M: Geçmiş hâli **clung**'dur: ~~clinged~~ denmez.
+M: Nesneden önce **to** gelir: ~~cling the rope~~ değil, **cling to the rope**.
+B: The little girl clung to her teddy bear. | Küçük kız oyuncak ayısına sarıldı.
+B: Some companies cling to old ways of working. | Bazı şirketler eski çalışma yöntemlerine sıkı sıkıya bağlı kalıyor.
+Q: The monkey ______ to the branch. (geçmiş) | clung
+Q: She is still clinging ______ the hope of a better job. | to
+Q: Wrap the sandwich in cling ______. | film
+
+@clothe|clothe|giydirmek; giydirip kuşatmak|kləʊð|klouz (th yumuşak)|clothe – clothed / clad – clothed / clad (düzensiz; bugün çoğunlukla clothed)|clothes (giysiler) · clothing (giyim) · cloth (kumaş) · clad (kaplı, giyinmiş)
+D: "Birini giydirmek, giyecek sağlamak" anlamında resmî bir fiildir; günlük dilde **dress** ya da **get dressed** kullanılır. Daha çok **feed and clothe** (beslemek ve giydirmek) kalıbında ve **fully clothed** (giyinik hâlde) ifadesinde görülür. **clad** biçimi "kaplı" anlamında sıfat olarak kullanılır: *ivy-clad walls* (sarmaşık kaplı duvarlar).
+A: giydirmek, giyecek sağlamak | They work hard to feed and clothe their children. | Çocuklarını beslemek ve giydirmek için çok çalışıyorlar.
+A: (clad) kaplı, giyinmiş | The hills were clad in snow. | Tepeler karla kaplıydı.
+C: **feed and** clothe | beslemek ve giydirmek | The charity feeds and clothes homeless people. | Hayır kurumu evsizleri besleyip giydiriyor.
+C: **fully** clothed | giyinik hâlde | He jumped into the pool fully clothed. | Havuza giyinik hâlde atladı.
+C: clothed **in black** | siyahlar giymiş | The mourners were clothed in black. | Yas tutanlar siyahlar giymişti.
+C: **warmly** clothed | sıkı giyinmiş | Make sure the kids are warmly clothed. | Çocukların sıkı giyindiğinden emin ol.
+C: **scantily** clad | çok açık giyinmiş | The models were scantily clad. | Modeller çok açık giyinmişti.
+C: **snow**-clad | karla kaplı | We could see the snow-clad mountains. | Karla kaplı dağları görebiliyorduk.
+C: **ivy**-clad | sarmaşık kaplı | They live in an ivy-clad cottage. | Sarmaşık kaplı bir kulübede yaşıyorlar.
+C: clothe **yourself** | giyinmek (resmî) | She clothed herself in silk. | İpekliler giyindi.
+M: Günlük konuşmada ~~I clothe myself every morning~~ demeyin; **I get dressed every morning** deyin.
+M: **clothes** (giysiler) her zaman çoğuldur: ~~a clothe~~ diye bir kelime yoktur; tek parça için **a piece of clothing** denir.
+K: **clothe** (giydirmek, fiil) · **clothes** (giysiler, çoğul) · **cloth** (kumaş) · **clothing** (giyim, sayılamaz).
+B: He fell asleep on the sofa fully clothed. | Kanepede giyinik hâlde uyuyakaldı.
+B: The company helps feed and clothe families in need. | Şirket ihtiyaç sahibi aileleri beslemeye ve giydirmeye yardım ediyor.
+Q: They don't earn enough to feed and ______ their family. | clothe
+Q: He went to bed fully ______. | clothed
+Q: The mountains were ______ in snow. (kaplı) | clad
+
+@cost|cost|(fiyatı) tutmak, mal olmak|kɒst|kost|cost – cost – cost (düzensiz)|cost (isim: maliyet) · costly (pahalı) · costs (giderler)
+D: Bir şeyin fiyatını söylerken kullanılır: **How much does it cost?** Mecazi olarak bir şeyin "pahalıya patlaması", birine bir şey kaybettirmesi de **cost** ile anlatılır: *The mistake cost him his job.* Üç hâli de aynıdır.
+A: (fiyatı) tutmak | It costs 20 dollars. | 20 dolar tutuyor.
+A: (bir şey) kaybettirmek, mal olmak | His mistake cost us the match. | Hatası bize maçı kaybettirdi.
+C: cost **a fortune** | servete mal olmak | That car cost a fortune. | O araba servete mal oldu.
+C: cost **money** | para tutmak | Good advice costs money. | İyi tavsiye para eder.
+C: cost **a lot** | çok tutmak | The repairs will cost a lot. | Tamir çok tutacak.
+C: cost **someone their job** | birine işini kaybettirmek | The scandal cost him his job. | Skandal ona işini kaybettirdi.
+C: cost **time** | zaman almak | This delay will cost us time. | Bu gecikme bize zaman kaybettirecek.
+C: cost **lives** | can kaybına yol açmak | The war cost thousands of lives. | Savaş binlerce cana mal oldu.
+C: **at all** costs | ne pahasına olursa olsun | We must win at all costs. | Ne pahasına olursa olsun kazanmalıyız.
+C: cost **an arm and a leg** | çok pahalı olmak | Rent in this city costs an arm and a leg. | Bu şehirde kira çok pahalı.
+M: Geçmiş hâli de **cost**'tur: ~~costed~~ sadece "maliyetini hesaplamak" anlamında kullanılır.
+M: Fiyat sorarken ~~How much is it cost?~~ değil, **How much does it cost?** ya da **How much is it?** denir.
+B: How much does a ticket to London cost? | Londra'ya bilet ne kadar?
+B: The delay cost the company over $1 million. | Gecikme şirkete 1 milyon dolardan fazlaya mal oldu.
+Q: How much ______ this jacket cost? | does
+Q: My new phone ______ 800 euros last month. | cost
+Q: Avoid mistakes like this at all ______. | costs
+
+@creep|creep|sinsice/sessizce ilerlemek, sürünmek|kriːp|kriip|creep – crept – crept (düzensiz)|creep (isim: itici kişi) · creepy (ürkütücü)
+D: Fark edilmemek için yavaşça ve sessizce hareket etmek demektir. Bir şeyin yavaş yavaş artması (**prices are creeping up**) ve şüphenin içe işlemesi için de kullanılır. **creepy** "tüyler ürpertici", **a creep** ise "itici, sinsi kişi" demektir.
+A: sessizce ilerlemek | He crept into the room. | Odaya sessizce süzüldü.
+A: (yavaşça) artmak, yayılmak | Prices are creeping up. | Fiyatlar yavaş yavaş artıyor.
+C: creep **into the room** | odaya süzülmek | I crept into the room so I wouldn't wake him. | Onu uyandırmamak için odaya sessizce girdim.
+C: creep **up** | yavaşça artmak | Inflation is creeping up again. | Enflasyon yine yavaş yavaş artıyor.
+C: creep **up on** someone | birine sessizce yaklaşmak | Don't creep up on me like that! | Bana öyle sessizce yaklaşma!
+C: creep **out** | sessizce çıkmak | She crept out of the house at night. | Gece evden sessizce çıktı.
+C: **doubt** creeps in | şüphe içe işler | Doubt began to creep in. | İçime şüphe düşmeye başladı.
+C: **mistakes** creep in | hatalar araya girer | When you're tired, mistakes creep in. | Yorgunken araya hatalar giriyor.
+C: creep **along** | ağır ağır ilerlemek | The traffic was creeping along. | Trafik ağır ağır ilerliyordu.
+C: **give** someone **the creeps** | birinin tüylerini ürpertmek | That old house gives me the creeps. | O eski ev tüylerimi ürpertiyor.
+M: Geçmiş hâli **crept**'tir: ~~creeped~~ yanlıştır (sadece argo *creeped out* "ürkmüş" kalıbında geçer).
+M: **creepy** sıfattır: ~~The house creeps~~ değil, **The house is creepy**.
+B: The cat crept slowly towards the bird. | Kedi kuşa doğru yavaşça süzüldü.
+B: Small errors can creep into the data if we don't check it. | Kontrol etmezsek verilere küçük hatalar girebilir.
+Q: The kids ______ downstairs to see their presents. (geçmiş) | crept
+Q: Costs are slowly creeping ______. | up
+Q: That doll gives me the ______. | creeps

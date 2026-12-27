@@ -1,0 +1,218 @@
+@careful-with-about-of|careful|with / about / of|dikkatli|ˈkeəfl|keırfıl|care: özen; carefully: dikkatlice; careless: dikkatsiz
+K: be + careful + with / about / of + isim · be + careful + to + fiil
+D: Bir şeye dikkat etmek, özenli davranmaktır. Edat, neye dikkat ettiğinize göre değişir.
+P: with | Bir **nesneyi** ya da kaynağı dikkatli kullanmak | Be careful with that knife. | O bıçağa dikkat et.
+P: about | Bir **konuda, seçimde** dikkatli olmak | She's careful about what she eats. | Ne yediğine dikkat eder.
+P: of | Bir **tehlikeye** karşı dikkatli olmak (resmi) | Be careful of the dog. | Köpeğe dikkat et.
+S: Be careful **with** the glasses. | Bardaklara dikkat et.
+S: He's very careful **with** money. | Parasını çok dikkatli harcar.
+S: You should be careful **about** what you say. | Ne söylediğine dikkat etmelisin.
+S: I'm careful **about** sharing my data online. | İnternette bilgilerimi paylaşırken dikkatliyim.
+S: Be careful **of** the ice on the road. | Yoldaki buza dikkat et.
+S: Be careful **not to** wake the baby. | Bebeği uyandırmamaya dikkat et.
+S: Were you careful **with** my laptop? | Dizüstü bilgisayarıma dikkat ettin mi?
+S: We need to be careful **about** costs this year. | Bu yıl masraflara dikkat etmeliyiz.
+M: ~~Be careful to the car~~ değil, **Be careful of / with the car**.
+M: "-mamaya dikkat et" için **be careful not to** + fiil: *Be careful not to fall.*
+R: - | aware of | -in farkında | Be aware of the risks.
+R: conscious-of | conscious of | -in bilincinde | He's conscious of his health.
+B: Please be careful with confidential documents. | Lütfen gizli belgelere dikkat edin.
+B: We need to be careful about making promises to the client. | Müşteriye söz verirken dikkatli olmalıyız.
+Q: Be careful ______ that hot pan! | with
+Q: She's very careful ______ what she eats. | about
+Q: Be careful ______ to lose your passport. | not
+
+@comfortable-with-in|comfortable|with / in|rahat|ˈkʌmftəbl|kamftıbıl|comfort: konfor, teselli; uncomfortable: rahatsız; comfortably: rahatça
+K: be / feel + comfortable + with + kişi / fikir · in + yer / kıyafet
+D: Bir kişiyle, bir fikirle ya da bir ortamda kendini rahat hissetmektir.
+P: with | Bir **kişiyle, fikirle, durumla** rahat olmak | I'm comfortable with the plan. | Plan bana uygun.
+P: in | Bir **yerde, kıyafette** rahat olmak | I feel comfortable in jeans. | Kot pantolonla rahat ediyorum.
+S: I feel comfortable **with** you. | Seninle rahat hissediyorum.
+S: Are you comfortable **with** this decision? | Bu karar sana uygun mu?
+S: She's not comfortable **with** public speaking. | Topluluk önünde konuşmakta rahat değil.
+S: I feel comfortable **in** my new flat. | Yeni dairemde rahat hissediyorum.
+S: He's comfortable **with** computers. | Bilgisayarlarla arası iyi.
+S: Make yourself comfortable. | Rahatınıza bakın.
+S: I'm not comfortable **in** high heels. | Topuklu ayakkabıyla rahat değilim.
+S: We're comfortable **with** the price. | Fiyat bize uygun.
+M: ~~comfortable to~~ değil, **comfortable with**: *Are you comfortable with that?*
+M: Okunuşu "kamfırteybıl" değil, kısaca **"kamftıbıl"**dır.
+R: content-with | content with | -den memnun | I'm content with my life.
+R: - | happy with | -den memnun | Are you happy with the result?
+B: Are you comfortable with the proposed timeline? | Önerilen takvim sizin için uygun mu?
+B: We want every new employee to feel comfortable in the team. | Her yeni çalışanın ekipte rahat hissetmesini istiyoruz.
+Q: Are you comfortable ______ this plan? | with
+Q: I feel comfortable ______ these shoes. | in
+Q: Please make ______ comfortable. | yourself
+
+@confronted-with|confronted|with|karşı karşıya kalmış, yüzleşmiş|kənˈfrʌntɪd|kınfrantıd|confront: yüzleşmek, karşı koymak; confrontation: çatışma, yüzleşme
+K: be + confronted + with / by + isim
+D: Zor bir durumla, sorunla ya da gerçekle karşı karşıya kalmaktır.
+S: We were confronted **with** a difficult choice. | Zor bir seçimle karşı karşıya kaldık.
+S: He was confronted **with** the evidence. | Kanıtlarla yüzleştirildi.
+S: When confronted **with** danger, she stayed calm. | Tehlikeyle karşılaşınca sakin kaldı.
+S: The company is confronted **with** rising costs. | Şirket artan maliyetlerle karşı karşıya.
+S: I've never been confronted **with** such a problem. | Hiç böyle bir sorunla karşılaşmadım.
+S: How do you react when confronted **with** criticism? | Eleştiriyle karşılaşınca nasıl tepki verirsin?
+S: Students are confronted **with** many new ideas at university. | Öğrenciler üniversitede pek çok yeni fikirle karşılaşır.
+S: She was confronted **by** angry customers. | Kızgın müşterilerle karşı karşıya kaldı.
+M: ~~confronted to~~ değil, **confronted with** (kişiler için **by** de olur).
+M: Günlük dilde **face** daha yaygındır: *We're facing a problem.*
+R: exposed-to | exposed to | -e maruz | Workers are exposed to noise.
+R: presented-with | presented with | -e sunulmuş | We were presented with two options.
+B: The team was confronted with an unexpected deadline. | Ekip beklenmedik bir son tarihle karşı karşıya kaldı.
+B: When confronted with complaints, always listen first. | Şikâyetlerle karşılaştığınızda önce dinleyin.
+Q: We were confronted ______ a serious problem. | with
+Q: He was ______ with the facts. | confronted
+Q: She was confronted ______ a group of reporters. | by
+
+@connected-to|connected|to / with|bağlı, bağlantılı|kəˈnektɪd|kınektıd|connect: bağlamak; connection: bağlantı
+K: be + connected + to / with + isim
+D: Fiziksel olarak bir şeye bağlı olmak (**to**) ya da konu olarak bir şeyle bağlantılı olmaktır (**with** / **to**).
+S: Is your phone connected **to** the Wi-Fi? | Telefonun Wi-Fi'ye bağlı mı?
+S: The printer isn't connected **to** the computer. | Yazıcı bilgisayara bağlı değil.
+S: The two rooms are connected **by** a door. | İki oda bir kapıyla birbirine bağlı.
+S: Is this problem connected **with** the last one? | Bu sorun öncekiyle bağlantılı mı?
+S: The police think the crimes are connected. | Polis suçların bağlantılı olduğunu düşünüyor.
+S: He's well connected **in** the industry. | Sektörde geniş bir çevresi var.
+S: I feel connected **to** nature here. | Burada kendimi doğaya bağlı hissediyorum.
+S: Everything is connected **to** everything else. | Her şey birbirine bağlı.
+M: ~~connected at the internet~~ değil, **connected to the internet**.
+M: **well connected** "geniş ve güçlü bir çevresi olan" demektir.
+R: associated-with | associated with | ile ilişkili | Stress is associated with illness.
+R: related-to | related to | ile ilgili | Is it related to money?
+R: attached-to | attached to | -e takılı, bağlı | The cable is attached to the wall.
+B: Make sure you're connected to the VPN before you log in. | Giriş yapmadan önce VPN'e bağlı olduğunuzdan emin olun.
+B: Her role is closely connected to sales. | Görevi satışla yakından bağlantılı.
+Q: Is your laptop connected ______ the internet? | to
+Q: The two events are connected ______ each other. | with
+Q: She's very well ______ in the fashion world. | connected
+
+@conscious-of|conscious|of|bilincinde, farkında|ˈkɒnʃəs|konşıs|consciousness: bilinç; unconscious: bilinçsiz, baygın; self-conscious: utangaç
+K: be + conscious + of + isim / -ing
+D: Bir şeyin bilincinde, farkında olmaktır. Tıbbi anlamda "bilinci açık" demektir.
+S: I'm conscious **of** my mistakes. | Hatalarımın bilincindeyim.
+S: She's very conscious **of** her weight. | Kilosuna çok dikkat eder.
+S: We're conscious **of** the need to save money. | Para biriktirme ihtiyacının bilincindeyiz.
+S: Were you conscious **of** the danger? | Tehlikenin farkında mıydın?
+S: He became conscious **of** someone watching him. | Birinin onu izlediğini fark etti.
+S: Many people are now conscious **of** climate change. | Artık birçok insan iklim değişikliğinin farkında.
+S: The patient is still conscious. | Hasta hâlâ bilinci açık.
+S: I'm conscious **of** being too loud sometimes. | Bazen fazla yüksek sesle konuştuğumun farkındayım.
+M: ~~conscious about~~ yerine **conscious of** kullanın.
+M: **conscience** (vicdan) ile **conscious** (bilinçli) karıştırılır.
+M: **-conscious** birleşik sıfat yapar: *health-conscious* (sağlığına dikkat eden), *cost-conscious* (maliyete dikkat eden).
+R: aware-of | aware of | -in farkında | Are you aware of the rules?
+R: careful-with-about-of | careful about | -e dikkat eden | She's careful about her diet.
+B: We are conscious of the need to reduce costs. | Maliyetleri düşürme ihtiyacının bilincindeyiz.
+B: Our customers are very price-conscious. | Müşterilerimiz fiyata çok duyarlı.
+Q: I'm conscious ______ the time, so I'll be quick. | of
+Q: She's very health-______ and eats well. | conscious
+Q: He was ______ of a strange noise. | conscious
+
+@content-with|content|with|memnun, halinden razı|kənˈtent|kıntent|contentment: memnuniyet; discontent: hoşnutsuzluk
+K: be + content + with + isim · be + content + to + fiil
+D: Sahip olduğu şeyle yetinmek, halinden memnun olmaktır. İsim olan **content** (/ˈkɒntent/, içerik) ile karıştırmayın; vurgu farklıdır.
+S: I'm content **with** my life. | Hayatımdan memnunum.
+S: She's content **with** a small salary. | Küçük bir maaşla yetiniyor.
+S: Are you content **with** the result? | Sonuçtan memnun musun?
+S: He's never content **with** what he has. | Sahip olduğuyla hiç yetinmez.
+S: We're content **with** a simple meal. | Basit bir yemekle yetiniyoruz.
+S: I'm content **to** stay at home tonight. | Bu akşam evde kalmak bana yeter.
+S: The team isn't content **with** second place. | Ekip ikincilikle yetinmiyor.
+S: Be content **with** what you have. | Sahip olduklarınla yetin.
+M: Sıfat **content** /kınTENT/, isim **content** /KONtent/ (içerik) okunur.
+M: ~~content of my job~~ değil, **content with my job**.
+R: pleased-with | pleased with | -den memnun | We're pleased with the results.
+R: comfortable-with-in | comfortable with | ile rahat | I'm comfortable with the plan.
+B: We're content with the current terms of the contract. | Sözleşmenin mevcut şartlarından memnunuz.
+B: Don't be content with average results. | Ortalama sonuçlarla yetinmeyin.
+Q: I'm content ______ my small house. | with
+Q: He's content ______ wait until Monday. | to
+Q: She's never ______ with second best. | content
+
+@crazy-about|crazy|about|-e deli olan, bayılan|ˈkreɪzi|kreyzi|craze: çılgınlık, moda
+K: be + crazy + about + isim / -ing
+D: Bir şeye ya da birine bayılmak, çok düşkün olmaktır. Günlük ve samimi bir ifadedir.
+S: I'm crazy **about** pizza. | Pizzaya bayılırım.
+S: She's crazy **about** him. | Ona deli oluyor.
+S: My son is crazy **about** football. | Oğlum futbola deli oluyor.
+S: Are you crazy **about** music? | Müziğe bayılır mısın?
+S: They're crazy **about** travelling. | Seyahat etmeye bayılıyorlar.
+S: I'm not crazy **about** the idea. | Fikre pek bayılmadım.
+S: He's always been crazy **about** cars. | Arabalara hep düşkün olmuştur.
+S: Why are teenagers so crazy **about** this game? | Gençler neden bu oyuna bu kadar düşkün?
+M: **crazy about** olumlu bir düşkünlüktür; **crazy** tek başına "deli" demektir: *You're crazy!*
+M: **not crazy about** kibarca "pek hoşlanmamak" anlamına gelir.
+R: mad-at-about | mad about | -e bayılan | She's mad about horses.
+R: keen-on | keen on | -e meraklı | He's keen on cycling.
+R: fond-of | fond of | -e düşkün | I'm fond of my neighbours.
+B: Our customers are crazy about the new flavour. | Müşterilerimiz yeni tada bayılıyor.
+B: To be honest, I'm not crazy about the new logo. | Açıkçası yeni logoya pek bayılmadım.
+Q: She's crazy ______ chocolate. | about
+Q: I'm not ______ about this plan. | crazy
+Q: They're crazy about ______ (dance). | dancing
+
+@crowded-with|crowded|with|kalabalık, dolu|ˈkraʊdɪd|kraudıd|crowd: kalabalık; overcrowded: aşırı kalabalık
+K: be + crowded + with + isim
+D: Bir yerin insanlarla ya da şeylerle dolu olmasıdır.
+S: The beach was crowded **with** tourists. | Plaj turistlerle doluydu.
+S: The streets are crowded **with** people. | Sokaklar insanlarla dolu.
+S: The shop was crowded **with** customers. | Dükkân müşterilerle doluydu.
+S: My desk is crowded **with** papers. | Masam kâğıtlarla dolu.
+S: The station gets crowded **with** commuters in the morning. | İstasyon sabahları işe gidenlerle doluyor.
+S: Was the museum crowded? | Müze kalabalık mıydı?
+S: The city is crowded **with** visitors in summer. | Şehir yazın ziyaretçilerle dolar.
+S: The room was crowded **with** furniture. | Oda mobilyayla doluydu.
+M: ~~crowded of people~~ değil, **crowded with people**.
+M: **full of** daha genel, **crowded with** ise sıkışık kalabalığı anlatır.
+R: full-of | full of | ile dolu | The bus was full of students.
+R: furnished-with | furnished with | ile döşenmiş | The flat is furnished with new furniture.
+B: The stand was crowded with visitors all day. | Stant bütün gün ziyaretçilerle doluydu.
+B: The market is crowded with similar products. | Pazar benzer ürünlerle dolu.
+Q: The park was crowded ______ families. | with
+Q: The train was very ______ this morning. | crowded
+Q: The city gets crowded ______ tourists in July. | with
+
+@cruel-to|cruel|to|zalim, acımasız|ˈkruːəl|kruuıl|cruelty: zulüm, acımasızlık; cruelly: acımasızca
+K: be + cruel + to + kişi / hayvan
+D: Birine ya da bir hayvana acımasız davranmaktır.
+S: Don't be cruel **to** animals. | Hayvanlara zalimlik etme.
+S: He was cruel **to** his sister. | Kız kardeşine acımasızdı.
+S: Why are you so cruel **to** me? | Bana neden bu kadar acımasızsın?
+S: Children can be cruel **to** each other. | Çocuklar birbirine acımasız olabilir.
+S: It's cruel **to** keep a dog in a small flat. | Bir köpeği küçük bir dairede tutmak zalimlik.
+S: She was never cruel **to** anyone. | Hiç kimseye acımasız davranmadı.
+S: Life can be cruel. | Hayat acımasız olabilir.
+S: Being cruel **to** animals is a crime. | Hayvanlara eziyet etmek suçtur.
+M: ~~cruel with~~ değil, **cruel to** someone.
+M: İsim hali: **cruelty to animals** (hayvanlara eziyet).
+R: kind-to | kind to | -e nazik | Be kind to others.
+R: polite-to | polite to | -e kibar | She's always polite to customers.
+R: gentle-with | gentle with | -e nazik, yumuşak | Be gentle with the baby.
+B: Being cruel to colleagues is never acceptable. | İş arkadaşlarına acımasız davranmak asla kabul edilemez.
+B: We do not sell products tested cruelly on animals. | Hayvanlar üzerinde acımasızca test edilmiş ürünler satmıyoruz.
+Q: Don't be cruel ______ your brother. | to
+Q: ______ to animals is not acceptable. (isim) | Cruelty
+Q: It was ______ of him to say that. | cruel
+
+@curious-about|curious|about|meraklı, merak eden|ˈkjʊəriəs|kyuriıs|curiosity: merak; curiously: merakla
+K: be + curious + about + isim / -ing · be + curious + to + fiil
+D: Bir şeyi merak etmek, öğrenmek istemektir.
+S: I'm curious **about** your trip. | Seyahatini merak ediyorum.
+S: Children are curious **about** everything. | Çocuklar her şeyi merak eder.
+S: She's curious **about** other cultures. | Başka kültürleri merak ediyor.
+S: Aren't you curious **about** what happened? | Ne olduğunu merak etmiyor musun?
+S: I'm curious **to** know the answer. | Cevabı merak ediyorum.
+S: He was curious **about** the new neighbours. | Yeni komşuları merak ediyordu.
+S: We're curious **about** your opinion. | Görüşünüzü merak ediyoruz.
+S: Just out of curiosity, how old are you? | Sadece merak ettim, kaç yaşındasın?
+M: ~~curious on~~ ya da ~~curious for~~ değil, **curious about**.
+M: Fiille **curious to** + fiil: *I'm curious to see it.*
+R: - | interested in | -e ilgili | I'm interested in history.
+R: fascinated-by | fascinated by | -e hayran | She's fascinated by space.
+B: We're curious about how you use our product. | Ürünümüzü nasıl kullandığınızı merak ediyoruz.
+B: Good employees are curious about new ideas. | İyi çalışanlar yeni fikirlere meraklıdır.
+Q: I'm curious ______ your new job. | about
+Q: I'm curious ______ see what happens. | to
+Q: Just out of ______, where did you buy it? | curiosity

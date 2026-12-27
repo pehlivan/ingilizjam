@@ -1,0 +1,302 @@
+@@ 28|gerunds|Gerund: -ing ile isim yapmak|Gerund nedir? Fiil + -ing ile isim yapma (gerunds) konu anlatımı|Gerund nedir, nasıl kullanılır? Fiil + -ing ile isim yapma, özne ve nesne olarak gerund, edatlardan sonra -ing, -ing alan fiiller listesi, hatalar ve alıştırma.
+**Gerund**, fiile **-ing** ekleyerek onu bir **isim** gibi kullanmaktır. Türkçedeki **-mak / -me** ile isim yapma ekinin karşılığıdır: *yüzmek, okumak, sigara içmek*.
+
+> **Kısaca:** **Fiil + -ing = isim.** Cümlenin öznesi ya da nesnesi olabilir, edatlardan sonra gelir: *Swimming is fun. I enjoy reading. I'm good at cooking.*
+
+## 1. Özne olarak
+
+- **Swimming** is good for your health. (Yüzmek sağlığa iyidir.)
+- **Learning** a language takes time. (Dil öğrenmek zaman alır.)
+- **Smoking** is not allowed. (Sigara içmek yasaktır.)
+
+## 2. Bazı fiillerden sonra
+
+Bu fiillerden sonra ikinci fiil **-ing** alır:
+
+| Fiil | Örnek |
+|---|---|
+| enjoy | I **enjoy cooking**. (Yemek yapmaktan keyif alırım.) |
+| finish | Have you **finished eating**? |
+| mind | Do you **mind waiting**? (Beklemenin sakıncası var mı?) |
+| avoid | **Avoid using** your phone while driving. |
+| suggest | She **suggested going** to the cinema. |
+| keep | He **keeps calling** me. (Beni arayıp duruyor.) |
+| consider | We're **considering moving**. (Taşınmayı düşünüyoruz.) |
+| miss | I **miss living** by the sea. |
+| practise | You should **practise speaking**. |
+| can't help | I **can't help laughing**. (Gülmeden edemiyorum.) |
+| give up | He **gave up smoking**. (Sigarayı bıraktı.) |
+
+## 3. Edatlardan sonra
+
+Edattan (in, on, at, of, for, about, without...) sonra fiil gelirse **her zaman -ing** olur:
+
+- I'm good **at drawing**. (Resim yapmakta iyiyim.)
+- Thank you **for helping** me. (Yardım ettiğin için teşekkürler.)
+- She left **without saying** goodbye. (Hoşça kal demeden gitti.)
+- I'm interested **in learning** Japanese. (Japonca öğrenmekle ilgileniyorum.)
+- **How about going** for a walk? (Yürüyüşe çıkmaya ne dersin?)
+- I'm looking forward **to seeing** you. (Seni görmeyi dört gözle bekliyorum; buradaki *to* edattır!)
+
+## 4. Kalıplaşmış ifadeler
+
+- **It's no use** crying. (Ağlamanın faydası yok.)
+- **It's worth** visiting. (Görmeye değer.)
+- **I'm busy** working. (Çalışmakla meşgulüm.)
+- **go** + -ing (aktiviteler): go swimming, go shopping, go fishing
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I enjoy to cook~~ → **I enjoy cooking**.
+- ~~Thank you for help me~~ → **Thank you for helping me**.
+- ~~I'm looking forward to see you~~ → **to seeing you**.
+- ~~Swim is fun~~ → **Swimming is fun**.
+- ~~Do you mind to wait?~~ → **Do you mind waiting?**
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I enjoy **reading**. (Okumaktan keyif alırım.)
+2. I enjoy **travelling**. (Seyahat etmekten keyif alırım.)
+3. I'm good at **solving** problems. (Sorun çözmekte iyiyim.)
+4. Thanks for **coming**. (Geldiğin için teşekkürler.)
+5. I'm thinking of **changing** jobs. (İş değiştirmeyi düşünüyorum.)
+6. Stop **talking**! (Konuşmayı kes!)
+7. **Walking** helps me relax. (Yürümek rahatlamama yardım ediyor.)
+8. It's worth **trying**. (Denemeye değer.)
+
+## İş İngilizcesinde
+
+- I look forward **to hearing** from you. (Sizden haber almayı dört gözle bekliyorum.)
+- Thank you **for choosing** us. (Bizi tercih ettiğiniz için teşekkür ederiz.)
+- We **recommend booking** early. (Erken rezervasyon yapmanızı öneririz.)
+Q: I enjoy ______ to music. (listen) | listening
+Q: Thank you for ______ me. (invite) | inviting
+Q: ______ is my favourite sport. (swim) | Swimming
+Q: Would you mind ______ the window? (open) | opening
+Q: She left without ______ anything. (say) | saying
+Q: I'm looking forward to ______ you. (meet) | meeting
+L: infinitives | To + fiil: infinitive
+L: gerund-or-infinitive | -ing mi, to mu?
+L: im-looking-forward-to | I'm looking forward to
+
+@@ 29|infinitives|To + fiil: infinitive|Infinitive nedir? To + fiil kullanımı (infinitives) konu anlatımı|Infinitive nedir? To + fiil yapısı, amaç bildirme, to alan fiiller listesi (want, decide, plan), sıfatlardan sonra to, soru kelimesi + to, hatalar ve alıştırma.
+**Infinitive**, fiilin **to** ile kullanılan halidir: *to go, to see, to learn*. Türkçede "-mak / -mek" ya da "-mak için" ile karşılanır.
+
+> **Kısaca:** **to + fiilin yalın hali**. Amaç bildirmek için (*I came to help*), bazı fiillerden sonra (*I want to go*), sıfatlardan sonra (*It's easy to learn*) kullanılır.
+
+## 1. Amaç bildirmek: "-mak için"
+
+- I went to the shop **to buy** milk. (Süt almak için markete gittim.)
+- She's saving money **to travel**. (Seyahat etmek için para biriktiriyor.)
+- I'm calling **to ask** about my order. (Siparişimi sormak için arıyorum.)
+
+> **Dikkat:** ~~for to buy~~ ya da ~~for buy~~ denmez. Amaç için sadece **to**.
+
+## 2. Bazı fiillerden sonra
+
+| Fiil | Örnek |
+|---|---|
+| want | I **want to learn** Italian. |
+| need | We **need to talk**. |
+| decide | She **decided to leave**. |
+| plan | We're **planning to move**. |
+| hope | I **hope to see** you soon. |
+| promise | He **promised to call**. |
+| agree | They **agreed to help**. |
+| refuse | He **refused to pay**. |
+| learn | I'm **learning to drive**. |
+| manage | We **managed to finish** on time. (Zamanında bitirmeyi başardık.) |
+| afford | I can't **afford to buy** a car. (Araba almaya gücüm yetmez.) |
+| would like | I**'d like to book** a table. |
+
+## 3. Fiil + kişi + to
+
+- I **want you to come**. (Gelmeni istiyorum.) ~~I want that you come~~
+- She **asked me to help** her. (Ona yardım etmemi istedi.)
+- They **told us to wait**. (Bize beklememizi söylediler.)
+- My boss **allowed me to leave** early.
+
+## 4. Sıfatlardan sonra
+
+- It's **easy to learn**. (Öğrenmesi kolay.)
+- It's **hard to say**. (Söylemesi zor.)
+- I'm **happy to help**. (Yardım etmekten memnuniyet duyarım.)
+- Nice **to meet** you.
+
+## 5. Soru kelimesi + to
+
+- I don't know **what to do**. (Ne yapacağımı bilmiyorum.)
+- Can you tell me **how to get** there? (Oraya nasıl gideceğimi söyler misin?)
+- She didn't know **where to go**.
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I want go~~ → **I want to go**.
+- ~~I came here for learn~~ → **I came here to learn**.
+- ~~I want that you help me~~ → **I want you to help me**.
+- ~~I decided going~~ → **I decided to go**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I want **to travel**. (Seyahat etmek istiyorum.)
+2. I need **to rest**. (Dinlenmem gerek.)
+3. I decided **to quit**. (Bırakmaya karar verdim.)
+4. I'm trying **to understand**. (Anlamaya çalışıyorum.)
+5. I came **to say** goodbye. (Veda etmeye geldim.)
+6. I'd like **to order**. (Sipariş vermek istiyorum.)
+7. It's nice **to see** you. (Seni görmek güzel.)
+8. I don't know **what to say**. (Ne diyeceğimi bilmiyorum.)
+
+## İş İngilizcesinde
+
+- I'm writing **to inform** you about the changes. (Değişiklikler hakkında bilgi vermek için yazıyorum.)
+- We **plan to expand** next year. (Gelecek yıl büyümeyi planlıyoruz.)
+- We'd be **happy to help**. (Yardımcı olmaktan memnuniyet duyarız.)
+Q: I want ______ a new car. (buy) | to buy
+Q: She went to the bank ______ get money. | to
+Q: They asked me ______ wait. | to
+Q: I don't know what ______ do. | to
+Q: We managed ______ the project on time. (finish) | to finish
+L: infinitives-2 | Infinitive 2: too, enough ve to'suz kullanım
+L: gerunds | Gerund: -ing ile isim yapmak
+L: i-want-you-to | I want you to kalıbı
+
+@@ 30|infinitives-2|Infinitive 2: too, enough ve to'suz kullanım|Infinitive 2: too / enough + to, to'suz infinitive ve ileri kullanımlar|Infinitive ileri kullanımlar: too ve enough ile to, make ve let'ten sonra to'suz fiil, bare infinitive, in order to, so as to, it takes ve alıştırma.
+[Birinci infinitive dersinde](/blog/infinitives/) temel kullanımları gördük. Bu derste **too / enough** ile kullanım, **to'suz infinitive** (bare infinitive) ve birkaç ileri kalıp var.
+
+> **Kısaca:** **too + sıfat + to** (fazla, yapılamaz), **sıfat + enough + to** (yeterli, yapılabilir). **make, let, help** ve modallardan sonra fiil **to almaz**: *She made me laugh.*
+
+## too ve enough ile to
+
+- It's **too cold to swim**. (Yüzmek için fazla soğuk.)
+- He's **too young to drive**. (Araba kullanmak için çok genç.)
+- She's **old enough to vote**. (Oy verecek yaşta.)
+- I don't have **enough money to buy** it. (Onu alacak kadar param yok.)
+
+> **Sıra önemli:** **enough** sıfattan **sonra**, isimden **önce** gelir: *old enough*, *enough time*. Ayrıntı için [too ve enough](/blog/too-enough/) dersine bakın.
+
+## to'suz infinitive (bare infinitive)
+
+Şu durumlarda fiil **to almadan** gelir:
+
+| Ne zaman? | Örnek |
+|---|---|
+| Modallardan sonra | I **can swim**. / You **should go**. |
+| make + kişi + fiil (yaptırmak) | She **made me laugh**. (Beni güldürdü.) |
+| let + kişi + fiil (izin vermek) | **Let me help** you. (Yardım edeyim.) |
+| help (to isteğe bağlı) | Can you **help me carry** this? |
+| had better, would rather | You**'d better go**. / I**'d rather stay**. |
+| why not / why don't you | **Why not ask** him? |
+| algı fiilleri + nesne (bütün olayı gördüm) | I **saw him leave**. / I **heard her sing**. |
+
+> **Dikkat:** make passive olunca **to** geri gelir: *I **was made to wait**.* (Bekletildim.)
+
+## in order to / so as to
+
+Resmî dilde amaç bildirir:
+
+- We left early **in order to avoid** traffic. (Trafiğe takılmamak için erken çıktık.)
+- **so as not to** be late (geç kalmamak için)
+
+## it takes + zaman + to
+
+- **It takes** two hours **to get** there. (Oraya gitmek iki saat sürer.)
+- How long does **it take to learn** English?
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~She made me to cry~~ → **She made me cry**.
+- ~~Let me to explain~~ → **Let me explain**.
+- ~~It's enough big~~ → **It's big enough**.
+- ~~too much hot~~ → **too hot**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. It's **too late to** call. (Aramak için çok geç.)
+2. It's **too expensive to** buy. (Almak için çok pahalı.)
+3. I'm **too tired to** cook. (Yemek yapamayacak kadar yorgunum.)
+4. Is it **warm enough to** swim? (Yüzecek kadar sıcak mı?)
+5. We have **enough time to** finish. (Bitirmek için yeterli zamanımız var.)
+6. **Let me** check. (Bir bakayım.)
+7. The film **made me** cry. (Film beni ağlattı.)
+8. **It takes** 20 minutes **to** walk there. (Oraya yürümek 20 dakika sürer.)
+
+## İş İngilizcesinde
+
+- **Let me** know if you have any questions. (Sorunuz olursa bana haber verin.)
+- The deadline is **too tight to** add new features. (Yeni özellik eklemek için süre çok dar.)
+- We need **enough data to** make a decision. (Karar verecek kadar veriye ihtiyacımız var.)
+Q: The tea is too hot ______ drink. | to
+Q: He isn't old ______ to drive. | enough
+Q: Let me ______ you. (help) | help
+Q: My boss made me ______ late. (stay) | stay
+Q: It ______ an hour to get to work. (sürer) | takes
+L: infinitives | To + fiil: infinitive
+L: let-me | Let me kalıbı
+L: it-takes | It takes kalıbı
+L: too-enough | Too ve enough
+
+@@ 31|gerund-or-infinitive|-ing mi, to mu?|-ing mi, to mu? Gerund ve infinitive farkı (stop, remember, try, forget)|Gerund mu infinitive mi? Like, love, start gibi iki yapıyı da alan fiiller, stop, remember, forget, try, regret gibi anlamı değişen fiiller, hatalar ve alıştırma.
+Bazı fiillerden sonra **-ing**, bazılarından sonra **to** gelir. Bir grup fiil ise ikisini de alır; bazılarında anlam değişmez, bazılarında tamamen değişir. Bu ders, [gerund](/blog/gerunds/) ve [infinitive](/blog/infinitives/) derslerinin devamıdır.
+
+> **Kısaca:** like, love, hate, start, begin, continue → ikisi de olur, anlam aynı. **stop, remember, forget, try, regret** → anlam değişir: *stop smoking* (sigarayı bırakmak) / *stop to smoke* (sigara içmek için durmak).
+
+## Anlamı değişmeyenler
+
+| Fiil | -ing | to |
+|---|---|---|
+| like | I like **swimming**. | I like **to swim**. |
+| love | I love **cooking**. | I love **to cook**. |
+| hate | I hate **waiting**. | I hate **to wait**. |
+| start / begin | It started **raining**. | It started **to rain**. |
+| continue | Prices continued **rising**. | Prices continued **to rise**. |
+
+> **Not:** **would like / would love** her zaman **to** alır: *I'd like **to go**.*
+
+## Anlamı değişenler
+
+| Fiil | + -ing | + to |
+|---|---|---|
+| **stop** | I **stopped smoking**. (Sigarayı bıraktım.) | I **stopped to smoke**. (Sigara içmek için durdum.) |
+| **remember** | I **remember locking** the door. (Kilitlediğimi hatırlıyorum; geçmiş.) | **Remember to lock** the door. (Kilitlemeyi unutma; gelecek.) |
+| **forget** | I'll never **forget meeting** you. (Tanıştığımızı asla unutmam.) | Don't **forget to call** me. (Aramayı unutma.) |
+| **try** | **Try restarting** it. (Yeniden başlatmayı dene; bir çözüm.) | I **tried to open** it. (Açmaya çalıştım; zor.) |
+| **regret** | I **regret saying** that. (Bunu söylediğime pişmanım.) | We **regret to inform** you... (Üzülerek bildiririz ki...) |
+| **go on** | He **went on talking**. (Konuşmaya devam etti.) | He **went on to become** a doctor. (Sonra doktor oldu.) |
+
+## Kısa hatırlatma
+
+- **-ing** → geçmişe bakar ya da eylemin kendisi: *remember doing, regret doing, stop doing*
+- **to** → ileriye bakar ya da amaç: *remember to do, stop to do*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~Remember locking the door when you leave~~ → **Remember to lock** the door.
+- ~~I stopped to smoke last year~~ (bıraktım anlamında) → **I stopped smoking**.
+- ~~Don't forget calling me~~ → **Don't forget to call me**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I **stopped eating** sugar. (Şekeri bıraktım.)
+2. We **stopped to have** lunch. (Öğle yemeği için mola verdik.)
+3. **Remember to send** the invoice. (Faturayı göndermeyi unutma.)
+4. I **remember sending** it. (Gönderdiğimi hatırlıyorum.)
+5. **Try turning** it off and on again. (Kapatıp açmayı dene.)
+6. I **tried to call** you. (Seni aramaya çalıştım.)
+7. Don't **forget to bring** your ID. (Kimliğini getirmeyi unutma.)
+8. I **regret not studying** harder. (Daha çok çalışmadığıma pişmanım.)
+
+## İş İngilizcesinde
+
+- Please **remember to attach** the file. (Lütfen dosyayı eklemeyi unutmayın.)
+- We **regret to inform** you that the event has been cancelled. (Etkinliğin iptal edildiğini üzülerek bildiririz.)
+- **Try contacting** our support team. (Destek ekibimizle iletişime geçmeyi deneyin.)
+Q: I've stopped ______ meat. (eat, bıraktım) | eating
+Q: Remember ______ the lights off when you leave. (turn) | to turn
+Q: I remember ______ him at a party years ago. (meet) | meeting
+Q: Don't forget ______ me a postcard! (send) | to send
+Q: The door was stuck. I tried ______ it but I couldn't. (open) | to open
+L: gerunds | Gerund: -ing ile isim yapmak
+L: infinitives | To + fiil: infinitive
+L: stop | stop ne demek?
+L: remember | remember ne demek?

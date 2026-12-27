@@ -1,0 +1,212 @@
+@@ 32|passive-voice|Etken ve edilgen çatı: active ve passive voice|Passive voice konu anlatımı: İngilizcede edilgen çatı (be + V3)|Passive voice nedir, nasıl yapılır? Active ve passive farkı, tüm zamanlarda edilgen çatı tablosu, by kullanımı, ne zaman passive tercih edilir, hatalar ve alıştırma.
+Cümlede işi yapan önemliyse **active** (etken), yapılan iş ya da etkilenen önemliyse **passive** (edilgen) kullanılır. Türkçedeki **-ıl / -ın** ekinin karşılığıdır: *Ev satıl**dı***, *İngilizce konuşul**ur***.
+
+> **Kısaca:** **be + V3**. Zamanı **be** fiili gösterir: *is made, was made, has been made, will be made*. İşi yapanı söylemek istersek **by** kullanırız.
+
+## Active'den passive'e
+
+| Active | Passive |
+|---|---|
+| Someone **stole** my car. | My car **was stolen**. (Arabam çalındı.) |
+| They **speak** English here. | English **is spoken** here. (Burada İngilizce konuşulur.) |
+| Shakespeare **wrote** Hamlet. | Hamlet **was written by** Shakespeare. |
+
+Active cümlenin nesnesi, passive cümlenin öznesi olur.
+
+## Zamanlara göre passive
+
+| Zaman | Yapı | Örnek |
+|---|---|---|
+| Present simple | am / is / are + V3 | Cars **are made** in this factory. |
+| Present continuous | am / is / are **being** + V3 | The road **is being repaired**. |
+| Past simple | was / were + V3 | The bridge **was built** in 1973. |
+| Past continuous | was / were **being** + V3 | The room **was being cleaned**. |
+| Present perfect | have / has **been** + V3 | Your order **has been shipped**. |
+| Future (will) | will **be** + V3 | The results **will be announced** tomorrow. |
+| Modal | modal + **be** + V3 | It **must be done** today. / It **can be used**. |
+
+## Ne zaman passive kullanılır?
+
+- İşi yapan **bilinmiyorsa**: *My bike **was stolen**.*
+- İşi yapan **önemli değilse ya da açıksa**: *The post **is delivered** at 10.*
+- **Resmî ve bilimsel dilde**: *The data **was collected** in 2025.*
+- Sorumluluğu **yumuşatmak** için: *Mistakes **were made**.* (Hatalar yapıldı.)
+
+## by ne zaman kullanılır?
+
+Sadece işi yapanı söylemek önemliyse: *The Mona Lisa was painted **by** Leonardo da Vinci.* Gereksizse eklenmez: ~~English is spoken here by people~~.
+
+## Doğum: be born
+
+*doğmak* İngilizcede passive'dir: **I was born** in 1995. ~~I born~~ / ~~I am born in 1995~~ yanlış.
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~The car was steal~~ → **was stolen**. V3 şart.
+- ~~I born in İzmir~~ → **I was born in İzmir**.
+- ~~It was happened~~ → **It happened**. *happen* passive olmaz.
+- ~~The house is building~~ → **The house is being built**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. The meeting **was cancelled**. (Toplantı iptal edildi.)
+2. The email **was sent** yesterday. (E-posta dün gönderildi.)
+3. Breakfast **is served** from 7 to 10. (Kahvaltı 7-10 arası verilir.)
+4. Your package **has been delivered**. (Paketiniz teslim edildi.)
+5. The office **is being painted**. (Ofis boyanıyor.)
+6. The winner **will be announced** soon. (Kazanan yakında açıklanacak.)
+7. This must **be done** today. (Bu bugün yapılmalı.)
+8. I **was born** in Trabzon. (Trabzon'da doğdum.)
+
+## İş İngilizcesinde
+
+- Your application **has been received**. (Başvurunuz alındı.)
+- The invoice **will be sent** by email. (Fatura e-postayla gönderilecek.)
+- All prices **are given** in euros. (Tüm fiyatlar euro olarak verilmiştir.)
+Q: This house ______ built in 1950. | was
+Q: English is ______ all over the world. (speak) | spoken
+Q: Your order has been ______. (ship) | shipped
+Q: The road is ______ repaired at the moment. | being
+Q: I ______ born in 1990. | was
+Q: Hamlet was written ______ Shakespeare. | by
+L: have-something-done | Have / get something done
+L: irregular-verbs | Düzensiz fiiller (V3)
+
+@@ 33|have-something-done|Have / get something done|Have something done: ettirgen yapı (causative) konu anlatımı|Have something done ne demek? Saçımı kestirdim, arabamı yıkattım gibi ettirgen cümleler, get something done, have someone do something, hatalar ve alıştırma.
+Türkçede bir işi başkasına yaptırdığımızı **-tır / -dır** ekiyle söyleriz: *Saçımı kes**tir**dim*. İngilizcede bunun karşılığı **have / get something done** yapısıdır.
+
+> **Kısaca:** **have + nesne + V3**: *I had my hair cut.* (Saçımı kestirdim.) Günlük konuşmada **get** de kullanılır: *I got my car washed.*
+
+## Yapısı
+
+| Zaman | Örnek |
+|---|---|
+| Present simple | I **have** my car **serviced** every year. (Her yıl arabama bakım yaptırırım.) |
+| Present continuous | We're **having** the kitchen **painted**. (Mutfağı boyatıyoruz.) |
+| Past simple | She **had** her nails **done**. (Tırnaklarını yaptırdı.) |
+| Present perfect | I've just **had** my eyes **tested**. (Az önce gözlerimi kontrol ettirdim.) |
+| Future | I'm going to **have** my hair **cut**. (Saçımı kestireceğim.) |
+| Modal | You should **get** that tooth **checked**. (O dişe baktırmalısın.) |
+
+> **Dikkat:** Sıra önemli: **have + nesne + V3**. *I had cut my hair* = Saçımı kendim kesmiştim (past perfect). *I had my hair cut* = Saçımı kestirdim.
+
+## Kötü bir olay için
+
+Başımıza gelen istenmeyen olaylarda da aynı yapı kullanılır:
+
+- I **had** my phone **stolen**. (Telefonum çalındı.)
+- He **had** his car **damaged**. (Arabası hasar gördü.)
+
+## have someone do / get someone to do
+
+Kişiyi söylemek istersek:
+
+- I'll **have** the technician **check** it. (Teknisyene kontrol ettireceğim.)
+- I **got** my brother **to help** me. (Kardeşimi bana yardım etmeye ikna ettim.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I cut my hair~~ (kuaförde kestirdiysen) → **I had / got my hair cut**.
+- ~~I had cut my hair at the hairdresser's~~ → **I had my hair cut**.
+- ~~I washed my car at the car wash~~ → **I had my car washed**.
+- ~~I got my brother help me~~ → **I got my brother to help me**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I **had my hair cut**. (Saçımı kestirdim.)
+2. I **had my car washed**. (Arabamı yıkattım.)
+3. I **had my eyes tested**. (Gözlerimi kontrol ettirdim.)
+4. We **had the house cleaned**. (Evi temizlettik.)
+5. She **got her dress made**. (Elbisesini diktirdi.)
+6. I need to **get my phone repaired**. (Telefonumu tamir ettirmem lazım.)
+7. Where do you **get your clothes ironed**? (Kıyafetlerini nerede ütületiyorsun?)
+8. I **had my wallet stolen**. (Cüzdanım çalındı.)
+
+## İş İngilizcesinde
+
+- We'll **have the documents translated**. (Belgeleri tercüme ettireceğiz.)
+- Can you **get this printed** by noon? (Bunu öğlene kadar bastırabilir misin?)
+- We **had the contract reviewed** by a lawyer. (Sözleşmeyi bir avukata incelettik.)
+Q: I had my hair ______ yesterday. (cut) | cut
+Q: We're having our house ______. (paint) | painted
+Q: You should get your eyes ______. (test) | tested
+Q: I ______ my car repaired last week. | had
+Q: I got my sister ______ help me. | to
+L: passive-voice | Edilgen çatı: passive voice
+L: get | get ne demek?
+L: have | have ne demek?
+
+@@ 34|imperative-subjunctive-mood|Bildirme, emir ve dilek kipleri|Bildirme, emir ve dilek kipleri: indicative, imperative ve subjunctive mood|İngilizcede kipler nedir? Indicative (bildirme), imperative (emir) ve subjunctive (dilek) mood kullanımı, emir cümleleri, let's, if I were, suggest that ve alıştırma.
+**Mood** (kip), konuşanın cümleye bakışını gösterir: bir gerçeği mi bildiriyor, emir mi veriyor, yoksa bir dilek ya da hayal mi anlatıyor? İngilizcede üç kip vardır.
+
+> **Kısaca:** **Indicative** gerçekleri ve soruları bildirir (*I live in Ankara*). **Imperative** emir ve rica verir (*Sit down, please*). **Subjunctive** dilek, hayal ve öneri bildirir (*If I were you... / I suggest that he be...*).
+
+## 1. Indicative: bildirme kipi
+
+Günlük cümlelerin çoğu bu kiptedir: gerçekler, görüşler, sorular.
+
+- She **works** in a bank. (Bankada çalışıyor.)
+- **Did** you **see** the news? (Haberleri gördün mü?)
+
+## 2. Imperative: emir kipi
+
+Fiilin yalın haliyle kurulur; özne (you) söylenmez.
+
+| Tür | Örnek |
+|---|---|
+| Olumlu emir | **Open** the door. (Kapıyı aç.) |
+| Olumsuz emir | **Don't touch** that! (Ona dokunma!) |
+| Kibar rica | **Please sit** down. / **Have** a seat. |
+| Talimat | **Turn** left, then **go** straight. |
+| Öneri (biz) | **Let's go**! / **Let's not** argue. |
+| Vurgu | **Do** come in! (Buyrun, mutlaka girin!) |
+
+> **Not:** Emir kipi Türkçeye göre sert görünebilir. Kibarlık için **please**, **could you...?** ya da **would you mind...?** eklenir.
+
+## 3. Subjunctive: dilek kipi
+
+Gerçek olmayan durumlar, dilekler ve resmî öneriler için kullanılır.
+
+**a) Hayal ve dilek (were):** Tüm öznelerde **were** kullanılır.
+
+- **If I were** you, I'd accept the offer. (Yerinde olsam teklifi kabul ederdim.)
+- I wish she **were** here. (Keşke burada olsaydı.)
+
+**b) Öneri ve talep (that + yalın fiil):** suggest, recommend, insist, demand, it's important gibi ifadelerden sonra fiil yalın kalır, **-s almaz**.
+
+- I suggest that he **take** a break. (Ara vermesini öneririm.) ~~takes~~
+- It's essential that everyone **be** on time. (Herkesin zamanında olması şart.)
+
+**c) Kalıplaşmış ifadeler:** **God bless you**, **Long live the king**, **So be it**, **Be that as it may**.
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~You don't touch!~~ → **Don't touch!**
+- ~~If I was you~~ → **If I were you** (resmî ve sınavda doğru olan).
+- ~~Let's to go~~ → **Let's go**.
+- ~~Don't to worry~~ → **Don't worry**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. **Come** in. (Gir.)
+2. **Don't worry**. (Merak etme.)
+3. **Take** care. (Kendine iyi bak.)
+4. **Let's** start. (Başlayalım.)
+5. **Let's not** waste time. (Zaman kaybetmeyelim.)
+6. **Please call** me back. (Lütfen beni geri arayın.)
+7. **If I were** you, I'd wait. (Yerinde olsam beklerdim.)
+8. I suggest that she **apply** now. (Şimdi başvurmasını öneririm.)
+
+## İş İngilizcesinde
+
+- **Please find** attached the report. (Raporu ekte bulabilirsiniz.)
+- **Don't hesitate** to contact us. (Bizimle iletişime geçmekten çekinmeyin.)
+- We recommend that the client **sign** the contract today. (Müşterinin sözleşmeyi bugün imzalamasını öneririz.)
+Q: ______ talk during the exam! (olumsuz emir) | Don't
+Q: ______ go to the cinema tonight. (öneri, biz) | Let's
+Q: If I ______ you, I would apologise. | were
+Q: I suggest that he ______ a doctor. (see) | see
+Q: Please ______ down. (sit) | sit
+L: if-i-were-you | If I were you kalıbı
+L: lets-not | Let's not
+L: please | Please kalıbı

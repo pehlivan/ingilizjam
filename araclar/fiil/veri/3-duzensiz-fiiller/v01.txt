@@ -1,0 +1,246 @@
+@abide|abide|katlanmak, dayanmak; (by) uymak|əˈbaɪd|ıbayd|abide – abode / abided – abode / abided (düzensiz; bugün çoğunlukla abided)|abiding (kalıcı, sürekli) · law-abiding (yasalara saygılı)
+D: Günlük konuşmada en çok iki kalıpla geçer: olumsuz cümlelerde **can't abide** (hiç çekememek, tahammül edememek) ve **abide by** (kurala, karara uymak). Resmî bir fiildir; sözleşmelerde ve kurallarda sık görülür.
+A: (olumsuz) katlanmak, tahammül etmek | I can't abide rude people. | Kaba insanlara tahammül edemem.
+A: (abide by) uymak, bağlı kalmak | All members must abide by the rules. | Tüm üyeler kurallara uymalı.
+C: abide by **the rules** | kurallara uymak | Players must abide by the rules. | Oyuncular kurallara uymalı.
+C: abide by **the law** | yasaya uymak | Companies have to abide by the law. | Şirketler yasaya uymak zorunda.
+C: abide by **a decision** | bir karara uymak | We will abide by the court's decision. | Mahkemenin kararına uyacağız.
+C: abide by **an agreement** | bir anlaşmaya bağlı kalmak | Both sides agreed to abide by the agreement. | İki taraf da anlaşmaya bağlı kalmayı kabul etti.
+C: abide by **the terms** | şartlara uymak | You must abide by the terms of the contract. | Sözleşmenin şartlarına uymalısın.
+C: can't abide **noise** | gürültüye tahammül edememek | She can't abide noise when she's working. | Çalışırken gürültüye tahammül edemez.
+C: can't abide **liars** | yalancılara katlanamamak | I can't abide liars. | Yalancılara katlanamam.
+C: can't abide **waiting** | beklemeye dayanamamak | He can't abide waiting in queues. | Kuyrukta beklemeye dayanamaz.
+M: "Uymak" anlamında **by** unutulmaz: ~~abide the rules~~ değil, **abide by the rules**.
+M: "Katlanmak" anlamı neredeyse sadece olumsuz cümlelerde kullanılır: **I can't abide it** doğal, ~~I abide it~~ doğal değil.
+B: I can't abide people who talk during films. | Film sırasında konuşan insanlara tahammül edemem.
+B: All suppliers must abide by our code of conduct. | Tüm tedarikçiler davranış kurallarımıza uymak zorunda.
+Q: Everyone has to abide ______ the law. | by
+Q: I can't ______ people who are always late. | abide
+Q: The company abided by the ______ of the contract. (şartlar) | terms
+
+@alight|alight|(araçtan) inmek; konmak|əˈlaɪt|ılayt|alight – alit / alighted – alit / alighted (düzensiz; bugün çoğunlukla alighted)|alight (sıfat: yanan, tutuşmuş)
+D: Resmî ve biraz edebi bir fiildir; günlük dilde yerine **get off** kullanılır. Toplu taşıma anonslarında (*Please alight here*) ve kuşların bir yere konmasını anlatırken karşınıza çıkar. Ayrıca **alight** sıfat olarak "yanan, alevler içinde" demektir: *The house was alight.*
+A: (araçtan) inmek | Passengers should alight at the next stop. | Yolcular bir sonraki durakta inmeli.
+A: (kuş, böcek) konmak | A bird alighted on the branch. | Bir kuş dala kondu.
+C: alight **from the train** | trenden inmek | Please wait until passengers alight from the train. | Lütfen yolcular trenden inene kadar bekleyin.
+C: alight **from the bus** | otobüsten inmek | She alighted from the bus outside the hotel. | Otelin önünde otobüsten indi.
+C: alight **at the next stop** | sonraki durakta inmek | Alight at the next stop for the museum. | Müze için bir sonraki durakta inin.
+C: alight **at the station** | istasyonda inmek | We alighted at Central Station. | Merkez İstasyonu'nda indik.
+C: alight **on a branch** | dala konmak | The bird alighted on a branch. | Kuş bir dala kondu.
+C: alight **on the water** | suya konmak | A duck alighted on the water. | Bir ördek suya kondu.
+C: alight **safely** | güvenle inmek | Make sure all passengers alight safely. | Tüm yolcuların güvenle indiğinden emin olun.
+C: **set** something alight | bir şeyi tutuşturmak | The candle set the curtains alight. | Mum perdeleri tutuşturdu.
+M: Günlük konuşmada ~~I alighted from the bus~~ kulağa çok resmî gelir; **I got off the bus** deyin.
+M: "Arabadan inmek" için **get out of the car** kullanılır; **alight** daha çok otobüs ve tren için resmî anonslarda geçer.
+B: Passengers for the airport should alight at Terminal 2. | Havalimanı yolcuları 2. Terminal'de inmeli.
+B: A butterfly alighted on her hand. | Eline bir kelebek kondu.
+Q: Please ______ from the train on the left side. | alight
+Q: The bird ______ on the roof. (geçmiş) | alighted
+Q: A cigarette set the sofa ______. | alight
+
+@arise|arise|ortaya çıkmak, doğmak|əˈraɪz|ırayz|arise – arose – arisen (düzensiz)|-
+D: Bir sorunun, fırsatın, durumun ya da sorunun "ortaya çıkması, baş göstermesi" için kullanılır. **rise** ile karıştırılmamalı: **rise** yükselmek, **arise** ise (bir durum) doğmaktır. Biraz resmîdir; günlük dilde **come up** de denir.
+A: (sorun, durum) ortaya çıkmak | A problem has arisen. | Bir sorun çıktı.
+A: (from) -den kaynaklanmak | Mistakes often arise from poor planning. | Hatalar çoğu zaman kötü planlamadan kaynaklanır.
+C: a problem **arises** | bir sorun ortaya çıkar | Call me if any problem arises. | Bir sorun çıkarsa beni ara.
+C: an opportunity **arises** | bir fırsat doğar | I'll take the job if the opportunity arises. | Fırsat doğarsa o işi alırım.
+C: a question **arises** | bir soru akla gelir | A question arises: who will pay for it? | Bir soru doğuyor: bunu kim ödeyecek?
+C: a need **arises** | bir ihtiyaç doğar | We'll hire more staff when the need arises. | İhtiyaç doğduğunda daha fazla eleman alacağız.
+C: a situation **arises** | bir durum ortaya çıkar | If this situation arises again, tell me. | Bu durum yine olursa bana söyle.
+C: difficulties **arise** | zorluklar baş gösterir | Difficulties arose during the project. | Proje sırasında zorluklar baş gösterdi.
+C: arise **from** a misunderstanding | bir yanlış anlamadan kaynaklanmak | The argument arose from a misunderstanding. | Tartışma bir yanlış anlamadan kaynaklandı.
+C: **should** the need arise | ihtiyaç olursa | Should the need arise, we can work at weekends. | İhtiyaç olursa hafta sonları da çalışabiliriz.
+M: **arise** nesne almaz: ~~We arose a problem~~ değil, **A problem arose** ya da **We raised a problem**.
+M: Çekimi düzensizdir: ~~arised~~ değil, **arose – arisen**.
+K: **arise** (ortaya çıkmak) · **rise** (yükselmek, kalkmak) · **raise** (bir şeyi kaldırmak, yükseltmek; nesne alır).
+B: Let me know if any questions arise. | Herhangi bir soru çıkarsa bana haber ver.
+B: These costs arise from the new regulations. | Bu maliyetler yeni düzenlemelerden kaynaklanıyor.
+Q: A serious problem ______ last week. (geçmiş) | arose
+Q: Many difficulties have ______ since the start. | arisen
+Q: The conflict arose ______ a misunderstanding. | from
+
+@awake|awake|uyanmak; uyandırmak|əˈweɪk|ıweyk|awake – awoke – awoken (düzensiz)|awake (sıfat: uyanık) · awaken (uyandırmak) · awakening (uyanış)
+D: Fiil olarak biraz edebidir; günlük konuşmada **wake up** daha yaygındır. En çok sıfat hâliyle kullanılır: **be awake** (uyanık olmak), **stay awake** (uyanık kalmak), **wide awake** (tamamen uyanık).
+A: uyanmak | I awoke at dawn. | Şafakta uyandım.
+A: (sıfat) uyanık | Are you awake? | Uyanık mısın?
+C: **stay** awake | uyanık kalmak | I couldn't stay awake during the film. | Film sırasında uyanık kalamadım.
+C: **lie** awake | uyuyamadan yatmak | I lay awake all night worrying. | Bütün gece endişeyle uyuyamadan yattım.
+C: **keep** someone awake | birini uyutmamak | The coffee kept me awake. | Kahve beni uyutmadı.
+C: **wide** awake | tamamen uyanık | It's midnight, but the kids are wide awake. | Gece yarısı ama çocuklar tamamen uyanık.
+C: **half** awake | yarı uykulu | I answered the phone half awake. | Telefonu yarı uykulu açtım.
+C: **fully** awake | tamamen ayılmış | I'm not fully awake until I've had coffee. | Kahvemi içmeden tam ayılmam.
+C: awake **early** | erken uyanmak | She awoke early on her first day. | İlk gününde erken uyandı.
+C: awake **from a dream** | rüyadan uyanmak | He awoke from a strange dream. | Garip bir rüyadan uyandı.
+M: Sıfat olarak **be** ile kullanılır: ~~I awake~~ (şu an uyanığım) değil, **I'm awake**.
+M: İsimden önce **awake** pek kullanılmaz: ~~an awake child~~ yerine **a child who is awake** denir.
+K: **awake** (uyanık, sıfat) · **wake up** (uyanmak, günlük dil) · **awaken** (uyandırmak, edebi; duygu uyandırmak).
+B: Are you still awake? It's 2 a.m.! | Hâlâ uyanık mısın? Saat gece 2!
+B: I need a strong coffee to stay awake in this meeting. | Bu toplantıda uyanık kalmak için sert bir kahveye ihtiyacım var.
+Q: I couldn't sleep. I lay ______ all night. | awake
+Q: She ______ early this morning. (geçmiş) | awoke
+Q: The noise kept me ______. | awake
+
+@bear|bear|katlanmak; taşımak; (çocuk) doğurmak|beə(r)|beır|bear – bore – borne (düzensiz)|bearable (katlanılabilir) · unbearable (dayanılmaz) · bearer (taşıyan, hamil)
+D: En sık "katlanmak, dayanmak" anlamında ve genellikle **can't bear** biçiminde kullanılır. Resmî dilde "taşımak, üstlenmek" (*bear the cost*), "akılda tutmak" (**bear in mind**) gibi kalıplarda da karşımıza çıkar. İsim olarak **bear** "ayı" demektir.
+A: katlanmak, dayanmak | I can't bear the heat. | Sıcağa dayanamıyorum.
+A: (yük, sorumluluk) taşımak, üstlenmek | The company will bear the cost. | Masrafı şirket üstlenecek.
+A: (çocuk) doğurmak | She bore three children. | Üç çocuk doğurdu.
+C: bear **in mind** | aklında tutmak | Bear in mind that the shop closes at 6. | Dükkânın 6'da kapandığını aklında tut.
+C: bear **the cost** | masrafı üstlenmek | Who will bear the cost of the repairs? | Tamir masrafını kim üstlenecek?
+C: bear **the responsibility** | sorumluluğu taşımak | Managers bear the responsibility for safety. | Güvenlikten yöneticiler sorumludur.
+C: bear **the pain** | acıya dayanmak | He couldn't bear the pain any longer. | Acıya daha fazla dayanamadı.
+C: bear **a resemblance** | benzerlik taşımak | She bears a strong resemblance to her mother. | Annesine çok benziyor.
+C: bear **fruit** | meyve vermek, sonuç vermek | Our hard work finally bore fruit. | Sıkı çalışmamız sonunda meyvesini verdi.
+C: bear **the weight** | ağırlığı taşımak | This shelf can't bear the weight of all those books. | Bu raf o kadar kitabın ağırlığını taşıyamaz.
+C: can't bear **to watch** | izlemeye dayanamamak | I can't bear to watch horror films. | Korku filmlerini izlemeye dayanamam.
+M: Edilgen ve perfect yapılarda **borne** yazılır: ~~The costs were born by the client~~ değil, **borne by the client**. (**born** sadece "doğmak" içindir: *I was born in 1990.*)
+M: "Katlanmak" anlamı genellikle olumsuz ya da soru cümlesinde kullanılır: **I can't bear it**.
+K: **bear** (fiil: katlanmak; isim: ayı) · **bare** (çıplak, açık) · **born** (doğmuş) · **borne** (taşınmış).
+B: I can't bear people talking loudly on the phone. | Telefonda yüksek sesle konuşan insanlara dayanamam.
+B: Please bear in mind that prices may change. | Fiyatların değişebileceğini lütfen göz önünde bulundurun.
+Q: I can't ______ this noise any more! | bear
+Q: The costs will be ______ by the buyer. | borne
+Q: Please bear ______ mind that the deadline is Friday. | in
+
+@beat|beat|yenmek; dövmek, vurmak; (kalp) atmak|biːt|biit|beat – beat – beaten (düzensiz)|beating (dayak; yenilgi; atış) · unbeaten (yenilmemiş) · heartbeat (kalp atışı)
+D: Oyunda, yarışta "yenmek" anlamında çok yaygındır (**beat** + rakip). Ayrıca vurmak, (yumurta) çırpmak ve kalbin atması için kullanılır. Dikkat: **win** bir yarışmayı ya da ödülü kazanmaktır, **beat** ise bir rakibi yenmektir.
+A: (rakibi) yenmek | We beat them 3–1. | Onları 3–1 yendik.
+A: vurmak, dövmek | The rain was beating against the window. | Yağmur cama vuruyordu.
+A: (kalp) atmak | My heart was beating fast. | Kalbim hızlı atıyordu.
+C: beat **a team** | bir takımı yenmek | They beat the best team in the league. | Ligin en iyi takımını yendiler.
+C: beat **a record** | bir rekoru kırmak | She beat the world record. | Dünya rekorunu kırdı.
+C: beat **the traffic** | trafiğe yakalanmamak | Let's leave early to beat the traffic. | Trafiğe kalmamak için erken çıkalım.
+C: beat **the competition** | rakipleri geride bırakmak | Our prices beat the competition. | Fiyatlarımız rakipleri geride bırakıyor.
+C: beat **eggs** | yumurta çırpmak | Beat the eggs with some sugar. | Yumurtaları biraz şekerle çırpın.
+C: beat **a drum** | davul çalmak | He was beating a drum. | Davul çalıyordu.
+C: heart **beats** | kalp atar | My heart beats faster when I see her. | Onu görünce kalbim daha hızlı atıyor.
+C: **hard to** beat | geçilmesi zor | This price is hard to beat. | Bu fiyatı geçmek zor.
+M: Rakip için **win** kullanılmaz: ~~We won them~~ değil, **We beat them** (ama **We won the match**).
+M: V3 hâli **beaten**'dır: ~~They have never been beat~~ yerine **They have never been beaten**.
+K: **beat** (rakibi yenmek: *beat Spain*) · **win** (maçı, ödülü kazanmak: *win the cup*).
+B: Nothing beats a hot cup of tea on a cold day. | Soğuk bir günde sıcak bir çay gibisi yoktur.
+B: We need to beat last year's sales figures. | Geçen yılın satış rakamlarını geçmemiz gerekiyor.
+Q: Our team ______ them 2–0 yesterday. | beat
+Q: They have never been ______ at home. | beaten
+Q: Leave at 6 to ______ the traffic. | beat
+
+@behold|behold|görmek, seyretmek (edebi)|bɪˈhəʊld|bihould|behold – beheld – beheld (düzensiz)|beholder (seyreden, bakan)
+D: Eski ve edebi bir fiildir; günlük dilde **see** ya da **look at** kullanılır. Bugün en çok iki ifadede yaşar: **Beauty is in the eye of the beholder** (Güzellik bakanın gözündedir) ve **Lo and behold!** (Bir de ne göreyim!).
+A: görmek, seyretmek | They beheld a beautiful valley. | Güzel bir vadi gördüler.
+A: (lo and behold) bir de ne göreyim | I opened the door and, lo and behold, there was my brother! | Kapıyı açtım, bir de ne göreyim, kardeşim orada!
+C: **lo and** behold | bir de ne göreyim | Lo and behold, the bus was on time! | Bir de ne göreyim, otobüs zamanında geldi!
+C: behold **the view** | manzarayı seyretmek | From the top, they beheld the view. | Tepeden manzarayı seyrettiler.
+C: behold **the beauty** | güzelliği seyretmek | Stop and behold the beauty of nature. | Durun ve doğanın güzelliğini seyredin.
+C: **a sight to** behold | görülmeye değer bir manzara | The sunset was a sight to behold. | Gün batımı görülmeye değer bir manzaraydı.
+C: **a joy to** behold | görmesi zevk veren | The garden is a joy to behold. | Bahçeyi görmek insana zevk veriyor.
+C: **the eye of the** beholder | bakanın gözü | Beauty is in the eye of the beholder. | Güzellik bakanın gözündedir.
+C: behold **a miracle** | bir mucizeye tanık olmak | They felt they had beheld a miracle. | Bir mucizeye tanık olduklarını hissettiler.
+C: **wonder to** behold | görülmesi gereken bir harika | The new bridge is a wonder to behold. | Yeni köprü görülmesi gereken bir harika.
+M: Günlük konuşmada ~~I beheld my friend at the café~~ demeyin; **I saw my friend** deyin. **behold** edebi ve esprili bağlamlarda kullanılır.
+M: Çekimi düzensizdir: ~~beholded~~ değil, **beheld**.
+B: Lo and behold, my lost keys were in my pocket the whole time! | Bir de ne göreyim, kayıp anahtarlarım bütün zaman cebimdeymiş!
+B: The new office design is a sight to behold. | Yeni ofis tasarımı görülmeye değer.
+Q: The fireworks were a sight to ______. | behold
+Q: Beauty is in the eye of the ______. | beholder
+Q: Lo and ______, it started to rain again! | behold
+
+@bend|bend|eğilmek; bükmek|bend|bend|bend – bent – bent (düzensiz)|bend (isim: viraj, kıvrım) · bent (eğri, bükük) · flexible (esnek)
+D: Bir şeyi bükmek ya da vücudu eğmek için kullanılır. Yoldaki "viraj" da **bend**'dir. Mecazi olarak **bend the rules** (kuralları esnetmek) çok yaygın bir ifadedir.
+A: eğilmek | Bend your knees when you lift something. | Bir şey kaldırırken dizlerini kır.
+A: bükmek | He bent the metal bar. | Metal çubuğu büktü.
+C: bend **down** | eğilmek | She bent down to pick up the pen. | Kalemi almak için eğildi.
+C: bend **over** | öne eğilmek | He bent over the table. | Masanın üzerine eğildi.
+C: bend **your knees** | dizlerini kırmak | Bend your knees, not your back. | Belini değil dizlerini kır.
+C: bend **the rules** | kuralları esnetmek | Can you bend the rules for me just this once? | Sadece bu seferlik benim için kuralları esnetebilir misin?
+C: bend **the truth** | gerçeği çarpıtmak | Politicians sometimes bend the truth. | Politikacılar bazen gerçeği çarpıtır.
+C: bend **a wire** | tel bükmek | Bend the wire into a circle. | Teli daire şeklinde bük.
+C: bend **forward** | öne doğru eğilmek | Bend forward and touch your toes. | Öne doğru eğil ve ayak parmaklarına dokun.
+C: bend **over backwards** | elinden geleni yapmak | They bent over backwards to help us. | Bize yardım etmek için ellerinden geleni yaptılar.
+M: Geçmiş hâli düzensizdir: ~~bended~~ değil, **bent**.
+M: "Yerdeki bir şeyi almak için eğilmek" **bend down**'dır; ~~bend up~~ denmez.
+B: Slow down, there's a sharp bend ahead. | Yavaşla, ileride keskin bir viraj var.
+B: We can bend the rules a little for our best clients. | En iyi müşterilerimiz için kuralları biraz esnetebiliriz.
+Q: She ______ down to tie her shoes. (geçmiş) | bent
+Q: Don't bend the ______; follow them! | rules
+Q: Bend your ______ when you lift heavy boxes. | knees
+
+@bet|bet|bahse girmek, iddiaya girmek|bet|bet|bet – bet – bet (düzensiz)|bet (isim: bahis) · betting (bahis oynama)
+D: Para ya da bir şey karşılığında "bahse girmek" demektir. Günlük konuşmada **I bet** ve **You bet!** ifadeleri çok yaygındır: **I bet** "eminim, kesin", **You bet!** ise "Elbette! Hem de nasıl!" anlamına gelir.
+A: bahse girmek | I bet $10 on the match. | Maça 10 dolar yatırdım.
+A: (I bet) eminim, kesin | I bet you're tired. | Eminim yorgunsundur.
+C: bet **money** | para yatırmak | He bet all his money on one horse. | Bütün parasını bir ata yatırdı.
+C: bet **on a horse** | bir ata oynamak | She bet on the black horse. | Siyah ata oynadı.
+C: bet **on a team** | bir takıma oynamak | I always bet on my team. | Hep kendi takımıma oynarım.
+C: **I** bet | eminim | I bet it will rain tomorrow. | Eminim yarın yağmur yağacak.
+C: **you** bet | elbette, hem de nasıl | "Are you coming?" "You bet!" | "Geliyor musun?" "Elbette!"
+C: **place a** bet | bahis oynamak | He placed a bet on the final. | Finale bahis oynadı.
+C: **safe** bet | garanti seçenek | Pizza is a safe bet for kids. | Çocuklar için pizza garanti seçenektir.
+C: **I wouldn't** bet on it | hiç sanmam | "Will he be on time?" "I wouldn't bet on it." | "Zamanında gelir mi?" "Hiç sanmam."
+M: Geçmiş hâli de **bet**'tir: ~~betted~~ yerine **bet** kullanın.
+M: Bir şeye bahse girmek için **on** kullanılır: ~~bet for a team~~ değil, **bet on a team**.
+B: I bet you can't guess my age. | Bahse girerim yaşımı tahmin edemezsin.
+B: Investing in training is always a safe bet. | Eğitime yatırım yapmak her zaman garanti bir seçimdir.
+Q: I ______ you $5 that he'll be late. | bet
+Q: He bet all his money ______ the red horse. | on
+Q: "Do you want some cake?" "You ______!" | bet
+
+@bid|bid|teklif vermek (fiyat); (veda) etmek|bɪd|bid|bid – bid – bid (teklif) · bid – bade – bidden (edebi: dilemek, emretmek) (düzensiz)|bid (isim: teklif; girişim) · bidder (teklif veren) · bidding (teklif verme)
+D: En yaygın anlamı açık artırmada ya da ihalede "fiyat teklif etmek"tir; bu anlamda çekimi **bid – bid – bid** şeklindedir. Edebi dilde **bid farewell** (veda etmek) ve **bid good night** gibi kalıplarda geçer; burada eski biçim **bade – bidden** görülebilir.
+A: (fiyat) teklif vermek | She bid $500 for the painting. | Tablo için 500 dolar teklif verdi.
+A: (edebi) dilemek, söylemek | He bade us good night. | Bize iyi geceler diledi.
+C: bid **for a contract** | bir ihaleye teklif vermek | Three companies are bidding for the contract. | Üç şirket ihaleye teklif veriyor.
+C: bid **on an item** | bir ürüne teklif vermek | I bid on a camera online. | İnternette bir fotoğraf makinesine teklif verdim.
+C: bid **at an auction** | açık artırmada teklif vermek | Have you ever bid at an auction? | Hiç açık artırmada teklif verdin mi?
+C: bid **farewell** | veda etmek | We bid farewell to our old office. | Eski ofisimize veda ettik.
+C: **make a** bid | teklif vermek | They made a bid for the company. | Şirket için teklif verdiler.
+C: **winning** bid | kazanan teklif | The winning bid was €2 million. | Kazanan teklif 2 milyon avroydu.
+C: **highest** bid | en yüksek teklif | We accepted the highest bid. | En yüksek teklifi kabul ettik.
+C: **in a** bid **to** | -mek amacıyla | They cut prices in a bid to attract customers. | Müşteri çekmek amacıyla fiyatları düşürdüler.
+M: Teklif anlamında geçmiş hâli **bid**'dir: ~~She bade $100 for the lamp~~ değil, **She bid $100**.
+M: İhaleye teklif vermek **bid for**'dur: ~~bid to the contract~~ denmez.
+B: Several firms are bidding for the new airport project. | Yeni havalimanı projesi için birkaç firma teklif veriyor.
+B: The company cut costs in a bid to stay competitive. | Şirket rekabetçi kalmak amacıyla maliyetleri kıstı.
+Q: He ______ $200 for the guitar yesterday. | bid
+Q: Four companies are bidding ______ the contract. | for
+Q: They lowered prices in a ______ to win customers. | bid
+
+@bind|bind|bağlamak; (yükümlülük) bağlamak|baɪnd|baynd|bind – bound – bound (düzensiz)|binding (bağlayıcı; cilt) · bound (bağlı; -mek zorunda) · binder (klasör)
+D: Bir şeyi iple bağlamak ya da kitabı ciltlemek anlamına gelir. İş İngilizcesinde en çok sıfat hâlleri kullanılır: **binding** (bağlayıcı: *a binding contract*) ve **be bound to** (kesin -ecek; -mek zorunda). PDF'deki "bind" geçmiş biçimi bir hatadır; doğrusu **bound**'dur.
+A: bağlamak | They bound his hands with rope. | Ellerini iple bağladılar.
+A: (yasal olarak) bağlamak, yükümlü kılmak | The contract binds both parties. | Sözleşme iki tarafı da bağlar.
+C: bind **together** | birbirine bağlamak | Shared values bind the team together. | Ortak değerler ekibi birbirine bağlar.
+C: bind **a book** | kitap ciltlemek | The old book was bound in leather. | Eski kitap deri ile ciltlenmişti.
+C: bind **the wound** | yarayı sarmak | She bound the wound with a bandage. | Yarayı bandajla sardı.
+C: bind **someone's hands** | birinin ellerini bağlamak | The thieves bound his hands. | Hırsızlar ellerini bağladı.
+C: **legally** binding | yasal olarak bağlayıcı | This agreement is legally binding. | Bu anlaşma yasal olarak bağlayıcıdır.
+C: **binding** contract | bağlayıcı sözleşme | Once signed, it's a binding contract. | İmzalandığında bağlayıcı bir sözleşmedir.
+C: be **bound by** | -e bağlı olmak | We are bound by the agreement. | Anlaşmaya bağlıyız.
+C: be **bound to** | kesin -ecek | It's bound to rain this weekend. | Bu hafta sonu kesin yağmur yağacak.
+M: Geçmiş hâli **bound**'dur: ~~binded~~ değil, **bound**.
+M: **be bound to** "kesin olacak" anlamındadır: *He's bound to be late* (Kesin geç kalacak); "bağlı olmak" sanmayın.
+B: She's very talented; she's bound to succeed. | Çok yetenekli; kesin başarılı olacak.
+B: The offer isn't binding until we sign the contract. | Sözleşmeyi imzalayana kadar teklif bağlayıcı değil.
+Q: They ______ the boxes together with tape. (geçmiş) | bound
+Q: This contract is legally ______. | binding
+Q: Look at those clouds. It's ______ to rain. | bound
+
+@bite|bite|ısırmak; (böcek) sokmak|baɪt|bayt|bite – bit – bitten (düzensiz)|bite (isim: ısırık; lokma) · biting (keskin, ısıran)
+D: Dişle ısırmak, böceklerin sokması ve balığın oltaya vurması için kullanılır. İsim olarak "bir lokma" demektir: **have a bite** (bir şeyler atıştırmak). **bite your nails** (tırnak yemek) ve **bite your tongue** (dilini tutmak) yaygın ifadelerdir.
+A: ısırmak | The dog bit the postman. | Köpek postacıyı ısırdı.
+A: (böcek) sokmak | I was bitten by mosquitoes. | Sivrisinekler beni soktu.
+C: bite **your nails** | tırnak yemek | Stop biting your nails! | Tırnaklarını yemeyi bırak!
+C: bite **your lip** | dudağını ısırmak | She bit her lip nervously. | Gergin bir şekilde dudağını ısırdı.
+C: bite **your tongue** | dilini tutmak | I wanted to argue, but I bit my tongue. | Tartışmak istedim ama dilimi tuttum.
+C: **have a** bite | bir lokma almak, atıştırmak | Let's have a bite to eat. | Bir şeyler atıştıralım.
+C: **mosquito** bite | sivrisinek ısırığı | I have a mosquito bite on my arm. | Kolumda sivrisinek ısırığı var.
+C: bite **into** an apple | elmayı ısırmak | He bit into a crunchy apple. | Gevrek bir elmayı ısırdı.
+C: bite **off more than you can chew** | boyundan büyük işe kalkışmak | I bit off more than I could chew with this project. | Bu projeyle boyumdan büyük işe kalkıştım.
+C: **the cold** bites | soğuk ısırır | The cold wind bit into my face. | Soğuk rüzgâr yüzümü ısırdı.
+M: V3 hâli **bitten**'dır: ~~I was bit by a dog~~ yerine **I was bitten by a dog** deyin.
+M: Arı için **sting** daha doğrudur: **A bee stung me**; sivrisinek, köpek ve yılan için **bite** kullanılır.
+K: **bite** (ısırmak: köpek, sivrisinek, yılan) · **sting** (sokmak: arı, akrep).
+B: Don't worry, my dog doesn't bite. | Merak etme, köpeğim ısırmaz.
+B: Shall we grab a quick bite before the meeting? | Toplantıdan önce hızlıca bir şeyler atıştıralım mı?
+Q: The dog ______ my hand yesterday. | bit
+Q: I've been ______ by mosquitoes all night. | bitten
+Q: She was nervous and kept biting her ______. | nails

@@ -1,0 +1,270 @@
+@stop-and-smell-the-roses|stop and smell the roses|yavaşlayıp hayatın güzelliklerinin tadını çıkarmak|stop ınd smel dı rouzız|durup gülleri koklamak|hayatın tadını çıkarmak, anı yaşamak, biraz soluklanmak|günlük konuşma; öğüt verirken
+D: Hayatın koşturmacası içinde durup küçük güzelliklerin farkına varmak ve keyfini çıkarmaktır. Genelde çok çalışan ya da hep acele eden birine öğüt olarak söylenir.
+K: stop and smell the roses | You need to stop and smell the roses. | Biraz durup hayatın tadını çıkarmalısın.
+K: take time to smell the roses | Take time to smell the roses. | Hayatın güzelliklerine vakit ayır.
+S: You work too much. **Stop and smell the roses**. | Çok çalışıyorsun. Biraz hayatın tadını çıkar.
+S: On holiday, I finally had time to **stop and smell the roses**. | Tatilde nihayet anı yaşamaya vaktim oldu.
+S: Life is short; **stop and smell the roses**. | Hayat kısa; tadını çıkar.
+S: My grandmother taught me to **stop and smell the roses**. | Büyükannem bana hayatın küçük güzelliklerinin farkına varmayı öğretti.
+S: We never **stop and smell the roses** anymore. | Artık hiç durup soluklanmıyoruz.
+S: After retirement, he learned to **stop and smell the roses**. | Emekli olduktan sonra anı yaşamayı öğrendi.
+S: Don't rush through your trip. **Stop and smell the roses**. | Geziyi koşturarak geçirme. Tadını çıkar.
+S: Sometimes you need to **take time to smell the roses**. | Bazen hayatın güzelliklerine vakit ayırman gerekir.
+M: **the roses** çoğuldur.
+M: Gerçek anlamda gül koklamaktan bahsetmez.
+R: - | take it easy | rahat olmak, kendini yormamak | Take it easy this weekend.
+R: the-best-things-in-life-are-free | the best things in life are free | hayattaki en güzel şeyler bedavadır | The best things in life are free.
+B: Even busy executives need to stop and smell the roses. | Yoğun yöneticilerin bile durup soluklanması gerekir.
+B: Our wellbeing programme encourages staff to stop and smell the roses. | İyi yaşam programımız çalışanları biraz soluklanmaya teşvik ediyor.
+Q: Stop and smell the ______. | roses
+Q: Stop and ______ the roses. | smell
+Q: ______ and smell the roses. | Stop
+
+@for-crying-out-loud|for crying out loud|bıkkınlık, şaşkınlık ya da öfke ünlemi|for kraying aut laud|yüksek sesle ağlamak için|Allah aşkına, pes doğrusu, yok artık|günlük konuşma; samimi
+D: Sabrınızın tükendiğini, şaşırdığınızı ya da kızdığınızı gösteren bir ünlemdir. Türkçedeki "Allah aşkına!", "Yok artık!" gibi ifadelere karşılık gelir.
+O: Eskiden daha kaba sayılan "for Christ's sake" ifadesinin yerine kullanılan yumuşatılmış bir ünlem olarak 1920'lerde Amerika'da yaygınlaştı.
+K: For crying out loud! | For crying out loud, be quiet! | Allah aşkına, sessiz ol!
+K: Oh, for crying out loud. | Oh, for crying out loud, not again! | Yok artık, yine mi!
+S: **For crying out loud**, turn the music down! | Allah aşkına, müziğin sesini kıs!
+S: Oh, **for crying out loud**! I've lost my keys again. | Pes doğrusu! Anahtarlarımı yine kaybettim.
+S: **For crying out loud**, it's just a game. | Allah aşkına, sadece bir oyun.
+S: It's 2 a.m., **for crying out loud**! | Saat gecenin ikisi, Allah aşkına!
+S: **For crying out loud**, will you listen to me? | Allah aşkına, beni dinler misin?
+S: Oh, **for crying out loud**, the printer is broken again. | Yok artık, yazıcı yine bozuldu.
+S: Just say sorry, **for crying out loud**. | Bir özür dile, Allah aşkına.
+S: **For crying out loud**, who left the door open? | Kapıyı kim açık bıraktı, Allah aşkına?
+M: Gerçek anlamda ağlamakla ilgisi yoktur.
+M: Samimidir; resmî ortamda kullanılmaz.
+R: - | for goodness' sake | Allah aşkına | For goodness' sake, hurry up!
+R: you-can-say-that-again | you can say that again | aynen öyle | You can say that again!
+B: For crying out loud, we've discussed this three times already. | Allah aşkına, bunu üç kez konuştuk zaten.
+B: The system is down again, for crying out loud! | Sistem yine çöktü, pes doğrusu!
+Q: For crying out ______! | loud
+Q: For ______ out loud! | crying
+Q: For crying ______ loud! | out
+
+@love-at-first-sight|love at first sight|ilk görüşte aşk|lav et först sayt|ilk görüşte aşk|ilk görüşte aşk, yıldırım aşkı|günlük konuşma
+D: Birini ilk gördüğünüz anda ona âşık olmaktır. Esprili şekilde bir eşya, yer ya da yemek için de kullanılır.
+K: love at first sight | It was love at first sight. | İlk görüşte aşktı.
+K: Do you believe in love at first sight? | Do you believe in love at first sight? | İlk görüşte aşka inanır mısın?
+S: When I met my wife, it was **love at first sight**. | Eşimle tanıştığımda ilk görüşte aşktı.
+S: Do you believe in **love at first sight**? | İlk görüşte aşka inanır mısın?
+S: It was **love at first sight** when I saw this house. | Bu evi gördüğümde ilk görüşte aşktı.
+S: For my parents, it was **love at first sight**. | Annemle babam için ilk görüşte aşktı.
+S: I don't believe in **love at first sight**. | İlk görüşte aşka inanmam.
+S: Istanbul and me? **Love at first sight**. | İstanbul'la ben mi? İlk görüşte aşk.
+S: The film is about **love at first sight**. | Film ilk görüşte aşkı anlatıyor.
+S: It wasn't **love at first sight**, but we became best friends. | İlk görüşte aşk değildi ama en iyi arkadaş olduk.
+M: **at first sight** kalıbıdır: ~~in first sight~~ ya da ~~on first sight~~ denmez.
+M: **sight** (görüş) ile **site** (yer) karıştırılmamalı.
+R: tie-the-knot | tie the knot | evlenmek | They tied the knot.
+R: - | head over heels | sırılsıklam âşık | She's head over heels in love.
+B: Our customers say it's love at first sight with the new design. | Müşterilerimiz yeni tasarıma ilk görüşte âşık olduklarını söylüyor.
+B: When I saw the product prototype, it was love at first sight. | Ürün prototipini gördüğümde ilk görüşte aşktı.
+Q: It was love at first ______. | sight
+Q: Love ______ first sight. | at
+Q: Love at ______ sight. | first
+
+@as-the-crow-flies|as the crow flies|kuş uçuşu, düz bir çizgide ölçüldüğünde|ez dı krou flayz|karganın uçtuğu gibi|kuş uçuşu|günlük konuşma; mesafe anlatırken
+D: İki yer arasındaki mesafenin, yollar ve virajlar hesaba katılmadan dümdüz ölçüldüğünde ne kadar olduğunu söyler. Türkçedeki "kuş uçuşu" ile birebir aynıdır.
+O: Kargaların bir yerden bir yere dümdüz uçtuğuna inanılırdı.
+K: + mesafe + as the crow flies | It's 10 km as the crow flies. | Kuş uçuşu 10 kilometre.
+K: as the crow flies, ... | As the crow flies, it's not far. | Kuş uçuşu uzak değil.
+S: The village is 5 km away **as the crow flies**. | Köy kuş uçuşu 5 kilometre uzakta.
+S: **As the crow flies**, it's close, but the road is long. | Kuş uçuşu yakın ama yol uzun.
+S: Our house is only 200 metres from the sea **as the crow flies**. | Evimiz denize kuş uçuşu sadece 200 metre.
+S: How far is it **as the crow flies**? | Kuş uçuşu ne kadar uzak?
+S: The two cities are 300 km apart **as the crow flies**. | İki şehir arası kuş uçuşu 300 kilometre.
+S: **As the crow flies**, the airport is nearby. | Kuş uçuşu havalimanı yakında.
+S: It's 2 km **as the crow flies**, but 6 km by car. | Kuş uçuşu 2 kilometre ama arabayla 6 kilometre.
+S: The hotel is a short distance **as the crow flies**. | Otel kuş uçuşu kısa bir mesafede.
+M: **flies** üçüncü tekil şahıs ekini alır: ~~as the crow fly~~ denmez.
+M: Sadece mesafe için kullanılır.
+R: - | in a straight line | düz bir çizgide | It's 3 km in a straight line.
+R: - | a stone's throw | bir taş atımı, çok yakın | The beach is a stone's throw away.
+B: Our new office is 3 km from the port as the crow flies. | Yeni ofisimiz limana kuş uçuşu 3 kilometre.
+B: As the crow flies, the factory is close, but logistics take time. | Kuş uçuşu fabrika yakın ama lojistik zaman alıyor.
+Q: It's 5 km as the crow ______. | flies
+Q: As the ______ flies. | crow
+Q: ______ the crow flies. | As
+
+@the-best-things-in-life-are-free|the best things in life are free|hayattaki en güzel şeyler bedavadır|dı best tingz in layf aar frii|hayattaki en iyi şeyler bedavadır|hayatın en güzel şeyleri parayla satın alınmaz|günlük konuşma; atasözü gibi kullanılır
+D: Sevgi, dostluk, sağlık, doğa ve güzel anılar gibi gerçekten değerli şeylerin parayla satın alınamayacağını söyler.
+K: The best things in life are free. | A sunset with friends? The best things in life are free. | Arkadaşlarla gün batımı mı? Hayatın en güzel şeyleri bedava.
+K: as they say, the best things in life are free | As they say, the best things in life are free. | Derler ya, hayattaki en güzel şeyler bedavadır.
+S: A walk on the beach reminds me that **the best things in life are free**. | Sahilde yürüyüş bana hayatın en güzel şeylerinin bedava olduğunu hatırlatıyor.
+S: Love and friendship: **the best things in life are free**. | Sevgi ve dostluk: hayattaki en güzel şeyler bedavadır.
+S: We had no money, but we were happy. **The best things in life are free**. | Paramız yoktu ama mutluyduk. Hayatın en güzel şeyleri bedava.
+S: My kids taught me that **the best things in life are free**. | Çocuklarım bana hayattaki en güzel şeylerin bedava olduğunu öğretti.
+S: A good laugh with friends proves **the best things in life are free**. | Arkadaşlarla gülmek, hayatın en güzel şeylerinin bedava olduğunu kanıtlıyor.
+S: They say **the best things in life are free**, and I agree. | Hayattaki en güzel şeylerin bedava olduğu söylenir ve katılıyorum.
+S: Sunshine, fresh air... **the best things in life are free**. | Güneş, temiz hava... hayatın en güzel şeyleri bedava.
+S: Don't forget that **the best things in life are free**. | Hayattaki en güzel şeylerin bedava olduğunu unutma.
+M: **are** çoğul özneye uyar: ~~the best things is free~~ denmez.
+M: **in life** kalıbında **the** kullanılmaz: ~~in the life~~ değil.
+R: stop-and-smell-the-roses | stop and smell the roses | hayatın tadını çıkarmak | Stop and smell the roses.
+R: - | money can't buy happiness | para mutluluğu satın alamaz | Money can't buy happiness.
+B: Our free community events show that the best things in life are free. | Ücretsiz topluluk etkinliklerimiz, hayattaki en güzel şeylerin bedava olduğunu gösteriyor.
+B: A thank-you note costs nothing; the best things in life are free. | Bir teşekkür notu hiçbir şeye mal olmaz; en güzel şeyler bedavadır.
+Q: The best things in life are ______. | free
+Q: The best things in ______ are free. | life
+Q: The ______ things in life are free. | best
+
+@get-it-out-of-your-system|get it out of your system|bir isteği, duyguyu yaşayıp içinden atmak|get it aut ıv yor sistım|onu sisteminden çıkarmak|içindekini dökmek, hevesini almak, içinden atmak|günlük konuşma
+D: Güçlü bir duyguyu (öfke, üzüntü) ya da bir isteği yaşayarak, söyleyerek veya yaparak ondan kurtulmaktır. Sonrasında kendinizi daha iyi hissedersiniz.
+K: get it out of your system | Cry if you need to. Get it out of your system. | İstersen ağla. İçini dök.
+K: get + bir şey + out of + iyelik + system | I need to get this anger out of my system. | Bu öfkeyi içimden atmam lazım.
+S: Go on, shout. **Get it out of your system**. | Hadi bağır. İçini dök.
+S: I travelled for a year to **get it out of my system**. | Hevesimi almak için bir yıl seyahat ettim.
+S: Write down your feelings to **get them out of your system**. | Duygularını içinden atmak için yaz.
+S: He went for a run to **get the stress out of his system**. | Stresini atmak için koşuya çıktı.
+S: Once you **get it out of your system**, you'll feel better. | İçinden atınca daha iyi hissedeceksin.
+S: She ate a whole cake to **get it out of her system**. | Hevesini almak için koca bir pasta yedi.
+S: I'm still angry. I need to **get it out of my system**. | Hâlâ kızgınım. İçimden atmam lazım.
+S: Let them play loudly for an hour to **get it out of their system**. | Bir saat bağıra çağıra oynasınlar da enerjilerini atsınlar.
+M: İyelik özneye uyar: **my / your / her system**.
+M: **system** tekildir.
+R: - | let off steam | stres atmak, deşarj olmak | I went to the gym to let off steam.
+R: - | get something off your chest | içini dökmek | I need to get this off my chest.
+B: Let the team share their frustrations to get it out of their system before we plan. | Planlamadan önce ekip içindekileri döksün.
+B: After the tough negotiation, I went for a walk to get it out of my system. | Zorlu pazarlıktan sonra stresi atmak için yürüyüşe çıktım.
+Q: Get it out of your ______. | system
+Q: Get it ______ of your system. | out
+Q: I need to get it out of ______ system. (benim) | my
+
+@bucket-list|bucket list|ölmeden önce yapmak istenenler listesi|bakıt list|kova listesi|ölmeden önce yapılacaklar listesi, hayaller listesi|günlük konuşma; çok yaygın
+D: Hayatınız boyunca, ölmeden önce mutlaka yapmak ya da görmek istediğiniz şeylerin listesidir. *It's on my bucket list* = Ölmeden önce yapmak istediklerim arasında.
+O: **kick the bucket** (ölmek) deyiminden türemiştir. 2007'deki "The Bucket List" filmiyle dünya çapında yaygınlaştı.
+K: be on + iyelik + bucket list | Seeing the Northern Lights is on my bucket list. | Kuzey Işıklarını görmek hayaller listemde.
+K: tick + bir şey + off + iyelik + bucket list | I ticked Paris off my bucket list. | Paris'i listemden işaretledim.
+K: make a bucket list | Let's make a bucket list. | Bir hayaller listesi yapalım.
+S: Visiting Japan is on my **bucket list**. | Japonya'yı ziyaret etmek ölmeden önce yapmak istediklerim arasında.
+S: What's on your **bucket list**? | Senin listende neler var?
+S: She ticked skydiving off her **bucket list**. | Paraşütle atlamayı listesinden işaretledi.
+S: Learning to play the piano is on my **bucket list**. | Piyano çalmayı öğrenmek hayaller listemde.
+S: We made a **bucket list** for our 30s. | Otuzlu yaşlarımız için bir hayaller listesi yaptık.
+S: Running a marathon is at the top of his **bucket list**. | Maraton koşmak listesinin en başında.
+S: This trip was a **bucket list** experience. | Bu gezi ölmeden önce yaşanması gereken bir deneyimdi.
+S: Cappadocia should be on everyone's **bucket list**. | Kapadokya herkesin listesinde olmalı.
+M: İki ayrı kelime yazılır: ~~bucketlist~~ değil, **bucket list**.
+M: Listeden çıkarmak için **tick off** (İngiliz) ya da **check off** (Amerikan) kullanılır.
+R: kick-the-bucket | kick the bucket | (esprili) ölmek | The old man kicked the bucket.
+R: once-in-a-blue-moon | once in a blue moon | kırk yılda bir | It happens once in a blue moon.
+B: Our tours offer bucket list experiences in Turkey. | Turlarımız Türkiye'de ölmeden önce yaşanması gereken deneyimler sunuyor.
+B: Speaking at that conference was on my professional bucket list. | O konferansta konuşmak mesleki hayaller listemdeydi.
+Q: It's on my bucket ______. | list
+Q: It's on my ______ list. | bucket
+Q: I ticked it ______ my bucket list. | off
+
+@kick-the-bucket|kick the bucket|(esprili ve kaba olmayan bir dille) ölmek|kik dı bakıt|kovaya tekme atmak|nalları dikmek, tahtalıköyü boylamak, göçüp gitmek|günlük konuşma; esprili, resmî ortamda ve yas sırasında kullanılmaz
+D: "Ölmek" fiilinin esprili, günlük dildeki halidir. Türkçedeki "nalları dikmek" gibidir. Esprili olduğu için yas tutan birinin yanında kullanılmamalıdır. Bozulan eşyalar için de söylenir.
+O: Kökeni kesin değildir. Bir açıklamaya göre eskiden hayvanlar kesilirken asıldıkları tahta kirişe "bucket" denirdi ve hayvan çırpınırken ona tekme atardı.
+K: kick the bucket | When I kick the bucket... | Ben nalları diktiğimde...
+K: + eşya + kicked the bucket | My old laptop finally kicked the bucket. | Eski dizüstüm sonunda öldü.
+S: My old car finally **kicked the bucket**. | Eski arabam sonunda nalları dikti.
+S: I want to travel the world before I **kick the bucket**. | Nalları dikmeden önce dünyayı gezmek istiyorum.
+S: The washing machine **kicked the bucket** yesterday. | Çamaşır makinesi dün öldü.
+S: In the film, the villain **kicks the bucket** at the end. | Filmde kötü adam sonunda tahtalıköyü boyluyor.
+S: When I **kick the bucket**, you can have my books. | Ben göçüp gidince kitaplarım senin olsun.
+S: My phone is about to **kick the bucket**. | Telefonum ölmek üzere.
+S: The old fridge **kicked the bucket** after 20 years. | Eski buzdolabı 20 yılın ardından öldü.
+S: Grandpa jokes that he won't **kick the bucket** until he's 100. | Dedem 100 yaşına kadar nalları dikmeyeceğini söyleyip şaka yapıyor.
+M: Esprilidir; bir yakınını kaybeden birine ~~Your father kicked the bucket~~ asla denmez. **passed away** kullanılır.
+M: **the bucket** sabittir.
+R: bucket-list | bucket list | ölmeden önce yapılacaklar listesi | It's on my bucket list.
+R: dead-as-a-doornail | dead as a doornail | tamamen ölü | The battery is dead as a doornail.
+B: Our old server finally kicked the bucket, so we moved to the cloud. | Eski sunucumuz sonunda öldü, biz de buluta geçtik.
+B: The printer kicked the bucket right before the meeting. | Yazıcı tam toplantıdan önce öldü.
+Q: My old car kicked the ______. | bucket
+Q: It ______ the bucket yesterday. (kick, geçmiş) | kicked
+Q: Before I kick ______ bucket. | the
+
+@larger-than-life|larger than life|etkileyici, renkli, kendini fark ettiren (kişilik)|laarcır dın layf|hayattan daha büyük|renkli kişilik, karizmatik, ortamın yıldızı|günlük konuşma ve medya dili
+D: Kişiliği, davranışları ya da görünüşüyle sıradan insanlardan daha dikkat çekici, heyecan verici ve etkileyici olan biri için kullanılır.
+K: be larger than life | My uncle is larger than life. | Dayım çok renkli bir insan.
+K: a larger-than-life + isim | He was a larger-than-life character. | Karizmatik, renkli bir karakterdi.
+S: Our teacher was **larger than life**; everyone loved her. | Öğretmenimiz çok renkli biriydi; herkes onu severdi.
+S: He's a **larger-than-life** character. | Ortamın yıldızı olan biri.
+S: The singer had a **larger-than-life** personality. | Şarkıcının çok etkileyici bir kişiliği vardı.
+S: My grandfather was **larger than life**. | Dedem çok karizmatik bir adamdı.
+S: On stage, she seems **larger than life**. | Sahnede çok etkileyici görünüyor.
+S: The film is about a **larger-than-life** football coach. | Film renkli bir futbol teknik direktörünü anlatıyor.
+S: Celebrities often look **larger than life** on TV. | Ünlüler televizyonda genelde göründüğünden büyük görünür.
+S: Everything about him was **larger than life**. | Onunla ilgili her şey çok etkileyiciydi.
+M: İsimden önce tire ile yazılır: **a larger-than-life character**. Tek başına tiresiz: **He is larger than life.**
+M: **larger** karşılaştırma halidir; ~~large than life~~ denmez.
+R: - | the life and soul of the party | partinin neşesi | She's the life and soul of the party.
+R: - | one of a kind | eşi benzeri olmayan | He's one of a kind.
+B: Our founder was a larger-than-life figure in the industry. | Kurucumuz sektörde çok renkli ve etkileyici bir figürdü.
+B: The brand ambassador has a larger-than-life personality. | Marka elçisinin çok etkileyici bir kişiliği var.
+Q: He was larger than ______. | life
+Q: He was ______ than life. | larger
+Q: A larger-than-life ______. (karakter) | character
+
+@go-down-in-flames|go down in flames|büyük bir başarısızlıkla ve gürültüyle sona ermek|go daun in fleymz|alevler içinde düşmek|büyük bir hezimete uğramak, rezil olmak, çöküp gitmek|günlük konuşma ve haber dili
+D: Bir planın, ilişkinin ya da girişimin büyük, herkesin gözü önünde ve dramatik bir şekilde başarısız olmasıdır.
+O: Savaş uçaklarının vurulup alevler içinde düşmesinden gelir.
+K: go down in flames | The plan went down in flames. | Plan büyük bir hezimetle sonuçlandı.
+K: see + bir şey + go down in flames | I watched my business go down in flames. | İşimin çöküşünü izledim.
+S: Their marriage **went down in flames**. | Evlilikleri büyük bir kavgayla bitti.
+S: The new product **went down in flames**. | Yeni ürün büyük bir fiyaskoyla sonuçlandı.
+S: I tried to tell a joke, but it **went down in flames**. | Bir şaka yapmaya çalıştım ama tamamen rezil oldum.
+S: If we don't prepare, this project will **go down in flames**. | Hazırlanmazsak bu proje çöker gider.
+S: The team **went down in flames** in the final. | Takım finalde hezimete uğradı.
+S: His political career **went down in flames** after the scandal. | Skandaldan sonra siyasi kariyeri çöktü.
+S: The negotiations **went down in flames**. | Görüşmeler tamamen çöktü.
+S: I don't want to see all our work **go down in flames**. | Bütün emeğimizin boşa gittiğini görmek istemiyorum.
+M: Geçmiş zamanı **went down**'dır.
+M: **flames** çoğuldur: ~~go down in flame~~ denmez.
+R: - | crash and burn | büyük bir başarısızlığa uğramak | The startup crashed and burned.
+R: throw-in-the-towel | throw in the towel | pes etmek | They threw in the towel.
+B: The merger went down in flames after the board voted against it. | Yönetim kurulu aleyhte oy verince birleşme çöktü.
+B: Without proper testing, the launch could go down in flames. | Doğru düzgün test yapılmazsa lansman fiyaskoyla sonuçlanabilir.
+Q: The plan went down in ______. | flames
+Q: It ______ down in flames. (go, geçmiş) | went
+Q: Go ______ in flames. | down
+
+@easy-does-it|easy does it|yavaş ve dikkatli ol, acele etme|iizi daz it|kolay yapar onu|yavaş yavaş, ağır ol, dikkatli|günlük konuşma; bir şeyi dikkatle yapan birine söylenir
+D: Bir şeyi dikkatle, yavaşça ve sakin bir şekilde yapması için birine söylenir. Ağır bir eşya taşırken ya da hassas bir iş yaparken çok kullanılır. Sakin olmasını istediğiniz kızgın birine de söylenebilir.
+K: Easy does it! | Easy does it, the box is heavy. | Yavaş, kutu ağır.
+K: Easy does it with + bir şey | Easy does it with the salt. | Tuzu dikkatli koy.
+S: **Easy does it**! That vase is expensive. | Yavaş ol! O vazo pahalı.
+S: **Easy does it**, lift it slowly. | Ağır ol, yavaşça kaldır.
+S: **Easy does it** on the stairs. | Merdivenlerde dikkatli ol.
+S: **Easy does it** with the hot sauce. | Acı sosu az koy.
+S: OK, **easy does it**, reverse the car slowly. | Tamam, dikkatli, arabayı yavaşça geri al.
+S: **Easy does it**; there's no need to shout. | Sakin ol; bağırmana gerek yok.
+S: **Easy does it** when you start exercising again. | Spora yeniden başlarken yavaş git.
+S: "Can I open it?" "Yes, but **easy does it**." | "Açabilir miyim?" "Evet ama dikkatli."
+M: Fiil **does**'tur: ~~easy do it~~ denmez.
+M: Sabit bir kalıptır; çekimlenmez.
+R: hold-your-horses | hold your horses | acele etme | Hold your horses!
+R: - | take it easy | sakin ol | Take it easy.
+B: Easy does it with the changes; let's test one feature at a time. | Değişikliklerde acele etmeyelim; her seferinde bir özelliği test edelim.
+B: Easy does it when you talk to the client; they're upset. | Müşteriyle konuşurken dikkatli ol; çok üzgünler.
+Q: Easy does ______! | it
+Q: ______ does it! | Easy
+Q: Easy ______ it! | does
+
+@against-the-grain|go against the grain|alışılmışın, doğanın ya da genel kabulün tersine olmak|gou ıgenst dı greyn|tahta damarının tersine gitmek|akıntıya karşı kürek çekmek, alışılmışın dışına çıkmak, ters gelmek|günlük konuşma ve iş hayatı
+D: İki anlamı vardır: Genel düşüncenin ya da kuralların tersine davranmak ve bir şeyin kişinin doğasına, ilkelerine ters gelmesi: *It goes against the grain for me to lie.*
+O: Marangozlukta tahtayı damar yönünün tersine rendelerseniz yüzey pürüzlü olur ve zor ilerlersiniz.
+K: go against the grain | She likes to go against the grain. | Alışılmışın dışına çıkmayı sever.
+K: it goes against the grain (for + kişi) + to + fiil | It goes against the grain for me to waste food. | Yemek israf etmek bana çok ters geliyor.
+S: He always **goes against the grain**. | Hep akıntıya karşı kürek çeker.
+S: It **goes against the grain** for me to lie. | Yalan söylemek bana çok ters gelir.
+S: Her designs **go against the grain** of modern fashion. | Tasarımları modern modanın tersine.
+S: Starting a business in a crisis **goes against the grain**. | Kriz döneminde iş kurmak alışılmışın tersine.
+S: I know it **goes against the grain**, but trust me. | Alışılmışın dışında olduğunu biliyorum ama bana güven.
+S: Paying full price **goes against the grain** for him. | Tam fiyat ödemek ona hiç uymaz.
+S: The band **went against the grain** and became famous. | Grup alışılmışın dışına çıktı ve ünlü oldu.
+S: Sometimes you have to **go against the grain**. | Bazen akıntıya karşı kürek çekmen gerekir.
+M: **the grain** sabittir: ~~against a grain~~ denmez.
+M: **grain** burada tahıl değil, tahtanın damarıdır.
+R: a-square-peg-in-a-round-hole | a square peg in a round hole | yerini bulamamış kişi | I felt like a square peg in a round hole.
+R: jump-on-the-bandwagon | jump on the bandwagon | (tam tersi) akıma katılmak | Everyone jumped on the bandwagon.
+B: Our marketing goes against the grain, and that's why people remember it. | Pazarlamamız alışılmışın dışında; bu yüzden akılda kalıyor.
+B: It goes against the grain to cut the training budget. | Eğitim bütçesini kısmak bize çok ters geliyor.
+Q: He goes against the ______. | grain
+Q: It goes ______ the grain for me. | against
+Q: She ______ against the grain. (go, geçmiş) | went

@@ -1,0 +1,199 @@
+@suspicious-of|suspicious|of|şüphelenen; şüpheli|səˈspɪʃəs|sıspişıs|suspect: şüphelenmek, şüpheli kişi; suspicion: şüphe
+K: be / become + suspicious + of / about + isim
+D: Birinden ya da bir şeyden şüphelenmek, ona güvenmemektir. Tek başına "şüpheli görünen" anlamına da gelir: *a suspicious package*.
+S: She's suspicious **of** strangers. | Yabancılardan şüphelenir.
+S: The police became suspicious **of** him. | Polis ondan şüphelendi.
+S: I'm suspicious **of** offers that look too good. | Fazla iyi görünen tekliflerden şüphelenirim.
+S: Don't be so suspicious **of** everyone. | Herkesten bu kadar şüphelenme.
+S: Are you suspicious **of** his story? | Hikâyesinden şüpheleniyor musun?
+S: There's a suspicious bag at the station. | İstasyonda şüpheli bir çanta var.
+S: My dog is suspicious **of** new people. | Köpeğim yeni insanlara güvenmez.
+S: I became suspicious **about** the emails. | E-postalardan şüphelenmeye başladım.
+M: ~~suspicious from~~ değil, **suspicious of**.
+M: **suspicious** hem "şüphelenen" hem "şüphe uyandıran" demektir: *I'm suspicious* (şüpheleniyorum) / *He looks suspicious* (şüpheli görünüyor).
+R: doubtful-about | doubtful about | -den şüpheli | I'm doubtful about it.
+R: jealous-of | jealous of | -i kıskanan | He's jealous of her.
+B: Be suspicious of emails asking for passwords. | Şifre isteyen e-postalara karşı şüpheci olun.
+B: The bank became suspicious of unusual payments. | Banka olağandışı ödemelerden şüphelendi.
+Q: He's suspicious ______ everyone. | of
+Q: The police ______ him of theft. (fiil) | suspect
+Q: I have a ______ that he's lying. (isim) | suspicion
+
+@sympathetic-with|sympathetic|with / to|anlayışlı, şefkatli; destekleyen|ˌsɪmpəˈθetɪk|simpıθetik|sympathy: başsağlığı, anlayış; sympathise: anlayış göstermek
+K: be + sympathetic + to / towards + kişi, fikir · sympathetic + with + kişi
+D: Birinin sorununa anlayış göstermek, ona şefkatle yaklaşmak ya da bir fikri desteklemektir. **sympathetic to / towards** günümüzde daha yaygındır. "Sempatik" anlamına gelmez!
+S: She was very sympathetic **with** me when I was ill. | Hastayken bana karşı çok anlayışlıydı.
+S: My boss is sympathetic **to** my situation. | Patronum durumuma anlayış gösteriyor.
+S: The public is sympathetic **towards** the workers. | Halk işçileri destekliyor.
+S: I'm sympathetic **with** your problem, but I can't help. | Sorununu anlıyorum ama yardım edemem.
+S: Are you sympathetic **to** their ideas? | Onların fikirlerine sıcak bakıyor musun?
+S: He wasn't very sympathetic. | Pek anlayışlı değildi.
+S: Teachers should be sympathetic **to** students' problems. | Öğretmenler öğrencilerin sorunlarına anlayış göstermeli.
+S: You have my sympathy. | Başın sağ olsun. / Seni anlıyorum.
+M: **sympathetic** "sempatik, sevimli" demek değildir! Sevimli için **nice**, **friendly** ya da **likeable** kullanın.
+M: **sympathy** ölüm haberlerinde "başsağlığı" anlamında kullanılır: *Our deepest sympathy.*
+R: sensitive-to-about | sensitive to | -e duyarlı | She's sensitive to others' needs.
+R: kind-to | kind to | -e nazik | He's kind to everyone.
+R: patient-with | patient with | -e sabırlı | Be patient with them.
+B: The manager was sympathetic to my request for time off. | Müdür izin talebime anlayışla yaklaştı.
+B: We're sympathetic to your situation and will extend the deadline. | Durumunuzu anlıyoruz ve son tarihi uzatacağız.
+Q: She was very sympathetic ______ my situation. | to
+Q: He was very ______ when my father died. (anlayışlı) | sympathetic
+Q: Please accept our deepest ______. | sympathy
+
+@talented-at|talented|at|yetenekli|ˈtæləntɪd|telıntıd|talent: yetenek
+K: be + talented + at + isim / -ing · a talented + meslek
+D: Bir konuda doğuştan yetenekli olmaktır.
+S: She's talented **at** music. | Müzikte yetenekli.
+S: He's very talented **at** drawing. | Çizimde çok yetenekli.
+S: My son is talented **at** football. | Oğlum futbolda yetenekli.
+S: Are you talented **at** languages? | Dillere yatkın mısın?
+S: She's a talented singer. | Yetenekli bir şarkıcı.
+S: They're talented **at** making people laugh. | İnsanları güldürmekte yetenekliler.
+S: I'm not very talented **at** cooking. | Yemek yapmada pek yetenekli değilim.
+S: He's talented **at** many things. | Birçok konuda yetenekli.
+M: ~~talented in drawing~~ duyulur ama **talented at drawing** daha doğaldır.
+M: **talent** sayılabilir bir isimdir: *She has a talent for music.* (Müziğe yeteneği var.)
+R: im-good-at | good at | -de iyi | I'm good at maths.
+R: skillful-at | skillful at | -de becerikli | He's skillful at fixing things.
+R: brilliant-at | brilliant at | -de harika | She's brilliant at chess.
+B: We're hiring talented young designers. | Yetenekli genç tasarımcılar işe alıyoruz.
+B: She's especially talented at building client relationships. | Müşteri ilişkileri kurmakta özellikle yetenekli.
+Q: He's talented ______ painting. | at
+Q: She has a ______ for languages. (isim) | talent
+Q: He's a very ______ actor. | talented
+
+@terrible-at|terrible|at|berbat, çok kötü|ˈterəbl|terıbıl|terribly: çok kötü, çok (vurgu)
+K: be + terrible + at + isim / -ing
+D: Bir konuda çok kötü, berbat olmaktır. **bad at**'in daha güçlü halidir.
+S: I'm terrible **at** remembering names. | İsimleri hatırlamakta berbatım.
+S: He's terrible **at** football. | Futbolda berbat.
+S: She's terrible **at** saying no. | Hayır demekte çok kötü.
+S: We're terrible **at** planning. | Plan yapmakta berbatız.
+S: Are you terrible **at** maths too? | Sen de mi matematikte berbatsın?
+S: I was terrible **at** sports at school. | Okulda sporda berbattım.
+S: My dad is terrible **at** cooking. | Babam yemek yapmakta berbat.
+S: I'm terribly sorry. | Çok özür dilerim.
+M: ~~terrible in maths~~ değil, **terrible at maths**.
+M: **terribly** zarf olarak "çok" anlamında vurgu yapar: *I'm terribly sorry.*
+R: bad-at | bad at | -de kötü | I'm bad at singing.
+R: slow-at | slow at | -de yavaş | He's slow at reading.
+R: im-good-at | good at | -de iyi | She's good at it.
+B: I'm terrible at keeping track of receipts, so I use an app. | Fişleri takip etmekte berbatım, bu yüzden bir uygulama kullanıyorum.
+B: Some managers are terrible at giving feedback. | Bazı yöneticiler geri bildirim vermekte çok kötüdür.
+Q: I'm terrible ______ singing. | at
+Q: I'm ______ sorry for the delay. (zarf) | terribly
+Q: He's terrible at ______ (dance). | dancing
+
+@terrified-of|terrified|of|dehşete düşmüş, çok korkmuş|ˈterɪfaɪd|terifayd|terrify: dehşete düşürmek; terrifying: dehşet verici; terror: dehşet
+K: be + terrified + of + isim / -ing
+D: Bir şeyden çok büyük bir korku duymaktır. **afraid**'in çok güçlü halidir.
+S: I'm terrified **of** spiders. | Örümceklerden ödüm kopar.
+S: She's terrified **of** flying. | Uçmaktan çok korkuyor.
+S: He was terrified **of** losing her. | Onu kaybetmekten dehşete düşmüştü.
+S: The kids were terrified **of** the storm. | Çocuklar fırtınadan çok korktu.
+S: Are you terrified **of** public speaking? | Topluluk önünde konuşmaktan çok mu korkarsın?
+S: I'm terrified **of** heights. | Yükseklikten çok korkarım.
+S: My cat is terrified **of** the vacuum cleaner. | Kedim elektrik süpürgesinden çok korkuyor.
+S: She looked terrified. | Dehşete düşmüş görünüyordu.
+M: **terrified** (dehşete düşmüş) ile **terrifying** (dehşet verici) karıştırılır: *The film was terrifying. I was terrified.*
+M: ~~terrified from~~ değil, **terrified of**.
+R: afraid-of | afraid of | -den korkan | I'm afraid of the dark.
+R: frightened-of | frightened of | -den korkmuş | She's frightened of dogs.
+R: nervous-of-about | nervous about | -den gergin | I'm nervous about it.
+B: Many people are terrified of public speaking. | Birçok kişi topluluk önünde konuşmaktan çok korkar.
+B: Don't be terrified of failure; learn from it. | Başarısızlıktan korkmayın; ondan ders çıkarın.
+Q: I'm terrified ______ snakes. | of
+Q: That was a ______ experience. (terrify) | terrifying
+Q: She's terrified of ______ (drive) on motorways. | driving
+
+@thankful-to-for|thankful|to / for|müteşekkir, minnettar|ˈθæŋkfl|θenkfıl|thank: teşekkür etmek; thanks: teşekkürler; thankfully: neyse ki
+K: be + thankful + to + kişi + for + şey · be + thankful + that + cümle
+D: Birine bir şey için minnettar olmak ya da bir şeye şükretmektir. Kişi **to**, sebep **for** ile gelir.
+P: to | **Kime** müteşekkir olduğunuz | I'm thankful to my parents. | Aileme minnettarım.
+P: for | **Ne için** müteşekkir olduğunuz | I'm thankful for my health. | Sağlığıma şükrediyorum.
+S: We're thankful **for** your help. | Yardımın için müteşekkiriz.
+S: I'm thankful **to** everyone who came. | Gelen herkese minnettarım.
+S: She's thankful **for** her friends. | Arkadaşları için şükrediyor.
+S: Be thankful **for** what you have. | Sahip olduklarına şükret.
+S: I'm thankful **that** nobody was hurt. | Kimsenin yaralanmadığına şükrediyorum.
+S: He was thankful **to** the doctor **for** saving his life. | Hayatını kurtardığı için doktora minnettardı.
+S: Are you thankful **for** this opportunity? | Bu fırsat için minnettar mısın?
+S: Thankfully, the rain stopped. | Neyse ki yağmur durdu.
+M: ~~thankful to your help~~ değil, **thankful for your help**.
+M: **thankful** biraz daha duygusal, **grateful** biraz daha resmidir; anlamları yakındır.
+R: grateful-to | grateful to / for | -e minnettar | I'm grateful for it.
+R: thank-you-for | Thank you for | için teşekkürler | Thank you for your help.
+R: appreciated-for | appreciated for | -den dolayı takdir edilen | He's appreciated for his work.
+B: We're thankful to all our customers for their loyalty. | Tüm müşterilerimize sadakatleri için minnettarız.
+B: Thankfully, the system is working again. | Neyse ki sistem yeniden çalışıyor.
+Q: I'm thankful ______ your support. | for
+Q: We're thankful ______ our teachers. | to
+Q: ______, no one was injured. (zarf) | Thankfully
+
+@tired-of|tired|of|bıkmış, usanmış; yorgun|ˈtaɪəd|tayıd|tire: yormak; tiring: yorucu; tiredness: yorgunluk
+K: be / get + tired + of + isim / -ing
+D: **tired** "yorgun" demektir; **tired of** ise bir şeyden bıkmak, usanmak anlamına gelir.
+S: I'm tired **of** waiting. | Beklemekten bıktım.
+S: She's tired **of** his excuses. | Bahanelerinden bıktı.
+S: Aren't you tired **of** working so late? | Bu kadar geç saate kadar çalışmaktan bıkmadın mı?
+S: We're tired **of** the same food every day. | Her gün aynı yemekten bıktık.
+S: He got tired **of** city life. | Şehir hayatından bıktı.
+S: I'm sick and tired **of** this noise. | Bu gürültüden bıkıp usandım.
+S: I'm tired **after** a long day. | Uzun bir günün ardından yorgunum.
+S: Are you tired **of** me? | Benden bıktın mı?
+M: Yorgunluk için **tired from**, bıkkınlık için **tired of**: *tired from work* (işten yorgun) / *tired of work* (işten bıkmış).
+M: ~~tired with~~ yerine **tired of** kullanın.
+R: sick-of | sick of | -den usanmış | I'm sick of it.
+R: fed-up-with | fed up with | -den bıkmış | She's fed up with her job.
+R: bored-with | bored with | -den sıkılmış | I'm bored with this.
+B: Customers are tired of waiting on the phone. | Müşteriler telefonda beklemekten bıktı.
+B: I'm tired of doing the same reports every week. | Her hafta aynı raporları hazırlamaktan bıktım.
+Q: I'm tired ______ hearing the same excuse. | of
+Q: She's tired ______ a long day at work. (yorgun) | from
+Q: It was a very ______ day. (tire) | tiring
+
+@typical-of|typical|of|tipik, -e özgü|ˈtɪpɪkl|tipikıl|type: tür; typically: genellikle, tipik olarak
+K: be + typical + of + isim · It's typical of + kişi + to + fiil
+D: Bir kişiye, yere ya da gruba özgü, ondan beklenecek bir şey olmaktır. Bir kişinin alışılmış (çoğu zaman olumsuz) davranışı için de kullanılır: *Typical of him!*
+S: This dish is typical **of** the region. | Bu yemek bölgeye özgü.
+S: It's typical **of** him to be late. | Geç kalmak tam ona göre.
+S: The weather is typical **of** autumn. | Hava tam bir sonbahar havası.
+S: This house is typical **of** the 1930s. | Bu ev 1930'ların tipik bir örneği.
+S: Is this typical **of** British food? | Bu tipik İngiliz yemeği mi?
+S: That's so typical **of** you! | Tam senden beklenecek şey!
+S: He's a typical teenager. | Tipik bir ergen.
+S: Typically, we finish at five. | Genellikle saat beşte bitiriyoruz.
+M: ~~typical for him~~ duyulur ama **typical of him** daha standarttır.
+M: **typically** "genellikle" anlamında da kullanılır: *Typically, delivery takes two days.*
+R: similar-to | similar to | -e benzer | It's similar to mine.
+R: notorious-for | notorious for | ile kötü şöhretli | It's notorious for traffic.
+B: Delivery typically takes three to five working days. | Teslimat genellikle üç ila beş iş günü sürer.
+B: These problems are typical of fast-growing companies. | Bu sorunlar hızla büyüyen şirketlere özgüdür.
+Q: It's typical ______ her to forget. | of
+Q: This food is ______ of the area. | typical
+Q: ______, we reply within 24 hours. (zarf) | Typically
+
+@upset-about|upset|about / with|üzgün, morali bozuk; kırgın|ʌpˈset|apset|upset: üzmek (fiil, düzensiz: upset – upset – upset); upsetting: üzücü
+K: be / get + upset + about + şey · with + kişi
+D: Bir şeye üzülmek, morali bozulmak ya da birine kırılmaktır. Hem üzüntü hem de hafif kızgınlık içerebilir.
+P: about | Bir **olay, durum** yüzünden üzgün olmak | She's upset about the news. | Haber yüzünden morali bozuk.
+P: with | Bir **kişiye** kırgın olmak | He's upset with me. | Bana kırgın.
+S: Don't be upset **about** it. | Buna üzülme.
+S: She got upset **about** the comments. | Yorumlara üzüldü.
+S: Are you upset **with** me? | Bana kırgın mısın?
+S: He was upset **about** missing the party. | Partiyi kaçırdığı için morali bozuktu.
+S: My mum gets upset **when** I'm late. | Geç kalınca annem üzülüyor.
+S: What are you upset **about**? | Neye üzüldün?
+S: I was upset **with** my friend **for** lying. | Yalan söylediği için arkadaşıma kırıldım.
+S: Don't get upset **over** small things. | Küçük şeylere üzülme.
+M: ~~upset from~~ değil, **upset about / with**.
+M: **upset** düzensiz fiildir: ~~upsetted~~ değil, **upset**: *The news upset her.*
+R: sad-about | sad about | -e üzgün | I'm sad about leaving.
+R: sorry-for-about | sorry about | -den dolayı üzgün | I'm sorry about that.
+R: angry-with-about | angry with | -e kızgın | She's angry with me.
+B: The client was upset about the delay. | Müşterinin gecikme yüzünden morali bozuldu.
+B: I understand you're upset, and I'll do my best to fix this. | Üzgün olduğunuzu anlıyorum, bunu düzeltmek için elimden geleni yapacağım.
+Q: She was upset ______ losing her phone. | about
+Q: Are you upset ______ me? | with
+Q: The news really ______ him. (fiil, geçmiş) | upset

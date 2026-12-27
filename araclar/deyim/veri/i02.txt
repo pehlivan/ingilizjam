@@ -1,0 +1,346 @@
+@bite-the-bullet|bite the bullet|kaçınılan zor ya da tatsız bir şeyi sonunda yapmak|bayt dı bulıt|mermiyi ısırmak|dişini sıkmak, acı ilacı içmek, göze almak|günlük konuşma ve iş hayatı
+D: Uzun süredir ertelediğiniz zor, korkutucu ya da hoş olmayan bir şeyi cesaretle yapmaya karar vermektir. Kaçış yoktur, yapılması gerekir.
+O: Savaş zamanlarında uyuşturucu ilaç yokken yaralı askerlerin acıya dayanmak için dişlerinin arasına bir mermi sıktığı anlatılır.
+K: bite the bullet | It's time to bite the bullet. | Dişini sıkma zamanı.
+K: bite the bullet and + fiil | I bit the bullet and called him. | Dişimi sıktım ve onu aradım.
+S: I finally **bit the bullet** and went to the dentist. | Sonunda dişimi sıktım ve dişçiye gittim.
+S: We'll have to **bite the bullet** and raise prices. | Dişimizi sıkıp fiyatları artırmak zorunda kalacağız.
+S: Just **bite the bullet** and tell her the truth. | Dişini sık ve ona gerçeği söyle.
+S: She **bit the bullet** and quit her job. | Göze aldı ve işinden istifa etti.
+S: Sometimes you have to **bite the bullet**. | Bazen dişini sıkman gerekir.
+S: I **bit the bullet** and bought a new car. | Göze aldım ve yeni bir araba aldım.
+S: The government decided to **bite the bullet** on tax reform. | Hükümet vergi reformu konusunda acı ilacı içmeye karar verdi.
+S: If you want to get fit, **bite the bullet** and start running. | Formda olmak istiyorsan dişini sık ve koşmaya başla.
+M: Geçmiş zamanı **bit**'tir: ~~bited the bullet~~ denmez.
+M: **bullet** tekildir ve **the** ile gelir: ~~bite a bullet~~ değil.
+R: - | face the music | sonuçlarına katlanmak | It's time to face the music.
+R: throw-in-the-towel | throw in the towel | (tam tersi) pes etmek | Don't throw in the towel yet.
+B: We need to bite the bullet and close the loss-making branch. | Dişimizi sıkıp zarar eden şubeyi kapatmamız lazım.
+B: I bit the bullet and asked my manager for a raise. | Dişimi sıktım ve müdürümden zam istedim.
+Q: I finally bit the ______. | bullet
+Q: She ______ the bullet and quit. (bite, geçmiş) | bit
+Q: Bite the bullet ______ tell him. | and
+
+@break-a-leg|break a leg|(özellikle sahneye çıkmadan önce) bol şans|breyk ı leg|bir bacak kır|bol şans, şeytanın bacağını kır|günlük konuşma; tiyatro, konser, sunum öncesi
+D: Birine sahneye çıkmadan, sınava ya da sunuma girmeden önce **bol şans** dilemenin esprili yoludur. Tiyatrocular "good luck" demenin uğursuzluk getirdiğine inanır, bu yüzden tam tersini söylerler.
+O: Tiyatro dünyasındaki batıl inançtan gelir. "İyi şanslar" demek kötü şans getirirmiş; "bacağını kır" demek ise iyi şans. Türkçedeki "şeytanın bacağını kır" ile tesadüfen benzer.
+K: Break a leg! | Break a leg tonight! | Bu akşam bol şans!
+K: Break a leg with/in + bir şey | Break a leg in your interview! | Mülakatında bol şans!
+S: You'll do great in the play tonight. **Break a leg**! | Bu akşamki oyunda harika olacaksın. Bol şans!
+S: **Break a leg** in your exam tomorrow! | Yarınki sınavında bol şans!
+S: Everyone told me to **break a leg** before the concert. | Konserden önce herkes bana bol şans diledi.
+S: **Break a leg** with your presentation! | Sunumunda bol şans!
+S: "I'm on stage in five minutes." "**Break a leg**!" | "Beş dakika sonra sahnedeyim." "Bol şans!"
+S: We all wanted to say **break a leg** before the show. | Gösteriden önce hepimiz bol şans demek istedik.
+S: **Break a leg**, and call me after! | Bol şans, sonra beni ara!
+S: Go out there and **break a leg**! | Çık oraya ve şeytanın bacağını kır!
+M: Gerçek anlamda kullanılmaz; ~~I broke a leg at the concert~~ "konserde bacağımı kırdım" demektir!
+M: Deyim hep **a leg** ile söylenir: ~~break your leg~~ deyim olarak kullanılmaz.
+R: - | fingers crossed | şans dileği, inşallah | Fingers crossed for tomorrow!
+R: - | knock 'em dead | hepsini büyüle | Go knock 'em dead!
+B: Big pitch today? Break a leg! | Bugün büyük sunum mu var? Bol şans!
+B: Break a leg at the conference, and send us photos. | Konferansta bol şans, bize fotoğraf gönder.
+Q: Break a ______! | leg
+Q: ______ a leg in your interview! | Break
+Q: Break a leg ______ your presentation! | with
+@call-it-a-day|call it a day|o günlük işi bırakmak, paydos etmek|kool it ı dey|ona bir gün demek|paydos etmek, bugünlük bu kadar demek|günlük konuşma ve iş hayatı
+D: Yeterince çalıştığınızı düşünüp o günlük işi bırakmaktır. Bazen bir işi tamamen bırakmak, emekli olmak anlamında da kullanılır.
+K: Let's call it a day. | Let's call it a day and continue tomorrow. | Bugünlük bu kadar, yarın devam edelim.
+K: call it a day after + süre | He called it a day after 30 years. | 30 yılın ardından işi bıraktı.
+K: call it a night | Let's call it a night. | (akşam) Bu gecelik bu kadar.
+S: We've done a lot. Let's **call it a day**. | Çok iş yaptık. Bugünlük bu kadar.
+S: I'm tired. I'm going to **call it a day**. | Yorgunum. Paydos ediyorum.
+S: It's 7 p.m.; time to **call it a day**. | Saat 7 oldu; paydos zamanı.
+S: Should we **call it a day**? | Paydos edelim mi?
+S: After 40 years in teaching, she decided to **call it a day**. | 40 yıl öğretmenlik yaptıktan sonra bırakmaya karar verdi.
+S: The rain started, so we **called it a day**. | Yağmur başladı, biz de o günlük bıraktık.
+S: Let's **call it a day** and meet again on Monday. | Bugünlük bu kadar, pazartesi tekrar görüşelim.
+S: The band **called it a day** in 2010. | Grup 2010'da dağıldı.
+M: **it** unutulmaz: ~~Let's call a day~~ değil, **Let's call it a day**.
+M: Akşam ya da gece için **call it a night** daha doğaldır.
+R: burn-the-midnight-oil | burn the midnight oil | (tam tersi) gece geç saatlere kadar çalışmak | We burned the midnight oil.
+R: - | wrap up | (toplantı, iş) bitirmek | Let's wrap up the meeting.
+B: We've covered the main points, so let's call it a day. | Ana konuları konuştuk, bugünlük bu kadar.
+B: I'll finish the report tomorrow; I'm calling it a day. | Raporu yarın bitiririm; bugünlük paydos ediyorum.
+Q: Let's call it a ______. | day
+Q: Let's call ______ a day. | it
+Q: It's late. Let's call it a ______. (gece) | night
+
+@steal-someones-thunder|steal someone's thunder|birinin başarısının, anının ilgisini çalmak|stiil samvanz tandır|birinin gök gürültüsünü çalmak|birinin parlayacağı anı elinden almak, rol çalmak|günlük konuşma ve iş hayatı
+D: Birinin ilgi çekecek, övgü alacak anını ondan önce davranarak ya da onun fikrini kullanarak elinden almaktır. Çoğu zaman kıskançlık ya da haksızlık vurgusu taşır.
+O: 1700'lerde oyun yazarı John Dennis sahnede gök gürültüsü sesi çıkaran bir teknik buldu. Oyunu tutmadı ama başka bir tiyatro onun tekniğini kullandı. Dennis "Gök gürültümü çaldılar!" diye şikâyet etti.
+K: steal + kişi + 's thunder | She stole my thunder. | Benim anımı çaldı.
+K: steal the thunder of + kişi | The ad stole the thunder of the launch. | Reklam lansmanın ilgisini çaldı.
+S: I was about to share my news, but my sister **stole my thunder**. | Haberimi paylaşmak üzereydim ama kız kardeşim anımı çaldı.
+S: Don't **steal her thunder**; it's her big day. | Onun parlayacağı anı elinden alma; bugün onun günü.
+S: He **stole my thunder** by presenting my idea first. | Benim fikrimi önce o sunarak rolümü çaldı.
+S: The new phone **stole the thunder** of the competitor's launch. | Yeni telefon rakibin lansmanının ilgisini çaldı.
+S: I didn't mean to **steal your thunder**. | Senin anını çalmak istememiştim.
+S: Her engagement news **stole his thunder**. | Kızın nişan haberi adamın anını gölgede bıraktı.
+S: Let him announce it; don't **steal his thunder**. | Bırak o duyursun; onun anını çalma.
+S: The baby **stole everyone's thunder** at the wedding. | Düğünde bebek herkesin ilgisini çaldı.
+M: Geçmiş zamanı düzensizdir: ~~stealed~~ değil, **stole**.
+M: **thunder** sayılamaz: ~~steal my thunders~~ denmez.
+R: - | upstage someone | birini gölgede bırakmak | The singer was upstaged by the dancer.
+R: - | steal the show | gösteriye damgasını vurmak | The child actor stole the show.
+B: I don't want to steal your thunder, so you present the results. | Anını çalmak istemem; sonuçları sen sun.
+B: Our competitor stole our thunder by launching a day earlier. | Rakibimiz bir gün önce lansman yaparak ilgimizi çaldı.
+Q: She stole my ______. | thunder
+Q: He ______ my thunder yesterday. (steal, geçmiş) | stole
+Q: Don't steal ______ thunder. (onun, kadın) | her
+
+@the-ball-is-in-your-court|the ball is in your court|sıra sende, karar ya da hamle sana ait|dı bool iz in yor kort|top senin sahanda|top sende, sıra sende, karar senin|günlük konuşma ve iş hayatı
+D: Ben yapacağımı yaptım; şimdi hareket etme ya da karar verme sırası karşı tarafta demektir. Pazarlıkta ve iş yazışmalarında çok kullanılır.
+O: Tenisten gelir. Top karşı tarafın sahasına geçtiğinde vuruş sırası ondadır.
+K: The ball is in your court. | I've made my offer; the ball is in your court. | Teklifimi yaptım; top sende.
+K: The ball is in + iyelik + court | The ball is in their court now. | Şimdi top onlarda.
+K: put the ball in + kişi + 's court | That puts the ball in his court. | Bu durumda top ona geçiyor.
+S: I've made my offer; now **the ball is in your court**. | Teklifimi yaptım; şimdi top sende.
+S: We sent the contract. **The ball is in their court**. | Sözleşmeyi gönderdik. Top onlarda.
+S: I apologised. **The ball is in her court** now. | Özür diledim. Şimdi sıra onda.
+S: **The ball is in your court**. Do you want the job or not? | Karar senin. İşi istiyor musun istemiyor musun?
+S: The union rejected the offer, so **the ball is back in the company's court**. | Sendika teklifi reddetti, yani top yine şirkette.
+S: I've done everything I can. **The ball's in your court**. | Elimden geleni yaptım. Gerisi sana kalmış.
+S: Once we send the quote, **the ball will be in their court**. | Fiyat teklifini gönderince top onlara geçecek.
+S: Don't wait for me; **the ball is in your court**. | Beni bekleme; sıra sende.
+M: ~~The ball is in your field~~ denmez; tenisten geldiği için **court** kullanılır.
+M: İyelik değişir: **in my / your / their / the client's court**.
+R: - | it's up to you | karar senin | It's up to you.
+R: - | make the first move | ilk adımı atmak | Why don't you make the first move?
+B: We've sent our best price, so the ball is in their court. | En iyi fiyatımızı gönderdik, top onlarda.
+B: The ball is in your court; let us know by Friday. | Karar sizde; cuma gününe kadar bize haber verin.
+Q: The ball is in your ______. | court
+Q: Now the ______ is in their court. | ball
+Q: The ball is ______ her court. | in
+
+@throw-in-the-towel|throw in the towel|pes etmek, havlu atmak|tro in dı tauıl|havluyu atmak|pes etmek, havlu atmak|günlük konuşma ve iş hayatı
+D: Bir mücadeleyi, girişimi ya da işi başaramayacağınızı kabul edip bırakmaktır. Türkçedeki "havlu atmak" ile birebir aynıdır.
+O: Boksta, köşedeki antrenör boksörünün kaybedeceğini anladığında ringe havlu atar ve maç biter.
+K: throw in the towel | Don't throw in the towel! | Pes etme!
+K: throw the towel in | He threw the towel in after a year. | Bir yıl sonra pes etti.
+S: After trying for hours, I **threw in the towel** and called an expert. | Saatlerce uğraştıktan sonra pes ettim ve bir uzman çağırdım.
+S: Don't **throw in the towel** yet. | Henüz pes etme.
+S: She almost **threw in the towel**, but she kept going. | Neredeyse havlu atıyordu ama devam etti.
+S: The company **threw in the towel** and closed the shop. | Şirket pes edip dükkânı kapattı.
+S: I'm not ready to **throw in the towel**. | Pes etmeye hazır değilim.
+S: Many students **throw in the towel** in the first month. | Birçok öğrenci ilk ayda pes eder.
+S: He **threw the towel in** after three failed attempts. | Üç başarısız denemeden sonra havlu attı.
+S: Learning a language is hard, but never **throw in the towel**. | Dil öğrenmek zor ama asla pes etme.
+M: Geçmiş zamanı **threw**'dur: ~~throwed~~ denmez.
+M: ~~throw the towel~~ tek başına eksiktir; **in** gerekir: **throw in the towel**.
+R: - | give up | vazgeçmek | Never give up.
+R: hang-in-there | hang in there | (tam tersi) dayan, pes etme | Hang in there, it gets easier.
+B: We won't throw in the towel; we'll try a new strategy. | Pes etmeyeceğiz; yeni bir strateji deneyeceğiz.
+B: After two bad years, the investors threw in the towel. | İki kötü yılın ardından yatırımcılar havlu attı.
+Q: Don't throw in the ______. | towel
+Q: He ______ in the towel. (throw, geçmiş) | threw
+Q: Throw ______ the towel. | in
+
+@under-the-weather|under the weather|biraz hasta, keyifsiz|andır dı vedır|havanın altında|biraz rahatsız, keyifsiz, halsiz|günlük konuşma ve iş hayatı; kibar
+D: Ciddi olmayan bir rahatsızlık için kullanılır: biraz grip, halsizlik, keyifsizlik. **feel under the weather** kalıbıyla çok yaygındır ve hastalığı kibarca söylemenin yoludur.
+O: Denizcilikten gelir. Fırtınada sallanıp hastalanan denizciler, kötü havadan korunmak için güverte altına gönderilirdi.
+K: feel under the weather | I'm feeling a bit under the weather. | Biraz keyifsizim.
+K: be under the weather | She's under the weather today. | Bugün biraz rahatsız.
+S: I'm feeling a bit **under the weather** today. | Bugün biraz keyifsizim.
+S: She stayed home because she was **under the weather**. | Biraz rahatsız olduğu için evde kaldı.
+S: You look **under the weather**. Are you OK? | Halsiz görünüyorsun. İyi misin?
+S: He's been **under the weather** since Monday. | Pazartesiden beri biraz rahatsız.
+S: I won't come tonight; I'm **under the weather**. | Bu akşam gelmeyeceğim; biraz rahatsızım.
+S: The kids were **under the weather** all week. | Çocuklar bütün hafta keyifsizdi.
+S: If you're **under the weather**, take the day off. | Kendini iyi hissetmiyorsan günü izinli geçir.
+S: I felt **under the weather**, so I went to bed early. | Kendimi halsiz hissettim, erken yattım.
+M: Ağır hastalıklar için kullanılmaz; hafif rahatsızlık içindir.
+M: **the** unutulmaz: ~~under weather~~ değil.
+R: - | feel off | kendini iyi hissetmemek | I feel a bit off today.
+R: - | out of sorts | keyifsiz, huysuz | He's out of sorts this morning.
+B: Sorry, I'm a bit under the weather, so I'll join the meeting online. | Kusura bakmayın, biraz rahatsızım, toplantıya çevrim içi katılacağım.
+B: Ayşe is under the weather today; I'll cover for her. | Ayşe bugün rahatsız; onun yerine ben bakacağım.
+Q: I'm feeling a bit under the ______. | weather
+Q: She's ______ the weather today. | under
+Q: I feel ______ the weather. | under
+
+@speak-of-the-devil|speak of the devil|tam da konuşurken konuşulan kişinin çıkıp gelmesi|spiik ıv dı devıl|şeytandan bahset|iti an çomağı hazırla|günlük konuşma; samimi, esprili
+D: Birinden bahsederken o kişi aniden ortaya çıkınca söylenir. Türkçedeki "iti an, çomağı hazırla" ya da "kurt kulağı" ile aynı durumu anlatır ama İngilizcede kaba değildir, şakacıdır.
+O: Uzun hali **Speak of the devil and he shall appear** (Şeytandan bahset, ortaya çıkar). Eskiden şeytanın adını anmak onu çağırmak sayılırdı.
+K: Speak of the devil! | Speak of the devil, here she is! | İti an çomağı hazırla, işte geldi!
+K: Well, speak of the devil. | Well, speak of the devil! We were just talking about you. | Vay, kurt kulağı! Tam senden bahsediyorduk.
+S: **Speak of the devil**, here comes John! | İti an çomağı hazırla, John geliyor!
+S: Oh, **speak of the devil**! We were just talking about you. | Aa, kurt kulağı! Tam senden bahsediyorduk.
+S: "Where's Ayşe?" "**Speak of the devil**, she just walked in." | "Ayşe nerede?" "Tam vaktinde, şimdi girdi."
+S: **Speak of the devil**, my phone is ringing and it's him. | Bak işte, telefonum çalıyor ve arayan o.
+S: Well, **speak of the devil**! How are you? | Vay, adını andık geldin! Nasılsın?
+S: We were complaining about the boss and, **speak of the devil**, he appeared. | Patronu çekiştiriyorduk ve tam o anda çıkageldi.
+S: **Speak of the devil**, that's her car outside. | Adını andık, dışarıdaki onun arabası.
+S: I mentioned your email and, **speak of the devil**, it arrived. | E-postandan bahsettim ve tam o an geldi.
+M: Hep kalıp halinde kullanılır, fiil çekimlenmez: ~~spoke of the devil~~ denmez.
+M: Kaba değildir; kişinin yanında şakayla söylenebilir.
+R: - | talk of the devil | (İngiliz) aynı anlam | Talk of the devil!
+R: - | your ears must be burning | kulakların çınlıyor olmalı | Your ears must be burning!
+B: Speak of the devil! We were just discussing your proposal. | Kurt kulağı! Tam da teklifini konuşuyorduk.
+B: Speak of the devil, the client just emailed. | Adını andık, müşteri az önce e-posta attı.
+Q: Speak of the ______! | devil
+Q: ______ of the devil, here she is! | Speak
+Q: Speak ______ the devil. | of
+
+@once-in-a-blue-moon|once in a blue moon|çok nadiren, kırk yılda bir|vans in ı bluu muun|mavi ayda bir|kırk yılda bir, ayda yılda bir|günlük konuşma
+D: Çok nadir olan bir şey için kullanılır. Türkçedeki "kırk yılda bir" ile aynıdır. Genelde cümle sonunda gelir.
+O: "Blue moon" bir takvim ayında görülen ikinci dolunaydır ve yaklaşık iki buçuk-üç yılda bir olur. Yani nadir bir olaydır.
+K: once in a blue moon | I see him once in a blue moon. | Onu kırk yılda bir görüyorum.
+K: only once in a blue moon | We only eat out once in a blue moon. | Dışarıda sadece ayda yılda bir yeriz.
+S: I see my cousin **once in a blue moon**. | Kuzenimi kırk yılda bir görüyorum.
+S: We go to the cinema **once in a blue moon**. | Sinemaya ayda yılda bir gidiyoruz.
+S: He calls me **once in a blue moon**. | Beni kırk yılda bir arar.
+S: **Once in a blue moon**, I treat myself to a nice dinner. | Kırk yılda bir kendime güzel bir akşam yemeği ısmarlarım.
+S: It snows here only **once in a blue moon**. | Burada kırk yılda bir kar yağar.
+S: She cooks **once in a blue moon**. | Ayda yılda bir yemek yapar.
+S: A chance like this comes **once in a blue moon**. | Böyle bir fırsat kırk yılda bir gelir.
+S: My brother cleans his room **once in a blue moon**. | Kardeşim odasını kırk yılda bir toplar.
+M: **a** unutulmaz: ~~once in blue moon~~ değil.
+M: Zaman zarfı gibi davranır; cümle sonunda ya da başında kullanılır.
+R: - | rarely | nadiren | I rarely drink coffee.
+R: - | every now and then | arada bir | I see her every now and then.
+B: We only get an offer like this once in a blue moon. | Böyle bir teklif kırk yılda bir gelir.
+B: The CEO visits our office once in a blue moon. | Genel müdür ofisimize kırk yılda bir uğrar.
+Q: I see him once in a blue ______. | moon
+Q: Once in a ______ moon. | blue
+Q: ______ in a blue moon. | Once
+
+@catch-someone-red-handed|catch someone red-handed|birini suçüstü yakalamak|keç samvan red hendid|birini eli kırmızıyken yakalamak|suçüstü yakalamak, eli kolu üstünde yakalamak|günlük konuşma ve haber dili
+D: Birini tam yanlış ya da yasa dışı bir şey yaparken yakalamaktır. Kişi inkâr edemez, çünkü o anda görülmüştür.
+O: Eski İskoç hukukundan gelir. Hayvan kesen ya da cinayet işleyen kişi elleri hâlâ kanlıyken (red-handed) yakalanırsa suçu kesin sayılırdı.
+K: catch + kişi + red-handed | The police caught him red-handed. | Polis onu suçüstü yakaladı.
+K: be caught red-handed | She was caught red-handed. | Suçüstü yakalandı.
+S: The police **caught** the thief **red-handed**. | Polis hırsızı suçüstü yakaladı.
+S: I **caught** my brother **red-handed** eating my chocolate. | Kardeşimi çikolatamı yerken suçüstü yakaladım.
+S: He **was caught red-handed** stealing from the shop. | Dükkândan hırsızlık yaparken suçüstü yakalandı.
+S: The camera **caught** them **red-handed**. | Kamera onları suçüstü yakaladı.
+S: She was **caught red-handed** with the answers. | Cevaplarla birlikte suçüstü yakalandı.
+S: We **caught** the dog **red-handed** on the sofa. | Köpeği koltukta suçüstü yakaladık.
+S: If you cheat, you might get **caught red-handed**. | Kopya çekersen suçüstü yakalanabilirsin.
+S: The manager **caught** him **red-handed** taking money. | Müdür onu para alırken suçüstü yakaladı.
+M: Kişi ortaya girer: ~~catch red-handed someone~~ değil, **catch someone red-handed**.
+M: Geçmiş zamanı **caught**'tur: ~~catched~~ denmez.
+R: - | in the act | tam yaparken | They were caught in the act.
+R: let-the-cat-out-of-the-bag | let the cat out of the bag | sırrı ağzından kaçırmak | He let the cat out of the bag.
+B: The auditors caught the employee red-handed changing the figures. | Denetçiler çalışanı rakamları değiştirirken suçüstü yakaladı.
+B: Security cameras help catch shoplifters red-handed. | Güvenlik kameraları hırsızları suçüstü yakalamaya yardımcı olur.
+Q: The police caught him red-______. | handed
+Q: She was ______ red-handed. (catch, edilgen) | caught
+Q: I caught ______ red-handed. (onu, erkek) | him
+
+@bark-up-the-wrong-tree|bark up the wrong tree|yanlış kapıyı çalmak, yanlış yerde aramak|baak ap dı roong trii|yanlış ağaca havlamak|yanlış kapıyı çalmak, yanlış adrese gelmek|günlük konuşma; genelde sürekli fiille: **be barking up the wrong tree**
+D: Bir şeyi yanlış yerde aramak, yanlış kişiyi suçlamak ya da yanlış bir fikirle yola çıkmaktır. Genelde **You're barking up the wrong tree** şeklinde kullanılır.
+O: Av köpekleri ağaca kaçan hayvanın dibinde havlar. Hayvan çoktan başka ağaca geçtiyse köpek yanlış ağaca havlıyordur.
+K: be barking up the wrong tree | You're barking up the wrong tree. | Yanlış kapıyı çalıyorsun.
+K: bark up the wrong tree with + kişi | If you want money, you're barking up the wrong tree with me. | Para istiyorsan yanlış adrese geldin.
+S: If you think I took it, you're **barking up the wrong tree**. | Onu benim aldığımı düşünüyorsan yanlış kapıyı çalıyorsun.
+S: The police were **barking up the wrong tree** for months. | Polis aylarca yanlış yerde aradı.
+S: You're **barking up the wrong tree**; I don't know anything. | Yanlış adrese geldin; hiçbir şey bilmiyorum.
+S: I think we're **barking up the wrong tree** with this approach. | Bence bu yaklaşımla yanlış yoldayız.
+S: She was **barking up the wrong tree** when she blamed her brother. | Kardeşini suçlayarak yanlış kişiyi hedef aldı.
+S: Don't ask me for a loan. You're **barking up the wrong tree**. | Benden borç isteme. Yanlış kapıyı çalıyorsun.
+S: The doctors were **barking up the wrong tree** until the test results came. | Test sonuçları gelene kadar doktorlar yanlış yerde arıyordu.
+S: I'm afraid you're **barking up the wrong tree**. | Korkarım yanlış kapıyı çalıyorsun.
+M: **the wrong tree** sabittir: ~~a wrong tree~~ denmez.
+M: Çoğunlukla **-ing** haliyle kullanılır: **You're barking up...**
+R: - | knock on the wrong door | yanlış kapıyı çalmak | You've knocked on the wrong door.
+R: - | on the wrong track | yanlış yolda | I think we're on the wrong track.
+B: If you're looking for a discount, you're barking up the wrong tree. | İndirim arıyorsanız yanlış kapıyı çalıyorsunuz.
+B: We were barking up the wrong tree; the problem was in the software, not the hardware. | Yanlış yerde arıyorduk; sorun donanımda değil yazılımdaydı.
+Q: You're barking up the wrong ______. | tree
+Q: You're barking up the ______ tree. | wrong
+Q: You're ______ up the wrong tree. (bark, -ing) | barking
+
+@jump-on-the-bandwagon|jump on the bandwagon|popüler olan bir akıma katılmak|camp on dı bendvegın|bando arabasına atlamak|modaya uymak, rüzgâra kapılmak, akıma katılmak|günlük konuşma ve iş hayatı; bazen eleştirel
+D: Bir şey popüler olduğu, herkes yaptığı için siz de ona katılmaktır. Çoğu zaman "düşünmeden, sırf moda diye" eleştirisi taşır.
+O: 1800'lerde Amerika'da seçim kampanyalarında bandolu at arabaları (bandwagon) dolaşırdı. Popüler adaya destek vermek isteyenler arabaya atlardı.
+K: jump on the bandwagon | Everyone is jumping on the bandwagon. | Herkes bu akıma katılıyor.
+K: jump on the + konu + bandwagon | Many brands jumped on the AI bandwagon. | Birçok marka yapay zekâ rüzgârına kapıldı.
+K: get on the bandwagon | It's time to get on the bandwagon. | Akıma katılma zamanı.
+S: Many companies **jumped on the bandwagon** and launched apps. | Birçok şirket akıma kapılıp uygulama çıkardı.
+S: Don't just **jump on the bandwagon**; think for yourself. | Sırf moda diye akıma katılma; kendin düşün.
+S: When the team started winning, everyone **jumped on the bandwagon**. | Takım kazanmaya başlayınca herkes taraftar oldu.
+S: She **jumped on the** vegan **bandwagon** last year. | Geçen yıl vegan akımına katıldı.
+S: Investors are **jumping on the** crypto **bandwagon** again. | Yatırımcılar yine kripto rüzgârına kapılıyor.
+S: I refuse to **jump on the bandwagon**. | Modaya uymayı reddediyorum.
+S: Politicians love to **jump on the bandwagon**. | Siyasetçiler akıma katılmayı sever.
+S: We were late to **jump on the bandwagon**. | Akıma katılmakta geç kaldık.
+M: Tek kelime yazılır: ~~band wagon~~ değil, **bandwagon**.
+M: Edat **on**'dur: ~~jump in the bandwagon~~ denmez.
+R: - | follow the crowd | kalabalığa uymak | Don't just follow the crowd.
+R: - | go with the flow | akışına bırakmak | I'll just go with the flow.
+B: Before jumping on the bandwagon, let's check if this trend fits our brand. | Bu akıma katılmadan önce markamıza uyup uymadığına bakalım.
+B: Several banks have jumped on the mobile payment bandwagon. | Birçok banka mobil ödeme akımına katıldı.
+Q: Everyone jumped on the ______. | bandwagon
+Q: Jump ______ the bandwagon. | on
+Q: She ______ on the bandwagon. (jump, geçmiş) | jumped
+
+@like-two-peas-in-a-pod|like two peas in a pod|birbirine çok benzeyen, tıpatıp aynı|layk tu piiz in ı pod|bir kabuktaki iki bezelye gibi|bir elmanın iki yarısı, tıpatıp aynı|günlük konuşma; samimi
+D: Görünüş, karakter ya da davranış olarak birbirine çok benzeyen iki kişi için kullanılır. Türkçedeki "bir elmanın iki yarısı" ile aynıdır.
+O: Aynı bezelye kabuğundaki taneler neredeyse birbirinin aynısıdır.
+K: be like two peas in a pod | They're like two peas in a pod. | Bir elmanın iki yarısı gibiler.
+K: look like two peas in a pod | The twins look like two peas in a pod. | İkizler tıpatıp aynı.
+S: My sister and I are **like two peas in a pod**. | Kız kardeşimle ben bir elmanın iki yarısıyız.
+S: Those two are **like two peas in a pod**; they love the same things. | O ikisi tıpatıp aynı; aynı şeyleri seviyorlar.
+S: The twins look **like two peas in a pod**. | İkizler birbirinin aynısı.
+S: Ali and his father are **like two peas in a pod**. | Ali ve babası bir elmanın iki yarısı.
+S: We became friends quickly; we're **like two peas in a pod**. | Çabucak arkadaş olduk; ruh ikizi gibiyiz.
+S: The two houses are **like two peas in a pod**. | İki ev birbirinin aynısı.
+S: They dress **like two peas in a pod**. | Tıpatıp aynı giyiniyorlar.
+S: Those business partners are **like two peas in a pod**. | O iş ortakları bir elmanın iki yarısı gibi.
+M: **peas** çoğuldur: ~~two pea in a pod~~ denmez.
+M: Sadece iki kişi ya da şey için kullanılır.
+R: - | the spitting image | tıpkısı | He's the spitting image of his dad.
+R: - | birds of a feather | aynı tür insanlar | Birds of a feather flock together.
+B: The two founders are like two peas in a pod; they finish each other's sentences. | İki kurucu bir elmanın iki yarısı gibi; birbirlerinin cümlelerini tamamlıyorlar.
+B: Our new designer and our CTO are like two peas in a pod. | Yeni tasarımcımız ve teknoloji direktörümüz tıpatıp aynı.
+Q: They're like two ______ in a pod. | peas
+Q: Like two peas in a ______. | pod
+Q: Like ______ peas in a pod. | two
+
+@go-the-extra-mile|go the extra mile|beklenenden fazlasını yapmak, ekstra çaba göstermek|go dı ekstra mayl|fazladan bir mil gitmek|elinden gelenin fazlasını yapmak, bir adım öteye geçmek|günlük konuşma ve iş hayatı; övgü bildirir
+D: Görevinizin gerektirdiğinden daha fazla çaba göstermek, fazlasını yapmaktır. Özellikle müşteri hizmetleri ve iş dünyasında olumlu bir özellik olarak kullanılır.
+O: İncil'deki bir ifadeden gelir: "Biri seni bir mil yürümeye zorlarsa onunla iki mil git."
+K: go the extra mile | She always goes the extra mile. | Her zaman fazlasını yapar.
+K: go the extra mile for + kişi | We go the extra mile for our customers. | Müşterilerimiz için elimizden gelenin fazlasını yaparız.
+K: go the extra mile to + fiil | He went the extra mile to help me. | Bana yardım etmek için ekstra çaba gösterdi.
+S: She always **goes the extra mile** for her students. | Öğrencileri için her zaman fazlasını yapar.
+S: Our team **went the extra mile** to finish on time. | Ekibimiz zamanında bitirmek için ekstra çaba gösterdi.
+S: If you **go the extra mile**, people will notice. | Fazlasını yaparsan insanlar fark eder.
+S: Thank you for **going the extra mile**. | Fazlasını yaptığın için teşekkürler.
+S: Good hotels **go the extra mile** for their guests. | İyi oteller misafirleri için fazlasını yapar.
+S: He's not willing to **go the extra mile**. | Bir adım öteye geçmeye hiç niyeti yok.
+S: To get promoted, you need to **go the extra mile**. | Terfi almak için beklenenden fazlasını yapmalısın.
+S: The nurse **went the extra mile** to make me comfortable. | Hemşire rahat etmem için elinden gelenin fazlasını yaptı.
+M: Geçmiş zamanı **went**'tir: ~~goed~~ denmez.
+M: **the extra mile** sabittir: ~~go an extra mile~~ deyim olarak kullanılmaz.
+R: cut-corners | cut corners | (tam tersi) işin kolayına kaçmak | They cut corners to save time.
+R: - | above and beyond | beklenenin çok ötesinde | She went above and beyond.
+B: We go the extra mile to make sure every client is happy. | Her müşterinin memnun kalması için elimizden gelenin fazlasını yaparız.
+B: Employees who go the extra mile should be rewarded. | Fazlasını yapan çalışanlar ödüllendirilmeli.
+Q: She always goes the extra ______. | mile
+Q: He ______ the extra mile for us. (go, geçmiş) | went
+Q: Go the extra mile ______ your customers. | for
+
+@straight-from-the-horses-mouth|straight from the horse's mouth|bilgiyi doğrudan asıl kaynağından|streyt from dı horsız mauts|doğrudan atın ağzından|bizzat ağzından, birinci elden, kaynağından|günlük konuşma
+D: Bir bilgiyi aracılar olmadan, doğrudan işin sahibinden ya da en güvenilir kaynaktan duymaktır. Bilginin kesin doğru olduğunu vurgular.
+O: At yarışlarından gelir. Bir atın yaşını ve sağlığını anlamanın en güvenilir yolu dişlerine, yani ağzına bakmaktır.
+K: hear it straight from the horse's mouth | I heard it straight from the horse's mouth. | Bizzat kendisinden duydum.
+K: get it straight from the horse's mouth | Get it straight from the horse's mouth. | Bilgiyi doğrudan kaynağından al.
+S: I heard it **straight from the horse's mouth**: she's leaving. | Bizzat kendisinden duydum: gidiyor.
+S: This news comes **straight from the horse's mouth**. | Bu haber birinci elden geliyor.
+S: Don't believe rumours; get it **straight from the horse's mouth**. | Dedikodulara inanma; bilgiyi kaynağından al.
+S: The manager told me himself, **straight from the horse's mouth**. | Müdür bizzat kendisi söyledi.
+S: Is that **straight from the horse's mouth**? | Bu bilgi birinci elden mi?
+S: I got the details **straight from the horse's mouth**. | Ayrıntıları doğrudan kaynağından aldım.
+S: You can trust it; it's **straight from the horse's mouth**. | Güvenebilirsin; bilgi doğrudan kaynaktan.
+S: Let's hear it **straight from the horse's mouth**. | Bunu bir de işin sahibinden dinleyelim.
+M: İyelik ekine dikkat: **horse's** (atın).
+M: Kişiyi kastetse de kaba değildir, esprili bir deyimdir.
+R: - | firsthand | birinci elden | I know it firsthand.
+R: hit-the-nail-on-the-head | hit the nail on the head | tam üstüne basmak | You hit the nail on the head.
+B: I heard it straight from the horse's mouth: the budget has been approved. | Bizzat yetkiliden duydum: bütçe onaylandı.
+B: Let's invite the CEO so the team hears it straight from the horse's mouth. | Genel müdürü davet edelim, ekip bilgiyi doğrudan kaynağından duysun.
+Q: I heard it straight from the horse's ______. | mouth
+Q: Straight from the ______ mouth. (atın) | horse's
+Q: ______ from the horse's mouth. | Straight

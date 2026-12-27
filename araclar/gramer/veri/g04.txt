@@ -1,0 +1,320 @@
+@@ 15|present-continuous|Şimdiki zaman: present continuous|Şimdiki zaman (present continuous) konu anlatımı ve örnekleri|Present continuous tense nedir? Şimdiki zaman olumlu, olumsuz ve soru cümleleri, -ing yazım kuralları, geniş zamanla farkı, gelecek anlamı ve alıştırma.
+**Present continuous**, Türkçedeki **-yor** ekinin karşılığıdır: *Şu an çalışı**yor**um*. Konuşma anında devam eden ya da bu aralar süren işleri anlatır.
+
+> **Kısaca:** **am / is / are + fiil-ing**. Şu an olan işler, geçici durumlar, değişen durumlar ve kesin gelecek planları için kullanılır.
+
+## Yapısı
+
+| | Olumlu | Olumsuz | Soru |
+|---|---|---|---|
+| I | I**'m working** | I**'m not working** | **Am** I **working**? |
+| he / she / it | she**'s working** | she **isn't working** | **Is** she **working**? |
+| you / we / they | they**'re working** | they **aren't working** | **Are** they **working**? |
+
+## -ing yazım kuralları
+
+- Çoğu fiil **+ing**: work → working, read → reading
+- -e ile bitenlerde e düşer: make → making, write → writing
+- Kısa fiillerde son harf ikilenir: run → running, sit → sitting, swim → swimming
+- -ie → **-ying**: lie → lying, die → dying
+
+## Ne zaman kullanılır?
+
+- **Şu an:** *I**'m cooking** dinner.* (Akşam yemeği yapıyorum.)
+- **Bu aralar, geçici durum:** *She**'s living** with her parents this month.* (Bu ay ailesiyle kalıyor.)
+- **Değişen durumlar:** *Prices **are going up**.* (Fiyatlar artıyor.)
+- **Kesin gelecek planı:** *We**'re leaving** tomorrow.* (Yarın gidiyoruz.)
+- **Sinir eden alışkanlık (always ile):** *He**'s always complaining**!* (Sürekli şikâyet ediyor!)
+
+## Geniş zaman mı, şimdiki zaman mı?
+
+| Present simple | Present continuous |
+|---|---|
+| I **work** in a bank. (Kalıcı iş) | I**'m working** from home this week. (Geçici) |
+| He **plays** tennis. (Alışkanlık) | He**'s playing** tennis now. (Şu an) |
+| It **rains** a lot in Rize. (Genel) | It**'s raining**. (Şu an yağıyor) |
+
+> **Dikkat:** *know, like, want, understand* gibi durum fiilleri -ing almaz. Ayrıntı için [eylem ve durum fiilleri](/blog/action-state-verbs/) dersine bakın.
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I working~~ → **I'm working**. **be** unutulmasın.
+- ~~I'm go to work every day~~ → **I go** to work every day. Rutinlerde geniş zaman.
+- ~~I'm knowing~~ → **I know**.
+- ~~She is writeing~~ → **She is writing**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I'm **working** on a new project. (Yeni bir proje üzerinde çalışıyorum.)
+2. I'm **waiting** for the bus. (Otobüsü bekliyorum.)
+3. I'm **looking** for my keys. (Anahtarlarımı arıyorum.)
+4. I'm **learning** English. (İngilizce öğreniyorum.)
+5. I'm **not feeling** well. (Kendimi iyi hissetmiyorum.)
+6. What **are** you **doing**? (Ne yapıyorsun?)
+7. **Is** it **raining**? (Yağmur yağıyor mu?)
+8. We're **having** dinner at 8. (Akşam 8'de yemek yiyoruz.)
+
+## İş İngilizcesinde
+
+- We're **currently looking** for a new designer. (Şu an yeni bir tasarımcı arıyoruz.)
+- Sales **are growing** fast. (Satışlar hızla artıyor.)
+- I'm **calling** about your order. (Siparişiniz hakkında arıyorum.)
+Q: Be quiet! The baby ______. (sleep) | is sleeping
+Q: What ______ you doing? | are
+Q: Look! It ______. (snow) | is snowing
+Q: I ______ to work every day. (go, rutin) | go
+Q: They ______ to Antalya next week. (fly, kesin plan) | are flying
+L: present-simple | Geniş zaman: present simple
+L: im-fiil-ing | I'm + fiil-ing kalıbı
+L: im-working-on | I'm working on
+
+@@ 16|past-continuous|Geçmişte süren eylem: past continuous|Past continuous konu anlatımı: geçmişte devam eden eylemler|Past continuous tense nedir? Was / were + -ing yapısı, when ve while kullanımı, past simple ile farkı, hatalar ve alıştırma.
+**Past continuous**, geçmişte belli bir anda devam etmekte olan işleri anlatır. Türkçedeki **-yordu** ekinin karşılığıdır: *Sen aradığında yemek yap**ıyordum***.
+
+> **Kısaca:** **was / were + fiil-ing**. Geçmişte süren bir eylemi, araya giren kısa bir olayla (past simple) birlikte anlatmak için sık kullanılır.
+
+## Yapısı
+
+| | Olumlu | Olumsuz | Soru |
+|---|---|---|---|
+| I / he / she / it | I **was working** | I **wasn't working** | **Was** she **working**? |
+| you / we / they | they **were working** | they **weren't working** | **Were** you **working**? |
+
+## Ne zaman kullanılır?
+
+- **Geçmişte belli bir anda süren iş:** *At 8 p.m. I **was watching** TV.* (Akşam 8'de televizyon izliyordum.)
+- **Araya giren olay:** *I **was cooking** when the phone **rang**.* (Telefon çaldığında yemek yapıyordum.)
+- **Aynı anda süren iki iş:** *While I **was working**, he **was sleeping**.*
+- **Hikâyede arka plan:** *It **was raining** and people **were hurrying** home.*
+
+## when mi, while mı?
+
+- **when** + kısa olay (past simple): *I was sleeping **when** you called.*
+- **while** + süren olay (past continuous): ***While** I was sleeping, you called.*
+
+## Past simple mı, past continuous mı?
+
+- *When he arrived, we **had** dinner.* → Önce o geldi, sonra yemek yedik.
+- *When he arrived, we **were having** dinner.* → O geldiğinde zaten yemek yiyorduk.
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I was work when...~~ → **I was working**.
+- ~~When I was arriving, the film started~~ → **When I arrived**, the film started. Kısa olay past simple.
+- ~~They was playing~~ → **They were playing**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I **was driving** when you called. (Aradığında araba kullanıyordum.)
+2. I **was sleeping** when the alarm went off. (Alarm çaldığında uyuyordum.)
+3. We **were having** lunch when he arrived. (O geldiğinde öğle yemeği yiyorduk.)
+4. She **was talking** on the phone. (Telefonda konuşuyordu.)
+5. What **were** you **doing** at 10? (Saat 10'da ne yapıyordun?)
+6. It **was raining** all day. (Bütün gün yağmur yağıyordu.)
+7. I **wasn't listening**, sorry. (Dinlemiyordum, kusura bakma.)
+8. **While** I **was waiting**, I read a book. (Beklerken kitap okudum.)
+
+## İş İngilizcesinde
+
+- I **was** just **thinking** about your proposal. (Ben de tam teklifinizi düşünüyordum.)
+- We **were discussing** the budget when the CEO joined us. (CEO bize katıldığında bütçeyi konuşuyorduk.)
+- I **was wondering** if you could help me. (Bana yardım edebilir misiniz diye merak ediyordum; kibar rica.)
+Q: I ______ TV when you called. (watch) | was watching
+Q: They ______ football at 5 p.m. yesterday. (play) | were playing
+Q: ______ I was cooking, the lights went out. | While
+Q: What ______ you doing last night at 9? | were
+Q: She was reading when the doorbell ______. (ring) | rang
+L: past-simple | Geçmiş zaman: past simple
+L: i-was-about-to | I was about to: "tam ...-ecektim" kalıbı
+L: i-was-busy | I was busy
+
+@@ 17|present-perfect|Present perfect: have done|Present perfect tense konu anlatımı: have / has + V3|Present perfect tense nedir, ne zaman kullanılır? Have / has + V3 yapısı, ever, never, already, yet, just, for ve since kullanımı, hatalar ve alıştırma.
+**Present perfect**, Türkçede tam karşılığı olmadığı için en zor zamanlardan biridir. Geçmişte olmuş ama **şimdiyle bağlantısı olan** olayları anlatır. Ne zaman olduğu önemli değildir; sonuç, deneyim ya da süre önemlidir.
+
+> **Kısaca:** **have / has + fiilin 3. hali (V3)**. Deneyimler (ever, never), yeni olmuş olaylar (just, already, yet) ve hâlâ süren durumlar (for, since) için kullanılır.
+
+## Yapısı
+
+| | Olumlu | Olumsuz | Soru |
+|---|---|---|---|
+| I / you / we / they | I**'ve finished** | I **haven't finished** | **Have** you **finished**? |
+| he / she / it | she**'s finished** | she **hasn't finished** | **Has** she **finished**? |
+
+V3: düzenli fiillerde -ed (worked), düzensizlerde ezber (go → gone, see → seen, do → done). Bkz. [düzensiz fiiller](/blog/irregular-verbs/).
+
+## 1. Deneyimler: ever, never
+
+Hayatımız boyunca yaşadıklarımız; zaman belirtilmez.
+
+- **Have** you **ever been** to Japan? (Hiç Japonya'ya gittin mi?)
+- I**'ve never eaten** sushi. (Hiç suşi yemedim.)
+- She**'s visited** 20 countries. (20 ülke gezdi.)
+
+## 2. Yeni olmuş, sonucu önemli olaylar: just, already, yet
+
+- I**'ve just finished**. (Az önce bitirdim.)
+- We**'ve already paid**. (Zaten ödedik.)
+- **Have** you **sent** the email **yet**? (E-postayı gönderdin mi?)
+- He **hasn't called yet**. (Henüz aramadı.)
+- I**'ve lost** my keys. (Anahtarlarımı kaybettim; hâlâ kayıplar.)
+
+## 3. Hâlâ süren durumlar: for ve since
+
+- **for** + süre: *I've lived here **for** ten years.* (On yıldır burada yaşıyorum.)
+- **since** + başlangıç noktası: *I've worked here **since** 2020.* (2020'den beri burada çalışıyorum.)
+- **How long have** you **known** her? (Onu ne zamandır tanıyorsun?)
+
+## been mi, gone mı?
+
+- *She**'s been** to London.* → Gitti ve döndü (deneyim).
+- *She**'s gone** to London.* → Gitti, şu an orada.
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I live here since 2015~~ → **I've lived here since 2015**. Türkçedeki "-dır, -den beri" geniş zamanla çevrilmez.
+- ~~I have seen him yesterday~~ → **I saw him yesterday**. Belli geçmiş zamanla present perfect kullanılmaz.
+- ~~Did you ever go to Paris?~~ → **Have you ever been to Paris?**
+- ~~I have went~~ → **I have gone**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I**'ve finished** the report. (Raporu bitirdim.)
+2. I**'ve never been** to Africa. (Hiç Afrika'ya gitmedim.)
+3. I**'ve just arrived**. (Az önce geldim.)
+4. I**'ve already eaten**. (Zaten yedim.)
+5. I **haven't decided yet**. (Henüz karar vermedim.)
+6. I**'ve known** him **for** years. (Onu yıllardır tanıyorum.)
+7. I**'ve been** here **since** 9. (9'dan beri buradayım.)
+8. **Have** you **ever tried** Turkish coffee? (Hiç Türk kahvesi denediniz mi?)
+
+## İş İngilizcesinde
+
+- We**'ve received** your application. (Başvurunuzu aldık.)
+- I**'ve worked** in sales **for** eight years. (Sekiz yıldır satıştayım.)
+- **Have** you **had** a chance to look at the contract? (Sözleşmeye bakma fırsatınız oldu mu?)
+Q: Have you ______ been to Italy? | ever
+Q: I've lived here ______ 2018. (for / since) | since
+Q: She has worked here ______ five years. (for / since) | for
+Q: I ______ my keys. I can't find them. (lose) | have lost
+Q: Have you finished ______? (henüz) | yet
+Q: I ______ him yesterday. (see) | saw
+L: present-perfect-vs-past-simple | Present perfect mi, past simple mı?
+L: i-have-done | I have done kalıbı
+L: ive-heard-that | I've heard that
+
+@@ 18|present-perfect-vs-past-simple|Present perfect mi, past simple mı?|Present perfect ve past simple farkı: I have done mı, I did mi?|Present perfect ile past simple arasındaki fark nedir? Zaman belli mi, bitmiş mi, sonuç önemli mi? Karşılaştırmalı örnekler, ipuçları ve alıştırma.
+Türkçede *gittim*, *gördüm*, *bitirdim* gibi tek bir geçmiş zaman vardır. İngilizcede ise bunları **past simple** (I went) ve **present perfect** (I have gone) arasında seçmek gerekir. Bu ders, bu seçimi kolaylaştıran bir yol haritasıdır.
+
+> **Kısaca:** **Zaman belli ve bitmişse** past simple (yesterday, last year, in 2019). **Zaman belli değilse, sonuç ya da deneyim önemliyse, durum hâlâ sürüyorsa** present perfect.
+
+## Karşılaştırma tablosu
+
+| Past simple | Present perfect |
+|---|---|
+| I **lost** my keys **yesterday**. (Dün; zaman belli) | I**'ve lost** my keys. (Hâlâ yoklar; sonuç önemli) |
+| I **went** to Paris **in 2019**. (Belli zaman) | I**'ve been** to Paris. (Deneyim; ne zaman olduğu önemsiz) |
+| I **lived** in İzmir **for** five years. (Artık orada yaşamıyorum) | I**'ve lived** in İzmir **for** five years. (Hâlâ orada yaşıyorum) |
+| **Did** you **see** the film **last night**? | **Have** you **seen** the film? (Hiç / şimdiye kadar) |
+| Shakespeare **wrote** many plays. (Yaşamıyor) | She**'s written** three books. (Yazmaya devam edebilir) |
+
+## Zaman ifadeleri ipucu
+
+| Past simple ile | Present perfect ile |
+|---|---|
+| yesterday, last week, ago | ever, never, just, already, yet |
+| in 2010, when I was a child | for, since |
+| What time...? When...? | How long...? So far, recently |
+
+> **Dikkat:** **today, this week, this year** gibi henüz bitmemiş dönemlerde ikisi de olabilir: *I**'ve drunk** three coffees today.* (Gün bitmedi.) / *I **drank** a coffee this morning.* (Sabah bitti.)
+
+## Konuşmada tipik akış
+
+Haber present perfect ile verilir, ayrıntılar past simple ile anlatılır:
+
+- **Have** you **heard**? Ali **has got** a new job! (Duydun mu? Ali yeni iş buldu!)
+- Really? Where **did** he **find** it? (Gerçekten mi? Nerede buldu?)
+- He **started** last Monday. (Geçen pazartesi başladı.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I have finished it yesterday~~ → **I finished it yesterday**.
+- ~~When have you arrived?~~ → **When did you arrive?** *When* sorusu past simple ister.
+- ~~I know him since 2010~~ → **I've known him since 2010**.
+- ~~Did you ever eat sushi?~~ → **Have you ever eaten sushi?** (Amerikan İngilizcesinde *Did you ever...* de duyulur.)
+
+## İş İngilizcesinde
+
+- We**'ve hired** two new engineers. We **hired** them last month. (İki yeni mühendis aldık. Geçen ay işe başladılar.)
+- **Have** you **spoken** to the client? Yes, I **spoke** to her this morning. (Müşteriyle konuştun mu? Evet, bu sabah konuştum.)
+- Our sales **have doubled** since 2022. (Satışlarımız 2022'den beri ikiye katlandı.)
+Q: I ______ to London last year. (go) | went
+Q: I ______ to London three times. (be) | have been
+Q: When ______ you start this job? | did
+Q: She ______ here since 2020. (work) | has worked
+Q: I can't find my phone. I think I ______ it. (lose) | have lost
+L: present-perfect | Present perfect: have done
+L: past-simple | Geçmiş zaman: past simple
+L: i-have-done | I have done kalıbı
+
+@@ 19|past-perfect|Past perfect: had done|Past perfect tense konu anlatımı: had + V3 (geçmişin geçmişi)|Past perfect tense nedir? Had + V3 yapısı, geçmişteki iki olaydan önce olanı anlatma, by the time, already, before ile kullanımı, past perfect continuous ve alıştırma.
+**Past perfect**, geçmişteki bir olaydan **daha önce** olan bir olayı anlatır; kısaca "geçmişin geçmişi". Türkçede **-mıştı** ekine yakındır: *Ben vardığımda film başla**mıştı***.
+
+> **Kısaca:** **had + V3**. Geçmişte iki olay varsa, önce olanı past perfect ile, sonra olanı past simple ile anlatırız.
+
+## Yapısı
+
+| Olumlu | Olumsuz | Soru |
+|---|---|---|
+| I **had (I'd) finished** | I **hadn't finished** | **Had** you **finished**? |
+
+Tüm öznelerde aynıdır: I / you / he / she / we / they **had** done.
+
+## Ne zaman kullanılır?
+
+- **Geçmişte iki olay, hangisi önce?**
+  - *When I arrived, the film **had started**.* → Önce film başladı, sonra ben geldim.
+  - *When I arrived, the film **started**.* → Ben geldim, sonra film başladı.
+- **by the time** ile: *By the time we got there, everyone **had left**.* (Oraya vardığımızda herkes gitmişti.)
+- **already / never / before** ile deneyim: *I **had never seen** snow before I moved to Erzurum.* (Erzurum'a taşınmadan önce hiç kar görmemiştim.)
+- **Pişmanlık:** *I wish I **had studied** harder.* (Keşke daha çok çalışsaydım.)
+- **Dolaylı anlatımda:** *She said she **had seen** the film.*
+
+> **İpucu:** Olaylar sırasıyla anlatılıyorsa past perfect'e gerek yoktur: *I **finished** work, **went** home and **cooked** dinner.*
+
+## Past perfect continuous: had been doing
+
+Geçmişteki bir andan önce bir süre devam etmiş eylemler için: ***had been + fiil-ing***.
+
+- *I **had been waiting** for an hour when she arrived.* (O geldiğinde bir saattir bekliyordum.)
+- *His eyes were red. He **had been crying**.* (Gözleri kızarmıştı. Ağlamıştı.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~When I arrived, the train already left~~ → **had already left**.
+- ~~I had went~~ → **I had gone**.
+- ~~Before I came here, I never saw the sea~~ → **I had never seen the sea**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. When I got home, everyone **had gone** to bed. (Eve geldiğimde herkes yatmıştı.)
+2. When I got to the station, the train **had left**. (İstasyona vardığımda tren gitmişti.)
+3. When I called, she **had already eaten**. (Aradığımda zaten yemişti.)
+4. I **had never flown** before that trip. (O yolculuktan önce hiç uçmamıştım.)
+5. We **hadn't met** before the meeting. (Toplantıdan önce tanışmamıştık.)
+6. **Had** you **heard** about it before? (Daha önce duymuş muydun?)
+7. I realised I **had forgotten** my wallet. (Cüzdanımı unuttuğumu fark ettim.)
+8. I **had been working** there for two years when I got promoted. (Terfi aldığımda iki yıldır orada çalışıyordum.)
+
+## İş İngilizcesinde
+
+- By the time we signed the contract, the price **had gone up**. (Sözleşmeyi imzaladığımızda fiyat artmıştı.)
+- The client said they **hadn't received** the invoice. (Müşteri faturayı almadığını söyledi.)
+- I **had** already **sent** the report when you called. (Aradığında raporu zaten göndermiştim.)
+Q: When we arrived, the concert ______ already ______. (start) | had / started
+Q: I ______ never seen the sea before I was 10. | had
+Q: By the time I got up, my parents ______ to work. (go) | had gone
+Q: She was tired because she ______ all day. (work, continuous) | had been working
+Q: I realised I ______ my keys at home. (leave) | had left
+L: past-simple | Geçmiş zaman: past simple
+L: perfect-continuous | Perfect continuous zamanlar
+L: reported-speech | Dolaylı anlatım: reported speech

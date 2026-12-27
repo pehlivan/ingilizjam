@@ -1,0 +1,234 @@
+@look-after|look after|bakmak, ilgilenmek|luk aaftır|look after – looked after – looked after|Hayır, nesne sona gelir: *look after the kids*, **look after them**|after
+D: Birine ya da bir şeye bakmak, onunla ilgilenmek ve sorumluluğunu almaktır. Amerikan İngilizcesinde **take care of** daha yaygındır.
+A: **bakmak, ilgilenmek** | She's looking after the new interns. | Yeni stajyerlerle o ilgileniyor.
+N: Ayrılmaz: nesne **after**'dan sonra gelir: *look after my cat*, **look after it** (~~look it after~~ olmaz).
+S: Can you **look after** my dog this weekend? | Bu hafta sonu köpeğime bakabilir misin?
+S: She **looks after** her elderly parents. | Yaşlı anne babasına bakıyor.
+S: **Look after** yourself! | Kendine iyi bak!
+S: Who **looks after** the accounts here? | Burada hesaplarla kim ilgileniyor?
+S: The hotel staff **looked after** us very well. | Otel çalışanları bizimle çok iyi ilgilendi.
+S: I'll **look after** the kids while you're out. | Sen dışarıdayken çocuklara ben bakarım.
+S: You need to **look after** your health. | Sağlığına dikkat etmen gerekiyor.
+S: Our plants were well **looked after**. | Bitkilerimize iyi bakıldı.
+M: Ayrılmaz: ~~look the baby after~~ değil, **look after the baby**.
+M: **look after** (bakmak) ile **look for** (aramak) karıştırılır.
+R: deal-with | deal with | ilgilenmek, halletmek | I'll deal with it.
+R: take-over | take over | devralmak | She took over the team.
+B: Ayşe will look after your account while I'm on leave. | Ben izindeyken hesabınızla Ayşe ilgilenecek.
+B: We look after our employees' wellbeing. | Çalışanlarımızın iyiliğini önemsiyoruz.
+Q: Can you look ______ my plants? | after
+Q: Take care! Look after ______! (kendine) | yourself
+Q: She's ______ after her sister today. (şimdiki zaman) | looking
+
+@look-into|look into|araştırmak, incelemek|luk intu|look into – looked into – looked into|Hayır, nesne sona gelir: *look into the problem*, **look into it**|into
+D: Bir sorunu, şikâyeti ya da durumu araştırmak, incelemektir. Müşteri hizmetlerinde çok sık kullanılır: *We'll look into it.*
+A: **araştırmak, incelemek** | The police are looking into the incident. | Polis olayı araştırıyor.
+N: Ayrılmaz: nesne **into**'dan sonra gelir: *look into the complaint*, **look into it**.
+S: I'll **look into** it and get back to you. | Bunu araştırıp size döneceğim.
+S: We're **looking into** the cause of the delay. | Gecikmenin nedenini araştırıyoruz.
+S: Has anyone **looked into** this problem? | Bu sorunu inceleyen oldu mu?
+S: The company is **looking into** new markets. | Şirket yeni pazarları araştırıyor.
+S: Can you **look into** flights to London? | Londra uçuşlarına bakabilir misin?
+S: The matter is being **looked into**. | Konu inceleniyor.
+S: We should **look into** other options. | Başka seçeneklere bakmalıyız.
+S: I **looked into** the price, and it's too high. | Fiyatı araştırdım, çok yüksek.
+M: Ayrılmaz: ~~look it into~~ değil, **look into it**.
+M: **look into** (araştırmak) ile **look at** (bakmak) karıştırılır.
+R: find-out | find out | öğrenmek | I'll find out.
+R: go-over | go over | gözden geçirmek | Let's go over it.
+R: track-down | track down | izini bulmak | We tracked down the order.
+B: Thank you for your email. We're looking into the issue. | E-postanız için teşekkürler. Sorunu inceliyoruz.
+B: I'll look into the matter and call you back today. | Konuyu araştırıp bugün sizi geri arayacağım.
+Q: We'll look ______ your complaint. | into
+Q: The problem is being looked ______. | into
+Q: I'll look into ______ and call you. (onu) | it
+
+@make-up|make up|barışmak; uydurmak; telafi etmek; oluşturmak|meyk ap|make up – made up – made up (düzensiz)|Anlama göre değişir: *make up a story* / **make it up**; "barışmak" nesne almaz|up|make-up (makyaj)
+D: Çok anlamlı bir phrasal verb'dür: kavgadan sonra barışmak, bir hikâye uydurmak, kaçırılan bir şeyi telafi etmek ya da bir bütünü oluşturmak.
+A: **barışmak** | They made up after their argument. | Tartışmalarından sonra barıştılar.
+A: **uydurmak** | He made up an excuse. | Bir bahane uydurdu.
+A: **telafi etmek (for ile)** | I'll make up for it. | Bunu telafi edeceğim.
+A: **oluşturmak** | Women make up 60% of our staff. | Çalışanlarımızın %60'ını kadınlar oluşturuyor.
+N: "Uydurmak" anlamında ayrılabilir: *make up a story* / *make a story up*, **make it up**. "Barışmak" nesne almaz: *We made up.* "Telafi etmek" **for** ile: *make up for lost time*.
+S: Let's kiss and **make up**. | Hadi barışalım.
+S: Did you **make up** that story? | O hikâyeyi sen mi uydurdun?
+S: I have to **make up** for the time I lost. | Kaybettiğim zamanı telafi etmem gerekiyor.
+S: Students **make up** most of the audience. | Seyircilerin çoğunu öğrenciler oluşturuyor.
+S: He always **makes up** excuses. | Hep bahane uyduruyor.
+S: How can I **make** it **up** to you? | Bunu sana nasıl telafi edebilirim?
+S: Have you two **made up** yet? | Siz ikiniz barıştınız mı?
+S: You need to **make up** your mind. | Kararını vermen gerekiyor.
+M: Telafi anlamında **for** unutulmaz: ~~make up the delay~~ yerine **make up for the delay**.
+M: **make up your mind** (karar vermek) kalıp bir ifadedir.
+R: get-along | get along | iyi geçinmek | They get along well.
+R: smooth-over | smooth over | yatıştırmak | She smoothed things over.
+B: We'll work on Saturday to make up for the lost day. | Kaybedilen günü telafi etmek için cumartesi çalışacağız.
+B: Online sales now make up half of our revenue. | Online satışlar artık gelirimizin yarısını oluşturuyor.
+Q: They had a fight but made ______ later. | up
+Q: I'll make up ______ being late. | for
+Q: I can't make ______ my mind. | up
+
+@map-out|map out|ayrıntılı planlamak|mep aut|map out – mapped out – mapped out|Evet: *map out a plan* / *map a plan out*; zamirle **map it out**|out
+D: Harita çizer gibi, bir planı, stratejiyi ya da yolu adım adım ayrıntılı şekilde planlamaktır.
+A: **ayrıntılı planlamak, adım adım belirlemek** | We need to map out our marketing strategy. | Pazarlama stratejimizi ayrıntılı şekilde planlamamız gerekiyor.
+N: Ayrılabilir: *map out the route* / *map the route out*. Zamir ortaya girer: **map it out**.
+S: Let's **map out** the next six months. | Önümüzdeki altı ayı planlayalım.
+S: She has her whole career **mapped out**. | Bütün kariyerini planlamış.
+S: We **mapped out** the route before the trip. | Geziden önce rotayı belirledik.
+S: Can you **map out** the steps for me? | Adımları benim için çıkarabilir misin?
+S: The plan was carefully **mapped out**. | Plan dikkatlice hazırlandı.
+S: I like to **map** things **out** before I start. | Başlamadan önce her şeyi planlamayı severim.
+S: Let's **map** it **out** on the whiteboard. | Bunu tahtada planlayalım.
+S: They've **mapped out** a new strategy. | Yeni bir strateji belirlediler.
+M: Geçmiş zamanda **p** iki kez yazılır: **mapped out**.
+M: Zamir ortaya girer: ~~map out it~~ değil, **map it out**.
+R: lay-out | lay out | ayrıntılı açıklamak | She laid out the plan.
+R: draw-up | draw up | (belge) hazırlamak | We drew up a plan.
+R: think-through | think through | iyice düşünmek | Think it through.
+B: Let's map out the project timeline at the kick-off meeting. | Başlangıç toplantısında proje takvimini çıkaralım.
+B: We've mapped out a clear growth plan for the next three years. | Önümüzdeki üç yıl için net bir büyüme planı belirledik.
+Q: Let's map ______ our plan for next year. | out
+Q: Everything is carefully ______ out. (3. hal) | mapped
+Q: Let's map ______ out together. (onu) | it
+
+@move-on|move on|devam etmek, geçmek; geride bırakmak|muuv on|move on – moved on – moved on|Hayır; yeni konu **to**, geride bırakılan şey **from** ile gelir|on
+D: Bir sonraki konuya ya da aşamaya geçmek, ya da kötü bir deneyimi geride bırakıp hayata devam etmektir.
+A: **(sonraki konuya) geçmek** | Let's move on to the next item. | Bir sonraki maddeye geçelim.
+A: **geride bırakmak, yoluna devam etmek** | It's time to move on. | Artık geride bırakma zamanı.
+N: Nesne almaz; yeni konu **to**, bırakılan şey **from** ile gelir: *move on to the budget*, *move on from the past*.
+S: OK, let's **move on**. | Tamam, devam edelim.
+S: Can we **move on** to the next question? | Bir sonraki soruya geçebilir miyiz?
+S: She found it hard to **move on** after the breakup. | Ayrılıktan sonra hayatına devam etmekte zorlandı.
+S: It's time to **move on** from last week's problem. | Geçen haftaki sorunu geride bırakma zamanı.
+S: After five years, I decided to **move on**. | Beş yıl sonra başka bir işe geçmeye karar verdim.
+S: Let's **move on** to the budget. | Bütçeye geçelim.
+S: You need to forget it and **move on**. | Bunu unutup yoluna devam etmelisin.
+S: We've **moved on** since then. | O zamandan beri çok yol aldık.
+M: ~~move on the next topic~~ değil, **move on to the next topic**.
+M: **move on** taşınmak demek değildir; taşınmak için **move** ya da **move house** kullanılır.
+R: move-up | move up | yükselmek | He moved up to manager.
+R: wrap-up | wrap up | bitirmek | Let's wrap up.
+B: If there are no more questions, let's move on to the next point. | Başka soru yoksa bir sonraki maddeye geçelim.
+B: After ten years with the company, he's moving on to a new role. | Şirkette on yıl çalıştıktan sonra yeni bir pozisyona geçiyor.
+Q: Let's move ______ to the next topic. | on
+Q: Move on ______ the next slide, please. | to
+Q: It's time to move on ______ the past. | from
+
+@move-up|move up|yükselmek, terfi etmek; kaymak|muuv ap|move up – moved up – moved up|Genellikle nesne almaz; yeni konum **to** ile gelir|up
+D: İş hayatında ya da bir sıralamada daha üst bir konuma çıkmak, yükselmektir. Bir yerde yer açmak için kaymak anlamı da vardır.
+A: **yükselmek, terfi etmek** | He moved up to a senior management role. | Üst düzey bir yönetim pozisyonuna yükseldi.
+A: **(yer açmak için) kaymak** | Could you move up a bit? | Biraz kayabilir misin?
+A: **(tarih) öne almak** | The meeting was moved up to Monday. | Toplantı pazartesiye alındı.
+N: Nesne almaz: *She moved up quickly.* Yeni konum **to** ile gelir: *move up to manager*. Tarih için edilgen yapı yaygındır: *was moved up*.
+S: She **moved up** quickly in the company. | Şirkette hızla yükseldi.
+S: Our team **moved up** to second place. | Takımımız ikinci sıraya yükseldi.
+S: How can I **move up** in my career? | Kariyerimde nasıl yükselebilirim?
+S: Could everyone **move up** a seat? | Herkes bir koltuk kayabilir mi?
+S: The deadline has been **moved up** to Friday. | Son tarih cumaya çekildi.
+S: He **moved up** from sales assistant to manager. | Satış asistanlığından müdürlüğe yükseldi.
+S: Prices have **moved up** again. | Fiyatlar yine yükseldi.
+S: Working hard helped her **move up**. | Çok çalışmak yükselmesine yardımcı oldu.
+M: **move up** (öne almak) ile **put off** (ertelemek) zıt anlamlıdır.
+M: ~~move up manager~~ değil, **move up to manager**.
+R: level-up | level up | seviye atlamak | She levelled up her skills.
+R: step-up | step up | sorumluluk almak | He stepped up to lead.
+R: move-on | move on | geçmek, devam etmek | Let's move on.
+B: There are good opportunities to move up in our company. | Şirketimizde yükselmek için iyi fırsatlar var.
+B: The launch date has been moved up by two weeks. | Lansman tarihi iki hafta öne alındı.
+Q: She moved ______ to team leader. | up
+Q: The meeting was moved up ______ Tuesday. | to
+Q: The opposite of "move up a meeting" is "put it ______". | off
+
+@pay-off|pay off|(borç) ödemek, kapatmak; karşılığını almak|pey of|pay off – paid off – paid off (düzensiz)|Borç anlamında ayrılabilir: *pay off the loan* / *pay the loan off*; zamirle **pay it off**|off|payoff (getiri, karşılık)
+D: Bir borcu tamamen ödemek ya da yapılan çabanın, yatırımın karşılığını almak, işe yaramaktır.
+A: **(borcu) ödeyip kapatmak** | I've finally paid off my car loan. | Sonunda araba kredimi kapattım.
+A: **karşılığını vermek, işe yaramak** | All the hard work paid off. | Bütün o sıkı çalışmanın karşılığını aldık.
+N: Borç anlamında ayrılabilir: *pay off the debt* / *pay the debt off*, **pay it off**. "İşe yaramak" anlamında nesne almaz: *It paid off.*
+S: It took us ten years to **pay off** the mortgage. | Konut kredisini ödemek on yılımızı aldı.
+S: Your practice **paid off**! | Pratiğinin karşılığını aldın!
+S: I want to **pay off** my credit card this month. | Bu ay kredi kartı borcumu kapatmak istiyorum.
+S: The risk **paid off**. | Risk işe yaradı.
+S: When will you **pay** it **off**? | Onu ne zaman ödeyip bitireceksin?
+S: Their investment **paid off** in the long run. | Yatırımları uzun vadede karşılığını verdi.
+S: Patience always **pays off**. | Sabır her zaman karşılığını verir.
+S: She's still **paying off** her student loan. | Hâlâ öğrenim kredisini ödüyor.
+M: Geçmiş zaman **paid off**: ~~payed off~~ yok.
+M: Zamir ortaya girer: ~~pay off it~~ değil, **pay it off**.
+R: run-up | run up | (borç) biriktirmek | He ran up a big bill.
+R: take-out | take out | (kredi) çekmek | She took out a loan.
+R: turn-out | turn out | sonuçlanmak | It turned out well.
+B: Our investment in training has really paid off. | Eğitime yaptığımız yatırımın gerçekten karşılığını aldık.
+B: The company paid off its debts within three years. | Şirket borçlarını üç yıl içinde kapattı.
+Q: All your hard work will pay ______. | off
+Q: I ______ off my loan last year. (geçmiş) | paid
+Q: I'll pay ______ off next month. (onu) | it
+
+@pitch-in|pitch in|katkıda bulunmak, yardıma koşmak|piç in|pitch in – pitched in – pitched in|Hayır, nesne almaz; yardım edilen iş **with** ile gelir|in
+D: Bir grup çalışmasına katılıp yardım etmek, elini taşın altına koymaktır. Ortak bir masrafa para vermek anlamında da kullanılır.
+A: **yardıma koşmak, katkıda bulunmak** | Everyone pitched in to finish the project on time. | Herkes projeyi zamanında bitirmek için elini taşın altına koydu.
+N: Nesne almaz: *Everyone pitched in.* İş **with** ile gelir: *pitch in with the cleaning*.
+S: If we all **pitch in**, we'll finish quickly. | Hepimiz yardım edersek çabuk bitiririz.
+S: Can you **pitch in** with the cooking? | Yemeğe yardım edebilir misin?
+S: The neighbours **pitched in** to help after the fire. | Yangından sonra komşular yardıma koştu.
+S: We all **pitched in** for her birthday present. | Doğum günü hediyesi için hepimiz para koyduk.
+S: Thanks for **pitching in**. | Yardım ettiğin için teşekkürler.
+S: Everyone needs to **pitch in**. | Herkesin katkıda bulunması gerekiyor.
+S: Even the manager **pitched in**. | Müdür bile yardım etti.
+S: Who wants to **pitch in**? | Kim yardım etmek ister?
+M: **pitch in** gönüllü yardımı anlatır; ~~pitch in someone~~ olmaz, **help someone** deyin.
+M: **pitch** tek başına "sunum yapmak, teklif sunmak" anlamına gelir: *a sales pitch*.
+R: step-in | step in | araya girmek | The manager stepped in.
+R: back-up | back up | desteklemek | He backed me up.
+R: pull-together | pull together | el ele vermek | The team pulled together.
+B: The whole team pitched in to meet the deadline. | Son tarihe yetişmek için bütün ekip elini taşın altına koydu.
+B: Thanks to everyone who pitched in during the busy season. | Yoğun sezonda yardıma koşan herkese teşekkürler.
+Q: Everyone pitched ______ to clean the office. | in
+Q: Can you pitch in ______ the preparations? | with
+Q: Thanks for ______ in. (-ing) | pitching
+
+@point-out|point out|belirtmek, dikkat çekmek|poynt aut|point out – pointed out – pointed out|Evet: *point out the mistake* / *point the mistake out*; zamirle **point it out**|out
+D: Bir şeye dikkat çekmek, bir gerçeği ya da hatayı belirtmektir.
+A: **belirtmek, dikkat çekmek, göstermek** | She pointed out a mistake in the report. | Rapordaki bir hataya dikkat çekti.
+N: Ayrılabilir: *point out the problem* / *point the problem out*. Zamir ortaya girer: **point it out**. Cümleyle **point out that …**
+S: Thanks for **pointing** that **out**. | Bunu belirttiğin için teşekkürler.
+S: He **pointed out** that the price was too high. | Fiyatın çok yüksek olduğunu belirtti.
+S: Can you **point out** the errors? | Hataları gösterebilir misin?
+S: I'd like to **point out** one thing. | Bir şeye dikkat çekmek istiyorum.
+S: The guide **pointed out** the old castle. | Rehber eski kaleyi gösterdi.
+S: As I **pointed out** earlier, we need more time. | Daha önce belirttiğim gibi, daha fazla zamana ihtiyacımız var.
+S: Nobody **pointed** it **out** to me. | Bunu bana kimse söylemedi.
+S: She **pointed out** the benefits of the plan. | Planın faydalarını vurguladı.
+M: Zamir ortaya girer: ~~point out it~~ değil, **point it out**.
+M: **point at** (parmakla göstermek) ile karıştırmayın: **point out** = belirtmek, dikkat çekmek.
+R: bring-up | bring up | (konuyu) açmak | She brought up the issue.
+R: speak-up | speak up | fikrini söylemek | Don't be afraid to speak up.
+R: go-over | go over | gözden geçirmek | Let's go over it.
+B: I should point out that the prices don't include VAT. | Fiyatlara KDV'nin dahil olmadığını belirtmeliyim.
+B: Thank you for pointing out the error in the invoice. | Faturadaki hatayı belirttiğiniz için teşekkürler.
+Q: She pointed ______ my mistake. | out
+Q: Thanks for pointing ______ out. (onu) | it
+Q: He pointed out ______ we were late. | that
+
+@pull-off|pull off|(zor bir işi) başarmak|pul of|pull off – pulled off – pulled off|Evet: *pull off a deal* / *pull a deal off*; zamirle **pull it off**|off
+D: Zor, riskli ya da beklenmedik bir işi başarıyla gerçekleştirmektir. Aynı anlamda daha resmi **bring off** da kullanılır.
+A: **(zor bir işi) başarmak** | They pulled off the merger despite challenges. | Zorluklara rağmen birleşmeyi başardılar.
+A: **bring off: (aynı anlamda, daha resmi) başarmak** | They brought off a surprising win. | Şaşırtıcı bir galibiyet elde ettiler.
+N: Ayrılabilir: *pull off a win* / *pull a win off*. Zamir ortaya girer: **pull it off** (çok yaygın).
+S: I didn't think we could do it, but we **pulled** it **off**! | Yapabileceğimizi düşünmemiştim ama başardık!
+S: The team **pulled off** an amazing win. | Takım inanılmaz bir galibiyet elde etti.
+S: Can she **pull off** such a big project? | Böyle büyük bir projenin altından kalkabilir mi?
+S: Not many people could **pull off** that look. | O tarz herkese yakışmaz.
+S: They **pulled off** the deal in just two weeks. | Anlaşmayı sadece iki haftada bağladılar.
+S: It was risky, but he **pulled** it **off**. | Riskliydi ama başardı.
+S: Do you think we can **pull** this **off**? | Sence bunu başarabilir miyiz?
+S: The company **brought off** a major deal. | Şirket büyük bir anlaşmayı başarıyla bağladı.
+M: Zamir ortaya girer: ~~pull off it~~ değil, **pull it off**.
+M: **pull off** zor bir başarıyı anlatır; sıradan işler için **do** ya da **finish** yeterlidir.
+R: carry-out | carry out | gerçekleştirmek | We carried out the plan.
+R: fall-through | fall through | suya düşmek | The deal fell through.
+R: turn-around | turn around | durumu tersine çevirmek | They turned the company around.
+B: We pulled off the launch despite a very tight deadline. | Çok sıkışık bir son tarihe rağmen lansmanı başardık.
+B: If we can pull this deal off, it will double our sales. | Bu anlaşmayı başarabilirsek satışlarımız iki katına çıkar.
+Q: It was difficult, but we pulled it ______. | off
+Q: Can you pull ______ off? (onu) | it
+Q: They ______ off a great result. (geçmiş) | pulled

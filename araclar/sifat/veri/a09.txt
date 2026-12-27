@@ -1,0 +1,221 @@
+@punished-for|punished|for|-den dolayı cezalandırılmış|ˈpʌnɪʃt|panişt|punish: cezalandırmak; punishment: ceza
+K: be + punished + for + isim / -ing
+D: Yapılan bir hata ya da suç yüzünden cezalandırılmaktır. Ceza sebebi **for** ile gelir.
+S: He was punished **for** lying. | Yalan söylediği için cezalandırıldı.
+S: The children were punished **for** being rude. | Çocuklar kabalık ettikleri için cezalandırıldı.
+S: Nobody should be punished **for** telling the truth. | Kimse doğruyu söylediği için cezalandırılmamalı.
+S: She was punished **for** breaking the rules. | Kuralları çiğnediği için cezalandırıldı.
+S: Will they be punished **for** this? | Bunun için cezalandırılacaklar mı?
+S: I was never punished **for** my mistakes. | Hatalarım için hiç cezalandırılmadım.
+S: The company was punished **for** polluting the river. | Şirket nehri kirlettiği için cezalandırıldı.
+S: Why was he punished? | Neden cezalandırıldı?
+M: ~~punished because of lying~~ yerine kısaca **punished for lying**.
+M: Fiil gelirse **-ing**: ~~punished for steal~~ değil, **punished for stealing**.
+R: accused-of | accused of | -le suçlanan | He was accused of theft.
+R: guilty-of-about | guilty of | -den suçlu | She was found guilty of fraud.
+R: responsible-for | responsible for | -den sorumlu | Who is responsible for this?
+B: Employees shouldn't be punished for honest mistakes. | Çalışanlar dürüstçe yaptıkları hatalar için cezalandırılmamalı.
+B: The firm was punished for late tax payments. | Firma geciken vergi ödemeleri nedeniyle cezalandırıldı.
+Q: He was punished ______ cheating in the exam. | for
+Q: What was the ______? (isim) | punishment
+Q: She was punished for ______ (be) late. | being
+
+@puzzled-by-about|puzzled|by / about|şaşkın, kafası karışık|ˈpʌzld|pazıld|puzzle: bulmaca; puzzle: kafa karıştırmak; puzzling: kafa karıştırıcı
+K: be + puzzled + by + şey (sebep) · about + konu
+D: Bir şeyi anlayamayıp şaşırmak, kafası karışmaktır.
+P: by | Kafa karıştıran **şeyin kendisi** (sebep) | I was puzzled by his answer. | Cevabı kafamı karıştırdı.
+P: about | Anlamaya çalışılan **konu** | She's puzzled about what to do. | Ne yapacağını bilemiyor.
+S: We're puzzled **by** the results. | Sonuçlar kafamızı karıştırdı.
+S: He looked puzzled. | Şaşkın görünüyordu.
+S: I'm puzzled **about** why she left. | Neden gittiğini anlayamıyorum.
+S: The doctors were puzzled **by** his illness. | Doktorlar hastalığı karşısında şaşkına döndü.
+S: Are you puzzled **by** this question? | Bu soru kafanı mı karıştırdı?
+S: Everyone was puzzled **by** the strange noise. | Herkes garip ses karşısında şaşırdı.
+S: I'm still puzzled **about** the instructions. | Talimatlar konusunda hâlâ kafam karışık.
+S: She was puzzled **by** his silence. | Sessizliği onu şaşırttı.
+M: **puzzled** (şaşkın) ile **puzzling** (kafa karıştırıcı) karıştırılır: *The question was puzzling. I was puzzled.*
+M: ~~puzzled from~~ değil, **puzzled by / about**.
+R: - | confused about | -de kafası karışmış | I'm confused about the rules.
+R: surprised-at-by | surprised by | -e şaşırmış | We were surprised by the news.
+B: The team was puzzled by the drop in sales. | Ekip satışlardaki düşüşe bir anlam veremedi.
+B: Customers were puzzled by the new pricing. | Müşteriler yeni fiyatlandırma karşısında şaşırdı.
+Q: I was puzzled ______ her reaction. | by
+Q: It's a ______ situation. (puzzle) | puzzling
+Q: He's puzzled ______ how to start. | about
+
+@qualified-for|qualified|for|nitelikli, gerekli niteliğe sahip|ˈkwɒlɪfaɪd|kwolifayd|qualify: hak kazanmak, nitelik kazanmak; qualification: nitelik, diploma
+K: be + qualified + for + iş / pozisyon · be + qualified + to + fiil
+D: Bir iş ya da görev için gerekli eğitim, deneyim ya da belgeye sahip olmaktır.
+S: She's qualified **for** the job. | İş için gerekli niteliklere sahip.
+S: He's not qualified **to** teach children. | Çocuklara öğretmenlik yapacak niteliklere sahip değil.
+S: Are you qualified **for** this position? | Bu pozisyon için gerekli niteliklere sahip misin?
+S: She's a qualified nurse. | Diplomalı bir hemşire.
+S: He's overqualified **for** the role. | Pozisyon için fazla nitelikli.
+S: I'm not qualified **to** give legal advice. | Hukuki tavsiye verecek yetkim yok.
+S: Our team qualified **for** the final. | Takımımız finale kaldı.
+S: Who is the most qualified **for** the job? | İş için en uygun kişi kim?
+M: ~~qualified to the job~~ değil, **qualified for the job**; fiille **qualified to do**.
+M: **overqualified** "pozisyon için fazla nitelikli" demektir.
+R: eligible-for | eligible for | -e hak kazanan | She's eligible for a bonus.
+R: experienced-in | experienced in | -de deneyimli | He's experienced in sales.
+R: capable-of | capable of | -ebilecek kapasitede | She's capable of leading the team.
+B: We are looking for a qualified accountant. | Nitelikli bir muhasebeci arıyoruz.
+B: I believe I am well qualified for this position. | Bu pozisyon için gerekli niteliklere sahip olduğuma inanıyorum.
+Q: She's well qualified ______ the job. | for
+Q: He's not qualified ______ answer that question. | to
+Q: What ______ do you have? (diplomalar) | qualifications
+
+@ready-for|ready|for / to|hazır|ˈredi|redi|readiness: hazır olma; readily: kolayca, isteyerek; already: zaten
+K: be / get + ready + for + isim · be / get + ready + to + fiil
+D: Bir şey için hazır olmaktır. İsimle **for**, fiille **to** kullanılır.
+P: for | Bir **şey ya da olay** için hazır olmak | Are you ready for the exam? | Sınava hazır mısın?
+P: to | Bir şeyi **yapmaya** hazır olmak | I'm ready to go. | Gitmeye hazırım.
+S: I'm ready **for** the meeting. | Toplantıya hazırım.
+S: Dinner is ready! | Yemek hazır!
+S: Get ready **for** school. | Okul için hazırlan.
+S: Are you ready **to** order? | Sipariş vermeye hazır mısınız?
+S: We're not ready **for** winter yet. | Henüz kışa hazır değiliz.
+S: She's ready **to** start a new life. | Yeni bir hayata başlamaya hazır.
+S: The report will be ready **by** Friday. | Rapor cuma gününe kadar hazır olur.
+S: Are you ready **for** this? | Buna hazır mısın?
+M: Fiil gelirse **for** değil **to**: ~~ready for go~~ değil, **ready to go**.
+M: Hazırlanmak için **get ready**: *Get ready! We're leaving.*
+R: - | prepared for | -e hazırlıklı | We're prepared for the worst.
+R: eager-for | eager to | -e hevesli | He's eager to start.
+B: The samples will be ready for collection on Monday. | Numuneler pazartesi teslim almaya hazır olacak.
+B: Are you ready to sign the contract? | Sözleşmeyi imzalamaya hazır mısınız?
+Q: Are you ready ______ the trip? | for
+Q: I'm ready ______ leave now. | to
+Q: Hurry up and get ______! | ready
+
+@related-to|related|to|ile ilgili; akraba|rɪˈleɪtɪd|rileytıd|relate: ilişkilendirmek; relation: ilişki; relative: akraba
+K: be + related + to + isim
+D: Bir şeyle bağlantılı olmak ya da biriyle akraba olmaktır.
+S: Is this question related **to** the topic? | Bu soru konuyla ilgili mi?
+S: Are you related **to** him? | Onunla akraba mısın?
+S: Stress is related **to** many illnesses. | Stres pek çok hastalıkla bağlantılı.
+S: Her job is related **to** marketing. | İşi pazarlamayla ilgili.
+S: We're not related. | Akraba değiliz.
+S: The two problems are closely related. | İki sorun birbiriyle yakından ilişkili.
+S: I need some books related **to** history. | Tarihle ilgili birkaç kitaba ihtiyacım var.
+S: Is the delay related **to** the weather? | Gecikme havayla mı ilgili?
+M: ~~related with~~ yerine **related to** kullanın.
+M: İngilizcede "akraba" için **relative** ya da **relation**: *She's a relative of mine.*
+R: connected-to | connected to | -e bağlı | It's connected to the internet.
+R: associated-with | associated with | ile ilişkili | It's associated with risk.
+B: Please send all documents related to the project. | Lütfen projeyle ilgili tüm belgeleri gönderin.
+B: Most of our costs are related to staff. | Masraflarımızın çoğu personelle ilgili.
+Q: Is this related ______ our discussion? | to
+Q: She's a ______ of mine. (akraba) | relative
+Q: The two events are not ______. | related
+
+@responsible-for|responsible|for|sorumlu|rɪˈspɒnsəbl|risponsıbıl|responsibility: sorumluluk; irresponsible: sorumsuz
+K: be + responsible + for + isim / -ing · be + responsible + to + kişi (birine karşı)
+D: Bir işten, bir kişiden ya da bir sonuçtan sorumlu olmaktır.
+S: Who's responsible **for** this mess? | Bu dağınıklıktan kim sorumlu?
+S: I'm responsible **for** the marketing team. | Pazarlama ekibinden ben sorumluyum.
+S: She's responsible **for** answering emails. | E-postaları cevaplamaktan o sorumlu.
+S: Parents are responsible **for** their children. | Ebeveynler çocuklarından sorumludur.
+S: You're not responsible **for** other people's feelings. | Başkalarının duygularından sen sorumlu değilsin.
+S: Who's responsible **for** booking the hotel? | Otel rezervasyonundan kim sorumlu?
+S: He was held responsible **for** the accident. | Kazadan o sorumlu tutuldu.
+S: Managers are responsible **to** the director. | Müdürler direktöre karşı sorumludur.
+M: ~~responsible of~~ ya da ~~responsible from~~ değil, **responsible for**. Türkçedeki "-den sorumlu" yanıltır.
+M: Fiil gelirse **-ing**: *responsible for checking*.
+R: - | in charge of | -in başında olmak | She's in charge of sales.
+R: capable-of | capable of | -ebilecek kapasitede | He's capable of doing it.
+R: guilty-of-about | guilty of | -den suçlu | He's guilty of the crime.
+B: In my current role, I'm responsible for a team of eight. | Şu anki görevimde sekiz kişilik bir ekipten sorumluyum.
+B: The supplier is responsible for any damage during delivery. | Teslimat sırasındaki her türlü hasardan tedarikçi sorumludur.
+Q: Who is responsible ______ the budget? | for
+Q: It's my ______ to check the data. (sorumluluk) | responsibility
+Q: She's responsible for ______ (train) new staff. | training
+
+@sad-about|sad|about|üzgün|sæd|sed|sadness: üzüntü; sadly: ne yazık ki; sadden: üzmek
+K: be / feel + sad + about + isim / -ing · be + sad + to + fiil
+D: Bir şey yüzünden üzgün olmaktır.
+S: I'm sad **about** leaving my friends. | Arkadaşlarımdan ayrılacağım için üzgünüm.
+S: She's sad **about** the news. | Habere üzüldü.
+S: Don't be sad **about** it. | Buna üzülme.
+S: He was sad **about** losing the match. | Maçı kaybettiği için üzgündü.
+S: We were sad **to** hear about your loss. | Kaybınızı duyduğumuza üzüldük.
+S: Why are you sad? | Neden üzgünsün?
+S: I'm not sad **about** the end of the holiday. | Tatilin bitmesine üzülmüyorum.
+S: Sadly, the shop has closed. | Ne yazık ki dükkân kapandı.
+M: ~~sad for the news~~ yerine **sad about the news**. (Ama birine üzülmek için **sad for someone** de kullanılır.)
+M: **sadly** cümle başında "ne yazık ki" anlamına gelir.
+R: upset-about | upset about | -e üzgün | She's upset about the result.
+R: sorry-for-about | sorry about | -e üzgün | I'm sorry about that.
+R: disappointed-with | disappointed about | -den hayal kırıklığına uğramış | He's disappointed about it.
+B: We're sad to say goodbye to our colleague. | İş arkadaşımıza veda ettiğimiz için üzgünüz.
+B: Sadly, we have to cancel the event. | Ne yazık ki etkinliği iptal etmek zorundayız.
+Q: I'm sad ______ the end of the series. | about
+Q: We were sad ______ hear the news. | to
+Q: ______, it rained all week. (zarf) | Sadly
+
+@sensitive-to-about|sensitive|to / about|hassas, duyarlı; alıngan|ˈsensətɪv|sensıtiv|sensitivity: hassasiyet; insensitive: duyarsız; sensible: mantıklı
+K: be + sensitive + to + şey (etkilenme) · about + konu (alınganlık)
+D: Bir şeye karşı hassas, duyarlı olmak ya da bir konuda alıngan olmaktır.
+P: to | Bir şeyden **kolayca etkilenmek**, duyarlı olmak | My eyes are sensitive to light. | Gözlerim ışığa hassas.
+P: about | Bir **konuda alıngan** olmak | He's sensitive about his age. | Yaşı konusunda alıngan.
+S: My skin is sensitive **to** the sun. | Cildim güneşe hassas.
+S: She's very sensitive **to** criticism. | Eleştiriye karşı çok hassas.
+S: He's sensitive **about** his weight. | Kilosu konusunda alıngan.
+S: Teachers should be sensitive **to** students' needs. | Öğretmenler öğrencilerin ihtiyaçlarına duyarlı olmalı.
+S: Don't be so sensitive! | Bu kadar alıngan olma!
+S: Are your teeth sensitive **to** cold? | Dişlerin soğuğa hassas mı?
+S: I'm a bit sensitive **about** my accent. | Aksanım konusunda biraz hassasım.
+S: This is a sensitive topic. | Bu hassas bir konu.
+M: **sensitive** (hassas) ile **sensible** (mantıklı) karıştırılır: *a sensible decision* = mantıklı bir karar.
+M: ~~sensitive for the sun~~ değil, **sensitive to the sun**.
+R: allergic-to | allergic to | -e alerjisi olan | I'm allergic to cats.
+R: indifferent-to | indifferent to | -e kayıtsız | He's indifferent to politics.
+R: sympathetic-with | sympathetic to | -e anlayışlı | She's sympathetic to our problem.
+B: Companies must be sensitive to customer needs. | Şirketler müşteri ihtiyaçlarına duyarlı olmalı.
+B: This document contains sensitive information. | Bu belge hassas bilgiler içeriyor.
+Q: My eyes are sensitive ______ bright light. | to
+Q: He's very sensitive ______ his height. | about
+Q: That was a very ______ decision. (mantıklı) | sensible
+
+@serious-about|serious|about|ciddi|ˈsɪəriəs|siıriıs|seriously: ciddi olarak; seriousness: ciddiyet
+K: be + serious + about + isim / -ing
+D: Bir konuda ciddi olmak, bir şeyi gerçekten istemek ve ona önem vermektir.
+S: Are you serious **about** moving abroad? | Yurt dışına taşınma konusunda ciddi misin?
+S: She's serious **about** her career. | Kariyeri konusunda ciddi.
+S: I'm serious **about** learning English this year. | Bu yıl İngilizce öğrenme konusunda ciddiyim.
+S: He's not serious **about** the relationship. | İlişki konusunda ciddi değil.
+S: We're serious **about** quality. | Kaliteye çok önem veriyoruz.
+S: Are you serious? | Ciddi misin?
+S: The government must be serious **about** climate change. | Hükümet iklim değişikliği konusunda ciddi olmalı.
+S: Take your health seriously. | Sağlığını ciddiye al.
+M: ~~serious for~~ yerine **serious about**.
+M: "Ciddiye almak" için **take something seriously** (zarf) kullanılır: ~~take it serious~~ değil.
+R: - | committed to | -e bağlı, kararlı | We're committed to quality.
+R: sure-of-about | sure about | -den emin | Are you sure about this?
+B: We're serious about customer satisfaction. | Müşteri memnuniyetini çok önemsiyoruz.
+B: If you're serious about the offer, let's meet next week. | Teklif konusunda ciddiyseniz, gelecek hafta görüşelim.
+Q: Are you serious ______ quitting your job? | about
+Q: Please take this ______. (zarf) | seriously
+Q: She's serious about ______ (become) a doctor. | becoming
+
+@shocked-by|shocked|by / at|şok olmuş, sarsılmış|ʃɒkt|şokt|shock: şok; shocking: şok edici
+K: be + shocked + by / at + isim · be + shocked + to + fiil
+D: Beklenmedik ve genellikle kötü bir şey karşısında çok şaşırmak, sarsılmaktır.
+S: We were shocked **by** the news. | Habere şok olduk.
+S: She was shocked **at** the price. | Fiyat karşısında şok oldu.
+S: I'm shocked **by** his behaviour. | Davranışı beni şoke etti.
+S: Everyone was shocked **to** hear about the accident. | Herkes kazayı duyunca şok oldu.
+S: Were you shocked **by** the ending? | Son seni şoke etti mi?
+S: The whole town was shocked **by** the crime. | Bütün kasaba suç karşısında sarsıldı.
+S: I was shocked **at** how much he'd changed. | Ne kadar değiştiğine şaşırıp kaldım.
+S: Don't be shocked **by** the mess! | Dağınıklığa şaşırma!
+M: **shocked** (şok olmuş) ile **shocking** (şok edici) karıştırılır: *The news was shocking. I was shocked.*
+M: ~~shocked from~~ değil, **shocked by / at**.
+R: surprised-at-by | surprised by | -e şaşırmış | I was surprised by the gift.
+R: astonished-at-by | astonished at | -e hayret etmiş | We were astonished at the result.
+R: upset-about | upset about | -e üzgün | She's upset about it.
+B: Investors were shocked by the sudden drop in share prices. | Yatırımcılar hisse fiyatlarındaki ani düşüşe şok oldu.
+B: We were shocked to learn about the data breach. | Veri ihlalini öğrendiğimizde şok olduk.
+Q: I was shocked ______ the news. | by
+Q: The price was ______ (shock). | shocking
+Q: She was shocked ______ see him there. | to

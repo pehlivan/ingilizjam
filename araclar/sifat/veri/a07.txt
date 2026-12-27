@@ -1,0 +1,223 @@
+@indifferent-to|indifferent|to|kayıtsız, ilgisiz|ɪnˈdɪfrənt|indifrınt|indifference: kayıtsızlık; indifferently: umursamazca
+K: be + indifferent + to + isim
+D: Bir şeye karşı ilgisiz olmak, onu umursamamaktır. "Farklı" anlamına gelmez!
+S: He's indifferent **to** politics. | Siyasete kayıtsız.
+S: She seemed indifferent **to** my problems. | Sorunlarıma kayıtsız görünüyordu.
+S: Don't be indifferent **to** the suffering of others. | Başkalarının acısına kayıtsız kalma.
+S: Cats are often indifferent **to** people. | Kediler genellikle insanlara kayıtsızdır.
+S: I'm indifferent **to** fashion. | Modayı umursamam.
+S: The government can't stay indifferent **to** this problem. | Hükümet bu soruna kayıtsız kalamaz.
+S: Are young people indifferent **to** the news? | Gençler haberlere ilgisiz mi?
+S: He was completely indifferent **to** the result. | Sonucu hiç umursamadı.
+M: **indifferent** "farklı" değil "kayıtsız" demektir; farklı için **different**.
+M: ~~indifferent about~~ yerine **indifferent to** kullanın.
+R: - | not interested in | -e ilgisiz | He's not interested in sport.
+R: immune-to | immune to | -den etkilenmeyen | He's immune to criticism.
+R: sensitive-to-about | sensitive to | -e duyarlı | She's sensitive to others' feelings.
+B: Customers are not indifferent to price changes. | Müşteriler fiyat değişikliklerine kayıtsız değil.
+B: We can't be indifferent to negative reviews. | Olumsuz yorumlara kayıtsız kalamayız.
+Q: He's indifferent ______ money. | to
+Q: Her ______ surprised me. (isim) | indifference
+Q: I'm ______ to football; I never watch it. | indifferent
+
+@inferior-to|inferior|to|-den aşağı, daha düşük|ɪnˈfɪəriə|infiıriır|inferiority: aşağılık, düşüklük; inferiority complex: aşağılık kompleksi
+K: be + inferior + to + isim
+D: Kalite, değer ya da konum olarak başka bir şeyden daha aşağıda olmaktır. Karşıtı **superior to**'dur.
+S: This product is inferior **to** the original. | Bu ürün orijinalinden daha kalitesiz.
+S: Don't let anyone make you feel inferior. | Kimsenin seni aşağılanmış hissettirmesine izin verme.
+S: Cheap materials are often inferior **to** expensive ones. | Ucuz malzemeler genellikle pahalılardan daha kalitesizdir.
+S: He always felt inferior **to** his brother. | Kendini hep ağabeyinden aşağı hissetti.
+S: Is the new model inferior **to** the old one? | Yeni model eskisinden daha mı kötü?
+S: Their service is inferior **to** ours. | Hizmetleri bizimkinden daha düşük kalitede.
+S: No language is inferior **to** another. | Hiçbir dil diğerinden aşağı değildir.
+S: The copy was clearly inferior **to** the painting. | Kopya tablodan açıkça daha kötüydü.
+M: **inferior** zaten karşılaştırma içerir: ~~more inferior than~~ değil, **inferior to**.
+M: ~~inferior than~~ değil, **inferior to**.
+R: superior-to | superior to | -den üstün | Our product is superior to theirs.
+R: similar-to | similar to | -e benzer | It's similar to mine.
+B: We don't sell products that are inferior to our standards. | Standartlarımızın altında ürün satmayız.
+B: The cheaper supplier's goods were inferior to ours. | Daha ucuz tedarikçinin malları bizimkilerden daha kalitesizdi.
+Q: This copy is inferior ______ the original. | to
+Q: The opposite of "inferior" is "______". | superior
+Q: He has an ______ complex. | inferiority
+
+@jealous-of|jealous|of|kıskanç, kıskanan|ˈdʒeləs|celıs|jealousy: kıskançlık; jealously: kıskançlıkla
+K: be / get + jealous + of + isim / -ing
+D: Birini ya da birinin sahip olduğu bir şeyi kıskanmaktır.
+S: She's jealous **of** her sister. | Kız kardeşini kıskanıyor.
+S: Are you jealous **of** me? | Beni kıskanıyor musun?
+S: He gets jealous **of** other men. | Başka erkekleri kıskanır.
+S: I'm a bit jealous **of** your holiday. | Tatilini biraz kıskanıyorum.
+S: Don't be jealous **of** other people's success. | Başkalarının başarısını kıskanma.
+S: The dog is jealous **of** the new baby. | Köpek yeni bebeği kıskanıyor.
+S: Why are you so jealous **of** him? | Onu neden bu kadar kıskanıyorsun?
+S: Everyone was jealous **of** her new car. | Herkes yeni arabasını kıskandı.
+M: ~~jealous to~~ ya da ~~jealous from~~ değil, **jealous of**.
+M: **envious of** benzer ama daha az duygusaldır; **jealous** ilişkilerdeki kıskançlık için de kullanılır.
+R: - | envious of | -e gıpta eden | I'm envious of your talent.
+R: proud-of | proud of | -den gurur duyan | I'm proud of you.
+R: suspicious-of | suspicious of | -den şüphelenen | He's suspicious of her.
+B: Don't be jealous of your competitors; learn from them. | Rakiplerinizi kıskanmayın; onlardan öğrenin.
+B: Other companies are jealous of our loyal customers. | Diğer şirketler sadık müşterilerimizi kıskanıyor.
+Q: He's jealous ______ his brother's success. | of
+Q: ______ can ruin a relationship. (isim) | Jealousy
+Q: Don't be ______ of other people. | jealous
+
+@keen-on|keen|on / to|meraklı, hevesli, düşkün|kiːn|kiin|keenly: hevesle; keenness: heves
+K: be + keen + on + isim / -ing · be + keen + to + fiil
+D: Bir şeye meraklı olmak, bir şeyi çok sevmek ya da yapmak istemektir. İngiliz İngilizcesinde çok yaygındır.
+P: on | Bir **şeye, aktiviteye** meraklı olmak | He's keen on football. | Futbola meraklı.
+P: to | Bir şeyi **yapmaya** istekli olmak | She's keen to help. | Yardım etmeye istekli.
+S: I'm keen **on** photography. | Fotoğrafçılığa meraklıyım.
+S: She's not very keen **on** spicy food. | Acı yemeklere pek düşkün değil.
+S: Are you keen **on** sports? | Spora meraklı mısın?
+S: He's keen **on** learning Japanese. | Japonca öğrenmeye hevesli.
+S: We're keen **to** start as soon as possible. | Bir an önce başlamaya istekliyiz.
+S: My kids are keen **on** dinosaurs. | Çocuklarım dinozorlara meraklı.
+S: I'm not keen **on** the idea. | Fikir pek hoşuma gitmedi.
+S: She's keen **to** improve her English. | İngilizcesini geliştirmeye hevesli.
+M: ~~keen about~~ ya da ~~keen in~~ değil, **keen on**.
+M: Fiil gelirse **keen on + -ing** ya da **keen to + fiil**: *keen on swimming / keen to swim*.
+R: fond-of | fond of | -e düşkün | He's fond of music.
+R: crazy-about | crazy about | -e bayılan | She's crazy about horses.
+R: are-you-into | Are you into …? | -e meraklı mısın? | Are you into jazz?
+B: We're keen to hear your feedback. | Görüşlerinizi duymaya çok istekliyiz.
+B: The manager isn't keen on the new proposal. | Müdür yeni teklife pek sıcak bakmıyor.
+Q: I'm very keen ______ cooking. | on
+Q: She's keen ______ get a new job. | to
+Q: He's not ______ on horror films. | keen
+
+@kind-to|kind|to|nazik, iyi kalpli|kaɪnd|kaynd|kindness: iyilik, nezaket; kindly: nazikçe; unkind: kaba
+K: be + kind + to + kişi · It's kind of you + to + fiil
+D: Birine iyi ve nazik davranmaktır. Kime nazik olduğunuz **to** ile gelir; birinin nazikliğine teşekkür ederken **kind of you** denir.
+S: Be kind **to** animals. | Hayvanlara iyi davran.
+S: She's always kind **to** everyone. | Herkese her zaman nazik davranır.
+S: Thank you for being so kind **to** me. | Bana bu kadar iyi davrandığın için teşekkürler.
+S: It's very kind **of** you to help. | Yardım etmen çok naziksin.
+S: He wasn't very kind **to** his staff. | Çalışanlarına pek iyi davranmadı.
+S: Be kind **to** yourself. | Kendine iyi davran.
+S: The neighbours have been very kind **to** us. | Komşular bize çok iyi davrandı.
+S: Would you be kind enough to close the window? | Pencereyi kapatma nezaketini gösterir misiniz?
+M: Kişiye karşı **kind to**, davranışa teşekkür için **kind of**: *She was kind to me. It was kind of her to call.*
+M: ~~kind with me~~ yerine **kind to me**.
+R: its-very-kind-of-you | It's very kind of you | çok naziksiniz | It's very kind of you to come.
+R: polite-to | polite to | -e kibar | Be polite to guests.
+R: cruel-to | cruel to | -e acımasız | Don't be cruel to animals.
+B: Thank you, that's very kind of you. | Teşekkürler, çok naziksiniz.
+B: Our staff are trained to be kind to every customer. | Çalışanlarımız her müşteriye nazik davranacak şekilde eğitilir.
+Q: Please be kind ______ your little sister. | to
+Q: It's very kind ______ you to help me. | of
+Q: Thank you for your ______. (isim) | kindness
+
+@limited-to|limited|to|ile sınırlı|ˈlɪmɪtɪd|limitıd|limit: sınır; limitation: kısıtlama; unlimited: sınırsız
+K: be + limited + to + isim
+D: Bir şeyin belirli bir miktar, kişi ya da alanla sınırlı olmasıdır.
+S: Entry is limited **to** members. | Giriş üyelerle sınırlı.
+S: The offer is limited **to** one per customer. | Teklif müşteri başına bir adetle sınırlı.
+S: Seats are limited **to** 50 people. | Koltuklar 50 kişiyle sınırlı.
+S: The problem isn't limited **to** big cities. | Sorun büyük şehirlerle sınırlı değil.
+S: My Spanish is limited **to** a few words. | İspanyolcam birkaç kelimeden ibaret.
+S: Is the discount limited **to** students? | İndirim öğrencilere mi özel?
+S: Our time is limited, so let's start. | Vaktimiz sınırlı, başlayalım.
+S: The course is limited **to** 10 participants. | Kurs 10 katılımcıyla sınırlı.
+M: ~~limited with 50 people~~ değil, **limited to 50 people**.
+M: **limited** isimden önce de kullanılır: *limited time, limited edition*.
+R: free-of-from | free of | -den arınmış | Entry is free of charge.
+R: eligible-for | eligible for | -e hak kazanan | Members are eligible for discounts.
+B: This offer is valid for a limited time only. | Bu teklif yalnızca sınırlı bir süre için geçerlidir.
+B: Access to the system is limited to managers. | Sisteme erişim yöneticilerle sınırlı.
+Q: The offer is limited ______ online orders. | to
+Q: We have ______ time, so please be quick. | limited
+Q: This plan gives you ______ data. (sınırsız) | unlimited
+
+@lucky-at-with|lucky|at / with|şanslı|ˈlʌki|laki|luck: şans; luckily: neyse ki; unlucky: şanssız
+K: be + lucky + at + oyun · with + şey · be + lucky + to + fiil
+D: Şansı yaver gitmek, şanslı olmaktır.
+P: at | Bir **oyunda, işte** şanslı olmak | He's always lucky at cards. | Kâğıt oyunlarında hep şanslıdır.
+P: with | Bir **şey ya da kişi** konusunda şanslı olmak | We were lucky with the weather. | Hava konusunda şanslıydık.
+S: You're lucky **to** have such good friends. | Böyle iyi arkadaşların olduğu için şanslısın.
+S: We were lucky **with** the traffic today. | Bugün trafik konusunda şanslıydık.
+S: She's never lucky **at** games. | Oyunlarda hiç şanslı değildir.
+S: I was lucky **with** my teachers. | Öğretmenlerim konusunda şanslıydım.
+S: Lucky you! | Ne şanslısın!
+S: He's lucky **to** be alive. | Hayatta olduğu için şanslı.
+S: Were you lucky **with** the hotel? | Otel konusunda şanslı mıydın?
+S: Unlucky **at** cards, lucky **in** love. | Kumarda kaybeden aşkta kazanır.
+M: ~~lucky in the weather~~ değil, **lucky with the weather**.
+M: **Good luck!** (İyi şanslar!) isimdir; ~~Good lucky!~~ yanlıştır.
+R: successful-at-in | successful in | -de başarılı | She's successful in business.
+R: - | fortunate to | -ecek kadar talihli | We're fortunate to have you.
+B: We were lucky with the timing of the launch. | Lansmanın zamanlaması konusunda şanslıydık.
+B: We're lucky to have such a talented team. | Bu kadar yetenekli bir ekibe sahip olduğumuz için şanslıyız.
+Q: We were lucky ______ the weather. | with
+Q: You're lucky ______ have a job you love. | to
+Q: ______, nobody was hurt. (zarf) | Luckily
+
+@mad-at-about|mad|at / about|kızgın; -e deli olan|mæd|med|madness: delilik; madly: deli gibi
+K: be + mad + at + kişi · mad + about + şey (kızgın ya da düşkün)
+D: Amerikan İngilizcesinde **mad at** "kızgın" demektir. **mad about** ise hem bir şeye kızgın olmak hem de bir şeye bayılmak anlamına gelebilir; bağlamdan anlaşılır.
+P: at | Bir **kişiye** kızgın olmak | Are you mad at me? | Bana kızgın mısın?
+P: about | Bir şeye **kızgın** ya da bir şeye **bayılan** | She's mad about football. | Futbola bayılıyor.
+S: My mom is mad **at** me. | Annem bana kızgın.
+S: He's mad **about** the broken window. | Kırık cama kızgın.
+S: I'm mad **about** this song! | Bu şarkıya bayılıyorum!
+S: Don't be mad **at** me. | Bana kızma.
+S: Why are you mad **at** him? | Ona neden kızgınsın?
+S: They're mad **about** the new rules. | Yeni kurallara kızgınlar.
+S: She's mad **about** horses. | Atlara deli oluyor.
+S: Are you still mad **about** yesterday? | Dün için hâlâ kızgın mısın?
+M: **mad** İngiliz İngilizcesinde daha çok "deli" anlamındadır; "kızgın" anlamı Amerikan İngilizcesinde yaygındır.
+M: ~~mad to me~~ değil, **mad at me**.
+R: angry-with-about | angry with / about | -e kızgın | I'm angry with him.
+R: crazy-about | crazy about | -e bayılan | I'm crazy about pizza.
+R: furious-about | furious about | -e çok kızgın | She's furious about it.
+B: The customer is mad about the extra charges. | Müşteri ek ücretlere kızgın.
+B: I hope you're not mad at me for the delay. | Umarım gecikme için bana kızgın değilsindir.
+Q: Are you still mad ______ me? | at
+Q: My little brother is mad ______ dinosaurs. | about
+Q: That's ______! (delilik) | madness
+
+@married-to|married|to|ile evli|ˈmærid|merid|marry: evlenmek; marriage: evlilik
+K: be + married + to + kişi · get + married (+ to + kişi)
+D: Biriyle evli olmaktır. Türkçedeki "ile evli" yüzünden **with** kullanmak en sık yapılan hatadır.
+S: She's married **to** a doctor. | Bir doktorla evli.
+S: How long have you been married? | Ne zamandır evlisiniz?
+S: He's been married **to** Ayşe for ten years. | On yıldır Ayşe ile evli.
+S: They got married last summer. | Geçen yaz evlendiler.
+S: Are you married? | Evli misin?
+S: I'm married **to** my best friend. | En iyi arkadaşımla evliyim.
+S: She got married **to** an Englishman. | Bir İngilizle evlendi.
+S: He's married **to** his job. | İşiyle evli. (Sürekli çalışıyor.)
+M: ~~married with someone~~ değil, **married to someone**. (Ama *married with two children* = evli ve iki çocuklu.)
+M: Fiil **marry** edat almaz: ~~She married with him~~ değil, **She married him**.
+R: - | engaged to | ile nişanlı | He's engaged to Elif.
+R: related-to | related to | ile akraba | Are you related to him?
+B: Is he married? I need it for the insurance form. | Evli mi? Sigorta formu için lazım.
+B: She's practically married to her job. | Neredeyse işiyle evli.
+Q: She's married ______ a teacher. | to
+Q: They got ______ in 2020. | married
+Q: He ______ her last year. (fiil, geçmiş) | married
+
+@nervous-of-about|nervous|of / about|gergin, tedirgin|ˈnɜːvəs|nörvıs|nerve: sinir; nervousness: gerginlik; nervously: gergin bir şekilde
+K: be / feel + nervous + about + olay · of + kişi / şey
+D: Bir şey yüzünden gergin, tedirgin olmaktır. **about** yaklaşan olaylar için, **of** ise korkulan kişi ya da şeyler için kullanılır.
+P: about | Yaklaşan bir **olay** için gergin olmak | I'm nervous about the exam. | Sınav için gerginim.
+P: of | Bir **kişi ya da şeyden** çekinmek | She's nervous of dogs. | Köpeklerden çekinir.
+S: I'm nervous **about** my job interview. | İş mülakatım için gerginim.
+S: He's nervous **about** speaking in public. | Topluluk önünde konuşmaktan geriliyor.
+S: Don't be nervous **about** the test. | Test için gerilme.
+S: She was nervous **of** her new boss. | Yeni patronundan çekiniyordu.
+S: Are you nervous **about** the flight? | Uçuş için gergin misin?
+S: I always feel nervous **before** exams. | Sınavlardan önce hep gerilirim.
+S: The children were nervous **of** the big dog. | Çocuklar büyük köpekten çekindi.
+S: What are you nervous **about**? | Neden gerginsin?
+M: **nervous** "sinirli, kızgın" değil, **gergin, heyecanlı** demektir. Kızgın için **angry** kullanın.
+M: ~~nervous for the exam~~ yerine **nervous about the exam**.
+R: anxious-about-to | anxious about | -den endişeli | She's anxious about the results.
+R: afraid-of | afraid of | -den korkan | I'm afraid of spiders.
+R: excited-about | excited about | -e heyecanlı | I'm excited about the trip.
+B: I'm a bit nervous about the presentation tomorrow. | Yarınki sunum için biraz gerginim.
+B: Investors are nervous about the economy. | Yatırımcılar ekonomi konusunda tedirgin.
+Q: I'm nervous ______ the interview. | about
+Q: She's nervous ______ big dogs. | of
+Q: He looked ______ before the exam. (gergin) | nervous

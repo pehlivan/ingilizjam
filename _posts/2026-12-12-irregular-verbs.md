@@ -12,6 +12,8 @@ description: "İngilizce düzensiz fiiller tablosu: go-went-gone, see-saw-seen g
 
 > **Kısaca:** V1 fiilin yalın hali, V2 past simple için (I **went**), V3 present perfect, past perfect ve passive için (I have **gone**, it was **made**). Fiilleri benzer gruplarla ezberlemek en kolay yoldur.
 
+> **200 düzensiz fiilin tamamı:** V1, V2, V3 hâlleri ve Türkçe anlamları için [Düzensiz fiiller tablosu](/duzensiz-fiiller/) sayfasına bakın. Kalıplara göre filtreleyebilir, test modunda kendinizi deneyebilirsiniz.
+
 ## Bu derste
 
 - Üç hali aynı olanlar (A-A-A)

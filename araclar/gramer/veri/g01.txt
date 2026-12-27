@@ -1,0 +1,366 @@
+@@ 1|singular-plural-nouns|Tekil ve çoğul isimler|Tekil ve çoğul isimler: İngilizcede çoğul nasıl yapılır?|İngilizcede çoğul nasıl yapılır? -s, -es, -ies kuralları, düzensiz çoğullar (man–men, child–children), Türklerin sık yaptığı hatalar, örnekler ve alıştırma.
+Türkçede çoğul eki **-lar / -ler**'dir ve neredeyse her isme aynı şekilde eklenir. İngilizcede de çoğu isim tek bir ekle çoğul olur: **-s**. Ama yazılışa göre küçük değişiklikler ve ezberlenmesi gereken birkaç düzensiz kelime vardır.
+
+> **Kısaca:** Çoğu isme **-s** eklenir (book → books). -s, -sh, -ch, -x ile bitenlere **-es** (box → boxes). Sessiz harf + y ile bitenlerde **-ies** (city → cities). Bazı isimler tamamen düzensizdir (man → men).
+
+## Çoğul yapma kuralları
+
+| Kelimenin sonu | Kural | Örnekler |
+|---|---|---|
+| Çoğu isim | **+s** | book → books, car → cars, idea → ideas |
+| -s, -ss, -sh, -ch, -x, -z | **+es** | bus → buses, class → classes, dish → dishes, watch → watches, box → boxes |
+| sessiz harf + **y** | y düşer, **+ies** | city → cities, baby → babies, company → companies |
+| sesli harf + **y** | **+s** | day → days, key → keys, boy → boys |
+| -f / -fe | çoğu zaman **-ves** | leaf → leaves, knife → knives, life → lives, wife → wives |
+| sessiz harf + **o** | çoğu zaman **+es** | potato → potatoes, tomato → tomatoes, hero → heroes |
+
+> **İstisnalar:** photo → photos, piano → pianos, roof → roofs, chef → chefs. Bunları ayrıca öğrenmek gerekir.
+
+## Düzensiz çoğullar
+
+Bu kelimeler kurala uymaz, ezberlenir. İyi haber: sayıları azdır ve çok sık kullanıldıkları için kısa sürede alışırsınız.
+
+| Tekil | Çoğul | Türkçe |
+|---|---|---|
+| man | **men** | adam, erkek |
+| woman | **women** /ˈwɪmɪn/ | kadın |
+| child | **children** | çocuk |
+| person | **people** | kişi, insan |
+| foot | **feet** | ayak |
+| tooth | **teeth** | diş |
+| mouse | **mice** | fare |
+
+Bazı isimlerin tekili ve çoğulu aynıdır: **sheep** (koyun), **fish** (balık), **deer** (geyik), **series** (dizi).
+
+## Hep çoğul kullanılan isimler
+
+İki parçadan oluşan eşyalar İngilizcede her zaman çoğuldur: **trousers / pants** (pantolon), **jeans**, **glasses** (gözlük), **scissors** (makas). Tek tane derken **a pair of** kullanılır: *a pair of jeans* (bir kot pantolon).
+
+## Okunuş: -s ve -es nasıl okunur?
+
+- Sessiz (ötümsüz) seslerden sonra **/s/**: books, cups, cats
+- Ötümlü seslerden ve sesli harflerden sonra **/z/**: dogs, cars, days
+- -s, -sh, -ch, -x, -z'den sonra **/ɪz/**: buses, dishes, watches, boxes
+
+## Sayılarla çoğul
+
+Türkçede sayıdan sonra isim tekil kalır: *üç kitap*. İngilizcede ise birden fazlaysa isim çoğul olur: **three books**. Bu, Türklerin en sık yaptığı hatadır.
+
+- I have **two brothers**. (İki erkek kardeşim var.)
+- We need **five chairs**. (Beş sandalyeye ihtiyacımız var.)
+- **Many people** work from home. (Birçok insan evden çalışıyor.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~three book~~ → **three books**. Sayıdan sonra çoğul.
+- ~~peoples~~ → **people**. *people* zaten çoğuldur. (*peoples* sadece "halklar" anlamında kullanılır.)
+- ~~childs~~ → **children**.
+- ~~The news are good~~ → **The news is good**. *news* -s ile bitse de tekildir.
+- ~~a jeans~~ → **a pair of jeans** ya da sadece **jeans**.
+
+## İş İngilizcesinde çoğul isimler
+
+- We have **three new employees** this month. (Bu ay üç yeni çalışanımız var.)
+- Our **companies** work together on several **projects**. (Şirketlerimiz birkaç projede birlikte çalışıyor.)
+- Please send me the **figures** by Friday. (Lütfen rakamları cumaya kadar gönderin.)
+Q: one city, two ______ | cities
+Q: one child, three ______ | children
+Q: one box, four ______ | boxes
+Q: one knife, two ______ | knives
+Q: one day, five ______ | days
+Q: There are ten ______ in the room. (person) | people
+L: countable-uncountable-nouns | Sayılabilen ve sayılamayan isimler: sonraki ders
+L: irregular-verbs | Düzensiz fiiller: fiillerde de düzensizlik var
+
+@@ 2|countable-uncountable-nouns|Sayılabilen ve sayılamayan isimler|Sayılabilen ve sayılamayan isimler: countable ve uncountable nouns|Countable ve uncountable nouns nedir? Sayılabilen ve sayılamayan isimler, a/an, some, much, many kullanımı, Türklerin sık yaptığı hatalar ve alıştırma.
+İngilizcede isimler ikiye ayrılır: tek tek sayabildiklerimiz (**countable**) ve sayamadıklarımız (**uncountable**). Bu ayrım önemlidir, çünkü **a/an**, çoğul eki, **much/many** gibi kelimelerin seçimini belirler.
+
+> **Kısaca:** Sayılabilen isimler tekil ya da çoğul olur ve **a/an** alır (an apple, two apples). Sayılamayan isimler çoğul olmaz ve **a/an** almaz (water, advice, information).
+
+## Sayılabilen isimler (countable)
+
+Tek tek sayabildiğimiz şeylerdir: *one apple, two apples*.
+
+- Tekilken önünde **a / an** ya da **one** olur: **a** chair, **an** egg
+- Çoğul olabilir: chairs, eggs
+- Çoğulda **many**, **a few** kullanılır: *many chairs, a few eggs*
+
+## Sayılamayan isimler (uncountable)
+
+Sıvılar, maddeler, soyut kavramlar ve bütün olarak düşündüğümüz şeylerdir.
+
+| Grup | Örnekler |
+|---|---|
+| Sıvılar ve maddeler | water, milk, coffee, sugar, rice, bread, money |
+| Soyut kavramlar | advice, information, knowledge, love, time, help |
+| Bütün halindeki gruplar | furniture, luggage, equipment, homework, news |
+
+- **a / an** almaz: ~~an advice~~
+- Çoğul olmaz: ~~informations~~
+- **much**, **a little** kullanılır: *much time, a little sugar*
+- Fiil tekil olur: *The information **is** correct.*
+
+## Sayılamayanı nasıl sayarız?
+
+Bir ölçü ya da kap kelimesi ekleriz: **a piece of**, **a cup of**, **a glass of**, **a bottle of**, **a slice of**, **a kilo of**.
+
+- **a piece of** advice / information / furniture (bir tavsiye / bilgi / mobilya)
+- **a cup of** coffee (bir fincan kahve)
+- **two bottles of** water (iki şişe su)
+- **a slice of** bread (bir dilim ekmek)
+
+## Hem sayılabilen hem sayılamayan isimler
+
+Bazı isimlerin anlamı değişir:
+
+- **coffee**: *I love coffee.* (genel olarak kahve) / *Two coffees, please.* (iki fincan kahve, siparişte)
+- **time**: *I don't have time.* (vakit) / *I've been there three times.* (kez)
+- **paper**: *a sheet of paper* (kâğıt) / *a paper* (gazete)
+- **experience**: *work experience* (deneyim) / *a great experience* (yaşanmış bir olay)
+
+## Türklerin en sık yaptığı hatalar
+
+Türkçede sayılabilen bazı kavramlar İngilizcede sayılamaz:
+
+- ~~an advice~~ → **some advice / a piece of advice** (bir tavsiye)
+- ~~informations~~ → **information**
+- ~~a news~~ → **some news / a piece of news**
+- ~~furnitures~~ → **furniture**
+- ~~luggages~~ → **luggage**
+- ~~homeworks~~ → **homework**
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. Can I have **a cup of tea**? (Bir fincan çay alabilir miyim?)
+2. Can I have **a glass of water**? (Bir bardak su alabilir miyim?)
+3. Can I have **a slice of cake**? (Bir dilim pasta alabilir miyim?)
+4. Can I have **some bread**? (Biraz ekmek alabilir miyim?)
+5. Can I have **some information**? (Biraz bilgi alabilir miyim?)
+6. Can I have **two coffees**? (İki kahve alabilir miyim?)
+7. Can I have **an apple**? (Bir elma alabilir miyim?)
+8. Can I have **a bottle of juice**? (Bir şişe meyve suyu alabilir miyim?)
+
+## İş İngilizcesinde
+
+- We need **more information** about the project. (Proje hakkında daha fazla bilgiye ihtiyacımız var.)
+- She has **ten years of experience** in sales. (Satışta on yıllık deneyimi var.)
+- Could you give me **some feedback**? (Bana biraz geri bildirim verebilir misiniz?)
+Q: Can you give me ______ advice? (an / some) | some
+Q: The information ______ correct. (is / are) | is
+Q: I'd like a ______ of water. | glass
+Q: We don't have ______ time. (much / many) | much
+Q: How ______ chairs do we need? (much / many) | many
+Q: I bought new ______ for the office. (furniture / furnitures) | furniture
+L: much-many-a-lot-of | Much, many, a lot of: miktar bildiren kelimeler
+L: some-any-no | Some, any, no
+L: can-i-get | Can I get: siparişte kullanılan kalıp
+
+@@ 3|possessive-nouns|İyelik: 's ve of|İyelik: 's ve of ile sahiplik bildirme (possessive nouns)|İngilizcede iyelik nasıl yapılır? 's ve s' kullanımı, of ile iyelik, Ali's car, my parents' house, the end of the film örnekleri ve alıştırma.
+Türkçede sahipliği **-ın / -in** ekleriyle gösteririz: *Ali'nin arabası*. İngilizcede iki yol vardır: **'s** eki ve **of** yapısı.
+
+> **Kısaca:** Kişiler ve hayvanlar için **'s** kullanılır (Ali's car). -s ile biten çoğullarda sadece kesme işareti eklenir (my parents' house). Eşyalar ve kavramlar için çoğu zaman **of** kullanılır (the end of the film).
+
+## 's ile iyelik
+
+| Durum | Kural | Örnek |
+|---|---|---|
+| Tekil isim | **'s** | Ali**'s** car, my sister**'s** room |
+| -s ile biten çoğul | sadece **'** | my parents**'** house, the students**'** books |
+| -s ile bitmeyen çoğul | **'s** | the children**'s** toys, men**'s** clothes |
+| -s ile biten isim | **'s** ya da **'** | James**'s** / James**'** phone |
+
+- This is **Ayşe's** bag. (Bu Ayşe'nin çantası.)
+- **The manager's** office is upstairs. (Müdürün ofisi yukarıda.)
+- **My friends'** names are Can and Deniz. (Arkadaşlarımın adları Can ve Deniz.)
+
+## İki kişinin ortak malı
+
+- **Ali and Zeynep's** house → ortak ev (tek ev)
+- **Ali's and Zeynep's** cars → ayrı ayrı arabalar
+
+## of ile iyelik
+
+Eşyalar, yerler ve kavramlar için **the ... of ...** yapısı daha doğaldır:
+
+- **the end of** the film (filmin sonu)
+- **the top of** the page (sayfanın üstü)
+- **the name of** the street (sokağın adı)
+- **the capital of** Turkey (Türkiye'nin başkenti)
+
+> **Not:** Zaman ifadelerinde **'s** kullanılır: *today's meeting* (bugünkü toplantı), *a week's holiday* (bir haftalık tatil), *two hours' drive* (iki saatlik yol).
+
+## Mekân anlamında 's
+
+'s'den sonra yer adı söylenmez, anlaşılır:
+
+- I'm at **my mum's**. (Annemdeyim.)
+- Let's meet at **Can's**. (Can'da buluşalım.)
+- I bought it at **the baker's**. (Fırından aldım.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~the car of Ali~~ → **Ali's car**. Kişilerde 's daha doğaldır.
+- ~~the film's end~~ → **the end of the film**. Eşyalarda of daha doğaldır.
+- ~~my parent's house~~ (iki ebeveyn için) → **my parents' house**.
+- **it's** ile **its** karışıyor: *it's* = it is; *its* = onun. ~~The company changed it's logo~~ → **its logo**.
+
+## İş İngilizcesinde
+
+- **The company's** profits rose by 10%. (Şirketin kârı %10 arttı.)
+- Did you read **yesterday's** report? (Dünkü raporu okudun mu?)
+- **The results of** the survey are ready. (Anketin sonuçları hazır.)
+Q: This is ______ phone. (Mehmet) | Mehmet's
+Q: My ______ house is near the sea. (iki ebeveyn: parents) | parents'
+Q: The ______ toys are everywhere. (children) | children's
+Q: I don't like the end ______ the book. | of
+Q: Did you see ______ news? (bugünkü: today) | today's
+Q: The dog wagged ______ tail. (it's / its) | its
+L: pronouns | Zamirler: my, your, his, mine
+L: capitalization | Büyük harf ve kesme işareti
+
+@@ 4|pronouns|Zamirler: I, me, my, mine, myself|Zamirler: I, me, my, mine, myself (pronouns) konu anlatımı|İngilizce zamirler tablosu: özne zamirleri, nesne zamirleri, iyelik sıfatları, iyelik zamirleri ve dönüşlü zamirler. Kullanım farkları, hatalar ve alıştırma.
+Zamirler bir ismin yerine kullanılır: *Ali is late. **He** is always late.* İngilizcede zamirin şekli cümledeki görevine göre değişir. Türkçede bunu eklerle yaparız: *ben, beni, benim, benimki, kendim*.
+
+> **Kısaca:** Özne **I**, nesne **me**, sahiplik (isimden önce) **my**, sahiplik (tek başına) **mine**, kendi **myself**.
+
+## Zamirler tablosu
+
+| Özne | Nesne | İyelik sıfatı | İyelik zamiri | Dönüşlü |
+|---|---|---|---|---|
+| I (ben) | me (beni, bana) | my (benim) | mine (benimki) | myself (kendim) |
+| you (sen) | you | your | yours | yourself |
+| he (o, erkek) | him | his | his | himself |
+| she (o, kadın) | her | her | hers | herself |
+| it (o, eşya/hayvan) | it | its | – | itself |
+| we (biz) | us | our | ours | ourselves |
+| you (siz) | you | your | yours | yourselves |
+| they (onlar) | them | their | theirs | themselves |
+
+> **Dikkat:** Türkçede "o" tektir. İngilizcede cinsiyete göre **he / she**, eşya ve hayvanlar için **it** kullanılır.
+
+## Özne ve nesne zamirleri
+
+Fiilden önce, işi yapan **özne**: *I*, *she*, *they*. Fiilden ya da edattan sonra **nesne**: *me*, *her*, *them*.
+
+- **She** called **me**. (O beni aradı.)
+- I'll help **them**. (Onlara yardım edeceğim.)
+- This is for **you**. (Bu senin için.)
+
+## my mi, mine mı?
+
+- **my, your, his, her, our, their** → hemen ardından isim gelir: *This is **my** bag.*
+- **mine, yours, his, hers, ours, theirs** → isim gelmez, tek başına durur: *This bag is **mine**.*
+
+- Is this **your** coat? No, it isn't **mine**. (Bu senin ceketin mi? Hayır, benim değil.)
+- **Their** house is bigger than **ours**. (Onların evi bizimkinden büyük.)
+
+## Dönüşlü zamirler: myself
+
+- Eylemi yapan ve etkilenen aynı kişiyse: *I cut **myself**.* (Kendimi kestim.)
+- Vurgu için: *I made it **myself**.* (Kendim yaptım.)
+- **by myself** = tek başıma: *She lives **by herself**.* (Tek başına yaşıyor.)
+- Kalıplar: **Enjoy yourself!** (İyi eğlenceler!) **Help yourself!** (Buyrun, kendiniz alın!)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~Me and Ali went~~ → **Ali and I went**. Özne konumunda **I**.
+- ~~between you and I~~ → **between you and me**. Edattan sonra nesne.
+- ~~She is my friend. He is a teacher.~~ (aynı kişi için) → **She** is my friend. **She** is a teacher.
+- ~~This is my.~~ → **This is mine.**
+- ~~I feel myself tired~~ → **I feel tired**. Türkçedeki "kendimi yorgun hissediyorum" İngilizceye birebir çevrilmez.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. This is **my** book. (Bu benim kitabım.)
+2. This book is **mine**. (Bu kitap benim.)
+3. This is **her** car. (Bu onun arabası.)
+4. This car is **hers**. (Bu araba onun.)
+5. This is **our** office. (Burası bizim ofisimiz.)
+6. This office is **ours**. (Bu ofis bizim.)
+7. This is **their** idea. (Bu onların fikri.)
+8. This idea is **theirs**. (Bu fikir onların.)
+
+## İş İngilizcesinde
+
+- Please send **me** the file. (Lütfen dosyayı bana gönderin.)
+- **Our** team will contact **you** soon. (Ekibimiz yakında sizinle iletişime geçecek.)
+- I'll do it **myself**. (Kendim yaparım.)
+Q: Can you help ______? (ben) | me
+Q: Is this pen ______? (senin, tek başına) | yours
+Q: ______ and I are colleagues. (Ali) | Ali
+Q: The company changed ______ name. | its
+Q: She made the cake ______. (kendisi) | herself
+Q: This is between you and ______. | me
+L: possessive-nouns | İyelik: 's ve of
+L: let-me | Let me: "izin ver ben yapayım" kalıbı
+
+@@ 5|articles-a-an-the|A, an, the: tanımlıklar|A, an, the kullanımı: İngilizcede tanımlıklar (articles)|A, an ve the ne zaman kullanılır? Belirsiz ve belirli tanımlık, the kullanılmayan durumlar, a ile an farkı, Türklerin sık yaptığı hatalar ve alıştırma.
+Türkçede **a / an / the** karşılığı yoktur; bu yüzden Türkler için en zor konulardan biridir. Ama temel mantık basittir: **a / an** "herhangi bir", **the** "o bildiğimiz" demektir.
+
+> **Kısaca:** İlk kez söylediğimiz, herhangi bir tekil sayılabilen isim için **a / an**. İkimizin de bildiği, belirli bir şey için **the**. Genel olarak konuşurken çoğul ve sayılamayan isimlerde tanımlık kullanılmaz.
+
+## a mı, an mı?
+
+Seçimi harf değil **ses** belirler:
+
+- Sessiz harf sesi → **a**: a book, a car, **a university** (/juː/ sesiyle başlar), **a European** country
+- Sesli harf sesi → **an**: an apple, an egg, **an hour** (h okunmaz), **an MBA** (/em/)
+
+## a / an: herhangi bir
+
+- İlk kez bahsederken: *I saw **a** dog.* (Bir köpek gördüm.)
+- Meslek söylerken: *She's **a** doctor.* (O doktor.)
+- "Bir tane" anlamında: *I need **a** pen.* (Bir kaleme ihtiyacım var.)
+- "Her" anlamında: *twice **a** week* (haftada iki kez), *50 km **an** hour*
+
+## the: o bildiğimiz
+
+- İkinci kez bahsederken: *I saw a dog. **The** dog was black.*
+- Tek olan şeyler: **the** sun, **the** moon, **the** internet
+- Ortamda belli olan: *Close **the** door, please.* (Kapıyı kapat lütfen.)
+- Üstünlük ve sıra: **the** best, **the** first, **the** last
+- Bazı yer adları: **the** USA, **the** UK, **the** Netherlands, **the** Black Sea, **the** Alps
+
+## Tanımlık kullanılmayan durumlar
+
+| Durum | Örnek |
+|---|---|
+| Genel olarak çoğul isimler | **Dogs** are friendly. (Köpekler dost canlısıdır.) |
+| Genel olarak sayılamayan isimler | **Coffee** is expensive. (Kahve pahalı.) |
+| Çoğu ülke, şehir, kişi adı | **Turkey**, **İzmir**, **Ali** |
+| Öğünler, diller, sporlar | have **lunch**, speak **English**, play **football** |
+| Bazı kalıplar | go to **work**, at **home**, go to **bed**, by **bus** |
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~She is doctor.~~ → **She is a doctor.** Meslekte **a / an** şart.
+- ~~I like the music.~~ (genel olarak) → **I like music.**
+- ~~Life is the beautiful~~ → **Life is beautiful.**
+- ~~a information~~ → **some information**. Sayılamayan isim **a** almaz.
+- ~~an university~~ → **a university**. Ses /j/ ile başlar.
+- ~~I go to the school~~ (öğrenci olarak) → **I go to school.**
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I need **a** taxi. (Bir taksiye ihtiyacım var.)
+2. I need **an** umbrella. (Bir şemsiyeye ihtiyacım var.)
+3. I need **the** keys. (Anahtarlara ihtiyacım var, o bildiğimiz anahtarlar.)
+4. I need **the** report by Friday. (Raporu cumaya kadar istiyorum.)
+5. I need **some** water. (Biraz suya ihtiyacım var.)
+6. I need **help**. (Yardıma ihtiyacım var.)
+7. I need **a** day off. (Bir gün izne ihtiyacım var.)
+8. I need **an** hour. (Bir saate ihtiyacım var.)
+
+## İş İngilizcesinde
+
+- We had **a** meeting yesterday. **The** meeting lasted two hours. (Dün bir toplantımız oldu. Toplantı iki saat sürdü.)
+- She works as **an** engineer. (Mühendis olarak çalışıyor.)
+- **The** CEO will join us. (CEO bize katılacak.)
+Q: I'm ______ teacher. | a
+Q: We waited for ______ hour. | an
+Q: ______ sun rises in the east. | The
+Q: She studies at ______ university in Ankara. | a
+Q: I love ______ music. (genel olarak; gerekmiyorsa "–") | –
+Q: Close ______ window, please. It's cold. | the
+L: countable-uncountable-nouns | Sayılabilen ve sayılamayan isimler
+L: this-that-these-those | This, that, these, those

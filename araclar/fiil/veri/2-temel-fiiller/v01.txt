@@ -1,0 +1,172 @@
+@be|be|olmak; bulunmak|biː|bi|be (am / is / are) – was / were – been (düzensiz)|being (varlık, olma hali) · well-being (iyi oluş)
+D: İngilizcenin en temel fiilidir. Türkçede çoğu zaman ayrı bir kelimeyle karşılanmaz; "-im, -sin, -dir" ekleri ve "olmak" fiiliyle anlatılır: *I am a teacher* (Öğretmenim). Şimdiki zaman (-ing) ve edilgen cümlelerde yardımcı fiil olarak da kullanılır.
+A: olmak, -dir (durum, kimlik) | She is happy. | O mutlu.
+A: bulunmak, -de olmak (yer) | The keys are on the table. | Anahtarlar masada.
+A: yardımcı fiil (şimdiki zaman) | I am working now. | Şu an çalışıyorum.
+A: yardımcı fiil (edilgen) | The car was repaired. | Araba tamir edildi.
+C: be **late** | geç kalmak | Sorry, I'm late. | Kusura bakma, geç kaldım.
+C: be **ready** | hazır olmak | Are you ready? | Hazır mısın?
+C: be **hungry** | aç olmak | I'm really hungry. | Çok açım.
+C: be **at home** | evde olmak | She's at home today. | Bugün evde.
+C: be **sure** | emin olmak | Are you sure? | Emin misin?
+C: be **afraid of** | -den korkmak | He's afraid of dogs. | Köpeklerden korkar.
+C: be **busy** | meşgul olmak | I'm busy right now. | Şu an meşgulüm.
+C: be **right** | haklı olmak | You're right. | Haklısın.
+M: Yaş **be** ile söylenir: ~~I have 30 years~~ değil, **I am 30 (years old)**.
+M: Sıfatlardan önce **be** unutulmaz: ~~She happy~~ değil, **She is happy**.
+M: Açlık, susuzluk ve üşümek de **be** ile: **I'm hungry / thirsty / cold** (~~I have hunger~~ değil).
+B: How are you? I'm fine, thanks. | Nasılsın? İyiyim, teşekkürler.
+B: The meeting is at 10 a.m. in room 3. | Toplantı sabah 10'da, 3 numaralı odada.
+Q: I ______ 25 years old. | am
+Q: They ______ at home yesterday. (geçmiş) | were
+Q: Sorry, I ______ late. (şimdi) | am / 'm
+
+@have|have|sahip olmak; (yemek) yemek; -mak zorunda olmak|hæv|hev|have (has) – had – had (düzensiz)|-
+D: "Sahip olmak" anlamının yanında yemek, içmek, yaşamak (bir deneyim) gibi pek çok günlük eylemde kullanılır. **have to** "zorunda olmak", **have + V3** ise present perfect yapısıdır.
+A: sahip olmak, -si olmak | I have two brothers. | İki erkek kardeşim var.
+A: yemek, içmek | Let's have lunch. | Öğle yemeği yiyelim.
+A: (deneyim) yaşamak, geçirmek | Have a nice day! | İyi günler!
+A: zorunda olmak (have to) | I have to go. | Gitmem lazım.
+C: have **breakfast** | kahvaltı yapmak | We have breakfast at 8. | Saat 8'de kahvaltı yaparız.
+C: have **a shower** | duş almak | I'll have a shower first. | Önce duş alacağım.
+C: have **a good time** | iyi vakit geçirmek | Did you have a good time? | İyi vakit geçirdin mi?
+C: have **a meeting** | toplantısı olmak | I have a meeting at 3. | Saat 3'te toplantım var.
+C: have **a problem** | sorunu olmak | We have a problem. | Bir sorunumuz var.
+C: have **an idea** | bir fikri olmak | I have an idea! | Bir fikrim var!
+C: have **a break** | mola vermek | Let's have a break. | Mola verelim.
+C: have **a cold** | soğuk algınlığı olmak | I have a cold. | Soğuk algınlığım var.
+M: Üçüncü tekil şahısta **has** olur: ~~She have a car~~ değil, **She has a car**.
+M: Olumsuzda **don't have** kullanılır: ~~I haven't a car~~ yerine **I don't have a car** daha doğaldır.
+M: Yaş için **have** kullanılmaz: **I am 30**.
+B: Have a great weekend! | İyi hafta sonları!
+B: We have a meeting with the client on Monday. | Pazartesi müşteriyle toplantımız var.
+Q: She ______ two cats. | has
+Q: Let's ______ lunch together. | have
+Q: I ______ to work tomorrow. (zorunda) | have
+
+@do|do|yapmak|duː|du|do (does) – did – done (düzensiz)|doer (yapan) · deed (eylem)
+D: "Yapmak" anlamındaki en genel fiildir. Ayrıca soru ve olumsuz cümle kurmada yardımcı fiil olarak kullanılır: *Do you like tea? I don't know.* Hangi işlerde **do**, hangilerinde **make** kullanıldığı İngilizcede önemli bir konudur.
+A: yapmak (iş, görev) | I do my homework every day. | Her gün ödevimi yaparım.
+A: yardımcı fiil (soru, olumsuz) | Do you speak English? | İngilizce konuşuyor musun?
+A: vurgu | I do love this song! | Bu şarkıya gerçekten bayılıyorum!
+C: do **homework** | ödev yapmak | Have you done your homework? | Ödevini yaptın mı?
+C: do **the dishes** | bulaşık yıkamak | I'll do the dishes. | Bulaşıkları ben yıkarım.
+C: do **business** | iş yapmak | We do business in Europe. | Avrupa'da iş yapıyoruz.
+C: do **your best** | elinden geleni yapmak | Just do your best. | Sadece elinden geleni yap.
+C: do **exercise** | spor yapmak | I do exercise three times a week. | Haftada üç kez spor yaparım.
+C: do **someone a favour** | birine iyilik yapmak | Can you do me a favour? | Bana bir iyilik yapar mısın?
+C: do **the shopping** | alışveriş yapmak | She does the shopping on Saturdays. | Cumartesileri alışveriş yapar.
+C: do **a good job** | iyi iş çıkarmak | You did a good job! | İyi iş çıkardın!
+M: Üçüncü tekil şahısta **does**: ~~Do she work?~~ değil, **Does she work?**
+M: **does** ve **did**'den sonra fiil yalın gelir: ~~Did you went?~~ değil, **Did you go?**
+K: **do** genelde iş ve görevler için (do homework, do the dishes), [make](/blog/make/) ise bir şey üretmek için (make a cake, make a decision).
+B: What do you do? I'm an engineer. | Ne iş yapıyorsun? Mühendisim.
+B: We did a great job on this project. | Bu projede harika iş çıkardık.
+Q: Can you ______ me a favour? | do
+Q: ______ she live in Ankara? | Does
+Q: I ______ the dishes last night. (geçmiş) | did
+
+@say|say|söylemek, demek|seɪ|sey|say (says) – said – said (düzensiz)|saying (atasözü, söz)
+D: Birinin söylediği sözleri aktarırken kullanılır. Kime söylendiği belirtilecekse **say to someone** denir; nesne olarak doğrudan kişi almaz (o iş [tell](/blog/tell/) fiilinindir).
+C: say **hello** | merhaba demek | Say hello to your mum. | Annene selam söyle.
+C: say **goodbye** | veda etmek | We said goodbye at the airport. | Havalimanında vedalaştık.
+C: say **sorry** | özür dilemek | You should say sorry. | Özür dilemelisin.
+C: say **thank you** | teşekkür etmek | Don't forget to say thank you. | Teşekkür etmeyi unutma.
+C: say **yes / no** | evet / hayır demek | She said yes! | Evet dedi!
+C: say **a word** | tek kelime etmek | He didn't say a word. | Tek kelime etmedi.
+C: say **something** | bir şey söylemek | Can I say something? | Bir şey söyleyebilir miyim?
+C: say **that…** | …-dığını söylemek | He said that he was tired. | Yorgun olduğunu söyledi.
+M: **say** kişiyi doğrudan nesne almaz: ~~He said me~~ değil, **He told me** ya da **He said to me**.
+M: Geçmiş zamanı **said**'dir ve /sed/ okunur: ~~sayed~~ denmez.
+K: **say** + söz, **tell** + kişi: *She said hello.* / *She told me the news.*
+B: What did the manager say about the budget? | Müdür bütçe hakkında ne dedi?
+B: I'd like to say thank you to the whole team. | Bütün ekibe teşekkür etmek istiyorum.
+Q: Don't forget to ______ thank you. | say
+Q: He ______ that he was busy. (geçmiş) | said
+Q: She said ______ me that she was busy. | to
+
+@go|go|gitmek|ɡoʊ|gou|go (goes) – went – gone (düzensiz)|-
+D: Bir yerden başka bir yere hareket etmektir. Ayrıca **go + -ing** yapısıyla aktiviteler (go swimming) ve **be going to** ile gelecek planları anlatılır.
+A: gitmek | I go to work by bus. | İşe otobüsle giderim.
+A: (aktiviteye) gitmek: go + -ing | Let's go shopping. | Alışverişe gidelim.
+A: olmak, dönüşmek | The milk went bad. | Süt bozuldu.
+C: go **home** | eve gitmek | It's late. Let's go home. | Geç oldu. Eve gidelim.
+C: go **to bed** | yatmaya gitmek | I go to bed at 11. | Saat 11'de yatarım.
+C: go **shopping** | alışverişe gitmek | She went shopping yesterday. | Dün alışverişe gitti.
+C: go **for a walk** | yürüyüşe çıkmak | Let's go for a walk. | Yürüyüşe çıkalım.
+C: go **on holiday** | tatile gitmek | We're going on holiday in July. | Temmuzda tatile gidiyoruz.
+C: go **abroad** | yurt dışına gitmek | He wants to go abroad. | Yurt dışına gitmek istiyor.
+C: go **wrong** | ters gitmek | Everything went wrong today. | Bugün her şey ters gitti.
+C: go **out** | dışarı çıkmak | Do you want to go out tonight? | Bu akşam dışarı çıkmak ister misin?
+M: **home** ile **to** kullanılmaz: ~~go to home~~ değil, **go home**.
+M: Geçmiş zamanı **went**'tir: ~~goed~~ denmez.
+M: **been** ve **gone** farklıdır: *She has gone to Paris* (orada), *She has been to Paris* (gidip döndü).
+B: How's it going? | Nasıl gidiyor?
+B: The project is going well. | Proje iyi gidiyor.
+Q: Let's go ______ a walk. | for
+Q: We ______ to Izmir last summer. (geçmiş) | went
+Q: She loves going ______. (alışveriş) | shopping
+
+@get|get|almak; olmak; varmak; anlamak|ɡet|get|get – got – got / gotten (düzensiz)|-
+D: Günlük İngilizcenin en çok kullanılan ve en çok anlamı olan fiillerinden biridir. Elde etmek, almak, bir yere varmak, bir duruma gelmek ve anlamak gibi pek çok anlam taşır. Amerikan İngilizcesinde üçüncü hali çoğunlukla **gotten**'dır.
+A: almak, elde etmek | I got a new phone. | Yeni bir telefon aldım.
+A: (bir duruma) gelmek, olmak | It's getting cold. | Hava soğuyor.
+A: varmak, ulaşmak | What time did you get home? | Eve kaçta vardın?
+A: anlamak | I don't get it. | Anlamadım.
+C: get **a job** | iş bulmak | She got a job in a bank. | Bir bankada iş buldu.
+C: get **married** | evlenmek | They got married last year. | Geçen yıl evlendiler.
+C: get **tired** | yorulmak | I get tired easily. | Çabuk yorulurum.
+C: get **ready** | hazırlanmak | Get ready, we're leaving! | Hazırlan, çıkıyoruz!
+C: get **better** | iyileşmek, gelişmek | Your English is getting better. | İngilizcen gelişiyor.
+C: get **home** | eve varmak | I'll call you when I get home. | Eve varınca seni ararım.
+C: get **a message** | mesaj almak | Did you get my message? | Mesajımı aldın mı?
+C: get **lost** | kaybolmak | We got lost in the old town. | Eski şehirde kaybolduk.
+M: **get home** ile **to** kullanılmaz: ~~get to home~~ değil, **get home**. Ama **get to work**, **get to school**.
+M: Resmî yazıda **get** yerine **receive**, **obtain**, **become** gibi fiiller daha uygundur.
+B: Did you get my email? | E-postamı aldın mı?
+B: It's getting late; let's finish tomorrow. | Geç oluyor; yarın bitirelim.
+Q: They got ______ last year. (evlendiler) | married
+Q: Sorry, I don't ______ it. | get
+Q: Your English is ______ better. (get, -ing) | getting
+
+@make|make|yapmak, üretmek; -tırmak|meɪk|meyk|make (makes) – made – made (düzensiz)|maker (yapımcı, üretici)
+D: Bir şeyi yaratmak, üretmek ya da ortaya çıkarmak anlamında "yapmak"tır. Ayrıca **make someone do something** yapısıyla "birine bir şey yaptırmak" anlamına gelir. **do** ile karıştırılmaması önemlidir.
+A: yapmak, üretmek | She made a cake. | Bir kek yaptı.
+A: yaptırmak, zorlamak | My boss made me stay late. | Patronum beni geç saate kadar kalmaya zorladı.
+A: (bir duruma) getirmek | This song makes me happy. | Bu şarkı beni mutlu ediyor.
+C: make **a decision** | karar vermek | We need to make a decision. | Bir karar vermemiz gerek.
+C: make **a mistake** | hata yapmak | Everyone makes mistakes. | Herkes hata yapar.
+C: make **money** | para kazanmak | He makes a lot of money. | Çok para kazanıyor.
+C: make **friends** | arkadaş edinmek | It's easy to make friends here. | Burada arkadaş edinmek kolay.
+C: make **a phone call** | telefon görüşmesi yapmak | I need to make a phone call. | Bir telefon görüşmesi yapmam lazım.
+C: make **a plan** | plan yapmak | Let's make a plan. | Bir plan yapalım.
+C: make **an effort** | çaba göstermek | Please make an effort. | Lütfen biraz çaba göster.
+C: make **dinner** | akşam yemeği yapmak | I'll make dinner tonight. | Bu akşam yemeği ben yaparım.
+M: **make someone do** yapısında **to** kullanılmaz: ~~made me to stay~~ değil, **made me stay**.
+M: ~~make homework~~ değil, **do homework**; ~~do a mistake~~ değil, **make a mistake**.
+K: [do](/blog/do/) iş ve görevler için, **make** üretme ve yaratma için: *do the dishes* / *make a cake*.
+B: We need to make a decision by Friday. | Cuma'ya kadar karar vermemiz gerekiyor.
+B: The company made a profit this year. | Şirket bu yıl kâr etti.
+Q: Everyone ______ mistakes. | makes
+Q: We need to make a ______. (karar) | decision
+Q: She ______ me laugh. (geçmiş) | made
+
+@know|know|bilmek; tanımak|noʊ|nou|know – knew – known (düzensiz)|knowledge (bilgi) · known (bilinen) · unknown (bilinmeyen)
+D: Bir bilgiye sahip olmak (bilmek) ya da bir kişiyi tanımaktır. Başındaki **k** okunmaz. Durum bildiren bir fiil olduğu için genelde -ing almaz: ~~I'm knowing~~ denmez.
+A: bilmek | I know the answer. | Cevabı biliyorum.
+A: tanımak | Do you know Ali? | Ali'yi tanıyor musun?
+C: know **the answer** | cevabı bilmek | Does anyone know the answer? | Cevabı bilen var mı?
+C: know **the way** | yolu bilmek | Do you know the way to the station? | İstasyona giden yolu biliyor musun?
+C: know **for sure** | kesin olarak bilmek | I don't know for sure. | Kesin olarak bilmiyorum.
+C: know **a lot about** | hakkında çok şey bilmek | She knows a lot about history. | Tarih hakkında çok şey biliyor.
+C: know **how to** | nasıl yapılacağını bilmek | Do you know how to swim? | Yüzmeyi biliyor musun?
+C: know **each other** | birbirini tanımak | We've known each other for years. | Yıllardır birbirimizi tanırız.
+C: let **me know** | bana haber ver | Let me know if you need help. | Yardıma ihtiyacın olursa haber ver.
+C: know **by heart** | ezbere bilmek | I know this song by heart. | Bu şarkıyı ezbere biliyorum.
+M: Şimdiki zaman kullanılmaz: ~~I'm knowing him~~ değil, **I know him**.
+M: Süre için present perfect: ~~I know her for ten years~~ değil, **I've known her for ten years**.
+B: Please let me know if you have any questions. | Sorunuz olursa lütfen bana bildirin.
+B: As you know, the deadline is next week. | Bildiğiniz gibi teslim tarihi gelecek hafta.
+Q: Let me ______ if you need anything. | know
+Q: Do you know ______ to swim? | how
+Q: I've ______ her for ten years. (know, V3) | known

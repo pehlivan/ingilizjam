@@ -1,0 +1,268 @@
+@@ 6|this-that-these-those|This, that, these, those|This, that, these, those farkı: işaret sıfatları ve zamirleri|This, that, these, those ne zaman kullanılır? Yakın ve uzak, tekil ve çoğul farkı, telefonda this is, that's right gibi kalıplar, hatalar ve alıştırma.
+Türkçedeki **bu, şu, o** ve **bunlar, şunlar** kelimelerinin karşılığıdır. İngilizcede seçimi iki şey belirler: şey **yakın mı uzak mı**, **tekil mi çoğul mu**.
+
+> **Kısaca:** Yakın ve tekil **this**, yakın ve çoğul **these**. Uzak ve tekil **that**, uzak ve çoğul **those**.
+
+## Tablo
+
+| | Tekil | Çoğul |
+|---|---|---|
+| Yakın (bu / bunlar) | **this** book | **these** books |
+| Uzak (şu, o / şunlar) | **that** book | **those** books |
+
+- **This** coffee is hot. (Bu kahve sıcak.)
+- **These** shoes are new. (Bu ayakkabılar yeni.)
+- Look at **that** car! (Şu arabaya bak!)
+- Who are **those** people? (Şu insanlar kim?)
+
+## Sıfat olarak ve tek başına
+
+- İsimden önce: ***this** phone*, ***those** keys*
+- Tek başına (zamir): *What's **this**?* (Bu ne?) *I like **those**.* (Şunları beğendim.)
+
+## Zaman için this ve that
+
+- Şimdi ya da yakın zaman → **this**: *this week* (bu hafta), *this morning* (bu sabah)
+- Geçmiş ya da uzak zaman → **that**: *that day* (o gün), *in those days* (o günlerde)
+
+## Günlük konuşmada kalıplar
+
+- Telefonda kendini tanıtmak: **This is** Ayşe. (Ben Ayşe.) ~~I'm Ayşe~~ telefonda pek kullanılmaz.
+- Birini tanıştırmak: **This is** my friend Can. (Bu arkadaşım Can.)
+- Onaylamak: **That's right.** (Doğru.) **That's it!** (İşte bu!)
+- Tepki vermek: **That's great!** (Harika!) **That's too bad.** (Çok kötü.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~this books~~ → **these books**. Çoğul isimle **these**.
+- ~~these information~~ → **this information**. Sayılamayan isim tekildir.
+- ~~those day~~ → **that day**.
+- ~~Are you Ali?~~ (telefonda) → **Is that Ali?** Telefonda karşıdaki kişi için **that** kullanılır.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. **This** is my desk. (Bu benim masam.)
+2. **These** are my colleagues. (Bunlar iş arkadaşlarım.)
+3. **That** is our office. (Şurası bizim ofisimiz.)
+4. **Those** are our clients. (Şunlar müşterilerimiz.)
+5. **This** is a great idea. (Bu harika bir fikir.)
+6. **That** was a long meeting. (O uzun bir toplantıydı.)
+7. **These** days I'm very busy. (Bu aralar çok meşgulüm.)
+8. **That's** all for today. (Bugünlük bu kadar.)
+
+## İş İngilizcesinde
+
+- **This** is Deniz from the sales team. (Ben satış ekibinden Deniz.)
+- Can you check **these** figures? (Bu rakamları kontrol edebilir misin?)
+- **That's** a good point. (Bu iyi bir nokta.)
+Q: ______ shoes are too small. (bu) | These
+Q: Look at ______ bird over there! | that
+Q: Hello, ______ is Zeynep. (telefonda) | this
+Q: Who are ______ men across the street? | those
+Q: ______ week I'm working from home. | This
+L: articles-a-an-the | A, an, the
+L: you-seem | You seem: tepki ve yorum kalıbı
+
+@@ 7|some-any-no|Some, any, no|Some, any, no farkı: olumlu, olumsuz ve soru cümlelerinde|Some, any ve no ne zaman kullanılır? Olumlu, olumsuz ve soru cümlelerinde kullanımı, someone, anything, nobody gibi kelimeler, ikram ve rica istisnası ve alıştırma.
+**some**, **any** ve **no** belirsiz bir miktarı anlatır: *biraz, birkaç, hiç*. Sayılabilen çoğul isimlerle de sayılamayan isimlerle de kullanılır.
+
+> **Kısaca:** Olumlu cümlede **some**, olumsuz ve soru cümlesinde **any**. **no** = not any (hiç yok). İkram ve ricada soru olsa da **some** kullanılır.
+
+## Temel kural
+
+| Cümle | Kelime | Örnek |
+|---|---|---|
+| Olumlu | **some** | I have **some** friends in London. (Londra'da birkaç arkadaşım var.) |
+| Olumsuz | **any** | I don't have **any** money. (Hiç param yok.) |
+| Soru | **any** | Do you have **any** questions? (Sorunuz var mı?) |
+| Olumsuz anlam, olumlu fiil | **no** | I have **no** time. (Hiç vaktim yok.) |
+
+> **Dikkat:** **no** zaten olumsuz anlam verir; fiil olumlu kalır. ~~I don't have no time~~ → **I have no time** ya da **I don't have any time**.
+
+## İstisna: ikram ve rica
+
+Cevabın "evet" olmasını beklediğimiz sorularda **some** kullanılır:
+
+- Would you like **some** tea? (Biraz çay ister misiniz?)
+- Can I have **some** water? (Biraz su alabilir miyim?)
+- Could you give me **some** advice? (Bana biraz tavsiye verebilir misin?)
+
+## "Herhangi" anlamında any
+
+Olumlu cümlede **any** "herhangi biri, fark etmez" demektir:
+
+- Call me **any** time. (Beni istediğin zaman ara.)
+- Take **any** seat. (Herhangi bir yere otur.)
+
+## some, any, no ile kurulan kelimeler
+
+| | some- | any- | no- |
+|---|---|---|---|
+| kişi | someone / somebody (biri) | anyone / anybody (kimse, herhangi biri) | no one / nobody (hiç kimse) |
+| şey | something (bir şey) | anything (hiçbir şey, herhangi bir şey) | nothing (hiçbir şey) |
+| yer | somewhere (bir yer) | anywhere (hiçbir yer, herhangi bir yer) | nowhere (hiçbir yer) |
+
+- **Someone** is at the door. (Kapıda biri var.)
+- Is there **anything** I can do? (Yapabileceğim bir şey var mı?)
+- **Nobody** knows the answer. (Cevabı kimse bilmiyor.)
+- There's **nothing** in the fridge. (Buzdolabında hiçbir şey yok.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I don't know nothing~~ → **I don't know anything** / **I know nothing**. İki olumsuz yan yana gelmez.
+- ~~Do you have some questions?~~ → **any questions?** (Genel soru.)
+- ~~Nobody don't know~~ → **Nobody knows**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. There's **something** wrong. (Bir sorun var.)
+2. There's **someone** at the door. (Kapıda biri var.)
+3. There's **nothing** to worry about. (Endişelenecek bir şey yok.)
+4. There's **no one** here. (Burada kimse yok.)
+5. There's **some** milk in the fridge. (Buzdolabında biraz süt var.)
+6. There isn't **any** sugar. (Hiç şeker yok.)
+7. Is there **anything** else? (Başka bir şey var mı?)
+8. There's **nowhere** to park. (Park edecek hiçbir yer yok.)
+
+## İş İngilizcesinde
+
+- Do you have **any** questions? (Sorunuz var mı?)
+- I need **some** more time. (Biraz daha zamana ihtiyacım var.)
+- There's **no** need to hurry. (Acele etmeye gerek yok.)
+Q: I don't have ______ brothers. (some / any) | any
+Q: Would you like ______ coffee? (some / any) | some
+Q: There's ______ milk left. We need to buy some. (no / any) | no
+Q: Is there ______ in the room? (kimse) | anyone
+Q: I didn't say ______. (hiçbir şey) | anything
+Q: ______ called you this morning. (biri) | Someone
+L: much-many-a-lot-of | Much, many, a lot of
+L: theres-no-need-to | There's no need to: gerek yok kalıbı
+L: theres-nothing-i-can-do | There's nothing I can do
+
+@@ 8|much-many-a-lot-of|Much, many, a lot of, a few, a little|Much, many, a lot of, a few, a little farkı: miktar bildiren kelimeler|Much ve many farkı nedir? A lot of, a few, a little, few ve little kullanımı; sayılabilen ve sayılamayan isimlerle miktar bildirme, how much / how many ve alıştırma.
+Miktar bildiren kelimelerin seçimi, ismin **sayılabilen mi sayılamayan mı** olduğuna bağlıdır. Bu ders, [sayılabilen ve sayılamayan isimler](/blog/countable-uncountable-nouns/) dersinin devamıdır.
+
+> **Kısaca:** Sayılabilen çoğul isimlerde **many**, **a few**; sayılamayanlarda **much**, **a little**. **a lot of** ikisiyle de kullanılır.
+
+## Tablo
+
+| | Sayılabilen (books) | Sayılamayan (water) |
+|---|---|---|
+| çok | **many** books | **much** water |
+| çok (ikisiyle de) | **a lot of** books | **a lot of** water |
+| biraz, birkaç | **a few** books | **a little** water |
+| çok az (yetersiz) | **few** books | **little** water |
+| ne kadar? | **How many** books? | **How much** water? |
+
+## much ve many ne zaman?
+
+**much** ve **many** daha çok **olumsuz** ve **soru** cümlelerinde kullanılır. Olumlu cümlede günlük konuşmada **a lot of** daha doğaldır.
+
+- I don't have **much** time. (Çok vaktim yok.)
+- Are there **many** people? (Çok insan var mı?)
+- We have **a lot of** work today. (Bugün çok işimiz var.) ~~We have much work~~ kulağa resmî gelir.
+
+> **Not:** **too much**, **so many**, **how much** gibi kalıplarda olumlu cümlede de kullanılır: *You talk **too much**.* (Çok konuşuyorsun.)
+
+## a few mi, few mı?
+
+Küçük bir "a" anlamı tamamen değiştirir:
+
+- **a few / a little** = biraz, birkaç (olumlu, yeterli): *I have **a few** friends here.* (Burada birkaç arkadaşım var.)
+- **few / little** = çok az, neredeyse hiç (olumsuz): *He has **few** friends.* (Neredeyse hiç arkadaşı yok.)
+
+## How much / How many
+
+- **How many** people work here? (Burada kaç kişi çalışıyor?)
+- **How much** money do you need? (Ne kadar paraya ihtiyacın var?)
+- Fiyat sorarken: **How much** is it? (Ne kadar?)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~How much people~~ → **How many people**. *people* sayılabilir.
+- ~~many money~~ → **much money / a lot of money**.
+- ~~a lot of informations~~ → **a lot of information**.
+- ~~I have a little friends~~ → **a few friends**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. We don't have **much** time. (Çok vaktimiz yok.)
+2. We don't have **many** options. (Çok seçeneğimiz yok.)
+3. We have **a lot of** work. (Çok işimiz var.)
+4. We have **a few** questions. (Birkaç sorumuz var.)
+5. We have **a little** money left. (Biraz paramız kaldı.)
+6. We have **few** customers in winter. (Kışın çok az müşterimiz olur.)
+7. **How many** chairs do we have? (Kaç sandalyemiz var?)
+8. **How much** coffee do we have? (Ne kadar kahvemiz var?)
+
+## İş İngilizcesinde
+
+- **How many** employees does the company have? (Şirketin kaç çalışanı var?)
+- We received **a lot of** positive feedback. (Çok olumlu geri bildirim aldık.)
+- I just need **a few** minutes. (Sadece birkaç dakikaya ihtiyacım var.)
+Q: How ______ brothers do you have? | many
+Q: I don't drink ______ coffee. (much / many) | much
+Q: There are ______ apples in the basket. Take one! (a few / a little) | a few
+Q: Add ______ salt to the soup. (a few / a little) | a little
+Q: How ______ does this bag cost? | much
+Q: ______ people came, so the room was almost empty. (few / a few) | Few
+L: countable-uncountable-nouns | Sayılabilen ve sayılamayan isimler
+L: how-much-does-it-cost-to | How much does it cost to: fiyat sorma kalıbı
+
+@@ 9|there-is-there-are|There is / there are|There is ve there are kullanımı: "var" ve "yok" demek|There is ve there are ne demek? Var / yok anlatımı, olumsuz ve soru halleri, there was / there were, there will be, Türklerin sık yaptığı hatalar ve alıştırma.
+Türkçedeki **var** ve **yok** kelimelerinin İngilizcedeki karşılığı **there is** ve **there are** yapısıdır. Bir şeyin bir yerde bulunduğunu söylemek için kullanılır.
+
+> **Kısaca:** Tekil ve sayılamayan isimlerde **there is**, çoğul isimlerde **there are**. Olumsuzu **there isn't / there aren't**, sorusu **Is there...? / Are there...?**
+
+## Tablo
+
+| | Tekil / sayılamayan | Çoğul |
+|---|---|---|
+| Olumlu | **There is (There's)** a bank near here. | **There are** two banks near here. |
+| Olumsuz | **There isn't** a bank. | **There aren't** any banks. |
+| Soru | **Is there** a bank? | **Are there** any banks? |
+| Kısa cevap | Yes, there is. / No, there isn't. | Yes, there are. / No, there aren't. |
+
+## Geçmiş ve gelecek
+
+- **There was** a problem. (Bir sorun vardı.)
+- **There were** many people. (Çok insan vardı.)
+- **There will be** a meeting tomorrow. (Yarın bir toplantı olacak.)
+- **There has been** an accident. (Bir kaza olmuş.)
+
+## there is mi, it is mi?
+
+- **there is** bir şeyin **var olduğunu** söyler: *There's a cat in the garden.* (Bahçede bir kedi var.)
+- **it is** bildiğimiz bir şeyi **tanımlar**: *It's black.* (O siyah.)
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~In the room has a table~~ → **There is a table in the room.** Türkçe "odada masa var" cümlesini birebir çevirmeyin.
+- ~~There is two chairs~~ → **There are two chairs**.
+- ~~Have a problem?~~ → **Is there a problem?**
+- ~~There have many people~~ → **There are many people**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. **There's** a café near here. (Yakınlarda bir kafe var.)
+2. **There are** two meetings today. (Bugün iki toplantı var.)
+3. **There's** no milk. (Hiç süt yok.)
+4. **There aren't** any seats left. (Hiç boş yer kalmadı.)
+5. **Is there** a pharmacy around here? (Buralarda eczane var mı?)
+6. **Are there** any questions? (Soru var mı?)
+7. **There was** a lot of traffic. (Çok trafik vardı.)
+8. **There will be** a short break. (Kısa bir ara olacak.)
+
+## İş İngilizcesinde
+
+- **There's** a problem with the invoice. (Faturada bir sorun var.)
+- **There are** three items on the agenda. (Gündemde üç madde var.)
+- **Is there** anything else we should discuss? (Konuşmamız gereken başka bir şey var mı?)
+Q: ______ a supermarket on my street. | There is
+Q: ______ three bedrooms in the flat. | There are
+Q: ______ any eggs in the fridge? | Are there
+Q: ______ a lot of people at the party last night. | There were
+Q: There ______ any sugar. (olumsuz) | isn't
+L: theres-something-wrong-with | There's something wrong with
+L: theres-no-way | There's no way
+L: some-any-no | Some, any, no

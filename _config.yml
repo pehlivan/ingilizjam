@@ -31,3 +31,5 @@ telegram_url: https://t.me/ingilizjam
 exclude:
   - telegram
   - README.md
+  - araclar
+  - CLAUDE.md

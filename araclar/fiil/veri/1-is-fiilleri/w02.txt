@@ -1,0 +1,170 @@
+@break|break|kırmak, bozmak|breɪk|breyk|break – broke – broken (düzensiz)|breakdown: arıza, döküm; breakthrough: atılım; unbreakable: kırılmaz
+D: Bir şeyi parçalamak ya da bozmak demektir. Kural, söz veya rekor gibi soyut şeylerle de kullanılır.
+C: break **a promise** | sözünü tutmamak | He never breaks a promise. | Asla sözünden dönmez.
+C: break **the rules** | kuralları çiğnemek | You'll get fired if you break the rules. | Kuralları çiğnersen kovulursun.
+C: break **the news** | haberi vermek (kötü haber) | Who's going to break the news to him? | Ona haberi kim verecek?
+C: break **a record** | rekor kırmak | Sales broke a record this year. | Satışlar bu yıl rekor kırdı.
+C: break **the ice** | buzları eritmek | He told a joke to break the ice. | Buzları eritmek için bir şaka yaptı.
+C: **take a break** | mola vermek | Let's take a ten-minute break. | On dakika mola verelim.
+C: break **even** | başa baş noktasına gelmek | We expect to break even next year. | Gelecek yıl başa baş noktasına gelmeyi bekliyoruz.
+C: break **a contract** | sözleşmeyi ihlal etmek | They broke the contract by paying late. | Geç ödeyerek sözleşmeyi ihlal ettiler.
+M: Geçmiş zamanı **broke**, üçüncü hali **broken**'dır: ~~I breaked it~~ değil, **I broke it**.
+M: *I'm broke* "meteliksizim" demektir; "kırıldım" anlamına gelmez.
+B: Let's break for lunch and continue at two. | Öğle yemeği için ara verelim, saat ikide devam ederiz.
+B: Can you break down the costs for us? | Maliyetlerin dökümünü bize çıkarabilir misiniz?
+Q: Don't break your ______. | promise
+Q: We're tired. Let's take a ______. | break
+Q: The new product broke all sales ______. | records
+
+@build|build|inşa etmek, kurmak|bɪld|bild|build – built – built (düzensiz)|building: bina; builder: inşaatçı
+D: Bir yapıyı inşa etmek ya da bir şeyi zamanla oluşturmak, geliştirmektir: ilişki, marka, takım gibi.
+C: build **a house** | ev inşa etmek | They're building a house near the sea. | Deniz kenarında bir ev inşa ediyorlar.
+C: build **a team** | ekip kurmak | She built a strong sales team. | Güçlü bir satış ekibi kurdu.
+C: build **a relationship** | ilişki kurmak | It takes time to build a relationship with clients. | Müşterilerle ilişki kurmak zaman alır.
+C: build **trust** | güven inşa etmek | Honesty helps build trust. | Dürüstlük güven inşa etmeye yardım eder.
+C: build **a brand** | marka oluşturmak | They built a global brand in ten years. | On yılda küresel bir marka oluşturdular.
+C: build **confidence** | özgüven kazanmak/kazandırmak | Speaking practice builds confidence. | Konuşma pratiği özgüven kazandırır.
+C: build **a career** | kariyer yapmak | He built a career in finance. | Finans alanında kariyer yaptı.
+C: build **up** | biriktirmek, artırmak | Stress builds up over time. | Stres zamanla birikir.
+M: Geçmiş zamanı **built**'tir: ~~builded~~ diye bir kelime yoktur.
+B: Our goal is to build long-term relationships with customers. | Amacımız müşterilerle uzun vadeli ilişkiler kurmak.
+B: We're building a new website. | Yeni bir web sitesi yapıyoruz.
+Q: It takes years to build ______. | trust
+Q: They ______ a new factory last year. | built
+Q: She wants to build a ______ in marketing. | career
+
+@buy|buy|satın almak|baɪ|bay|buy – bought – bought (düzensiz)|buyer: alıcı
+D: Para karşılığında bir şey almaktır. Konuşma dilinde "inanmak" anlamında da kullanılır.
+C: buy **a ticket** | bilet almak | I need to buy a ticket online. | İnternetten bilet almam lazım.
+C: buy **something for someone** | birine bir şey almak | I bought a gift for my mother. | Anneme bir hediye aldım.
+C: buy **in bulk** | toptan almak | It's cheaper to buy in bulk. | Toptan almak daha ucuz.
+C: buy **online** | internetten almak | More people buy online every year. | Her yıl daha çok insan internetten alışveriş yapıyor.
+C: buy **time** | zaman kazanmak | We need to buy some time. | Biraz zaman kazanmamız gerekiyor.
+C: buy **shares** | hisse almak | He bought shares in the company. | Şirketin hisselerinden aldı.
+C: buy **a round** | (barda) herkese içki ısmarlamak | It's my turn to buy a round. | İçki ısmarlama sırası bende.
+C: **I don't buy it.** | Buna inanmıyorum. | He says he was sick, but I don't buy it. | Hasta olduğunu söylüyor ama inanmıyorum.
+M: Geçmiş zamanı **bought**'tur ("bot" diye okunur); **brought** (getirdi) ile karıştırmayın.
+B: The client wants to buy 500 units. | Müşteri 500 adet almak istiyor.
+B: We buy our materials from local suppliers. | Malzemelerimizi yerel tedarikçilerden alıyoruz.
+Q: I ______ a new laptop yesterday. | bought
+Q: It's cheaper to buy in ______. | bulk
+Q: Can you buy us some ______ before the deadline? | time
+
+@calculate|calculate|hesaplamak|ˈkælkjuleɪt|kelkyuleyt|calculate – calculated – calculated|calculation: hesaplama; calculator: hesap makinesi
+D: Rakamlarla bir sonucu hesaplamak ya da bir şeyi dikkatle tahmin etmektir.
+C: calculate **the cost** | maliyeti hesaplamak | Let's calculate the total cost. | Toplam maliyeti hesaplayalım.
+C: calculate **the price** | fiyatı hesaplamak | The price is calculated per hour. | Fiyat saat başına hesaplanır.
+C: calculate **the risk** | riski hesaplamak | We need to calculate the risk carefully. | Riski dikkatle hesaplamamız gerekiyor.
+C: calculate **tax** | vergiyi hesaplamak | This app calculates your tax automatically. | Bu uygulama vergini otomatik hesaplar.
+C: calculate **the distance** | mesafeyi hesaplamak | The GPS calculates the distance. | GPS mesafeyi hesaplar.
+C: calculate **the average** | ortalamayı hesaplamak | Calculate the average of these numbers. | Bu sayıların ortalamasını hesapla.
+C: **a calculated risk** | hesaplı risk | Opening a second shop was a calculated risk. | İkinci dükkânı açmak hesaplı bir riskti.
+C: calculate **that …** | …-dığını hesaplamak | We calculated that we'd need two more staff. | İki eleman daha gerektiğini hesapladık.
+M: Kısa ve günlük hesaplar için **work out** de çok kullanılır: *Let's work out the bill.* (Hesabı çıkaralım.)
+B: Could you calculate the shipping costs? | Kargo maliyetlerini hesaplayabilir misiniz?
+B: Interest is calculated monthly. | Faiz aylık hesaplanır.
+Q: Let's calculate the total ______. | cost
+Q: Investing in the start-up was a ______ risk. | calculated
+Q: Interest is ______ every month. | calculated
+
+@call|call|aramak, çağırmak|kɔːl|kool|call – called – called|caller: arayan kişi
+D: Telefonla aramak, birini çağırmak, bir şeye bir isim vermek ya da bir şeyi resmî olarak başlatmaktır (toplantı, seçim).
+C: call **someone back** | birini geri aramak | I'll call you back in five minutes. | Seni beş dakika sonra geri ararım.
+C: call **a meeting** | toplantı çağrısı yapmak | The CEO called an urgent meeting. | Genel müdür acil bir toplantı çağırdı.
+C: call **a taxi** | taksi çağırmak | Can you call a taxi for me? | Bana bir taksi çağırır mısın?
+C: call **an ambulance** | ambulans çağırmak | Call an ambulance! | Ambulans çağırın!
+C: call **off** | iptal etmek | They called off the meeting. | Toplantıyı iptal ettiler.
+C: **make a call** | telefon etmek | I need to make a quick call. | Kısa bir telefon etmem lazım.
+C: call **it a day** | günü bitirmek | It's late. Let's call it a day. | Geç oldu, bugünlük bu kadar.
+C: **be called** | adı … olmak | What's this called in English? | Buna İngilizcede ne denir?
+M: Telefonla aramak için **call someone** denir; ~~call to someone~~ değil: *I called my mother.*
+B: I'm calling to confirm our meeting. | Toplantımızı teyit etmek için arıyorum.
+B: Can I call you back after the meeting? | Toplantıdan sonra sizi geri arayabilir miyim?
+Q: I'll call you ______ later. | back
+Q: The match was called ______ because of the rain. | off
+Q: It's 7 pm. Let's call it a ______. | day
+
+@cancel|cancel|iptal etmek|ˈkænsl|kensıl|cancel – cancelled – cancelled (ABD: canceled)|cancellation: iptal
+D: Planlanmış bir şeyin olmayacağını bildirmek ya da bir sipariş, üyelik veya sözleşmeyi sona erdirmektir.
+C: cancel **a meeting** | toplantıyı iptal etmek | I had to cancel the meeting. | Toplantıyı iptal etmek zorunda kaldım.
+C: cancel **an order** | siparişi iptal etmek | Can I still cancel my order? | Siparişimi hâlâ iptal edebilir miyim?
+C: cancel **a flight** | uçuşu iptal etmek | Our flight was cancelled. | Uçuşumuz iptal edildi.
+C: cancel **a subscription** | aboneliği iptal etmek | How do I cancel my subscription? | Aboneliğimi nasıl iptal ederim?
+C: cancel **a reservation** | rezervasyonu iptal etmek | I'd like to cancel my reservation. | Rezervasyonumu iptal etmek istiyorum.
+C: cancel **a contract** | sözleşmeyi feshetmek | They cancelled the contract. | Sözleşmeyi feshettiler.
+C: cancel **at the last minute** | son dakikada iptal etmek | She cancelled at the last minute. | Son dakikada iptal etti.
+C: **cancellation fee** | iptal ücreti | There is a cancellation fee of 20 euros. | 20 euro iptal ücreti var.
+M: İngiliz İngilizcesinde **cancelled** (çift l), Amerikan İngilizcesinde **canceled** yazılır; ikisi de doğrudur.
+B: Unfortunately, we have to cancel tomorrow's call. | Maalesef yarınki görüşmeyi iptal etmek zorundayız.
+B: Orders can be cancelled within 24 hours. | Siparişler 24 saat içinde iptal edilebilir.
+Q: Our flight was ______ because of the snow. | cancelled
+Q: How can I cancel my ______? | subscription
+Q: Is there a cancellation ______? | fee
+
+@change|change|değiştirmek, değişmek|tʃeɪndʒ|çeync|change – changed – changed|changeable: değişken
+D: Bir şeyi farklı hale getirmek ya da farklılaşmaktır. İsim olarak "değişiklik" ve "bozuk para / para üstü" anlamına gelir.
+C: change **your mind** | fikrini değiştirmek | Call me if you change your mind. | Fikrini değiştirirsen beni ara.
+C: change **the date** | tarihi değiştirmek | Can we change the date of the meeting? | Toplantının tarihini değiştirebilir miyiz?
+C: change **plans** | planları değiştirmek | We had to change our plans. | Planlarımızı değiştirmek zorunda kaldık.
+C: change **jobs** | iş değiştirmek | He changes jobs every two years. | İki yılda bir iş değiştiriyor.
+C: change **trains** | aktarma yapmak | You need to change trains in Ankara. | Ankara'da aktarma yapmanız gerekiyor.
+C: change **money** | döviz bozdurmak | Where can I change money? | Nerede döviz bozdurabilirim?
+C: change **the subject** | konuyu değiştirmek | Don't change the subject! | Konuyu değiştirme!
+C: **make a change** | değişiklik yapmak | We made a few changes to the plan. | Planda birkaç değişiklik yaptık.
+M: "Fikrimi değiştirdim" için **I changed my mind** denir; ~~I changed my idea~~ denmez.
+B: Please let us know if you need to change your booking. | Rezervasyonunuzu değiştirmeniz gerekirse lütfen bize bildirin.
+B: The new policy will change the way we work. | Yeni politika çalışma şeklimizi değiştirecek.
+Q: I've changed my ______. I'll come with you. | mind
+Q: You have to ______ trains in London. | change
+Q: Let's not change the ______. | subject
+
+@charge-for|charge for|ücret almak|tʃɑːdʒ fɔː|çaac for|charge – charged – charged|charge: ücret; free of charge: ücretsiz; in charge of: …-dan sorumlu
+D: Bir ürün ya da hizmet için para istemektir. **charge** tek başına "şarj etmek" ve "suçlamak" anlamlarına da gelir.
+C: charge **for delivery** | teslimat için ücret almak | Do you charge for delivery? | Teslimat için ücret alıyor musunuz?
+C: charge **a fee** | ücret almak | The bank charges a small fee. | Banka küçük bir ücret alıyor.
+C: charge **someone for something** | birinden bir şey için para almak | They charged me for the extra bag. | Ekstra bavul için benden para aldılar.
+C: charge **by the hour** | saat başı ücretlendirmek | Lawyers usually charge by the hour. | Avukatlar genellikle saat başı ücret alır.
+C: charge **too much** | fazla para istemek | That shop charges too much. | O dükkân çok pahalı.
+C: **free of charge** | ücretsiz | Parking is free of charge. | Otopark ücretsizdir.
+C: **be in charge of** | …-dan sorumlu olmak | Who's in charge of marketing? | Pazarlamadan kim sorumlu?
+C: charge **your phone** | telefonunu şarj etmek | I need to charge my phone. | Telefonumu şarj etmem lazım.
+M: "Ücret almak" için **charge**, "ödemek" için **pay** kullanılır: *The hotel charged me 100 euros.* / *I paid 100 euros.*
+B: We don't charge for the first consultation. | İlk danışmanlık görüşmesi için ücret almıyoruz.
+B: You were charged twice for the same order. | Aynı sipariş için sizden iki kez ücret alınmış.
+Q: Do they charge ______ parking? | for
+Q: The service is free of ______. | charge
+Q: Who's in ______ of this project? | charge
+
+@check|check|kontrol etmek|tʃek|çek|check – checked – checked|checklist: kontrol listesi; check-in: giriş, check-in
+D: Bir şeyin doğru, güvenli ya da yerinde olup olmadığına bakmaktır.
+C: check **your email** | e-postana bakmak | I check my email every morning. | Her sabah e-postama bakarım.
+C: check **the details** | ayrıntıları kontrol etmek | Please check the details before you sign. | İmzalamadan önce lütfen ayrıntıları kontrol edin.
+C: check **in** | otele/uçağa giriş yapmak | We checked in at the hotel at 3. | Otele saat 3'te giriş yaptık.
+C: check **out** | otelden çıkış yapmak | Check-out is at 11 am. | Çıkış saati 11'dir.
+C: check **with someone** | birine danışmak | Let me check with my manager. | Müdürüme bir sorayım.
+C: check **availability** | müsaitliğe bakmak | I'll check availability for next week. | Gelecek hafta için müsaitliğe bakacağım.
+C: **double-check** | iki kez kontrol etmek | Always double-check the numbers. | Rakamları her zaman iki kez kontrol et.
+C: check **the time** | saate bakmak | He kept checking the time. | Sürekli saate bakıyordu.
+M: "Faturayı istemek" için Amerikan İngilizcesinde **Can I have the check?**, İngiliz İngilizcesinde **Can I have the bill?** denir.
+B: I'll check and get back to you. | Kontrol edip size dönüş yapacağım.
+B: Could you check if the payment has arrived? | Ödemenin gelip gelmediğini kontrol edebilir misiniz?
+Q: Let me check ______ my boss first. | with
+Q: What time do we check ______ of the hotel? | out
+Q: Always ______-check your work. | double
+
+@choose|choose|seçmek|tʃuːz|çuuz|choose – chose – chosen (düzensiz)|choice: seçim, tercih
+D: Birkaç seçenek arasından birine karar vermektir.
+C: choose **a colour** | renk seçmek | You can choose any colour you like. | İstediğin rengi seçebilirsin.
+C: choose **between A and B** | A ile B arasında seçim yapmak | I had to choose between two offers. | İki teklif arasında seçim yapmak zorunda kaldım.
+C: choose **carefully** | dikkatle seçmek | Choose your words carefully. | Kelimelerini dikkatli seç.
+C: choose **a supplier** | tedarikçi seçmek | We chose a local supplier. | Yerel bir tedarikçi seçtik.
+C: choose **to do something** | bir şeyi yapmayı tercih etmek | She chose to stay at home. | Evde kalmayı tercih etti.
+C: **have no choice** | başka seçeneği olmamak | We had no choice but to wait. | Beklemekten başka seçeneğimiz yoktu.
+C: **make a choice** | seçim yapmak | It's time to make a choice. | Seçim yapma zamanı.
+C: **be spoilt for choice** | seçenek bolluğu yaşamak | In this market you're spoilt for choice. | Bu pazarda seçenek çok.
+M: Çekimi düzensizdir: **choose** (şimdi) – **chose** (geçmiş) – **chosen** (üçüncü hal). İsim hali **choice**'tur.
+B: Thank you for choosing our company. | Şirketimizi tercih ettiğiniz için teşekkür ederiz.
+B: Clients can choose from three packages. | Müşteriler üç paket arasından seçim yapabilir.
+Q: I can't choose ______ these two dresses. | between
+Q: We had no ______ but to cancel. | choice
+Q: She ______ the red one yesterday. | chose

@@ -1,0 +1,222 @@
+@flee|flee|kaçmak|fliː|flii|flee – fled – fled (düzensiz)|fugitive (kaçak) · flight (kaçış; uçuş)
+D: Tehlikeden, savaştan ya da bir yerden hızla kaçmak demektir. Haber dilinde sık geçer: *Thousands fled the war.* Günlük konuşmada yerine **run away** ya da **escape** de kullanılır.
+A: kaçmak | The family fled the country. | Aile ülkeden kaçtı.
+A: (from) -den kaçmak | People fled from the fire. | İnsanlar yangından kaçtı.
+C: flee **the country** | ülkeden kaçmak | He fled the country after the scandal. | Skandaldan sonra ülkeden kaçtı.
+C: flee **the war** | savaştan kaçmak | Millions have fled the war. | Milyonlarca kişi savaştan kaçtı.
+C: flee **the scene** | olay yerinden kaçmak | The driver fled the scene. | Sürücü olay yerinden kaçtı.
+C: flee **from danger** | tehlikeden kaçmak | Animals flee from danger. | Hayvanlar tehlikeden kaçar.
+C: flee **in panic** | panikle kaçmak | People fled in panic. | İnsanlar panikle kaçtı.
+C: flee **for your life** | canını kurtarmak için kaçmak | They had to flee for their lives. | Canlarını kurtarmak için kaçmak zorunda kaldılar.
+C: flee **abroad** | yurt dışına kaçmak | The businessman fled abroad. | İşadamı yurt dışına kaçtı.
+C: **forced to** flee | kaçmak zorunda kalmak | They were forced to flee their homes. | Evlerinden kaçmak zorunda kaldılar.
+M: Geçmiş hâli **fled**'dir: ~~fleed~~ denmez.
+M: **flee** ile **fly** (uçmak) karıştırılmamalıdır; geçmiş hâlleri **fled** ve **flew**'dur.
+B: The robbers fled before the police arrived. | Soyguncular polis gelmeden kaçtı.
+B: Many investors fled the market after the crash. | Çöküşten sonra birçok yatırımcı piyasadan kaçtı.
+Q: Thousands of people ______ the city last year. | fled
+Q: The thief fled the ______ on a motorbike. | scene
+Q: They were forced to ______ their homes. | flee
+
+@fling|fling|savurmak, fırlatmak|flɪŋ|fling|fling – flung – flung (düzensiz)|fling (isim: kısa ilişki, macera)
+D: Bir şeyi öfkeyle ya da düşünmeden hızla atmak, savurmak demektir; **throw**'dan daha şiddetlidir. Kapıyı ya da pencereyi hızla açmak için **fling open** kullanılır. İsim olarak **a fling** kısa süreli bir aşk macerasıdır.
+A: savurmak, fırlatmak | She flung her bag on the bed. | Çantasını yatağa fırlattı.
+A: (fling open) hızla açmak | He flung the door open. | Kapıyı hızla açtı.
+C: fling **open the door** | kapıyı hızla açmak | She flung open the door and ran out. | Kapıyı hızla açıp dışarı koştu.
+C: fling **the window open** | pencereyi ardına kadar açmak | He flung the window open. | Pencereyi ardına kadar açtı.
+C: fling **your arms around** | kollarını birine dolamak | She flung her arms around him. | Kollarını ona doladı.
+C: fling **something aside** | bir şeyi kenara fırlatmak | He flung the newspaper aside. | Gazeteyi kenara fırlattı.
+C: fling **clothes** | giysileri fırlatmak | He flung his clothes on the floor. | Kıyafetlerini yere fırlattı.
+C: fling **yourself** | kendini atmak | She flung herself onto the sofa. | Kendini kanepeye attı.
+C: **have a** fling | kısa bir macera yaşamak | They had a fling last summer. | Geçen yaz kısa bir macera yaşadılar.
+C: **far-flung** | uzak, ücra | They visited far-flung places. | Uzak yerleri ziyaret ettiler.
+M: Geçmiş hâli **flung**'dır: ~~flinged~~ yanlıştır.
+M: Normal bir atış için **throw** yeterlidir; **fling** hız, öfke ya da dikkatsizlik içerir.
+B: The kids flung their coats on the floor and ran outside. | Çocuklar montlarını yere fırlatıp dışarı koştu.
+B: We have offices in far-flung corners of the world. | Dünyanın uzak köşelerinde ofislerimiz var.
+Q: He ______ the ball over the fence. (geçmiş) | flung
+Q: She flung her arms ______ her mother. | around
+Q: Our customers come from far-______ places. | flung
+
+@fly|fly|uçmak; uçakla gitmek; (uçak) kullanmak|flaɪ|flay|fly – flew – flown (düzensiz)|flight (uçuş) · flyer (el ilanı; yolcu) · fly (isim: sinek)
+D: Kuşların ve uçakların uçması, insanların uçakla seyahat etmesi ve pilotun uçak kullanması için kullanılır. **Time flies** "zaman su gibi akıyor" demektir. İsim olarak **fly** "sinek"tir.
+A: uçmak | Birds fly south in winter. | Kuşlar kışın güneye uçar.
+A: uçakla gitmek | We flew to Paris. | Paris'e uçakla gittik.
+A: (uçak) kullanmak | He learned to fly a plane. | Uçak kullanmayı öğrendi.
+C: fly **to** London | Londra'ya uçmak | I'm flying to London tomorrow. | Yarın Londra'ya uçuyorum.
+C: fly **business class** | business sınıfında uçmak | The CEO always flies business class. | CEO hep business sınıfında uçar.
+C: fly **a kite** | uçurtma uçurmak | The kids are flying a kite. | Çocuklar uçurtma uçuruyor.
+C: fly **a plane** | uçak kullanmak | She flies planes for a living. | Mesleği pilotluk.
+C: **time** flies | zaman çabuk geçer | Time flies when you're having fun. | Eğlenirken zaman çabuk geçer.
+C: fly **into a rage** | öfkeden kudurmak | He flew into a rage. | Öfkeden küplere bindi.
+C: fly **direct** | aktarmasız uçmak | Can we fly direct to Tokyo? | Tokyo'ya aktarmasız uçabilir miyiz?
+C: **frequent** flyer | sık uçan yolcu | I'm a frequent flyer with this airline. | Bu havayolunun sık uçan yolcusuyum.
+M: V2 **flew**, V3 **flown**'dur: ~~I have flew~~ yanlış, **I have flown** doğrudur.
+M: "Uçakla gitmek" için ~~go with plane~~ değil, **fly** ya da **go by plane** denir.
+B: How long does it take to fly to New York? | New York'a uçmak ne kadar sürer?
+B: I'm flying out to meet the client on Monday. | Pazartesi müşteriyle görüşmek için uçağa biniyorum.
+Q: We ______ to Antalya last summer. | flew
+Q: Have you ever ______ in a helicopter? | flown
+Q: Time ______ when you're busy. | flies
+
+@forbid|forbid|yasaklamak|fəˈbɪd|fıbid|forbid – forbade – forbidden (düzensiz)|forbidden (yasak) · forbidding (ürkütücü, sert görünüşlü)
+D: Birine bir şeyi yapmayı yasaklamak demektir; genellikle ebeveynler, kurallar ya da yasalar için kullanılır. **forbid someone to do / from doing** kalıbıyla kurulur. Resmî metinlerde edilgen hâli yaygındır: **Smoking is forbidden.**
+A: yasaklamak | My parents forbade me to go out. | Ailem dışarı çıkmamı yasakladı.
+A: (God forbid) Allah korusun | God forbid anything should happen to her. | Allah korusun, ona bir şey olmasın.
+C: forbid **someone to** go | birinin gitmesini yasaklamak | Her father forbade her to marry him. | Babası onunla evlenmesini yasakladı.
+C: forbid **someone from** doing | birinin bir şey yapmasını yasaklamak | The rules forbid students from using phones. | Kurallar öğrencilerin telefon kullanmasını yasaklıyor.
+C: **strictly** forbidden | kesinlikle yasak | Smoking is strictly forbidden. | Sigara içmek kesinlikle yasaktır.
+C: **God** forbid | Allah korusun | God forbid we have another crisis. | Allah korusun, bir kriz daha yaşamayalım.
+C: **forbidden** fruit | yasak meyve | Chocolate is my forbidden fruit. | Çikolata benim yasak meyvem.
+C: **forbidden** to enter | girilmesi yasak | Visitors are forbidden to enter this area. | Ziyaretçilerin bu alana girmesi yasaktır.
+C: **the law** forbids | yasa yasaklar | The law forbids selling alcohol to children. | Yasa çocuklara alkol satışını yasaklar.
+C: forbid **the use of** | kullanımını yasaklamak | The school forbids the use of phones. | Okul telefon kullanımını yasaklıyor.
+M: V2 **forbade**, V3 **forbidden**'dır: ~~forbidded~~ yanlıştır.
+M: Günlük dilde **not allowed** daha doğaldır: **You're not allowed to smoke here**. **forbid** daha resmî ve serttir.
+K: **forbid** (yasaklamak, kişisel/resmî) · **ban** (resmî olarak yasaklamak, kurum/hükümet) · **prohibit** (yasa ile yasaklamak).
+B: Taking photos inside the museum is forbidden. | Müze içinde fotoğraf çekmek yasaktır.
+B: Our policy forbids employees from accepting gifts from suppliers. | Politikamız çalışanların tedarikçilerden hediye almasını yasaklar.
+Q: Her father ______ her to stay out late. (geçmiş) | forbade
+Q: Smoking is strictly ______ in this building. | forbidden
+Q: The rules forbid players ______ wearing jewellery. | from
+
+@foresee|foresee|önceden görmek, öngörmek|fɔːˈsiː|foosii|foresee – foresaw – foreseen (düzensiz)|foreseeable (öngörülebilir) · unforeseen (beklenmedik) · foresight (öngörü)
+D: Bir şeyin olacağını önceden tahmin etmek demektir; **see** fiiline **fore-** (önce) eklenerek oluşur, bu yüzden çekimi de **see** gibidir. İş İngilizcesinde **in the foreseeable future** (öngörülebilir gelecekte) ve **unforeseen circumstances** (beklenmedik durumlar) çok yaygındır.
+A: öngörmek | No one could foresee the crisis. | Krizi kimse öngöremedi.
+A: (sıfat) unforeseen: beklenmedik | Due to unforeseen circumstances, the event is cancelled. | Beklenmedik durumlar nedeniyle etkinlik iptal edildi.
+C: foresee **a problem** | bir sorunu öngörmek | Do you foresee any problems? | Herhangi bir sorun öngörüyor musun?
+C: foresee **the future** | geleceği görmek | Nobody can foresee the future. | Kimse geleceği göremez.
+C: foresee **difficulties** | zorluklar öngörmek | We foresee some difficulties next year. | Gelecek yıl bazı zorluklar öngörüyoruz.
+C: foresee **changes** | değişiklikleri öngörmek | Experts foresee big changes in the market. | Uzmanlar piyasada büyük değişiklikler öngörüyor.
+C: **in the foreseeable future** | öngörülebilir gelecekte | Prices won't fall in the foreseeable future. | Öngörülebilir gelecekte fiyatlar düşmeyecek.
+C: **unforeseen** circumstances | beklenmedik durumlar | The flight was delayed due to unforeseen circumstances. | Uçuş beklenmedik durumlar nedeniyle ertelendi.
+C: **unforeseen** costs | beklenmedik masraflar | Always keep some money for unforeseen costs. | Beklenmedik masraflar için her zaman biraz para ayır.
+C: **could have** foreseen | önceden görebilirdi | Nobody could have foreseen this. | Bunu kimse önceden göremezdi.
+M: Çekimi **see** gibidir: ~~foreseed~~ değil, **foresaw – foreseen**.
+M: **foresee** ile **forecast** (hava, satış tahmini yapmak) aynı değildir; **forecast** rakamsal bir tahmindir.
+B: I don't foresee any problems with the delivery. | Teslimatla ilgili bir sorun öngörmüyorum.
+B: We don't plan to hire new staff in the foreseeable future. | Öngörülebilir gelecekte yeni eleman almayı planlamıyoruz.
+Q: Nobody ______ the storm would be so strong. (geçmiş) | foresaw
+Q: The meeting was cancelled due to ______ circumstances. | unforeseen
+Q: Do you ______ any problems with this plan? | foresee
+
+@forget|forget|unutmak|fəˈɡet|fıget|forget – forgot – forgotten (düzensiz)|forgetful (unutkan) · unforgettable (unutulmaz)
+D: Bir şeyi hatırlayamamak ya da yapmayı unutmak demektir. **forget to do** "yapmayı unutmak" (yapılmadı), **forget doing** ise "yaptığını unutmak" (yapıldı) anlamındadır. Bir eşyayı bir yerde unutmak için **leave** kullanılır.
+A: unutmak (hatırlamamak) | I forgot her name. | Adını unuttum.
+A: yapmayı unutmak | Don't forget to call me. | Beni aramayı unutma.
+C: forget **someone's name** | birinin adını unutmak | I'm sorry, I've forgotten your name. | Kusura bakmayın, adınızı unuttum.
+C: forget **a birthday** | doğum gününü unutmak | He forgot my birthday again! | Yine doğum günümü unuttu!
+C: forget **to do** something | bir şey yapmayı unutmak | I forgot to lock the door. | Kapıyı kilitlemeyi unuttum.
+C: forget **about** it | boş ver, unut gitsin | Forget about it; it doesn't matter. | Boş ver; önemli değil.
+C: forget **a password** | şifreyi unutmak | I always forget my password. | Şifremi hep unutuyorum.
+C: **never** forget | asla unutmamak | I'll never forget that day. | O günü asla unutmayacağım.
+C: **completely** forget | tamamen unutmak | I completely forgot about the meeting! | Toplantıyı tamamen unuttum!
+C: forgive **and** forget | affedip unutmak | Let's forgive and forget. | Affedip unutalım.
+M: Bir eşyayı bir yerde unutmak için ~~I forgot my phone at home~~ yerine **I left my phone at home** daha doğrudur.
+M: V3 hâli **forgotten**'dır: ~~I have forgot~~ değil, **I have forgotten**.
+B: Don't forget to bring your passport. | Pasaportunu getirmeyi unutma.
+B: Sorry, I forgot to attach the file. Here it is. | Pardon, dosyayı eklemeyi unutmuşum. İşte burada.
+Q: I ______ to buy milk yesterday. | forgot
+Q: Have you ______ your password again? | forgotten
+Q: Sorry, I completely ______ about the meeting! (geçmiş) | forgot
+
+@forgive|forgive|affetmek, bağışlamak|fəˈɡɪv|fıgiv|forgive – forgave – forgiven (düzensiz)|forgiveness (af) · forgiving (affedici) · unforgivable (affedilemez)
+D: Birine kızgınlığı bırakıp onu affetmek demektir. **forgive someone for (doing) something** kalıbıyla kullanılır. **Forgive me, but...** kibar bir itiraz girişidir. Bankanın borcu silmesi de **forgive a debt**'tir.
+A: affetmek | Please forgive me. | Lütfen beni affet.
+A: (Forgive me, but...) kusura bakmayın ama | Forgive me, but I think you're wrong. | Kusura bakmayın ama bence yanılıyorsunuz.
+C: forgive **someone for** | birini -den dolayı affetmek | I'll never forgive him for lying. | Yalan söylediği için onu asla affetmeyeceğim.
+C: forgive **a mistake** | bir hatayı affetmek | It's easy to forgive a small mistake. | Küçük bir hatayı affetmek kolaydır.
+C: forgive **and forget** | affedip unutmak | Life is short; forgive and forget. | Hayat kısa; affet ve unut.
+C: forgive **yourself** | kendini affetmek | You need to forgive yourself. | Kendini affetmen gerek.
+C: forgive **a debt** | borcu silmek | The bank forgave part of the debt. | Banka borcun bir kısmını sildi.
+C: **could never** forgive | asla affedemezdi | She could never forgive him. | Onu asla affedemezdi.
+C: **ask for** forgiveness | af dilemek | He asked for her forgiveness. | Ondan af diledi.
+C: **you'd be** forgiven **for** thinking | ... diye düşünmen normal | You'd be forgiven for thinking it's summer. | Yaz olduğunu düşünmen çok normal.
+M: Sebep için **for** kullanılır: ~~forgive him because of lying~~ yerine **forgive him for lying**.
+M: V3 hâli **forgiven**'dır: ~~I have forgave~~ yanlıştır.
+B: Forgive me for interrupting, but your taxi is here. | Böldüğüm için kusura bakmayın ama taksiniz geldi.
+B: Customers will forgive a delay if you keep them informed. | Onları bilgilendirirseniz müşteriler gecikmeyi affeder.
+Q: She ______ him for forgetting her birthday. (geçmiş) | forgave
+Q: Have you ______ your brother yet? | forgiven
+Q: I'll never forgive him ______ what he said. | for
+
+@forsake|forsake|terk etmek, vazgeçmek (edebi)|fəˈseɪk|fıseyk|forsake – forsook – forsaken (düzensiz)|forsaken (terk edilmiş, ıssız)
+D: Edebi ve eski bir fiildir; birini ya da bir şeyi tamamen bırakmak, ondan vazgeçmek anlamındadır. Günlük dilde **leave**, **abandon** veya **give up** kullanılır. En çok **godforsaken** (Allah'ın unuttuğu, ıssız) ve **forsaking all others** (diğer herkesten vazgeçerek; nikâh yemini) ifadelerinde yaşar.
+A: terk etmek | He would never forsake his friends. | Arkadaşlarını asla terk etmezdi.
+A: vazgeçmek | She forsook her career for her family. | Ailesi için kariyerinden vazgeçti.
+C: forsake **your friends** | arkadaşlarını terk etmek | Don't forsake your friends when you're successful. | Başarılı olunca arkadaşlarını terk etme.
+C: forsake **your principles** | ilkelerinden vazgeçmek | He refused to forsake his principles. | İlkelerinden vazgeçmeyi reddetti.
+C: forsake **your home** | yuvasını terk etmek | They forsook their homes for the city. | Şehir için yuvalarını terk ettiler.
+C: forsake **a career** | kariyerinden vazgeçmek | She forsook a career in law. | Hukuk kariyerinden vazgeçti.
+C: **godforsaken** place | Allah'ın unuttuğu yer | Why do we live in this godforsaken place? | Neden bu Allah'ın unuttuğu yerde yaşıyoruz?
+C: **forsaking all others** | diğer herkesten vazgeçerek | ...and, forsaking all others, be faithful to her. | ...ve diğer herkesten vazgeçip ona sadık kalacak mısın?
+C: **feel** forsaken | terk edilmiş hissetmek | He felt forsaken by everyone. | Herkes tarafından terk edilmiş hissetti.
+C: forsake **comfort** | konforu bırakmak | They forsook comfort for adventure. | Macera için konforu bıraktılar.
+M: Günlük dilde ~~He forsook his job~~ yerine **He quit / left his job** deyin; **forsake** çok edebidir.
+M: Çekimi düzensizdir: ~~forsaked~~ değil, **forsook – forsaken**.
+B: The village was forsaken after the factory closed. | Fabrika kapandıktan sonra köy terk edildi.
+B: Don't forsake quality just to cut costs. | Sadece maliyeti düşürmek için kaliteden vazgeçme.
+Q: He ______ his friends when he became famous. (geçmiş) | forsook
+Q: Why would anyone live in this god______ town? | forsaken
+Q: She refused to ______ her beliefs. | forsake
+
+@freeze|freeze|donmak; dondurmak|friːz|friiz|freeze – froze – frozen (düzensiz)|frozen (donmuş) · freezer (dondurucu) · freezing (buz gibi) · freeze (isim: dondurma: price freeze)
+D: Suyun buza dönüşmesi, yiyeceği dondurmak ve çok üşümek için kullanılır. Bilgisayarın donması (**The computer froze**) ve korkudan donup kalmak da **freeze**'dir. İş dünyasında **freeze prices / hiring** "fiyatları / işe alımı dondurmak" anlamındadır.
+A: donmak | The lake froze last night. | Göl dün gece dondu.
+A: dondurmak | You can freeze the soup. | Çorbayı dondurabilirsin.
+A: (bilgisayar) donmak | My laptop keeps freezing. | Bilgisayarım sürekli donuyor.
+C: freeze **food** | yiyecek dondurmak | I freeze bread to keep it fresh. | Taze kalsın diye ekmeği dondururum.
+C: freeze **to death** | donarak ölmek | You'll freeze to death out there! | Orada donarak ölürsün!
+C: freeze **prices** | fiyatları dondurmak | The government froze fuel prices. | Hükümet akaryakıt fiyatlarını dondurdu.
+C: freeze **hiring** | işe alımı dondurmak | The company has frozen hiring. | Şirket işe alımları dondurdu.
+C: **the screen** freezes | ekran donar | The screen froze during the call. | Görüşme sırasında ekran dondu.
+C: freeze **with fear** | korkudan donup kalmak | She froze with fear. | Korkudan donup kaldı.
+C: **I'm** freezing | buz kestim | Close the window; I'm freezing! | Pencereyi kapat; buz kestim!
+C: freeze **an account** | hesabı dondurmak | The bank froze his account. | Banka hesabını dondurdu.
+M: V2 **froze**, V3 **frozen**'dır: ~~freezed~~ yanlıştır.
+M: "Çok üşüyorum" için ~~I'm frozen~~ de olur ama en doğal hâli **I'm freezing**'dir.
+B: It's freezing today; wear a warm coat. | Bugün hava buz gibi; kalın bir mont giy.
+B: Due to budget cuts, all hiring is frozen until March. | Bütçe kesintileri nedeniyle tüm işe alımlar marta kadar donduruldu.
+Q: The river ______ last winter. | froze
+Q: I bought some ______ vegetables. | frozen
+Q: Can you close the door? I'm ______! | freezing
+
+@frostbite|frostbite|soğuk ısırmak, donmaya uğramak|ˈfrɒstbaɪt|frostbayt|frostbite – frostbit – frostbitten (düzensiz)|frostbite (isim: soğuk ısırığı, donma) · frost (don, kırağı) · frostbitten (donmuş)
+D: Aşırı soğukta vücudun (özellikle el, ayak, kulak, burun) donarak zarar görmesidir. Fiil olarak nadiren kullanılır; en çok isim (**frostbite**) ve sıfat (**frostbitten**) hâlleri karşımıza çıkar. Yapısı **bite** gibi çekilir.
+A: (isim) soğuk ısırığı, donma | The climbers suffered from frostbite. | Dağcılar soğuk ısırığından muzdaripti.
+A: (sıfat) frostbitten: donmuş | His toes were frostbitten. | Ayak parmakları donmuştu.
+C: **suffer** frostbite | donmaya maruz kalmak | Two climbers suffered frostbite. | İki dağcı donma yaşadı.
+C: **get** frostbite | soğuk ısırığına uğramak | Wear gloves, or you'll get frostbite. | Eldiven giy yoksa elini soğuk ısırır.
+C: **severe** frostbite | ciddi donma | He lost two fingers to severe frostbite. | Ciddi donma yüzünden iki parmağını kaybetti.
+C: frostbitten **fingers** | donmuş parmaklar | Her frostbitten fingers were treated in hospital. | Donmuş parmakları hastanede tedavi edildi.
+C: frostbitten **toes** | donmuş ayak parmakları | He walked for hours on frostbitten toes. | Donmuş ayak parmaklarıyla saatlerce yürüdü.
+C: frostbitten **ears** | donmuş kulaklar | Cover your head to avoid frostbitten ears. | Kulakların donmasın diye başını ört.
+C: **treat** frostbite | donmayı tedavi etmek | Doctors know how to treat frostbite. | Doktorlar donmanın nasıl tedavi edileceğini bilir.
+C: **risk of** frostbite | donma riski | At -30°C, there's a high risk of frostbite. | Eksi 30 derecede yüksek donma riski var.
+M: "Donmuş parmak" için ~~frozen fingers~~ gündelik dilde "çok üşümüş" demektir; tıbbi hasar için **frostbitten fingers** denir.
+M: Fiil olarak nadirdir; ~~The cold frostbit me~~ yerine **I got frostbite** deyin.
+B: Without proper gloves, you can get frostbite in minutes. | Uygun eldiven olmadan dakikalar içinde soğuk ısırığına uğrayabilirsin.
+B: The expedition team was treated for frostbite. | Keşif ekibi donma nedeniyle tedavi gördü.
+Q: Wear warm boots, or you'll get ______. | frostbite
+Q: His fingers were ______ after the climb. | frostbitten
+Q: At these temperatures there's a high ______ of frostbite. | risk
+
+@grind|grind|öğütmek; (diş) gıcırdatmak|ɡraɪnd|graynd|grind – ground – ground (düzensiz)|grinder (öğütücü) · grinding (yorucu, bitmek bilmeyen) · ground (öğütülmüş: ground coffee)
+D: Kahve, biber gibi şeyleri öğütmek ve dişleri gıcırdatmak için kullanılır. **ground coffee** (çekilmiş kahve) ve **ground beef** (kıyma) yaygın ifadelerdir. Mecazi olarak **grind to a halt** "yavaşlayıp durma noktasına gelmek", **the daily grind** ise "günlük angarya, rutin" demektir.
+A: öğütmek | I grind fresh coffee every morning. | Her sabah taze kahve öğütürüm.
+A: gıcırdatmak | He grinds his teeth at night. | Gece dişlerini gıcırdatıyor.
+C: grind **coffee** | kahve öğütmek | Grind the coffee just before brewing. | Kahveyi demlemeden hemen önce öğüt.
+C: grind **pepper** | biber öğütmek | Grind some black pepper over the salad. | Salatanın üzerine biraz karabiber çek.
+C: grind **your teeth** | dişlerini gıcırdatmak | Stress makes me grind my teeth. | Stres dişlerimi gıcırdatmama neden oluyor.
+C: grind **to a halt** | durma noktasına gelmek | Traffic ground to a halt. | Trafik durma noktasına geldi.
+C: **ground** coffee | çekilmiş kahve | A bag of ground coffee, please. | Bir paket çekilmiş kahve lütfen.
+C: **ground** beef | kıyma | We need ground beef for the burgers. | Hamburgerler için kıymaya ihtiyacımız var.
+C: **the daily** grind | günlük koşturmaca | I need a break from the daily grind. | Günlük koşturmacadan bir mola lazım.
+C: grind **down** | yıpratmak | Years of hard work ground him down. | Yıllarca süren sıkı çalışma onu yıprattı.
+M: Geçmiş hâli **ground**'dur: ~~grinded~~ yanlıştır.
+M: **ground** burada "zemin" değil, "öğütülmüş" anlamındadır: **ground coffee** = çekilmiş kahve.
+B: This machine grinds the beans in seconds. | Bu makine çekirdekleri saniyeler içinde öğütüyor.
+B: The project ground to a halt when the funding stopped. | Finansman kesilince proje durma noktasına geldi.
+Q: She ______ the coffee beans by hand. (geçmiş) | ground
+Q: Traffic ground to a ______ after the accident. | halt
+Q: I'm tired of the daily ______. | grind

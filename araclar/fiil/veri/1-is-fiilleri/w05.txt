@@ -1,0 +1,170 @@
+@extend|extend|uzatmak, genişletmek|ɪkˈstend|ikstend|extend – extended – extended|extension: uzatma, dahili hat; extensive: kapsamlı
+D: Bir süreyi uzatmak, bir şeyi daha geniş bir alana yaymak ya da resmî olarak bir şey sunmaktır (davet, teşekkür).
+C: extend **a deadline** | son teslim tarihini uzatmak | Can we extend the deadline by a week? | Son tarihi bir hafta uzatabilir miyiz?
+C: extend **a contract** | sözleşmeyi uzatmak | They extended his contract for two years. | Sözleşmesini iki yıl uzattılar.
+C: extend **a visa** | vizeyi uzatmak | I need to extend my visa. | Vizemi uzatmam gerekiyor.
+C: extend **a stay** | kalışını uzatmak | We decided to extend our stay. | Kalışımızı uzatmaya karar verdik.
+C: extend **an invitation** | davet sunmak | We'd like to extend an invitation to you. | Size bir davet sunmak isteriz.
+C: extend **thanks** | teşekkürlerini iletmek | I'd like to extend my thanks to the team. | Ekibe teşekkürlerimi iletmek istiyorum.
+C: extend **opening hours** | çalışma saatlerini uzatmak | The shop extended its opening hours. | Mağaza çalışma saatlerini uzattı.
+C: **extended warranty** | uzatılmış garanti | Do you want an extended warranty? | Uzatılmış garanti ister misiniz?
+M: Telefon numaralarında **extension** "dahili hat" demektir: *Call 555 1234, extension 12.*
+B: The offer has been extended until the end of the month. | Kampanya ay sonuna kadar uzatıldı.
+B: Could you extend the payment period to 60 days? | Ödeme süresini 60 güne uzatabilir misiniz?
+Q: Can we ______ the deadline? | extend
+Q: I'd like to extend my ______ to everyone who helped. | thanks
+Q: The product comes with an ______ warranty. | extended
+
+@fall|fall|düşmek|fɔːl|fool|fall – fell – fallen (düzensiz)|fall: düşüş; fall (ABD): sonbahar
+D: Yukarıdan aşağı düşmek ya da bir miktarın, fiyatın, sıcaklığın azalmasıdır. Nesne almaz.
+C: **prices fall** | fiyatlar düşer | House prices fell last year. | Konut fiyatları geçen yıl düştü.
+C: fall **by** | … kadar düşmek | Profits fell by 8%. | Kâr %8 düştü.
+C: fall **sharply** | keskin biçimde düşmek | The pound fell sharply against the dollar. | Sterlin dolar karşısında keskin düştü.
+C: fall **asleep** | uykuya dalmak | I fell asleep on the sofa. | Kanepede uyuyakaldım.
+C: fall **in love** | âşık olmak | They fell in love in Paris. | Paris'te birbirlerine âşık oldular.
+C: fall **behind** | geride kalmak | We've fallen behind schedule. | Takvimin gerisinde kaldık.
+C: fall **ill** | hastalanmak | She fell ill during the trip. | Gezi sırasında hastalandı.
+C: fall **through** | suya düşmek, gerçekleşmemek | The deal fell through at the last minute. | Anlaşma son dakikada suya düştü.
+M: **fall** nesne almaz: ~~I fell my phone~~ değil, **I dropped my phone**. Telefon kendisi düştüyse: *My phone fell.*
+M: Çekimi düzensizdir: **fall – fell – fallen**. **feel – felt** (hissetmek) ile karıştırmayın.
+B: Demand fell in the third quarter. | Üçüncü çeyrekte talep düştü.
+B: If we don't hire more staff, we'll fall behind. | Daha fazla eleman almazsak geride kalacağız.
+Q: Sales ______ by 5% last month. | fell
+Q: The baby fell ______ in the car. | asleep
+Q: The deal fell ______. | through
+
+@fix|fix|tamir etmek, düzeltmek|fɪks|fiks|fix – fixed – fixed|fixed: sabit
+D: Bozuk bir şeyi tamir etmek ya da bir sorunu çözmektir. Tarih, saat veya fiyat belirlemek anlamı da vardır.
+C: fix **a problem** | sorunu çözmek | We fixed the problem in an hour. | Sorunu bir saatte çözdük.
+C: fix **a bug** | yazılım hatasını düzeltmek | The developers fixed the bug. | Geliştiriciler hatayı düzeltti.
+C: fix **the car** | arabayı tamir etmek | It cost 300 euros to fix the car. | Arabayı tamir ettirmek 300 euroya mal oldu.
+C: fix **a date** | tarih belirlemek | Let's fix a date for the meeting. | Toplantı için bir tarih belirleyelim.
+C: fix **a price** | fiyat sabitlemek | The price is fixed for one year. | Fiyat bir yıl için sabit.
+C: get **something fixed** | bir şeyi tamir ettirmek | I need to get my phone fixed. | Telefonumu tamir ettirmem lazım.
+C: fix **dinner** | (ABD) yemek hazırlamak | I'll fix dinner tonight. | Bu akşam yemeği ben hazırlarım.
+C: **fixed costs** | sabit giderler | Rent is one of our fixed costs. | Kira sabit giderlerimizden biri.
+M: Başkasına tamir ettirdiğinizde **get / have something fixed** denir: ~~I fixed my car at the garage~~ yerine **I had my car fixed**.
+B: Our IT team will fix it as soon as possible. | BT ekibimiz en kısa sürede düzeltecek.
+B: We offer a fixed price for the whole project. | Tüm proje için sabit fiyat sunuyoruz.
+Q: The mechanic ______ my car in two hours. | fixed
+Q: I need to get my laptop ______. | fixed
+Q: Rent and salaries are ______ costs. | fixed
+
+@fund|fund|finanse etmek, fon sağlamak|fʌnd|fand|fund – funded – funded|fund: fon (isim); funding: finansman; fundraising: bağış toplama
+D: Bir proje, kurum ya da etkinlik için para sağlamaktır.
+C: fund **a project** | bir projeyi finanse etmek | The EU funded the project. | Projeyi AB finanse etti.
+C: fund **research** | araştırmayı finanse etmek | The company funds medical research. | Şirket tıbbi araştırmaları finanse ediyor.
+C: **be funded by** | … tarafından finanse edilmek | The school is funded by the government. | Okul devlet tarafından finanse ediliyor.
+C: **fully funded** | tamamen finanse edilmiş | It's a fully funded scholarship. | Tam burslu bir program.
+C: **raise funds** | fon toplamak | We're raising funds for a new hospital. | Yeni bir hastane için fon topluyoruz.
+C: **secure funding** | finansman bulmak | The start-up secured funding from investors. | Girişim yatırımcılardan finansman buldu.
+C: **lack of funds** | fon yetersizliği | The project stopped due to a lack of funds. | Proje fon yetersizliği yüzünden durdu.
+C: **public funding** | kamu finansmanı | Museums depend on public funding. | Müzeler kamu finansmanına bağlı.
+M: İsim olarak "fon" anlamında genellikle çoğul kullanılır: *We don't have the funds.* (Paramız yok.)
+B: We are looking for investors to fund our expansion. | Büyümemizi finanse edecek yatırımcılar arıyoruz.
+B: The training is funded by the company. | Eğitim şirket tarafından karşılanıyor.
+Q: The project is ______ by a bank. | funded
+Q: They are raising ______ for charity. | funds
+Q: The start-up secured ______ last year. | funding
+
+@get-worse|get worse|kötüleşmek|ɡet wɜːs|get vörs|get worse – got worse – got (ABD: gotten) worse|worse: daha kötü; worsen: kötüleşmek (resmî)
+D: Bir durumun, sağlığın ya da sonucun eskisinden daha kötü hale gelmesidir. Tersi **get better**'dır.
+C: **the weather** gets worse | hava kötüleşir | The weather got worse in the afternoon. | Öğleden sonra hava kötüleşti.
+C: **the situation** gets worse | durum kötüleşir | The situation is getting worse every day. | Durum her gün daha da kötüleşiyor.
+C: **the pain** gets worse | ağrı artar | Call the doctor if the pain gets worse. | Ağrı artarsa doktoru ara.
+C: **the traffic** gets worse | trafik kötüleşir | Traffic gets worse after 5 pm. | Trafik saat 17'den sonra kötüleşiyor.
+C: **the economy** gets worse | ekonomi kötüleşir | The economy got worse last year. | Ekonomi geçen yıl kötüleşti.
+C: get **worse and worse** | gittikçe kötüleşmek | His English is getting worse and worse. | İngilizcesi gittikçe kötüleşiyor.
+C: **before it gets worse** | daha kötü olmadan | Let's fix it before it gets worse. | Daha kötü olmadan düzeltelim.
+C: **things got worse** | işler kötüye gitti | Then things got worse. | Sonra işler kötüye gitti.
+M: **worse** "daha kötü"dür, **worst** "en kötü": *It's getting worse.* / *It's the worst day of my life.*
+B: If we don't act now, the problem will get worse. | Şimdi harekete geçmezsek sorun büyüyecek.
+B: Customer satisfaction got worse after the change. | Değişiklikten sonra müşteri memnuniyeti düştü.
+Q: The weather is getting ______ and worse. | worse
+Q: Call me if your cough gets ______. | worse
+Q: Let's solve it before it ______ worse. | gets
+
+@improve|improve|geliştirmek, iyileştirmek|ɪmˈpruːv|impruuv|improve – improved – improved|improvement: gelişme, iyileştirme
+D: Bir şeyi daha iyi hale getirmek ya da daha iyi olmaktır.
+C: improve **your English** | İngilizceni geliştirmek | I want to improve my English. | İngilizcemi geliştirmek istiyorum.
+C: improve **quality** | kaliteyi artırmak | We're working to improve quality. | Kaliteyi artırmak için çalışıyoruz.
+C: improve **customer service** | müşteri hizmetini iyileştirmek | The company improved its customer service. | Şirket müşteri hizmetini iyileştirdi.
+C: improve **performance** | performansı artırmak | Training improves performance. | Eğitim performansı artırır.
+C: improve **efficiency** | verimliliği artırmak | The new software improved efficiency. | Yeni yazılım verimliliği artırdı.
+C: **greatly improve** | büyük ölçüde iyileştirmek | Her health has greatly improved. | Sağlığı büyük ölçüde düzeldi.
+C: **room for improvement** | gelişime açık alan | There's always room for improvement. | Her zaman gelişime açık bir yer vardır.
+C: improve **on** | …-dan daha iyisini yapmak | We improved on last year's results. | Geçen yılın sonuçlarını geride bıraktık.
+M: İsim hali **improvement**'tır ve **make an improvement** denir: *We made some improvements.*
+B: Your feedback helps us improve our service. | Geri bildiriminiz hizmetimizi geliştirmemize yardım eder.
+B: Sales have improved since January. | Satışlar ocaktan bu yana iyileşti.
+Q: I'm taking lessons to ______ my pronunciation. | improve
+Q: There is still room for ______. | improvement
+Q: This year we improved ______ last year's sales. | on
+
+@increase|increase|artırmak, artmak|ɪnˈkriːs|inkriis|increase – increased – increased|increase: artış (isim, /ˈɪnkriːs/); increasingly: giderek
+D: Sayıca, miktarca ya da derece olarak yükselmek veya yükseltmektir. Rapor ve grafik dilinin temel fiillerinden biridir.
+C: increase **sales** | satışları artırmak | The campaign increased sales. | Kampanya satışları artırdı.
+C: increase **by 10%** | %10 artmak | Prices increased by 10%. | Fiyatlar %10 arttı.
+C: increase **from … to …** | …-dan …-a çıkmak | Staff increased from 20 to 35. | Personel 20'den 35'e çıktı.
+C: increase **prices** | fiyatları artırmak | We'll have to increase our prices. | Fiyatlarımızı artırmak zorunda kalacağız.
+C: increase **productivity** | verimliliği artırmak | Breaks can increase productivity. | Molalar verimliliği artırabilir.
+C: **a sharp increase** | keskin bir artış | There was a sharp increase in demand. | Talepte keskin bir artış oldu.
+C: **steadily increase** | istikrarlı şekilde artmak | Our profits have steadily increased. | Kârımız istikrarlı şekilde arttı.
+C: **a pay increase** | maaş zammı | All staff got a pay increase. | Tüm çalışanlar maaş zammı aldı.
+M: İsim halinde vurgu başa gelir ("İNkriis"), fiilde ikinci heceye ("inKRİİS").
+B: We aim to increase market share by 5%. | Pazar payını %5 artırmayı hedefliyoruz.
+B: There has been an increase in online orders. | Online siparişlerde artış oldu.
+Q: Sales increased ______ 15% this year. | by
+Q: There was a sharp ______ in prices. | increase
+Q: The team grew ______ 10 to 25 people. | from
+
+@inform|inform|bilgilendirmek, haber vermek|ɪnˈfɔːm|inform|inform – informed – informed|information: bilgi; informative: bilgilendirici
+D: Birine bir konuda resmî olarak bilgi vermektir. Günlük konuşmada **tell** daha yaygındır.
+C: inform **someone of / about** | birini … hakkında bilgilendirmek | Please inform us of any changes. | Lütfen bizi değişikliklerden haberdar edin.
+C: inform **someone that …** | birine …-dığını bildirmek | We regret to inform you that the event is cancelled. | Etkinliğin iptal edildiğini üzülerek bildiririz.
+C: **keep someone informed** | birini haberdar etmek | I'll keep you informed. | Sizi gelişmelerden haberdar edeceğim.
+C: inform **the police** | polise haber vermek | We informed the police immediately. | Hemen polise haber verdik.
+C: **fully informed** | tamamen bilgili | Make sure customers are fully informed. | Müşterilerin tam bilgilendirildiğinden emin olun.
+C: **an informed decision** | bilinçli bir karar | You need the facts to make an informed decision. | Bilinçli bir karar vermek için gerçekleri bilmelisin.
+C: inform **in writing** | yazılı olarak bildirmek | Please inform us in writing. | Lütfen bize yazılı olarak bildirin.
+C: inform **the customer** | müşteriyi bilgilendirmek | We'll inform the customer about the delay. | Müşteriyi gecikme hakkında bilgilendireceğiz.
+M: **information** sayılamaz: ~~an information~~ ya da ~~informations~~ değil, **some information** ya da **a piece of information**.
+B: We are pleased to inform you that your application was successful. | Başvurunuzun olumlu sonuçlandığını bildirmekten memnuniyet duyarız.
+B: Please keep me informed about the progress. | Lütfen beni gelişmelerden haberdar edin.
+Q: I'll keep you ______. | informed
+Q: We regret to inform you ______ the flight is delayed. | that
+Q: Can you give me some ______ about the course? | information
+
+@install|install|kurmak, yüklemek|ɪnˈstɔːl|instool|install – installed – installed|installation: kurulum; instalment: taksit
+D: Bir programı bilgisayara yüklemek ya da bir cihazı, sistemi kullanıma hazır şekilde yerleştirmektir.
+C: install **software** | yazılım yüklemek | You need to install the software first. | Önce yazılımı yüklemen gerekiyor.
+C: install **an app** | uygulama yüklemek | Install the app on your phone. | Uygulamayı telefonuna yükle.
+C: install **an update** | güncelleme yüklemek | Please install the latest update. | Lütfen son güncellemeyi yükleyin.
+C: install **air conditioning** | klima taktırmak | We installed air conditioning in the office. | Ofise klima taktırdık.
+C: install **cameras** | kamera kurmak | They installed security cameras. | Güvenlik kameraları kurdular.
+C: **free installation** | ücretsiz kurulum | The price includes free installation. | Fiyata ücretsiz kurulum dahil.
+C: **professionally installed** | profesyonelce kurulmuş | The system was professionally installed. | Sistem profesyonelce kuruldu.
+C: install **a new system** | yeni sistem kurmak | We're installing a new payment system. | Yeni bir ödeme sistemi kuruyoruz.
+M: Taksit için İngiliz İngilizcesinde **instalment**, Amerikan İngilizcesinde **installment** yazılır: *pay in instalments* (taksitle ödemek).
+B: Our technician will install the equipment on Monday. | Teknisyenimiz ekipmanı pazartesi kuracak.
+B: Have you installed the new version yet? | Yeni sürümü yükledin mi?
+Q: Please ______ the latest version of the app. | install
+Q: Delivery and ______ are free. | installation
+Q: You can pay in three ______. | instalments
+
+@invest|invest|yatırım yapmak|ɪnˈvest|invest|invest – invested – invested|investment: yatırım; investor: yatırımcı
+D: Kâr elde etmek için para yatırmak ya da gelecekte fayda sağlayacak bir şeye zaman ve emek harcamaktır.
+C: invest **in something** | bir şeye yatırım yapmak | We invested in new technology. | Yeni teknolojiye yatırım yaptık.
+C: invest **money** | para yatırmak | He invested all his money in property. | Bütün parasını gayrimenkule yatırdı.
+C: invest **time** | zaman harcamak | Invest time in your team. | Ekibine zaman ayır.
+C: invest **heavily** | büyük yatırım yapmak | The company is investing heavily in AI. | Şirket yapay zekâya büyük yatırım yapıyor.
+C: invest **in training** | eğitime yatırım yapmak | Smart companies invest in training. | Akıllı şirketler eğitime yatırım yapar.
+C: invest **in shares** | hisse senedine yatırım yapmak | She invests in shares. | Hisse senedine yatırım yapıyor.
+C: **a good investment** | iyi bir yatırım | Learning English is a good investment. | İngilizce öğrenmek iyi bir yatırımdır.
+C: **attract investors** | yatırımcı çekmek | We need to attract investors. | Yatırımcı çekmemiz gerekiyor.
+M: **invest**'ten sonra **in** gelir: ~~invest to a company~~ değil, **invest in a company**.
+B: We plan to invest two million euros next year. | Gelecek yıl iki milyon euro yatırım yapmayı planlıyoruz.
+B: Investing in our people is our top priority. | Çalışanlarımıza yatırım yapmak en önemli önceliğimiz.
+Q: They invested ______ a new factory. | in
+Q: Buying this house was a good ______. | investment
+Q: The start-up is looking for ______. | investors

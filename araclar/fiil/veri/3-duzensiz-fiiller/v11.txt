@@ -1,0 +1,204 @@
+@sublet|sublet|(kiraladığı yeri) başkasına kiraya vermek|ˌsʌbˈlet|sablet|sublet – sublet – sublet (düzensiz)|sublet (isim: alt kiralama) · subtenant (alt kiracı)
+D: Kendi kiraladığınız bir evin, odanın ya da ofisin bir kısmını veya tamamını başka birine kiraya vermek demektir; **sub-** (alt) + **let** (kiraya vermek). Çekimi **let** gibidir, üç hâli de aynıdır. Kira sözleşmelerinde sık geçer.
+A: başkasına kiraya vermek | I'm subletting my flat for the summer. | Yaz için dairemi başkasına kiraya veriyorum.
+A: (isim) alt kiralama | I'm looking for a short-term sublet. | Kısa süreli bir alt kiralık arıyorum.
+C: sublet **a flat** | daireyi alt kiraya vermek | Can I sublet my flat while I'm abroad? | Yurt dışındayken dairemi alt kiraya verebilir miyim?
+C: sublet **a room** | bir odayı kiraya vermek | She sublets a room to a student. | Bir odayı bir öğrenciye kiraya veriyor.
+C: sublet **office space** | ofis alanını kiraya vermek | We sublet some office space to a start-up. | Ofis alanının bir kısmını bir girişime kiraladık.
+C: **not allowed to** sublet | alt kiraya vermek yasak | Tenants are not allowed to sublet. | Kiracıların alt kiraya vermesi yasaktır.
+C: sublet **for the summer** | yaz için kiraya vermek | Students often sublet their rooms for the summer. | Öğrenciler sık sık odalarını yaz için kiraya verir.
+C: **short-term** sublet | kısa süreli alt kiralama | I found a short-term sublet in Berlin. | Berlin'de kısa süreli bir alt kiralık buldum.
+C: **permission to** sublet | alt kiralama izni | You need the landlord's permission to sublet. | Alt kiraya vermek için ev sahibinin izni gerekir.
+C: sublet **illegally** | yasa dışı alt kiraya vermek | He was evicted for subletting illegally. | Yasa dışı alt kiraya verdiği için tahliye edildi.
+M: Geçmiş hâli de **sublet**'tir: ~~subletted~~ yanlıştır.
+M: **t** harfi ikilenir: **subletting**.
+B: My lease doesn't allow me to sublet the apartment. | Kira sözleşmem daireyi alt kiraya vermeme izin vermiyor.
+B: We sublet part of our warehouse to another company. | Depomuzun bir kısmını başka bir şirkete kiraya verdik.
+Q: Last year she ______ her flat to a friend. | sublet
+Q: Is subletting ______ in your contract? (izin verilen) | allowed
+Q: You need permission from the landlord to ______. | sublet
+
+@sunburn|sunburn|güneşte yanmak|ˈsʌnbɜːn|sanbörn|sunburn – sunburnt / sunburned – sunburnt / sunburned (düzensiz)|sunburn (isim: güneş yanığı) · sunburnt (güneşte yanmış)
+D: Güneşte çok kalıp derinin kızarması, yanması demektir; **sun** + **burn** ile oluşur, bu yüzden çekimi **burn** gibidir. Fiil olarak nadirdir; en çok isim (**sunburn**) ve sıfat (**sunburnt / sunburned**) hâlleri kullanılır: **get sunburnt**.
+A: (isim) güneş yanığı | I've got terrible sunburn. | Güneşten fena yandım.
+A: (sıfat) güneşte yanmış | My back is sunburnt. | Sırtım güneşte yandı.
+C: **get** sunburnt | güneşte yanmak | Wear a hat or you'll get sunburnt. | Şapka tak yoksa güneşte yanarsın.
+C: **bad** sunburn | kötü güneş yanığı | He had bad sunburn after the beach. | Kumsaldan sonra kötü bir güneş yanığı vardı.
+C: **avoid** sunburn | güneş yanığından korunmak | Use sunscreen to avoid sunburn. | Güneş yanığından korunmak için güneş kremi kullan.
+C: sunburnt **skin** | güneşte yanmış cilt | Put aloe vera on sunburnt skin. | Güneşte yanmış cilde aloe vera sür.
+C: sunburnt **nose** | güneşte yanmış burun | She came back with a sunburnt nose. | Güneşte yanmış bir burunla döndü.
+C: **soothe** sunburn | güneş yanığını yatıştırmak | This cream soothes sunburn. | Bu krem güneş yanığını yatıştırır.
+C: **protect against** sunburn | güneş yanığına karşı korumak | Sunscreen protects against sunburn. | Güneş kremi güneş yanığına karşı korur.
+C: **painful** sunburn | acı veren güneş yanığı | I had painful sunburn on my shoulders. | Omuzlarımda acı veren bir güneş yanığı vardı.
+M: "Güneşte yandım" için ~~I burned in the sun~~ yerine **I got sunburnt** denir.
+M: **sunburn** (kızarma, yanık) ile **suntan / tan** (bronzlaşma) aynı şey değildir.
+K: **sunburn** (güneş yanığı, kızarık) · **tan** (bronz ten) · **sunbathe** (güneşlenmek).
+B: Don't forget your sunscreen; you'll get sunburnt. | Güneş kremini unutma; güneşte yanacaksın.
+B: Our new lotion helps prevent sunburn. | Yeni losyonumuz güneş yanığını önlemeye yardımcı olur.
+Q: I fell asleep on the beach and got ______. | sunburnt / sunburned
+Q: Use sunscreen to protect against ______. | sunburn
+Q: I want a nice ______, not sunburn. (bronz ten) | tan
+
+@swear|swear|yemin etmek; küfretmek|sweə(r)|sueır|swear – swore – sworn (düzensiz)|swearword (küfür) · sworn (yeminli: sworn enemy)
+D: İki ana anlamı vardır: bir şeye **yemin etmek** (*I swear I didn't do it*) ve **küfretmek** (*Don't swear!*). **swear at someone** "birine küfretmek" demektir. Hukukta **be sworn in** "yemin ederek göreve başlamak"tır.
+A: yemin etmek | I swear I'm telling the truth. | Yemin ederim doğruyu söylüyorum.
+A: küfretmek | He swore loudly when he dropped the plate. | Tabağı düşürünce yüksek sesle küfretti.
+C: swear **an oath** | yemin etmek | The witness swore an oath. | Tanık yemin etti.
+C: swear **to God** | Allah'a yemin etmek | I swear to God, I didn't know. | Vallahi bilmiyordum.
+C: swear **at** someone | birine küfretmek | Don't swear at me! | Bana küfretme!
+C: swear **loudly** | yüksek sesle küfretmek | He swore loudly at the driver. | Sürücüye yüksek sesle küfretti.
+C: swear **by** | -e çok güvenmek | My mum swears by this cream. | Annem bu kreme çok güveniyor.
+C: **be** sworn **in** | yemin ederek göreve başlamak | The new president was sworn in today. | Yeni başkan bugün yemin ederek göreve başladı.
+C: swear **to secrecy** | sır tutmaya yemin ettirmek | She swore me to secrecy. | Sır tutacağıma dair bana yemin ettirdi.
+C: **sworn** enemy | yeminli düşman | They are sworn enemies. | Onlar yeminli düşmandır.
+M: V2 **swore**, V3 **sworn**'dur: ~~sweared~~ yanlıştır.
+M: "Birine küfretmek" için **at** kullanılır: ~~swear to someone~~ "birine yemin etmek" demektir.
+B: I swear I'll never be late again. | Yemin ederim bir daha asla geç kalmayacağım.
+B: Many of our customers swear by this product. | Müşterilerimizin çoğu bu ürüne çok güveniyor.
+Q: He ______ he would never lie again. (geçmiş) | swore
+Q: The new mayor was ______ in yesterday. | sworn
+Q: Please don't swear ______ the children. | at
+
+@sweat|sweat|terlemek|swet|suet|sweat – sweat / sweated – sweat / sweated (düzensiz; İngiliz İngilizcesinde sweated)|sweat (isim: ter) · sweaty (terli) · sweater (kazak)
+D: Sıcaktan, egzersizden ya da stresten terlemek demektir. Gündelik dilde **Don't sweat it!** "Kafana takma!" ve **no sweat** "dert değil, kolay" anlamında kullanılır. **sweater** (kazak) da bu fiilden gelir. Okunuşu "suet"tir, "suiit" değil.
+A: terlemek | I sweat a lot when I run. | Koşunca çok terliyorum.
+A: (mecaz) endişelenmek | Don't sweat the small stuff. | Küçük şeyleri kafana takma.
+C: sweat **a lot** | çok terlemek | I sweat a lot in summer. | Yazın çok terlerim.
+C: sweat **heavily** | şiddetli terlemek | He was sweating heavily after the run. | Koşudan sonra şiddetle terliyordu.
+C: **break a** sweat | ter dökmek, zorlanmak | She won without breaking a sweat. | Hiç zorlanmadan kazandı.
+C: **no** sweat | hiç sorun değil | "Can you help me?" "No sweat!" | "Yardım eder misin?" "Hiç sorun değil!"
+C: **don't** sweat **it** | kafana takma | You forgot? Don't sweat it. | Unuttun mu? Kafana takma.
+C: sweat **the small stuff** | ufak şeyleri dert etmek | Life's too short to sweat the small stuff. | Hayat ufak şeyleri dert etmek için çok kısa.
+C: **cold** sweat | soğuk ter | I woke up in a cold sweat. | Soğuk ter içinde uyandım.
+C: **blood, sweat and tears** | kan, ter ve gözyaşı | This business was built on blood, sweat and tears. | Bu iş kan, ter ve gözyaşıyla kuruldu.
+M: Okunuşu **"suet"**tir: ~~"suiit"~~ değil (**sweet** "suiit" okunur, "tatlı" demektir).
+M: **sweat** fiil ve isim, **sweater** ise "kazak"tır; karıştırılmamalı.
+K: **sweat** (terlemek, ter: "suet") · **sweet** (tatlı: "suiit") · **sweater** (kazak).
+B: It's so hot today; I'm sweating already. | Bugün o kadar sıcak ki şimdiden terliyorum.
+B: "Can you send the report by Friday?" "No sweat." | "Raporu cumaya kadar gönderebilir misin?" "Hiç sorun değil."
+Q: I ______ a lot during the match yesterday. | sweated
+Q: "Thanks for your help!" "No ______!" | sweat
+Q: He woke up in a cold ______ after the nightmare. | sweat
+
+@sweep|sweep|süpürmek; silip süpürmek|swiːp|suiip|sweep – swept – swept (düzensiz)|sweep (isim: süpürme; tarama) · sweeper (süpürgeci) · sweeping (kapsamlı)
+D: Yeri süpürgeyle süpürmek demektir. Mecazi olarak bir şeyin bir yeri "kasıp kavurması" (*A storm swept the country*) ve seçimi ya da ödülleri "silip süpürmek" için de kullanılır. **sweep under the carpet** "halının altına süpürmek, örtbas etmek" yaygın bir deyimdir.
+A: süpürmek | Can you sweep the floor? | Yeri süpürür müsün?
+A: (hızla) yayılmak, kasıp kavurmak | A new trend is sweeping the country. | Yeni bir akım ülkeyi kasıp kavuruyor.
+C: sweep **the floor** | yeri süpürmek | I swept the kitchen floor. | Mutfak zeminini süpürdüm.
+C: sweep **up** | süpürüp toplamak | Sweep up the broken glass. | Kırık camları süpürüp topla.
+C: sweep **under the carpet** | örtbas etmek | Don't sweep the problem under the carpet. | Sorunu halının altına süpürme.
+C: sweep **the country** | ülkeyi kasıp kavurmak | The song swept the country. | Şarkı ülkeyi kasıp kavurdu.
+C: sweep **the board** | tüm ödülleri toplamak | The film swept the board at the awards. | Film ödül töreninde tüm ödülleri topladı.
+C: **be** swept **away** | sürüklenmek | The bridge was swept away by the flood. | Köprü selde sürüklendi.
+C: sweep **someone off their feet** | birini büyülemek | He swept her off her feet. | Onu büyüledi.
+C: **sweeping** changes | köklü değişiklikler | The new CEO made sweeping changes. | Yeni CEO köklü değişiklikler yaptı.
+M: Geçmiş hâli **swept**'tir: ~~sweeped~~ yanlıştır.
+M: Elektrikli süpürge ile süpürmek **vacuum** ya da **hoover**'dır; **sweep** genellikle fırça/süpürgeyle yapılır.
+B: I'll sweep the floor after dinner. | Akşam yemeğinden sonra yeri süpürürüm.
+B: The new management made sweeping changes to the company. | Yeni yönetim şirkette köklü değişiklikler yaptı.
+Q: She ______ the leaves off the path. (geçmiş) | swept
+Q: Don't sweep the problem under the ______. | carpet
+Q: The houses were ______ away by the flood. | swept
+
+@swell|swell|şişmek; artmak|swel|suel|swell – swelled – swollen / swelled (düzensiz)|swelling (şişlik) · swollen (şişmiş)
+D: Vücudun bir yerinin şişmesi (yaralanma sonrası) ve bir şeyin sayıca ya da hacimce artması demektir. V3 olarak sıfat hâli **swollen** çok yaygındır: *a swollen ankle* (şişmiş ayak bileği). Eski Amerikan argosunda **swell** "harika" anlamına da gelir.
+A: şişmek | My ankle swelled up after the fall. | Düştükten sonra ayak bileğim şişti.
+A: artmak, büyümek | The crowd swelled to 10,000. | Kalabalık 10.000 kişiye ulaştı.
+C: swell **up** | şişmek | His face swelled up after the bee sting. | Arı soktuktan sonra yüzü şişti.
+C: **swollen** ankle | şişmiş ayak bileği | I have a swollen ankle. | Ayak bileğim şişmiş.
+C: **swollen** eyes | şişmiş gözler | Her eyes were swollen from crying. | Ağlamaktan gözleri şişmişti.
+C: **the river** swells | nehir kabarır | The river swelled after the rain. | Yağmurdan sonra nehir kabardı.
+C: **numbers** swell | sayılar artar | The number of members swelled to 500. | Üye sayısı 500'e çıktı.
+C: swell **with pride** | gururla kabarmak | Her heart swelled with pride. | Kalbi gururla kabardı.
+C: **reduce** swelling | şişliği indirmek | Put ice on it to reduce the swelling. | Şişliği indirmek için buz koy.
+C: **swollen** glands | şişmiş bezeler | The doctor checked my swollen glands. | Doktor şişmiş bezelerimi kontrol etti.
+M: Şişlik için sıfat olarak **swollen** kullanılır: ~~a swelled knee~~ değil, **a swollen knee**.
+M: "Kibirlenmek" için ~~his head swelled~~ yerine **he has a big head** daha doğaldır.
+B: My feet always swell on long flights. | Uzun uçuşlarda ayaklarım hep şişer.
+B: Our customer base has swelled to over a million. | Müşteri tabanımız bir milyonun üzerine çıktı.
+Q: His knee ______ up after the match. (geçmiş) | swelled
+Q: She has a ______ ankle. (şişmiş) | swollen
+Q: Put ice on it to reduce the ______. | swelling
+
+@swim|swim|yüzmek|swɪm|suim|swim – swam – swum (düzensiz)|swimming (yüzme) · swimmer (yüzücü) · swimsuit (mayo)
+D: Suda yüzmek demektir. **go swimming** (yüzmeye gitmek) ve **have a swim** (biraz yüzmek) yaygın kalıplardır. Mecazi olarak **my head is swimming** "başım dönüyor" demektir. **sink or swim** "ya batacak ya çıkacak" anlamındadır.
+A: yüzmek | Can you swim? | Yüzme biliyor musun?
+A: (baş) dönmek | My head was swimming after the long meeting. | Uzun toplantıdan sonra başım dönüyordu.
+C: swim **in the sea** | denizde yüzmek | We swam in the sea every day. | Her gün denizde yüzdük.
+C: **go** swimming | yüzmeye gitmek | Let's go swimming this afternoon. | Bu öğleden sonra yüzmeye gidelim.
+C: swim **lengths** | (havuzda) tur atmak | I swim 20 lengths every morning. | Her sabah 20 tur yüzerim.
+C: **have a** swim | biraz yüzmek | I'm going to have a quick swim. | Hızlıca biraz yüzeceğim.
+C: swim **against the tide** | akıntıya karşı yüzmek | He's always swimming against the tide. | Hep akıntıya karşı yüzüyor.
+C: swim **across** | yüzerek karşıya geçmek | She swam across the Bosphorus. | Boğazı yüzerek geçti.
+C: **learn to** swim | yüzmeyi öğrenmek | I learned to swim when I was five. | Beş yaşında yüzmeyi öğrendim.
+C: **swimming** pool | yüzme havuzu | The hotel has a big swimming pool. | Otelin büyük bir yüzme havuzu var.
+M: V2 **swam**, V3 **swum**'dur: ~~I have swam~~ yanlış, **I have swum** doğrudur.
+M: "Yüzmeye gitmek" için ~~go to swim~~ değil, **go swimming** denir.
+B: Let's go swimming after work. | İşten sonra yüzmeye gidelim.
+B: In a start-up, it's sink or swim. | Bir girişimde ya batarsın ya çıkarsın.
+Q: We ______ in the lake yesterday. | swam
+Q: Have you ever ______ in the Black Sea? | swum
+Q: Do you want to go ______ tomorrow? | swimming
+
+@swing|swing|sallanmak; sallamak|swɪŋ|suing|swing – swung – swung (düzensiz)|swing (isim: salıncak; dalgalanma) · swinging (hareketli)
+D: Bir şeyin ileri geri ya da bir eksen etrafında sallanması, savrulması demektir. Kollarını sallamak, kapının açılıp kapanması ve parktaki salıncak bu fiille anlatılır. Mecazi olarak fikirlerin, piyasanın ya da ruh halinin "dalgalanması" için de kullanılır: **mood swings**.
+A: sallanmak | The kids were swinging on the swings. | Çocuklar salıncakta sallanıyordu.
+A: sallamak, savurmak | He swung his arms as he walked. | Yürürken kollarını salladı.
+A: (görüş, piyasa) dalgalanmak | Public opinion swung against the government. | Kamuoyu hükümetin aleyhine döndü.
+C: swing **your arms** | kollarını sallamak | Swing your arms to warm up. | Isınmak için kollarını salla.
+C: swing **open** | (kapı) savrularak açılmak | The door swung open. | Kapı savrularak açıldı.
+C: swing **a bat** | sopayı savurmak | He swung the bat and hit the ball. | Sopayı savurup topa vurdu.
+C: swing **by** | uğramak | I'll swing by your office later. | Daha sonra ofisine uğrarım.
+C: **mood** swings | ruh hali dalgalanmaları | She suffers from mood swings. | Ruh hali dalgalanmaları yaşıyor.
+C: **in full** swing | tam gaz devam ediyor | The party was in full swing. | Parti tam gaz devam ediyordu.
+C: **get into the** swing **of** | -e alışmak | You'll soon get into the swing of things. | Yakında işlere alışırsın.
+C: swing **between** | arasında gidip gelmek | Prices swing between high and low. | Fiyatlar yüksekle düşük arasında gidip geliyor.
+M: Geçmiş hâli **swung**'dır: ~~swinged~~ yanlıştır.
+M: "Salıncak" için de **swing** kullanılır: **play on the swings** (salıncakta oynamak).
+B: I'll swing by the supermarket on my way home. | Eve dönerken markete uğrayacağım.
+B: Preparations for the launch are in full swing. | Lansman hazırlıkları tam gaz devam ediyor.
+Q: The door ______ shut behind him. (geçmiş) | swung
+Q: Can you swing ______ my place after work? | by
+Q: The festival is now in full ______. | swing
+
+@teach|teach|öğretmek|tiːtʃ|tiiç|teach – taught – taught (düzensiz)|teacher (öğretmen) · teaching (öğretmenlik, öğretim)
+D: Birine bir bilgiyi ya da beceriyi öğretmek demektir. **teach someone something** ya da **teach someone (how) to do something** kalıplarıyla kullanılır. **learn** ile karıştırılmamalıdır: öğretmen **teaches**, öğrenci **learns**. **That'll teach you!** "Oh olsun, bu sana ders olsun!" demektir.
+A: öğretmek | She teaches English. | İngilizce öğretiyor.
+A: (ders) vermek | Life taught me to be patient. | Hayat bana sabırlı olmayı öğretti.
+C: teach **English** | İngilizce öğretmek | I teach English to adults. | Yetişkinlere İngilizce öğretiyorum.
+C: teach **someone to** swim | birine yüzmeyi öğretmek | My dad taught me to swim. | Babam bana yüzmeyi öğretti.
+C: teach **a class** | ders vermek | She teaches a class on Mondays. | Pazartesileri ders veriyor.
+C: teach **at a school** | bir okulda öğretmenlik yapmak | He teaches at a high school. | Bir lisede öğretmenlik yapıyor.
+C: teach **someone a lesson** | birine ders vermek | Someone should teach him a lesson. | Biri ona ders vermeli.
+C: teach **yourself** | kendi kendine öğrenmek | I taught myself to play the guitar. | Gitar çalmayı kendi kendime öğrendim.
+C: **self-**taught | kendi kendini yetiştirmiş | He's a self-taught programmer. | Kendi kendini yetiştirmiş bir programcı.
+C: **that'll** teach **you** | bu sana ders olsun | You didn't study and failed? That'll teach you! | Çalışmadın ve kaldın mı? Bu sana ders olsun!
+M: Geçmiş hâli **taught**'tur: ~~teached~~ yanlıştır.
+M: **learn** ile karıştırmayın: ~~He learned me English~~ değil, **He taught me English**.
+K: **teach** (öğretmek: öğretmenin işi) · **learn** (öğrenmek: öğrencinin işi).
+B: Who taught you to cook like this? | Sana böyle yemek yapmayı kim öğretti?
+B: This mistake taught us an important lesson. | Bu hata bize önemli bir ders verdi.
+Q: My grandmother ______ me how to knit. (geçmiş) | taught
+Q: She is a self-______ artist. | taught
+Q: Mr Kaya ______ maths at our school. | teaches
+
+@tear|tear|yırtmak; yırtılmak|teə(r)|teır|tear – tore – torn (düzensiz)|tear (isim: yırtık; "tiır" okunursa gözyaşı) · torn (yırtık; ikilemde kalmış)
+D: Kâğıdı, kumaşı ya da bir şeyi yırtmak demektir. Fiil olarak "teır" okunur. Aynı yazılan **tear** isim olarak "tiır" okunduğunda "gözyaşı" demektir. **be torn between** "iki şey arasında kalmak", **tear down** "yıkmak" yaygın kalıplardır.
+A: yırtmak | He tore the letter into pieces. | Mektubu paramparça etti.
+A: yırtılmak | My shirt tore on a nail. | Gömleğim bir çiviye takılıp yırtıldı.
+C: tear **a page** | sayfa yırtmak | Don't tear pages out of the book! | Kitaptan sayfa yırtma!
+C: tear **up** | yırtıp atmak | She tore up the photo. | Fotoğrafı yırtıp attı.
+C: tear **down** | yıkmak | They tore down the old building. | Eski binayı yıktılar.
+C: tear **open** | yırtarak açmak | The kids tore open their presents. | Çocuklar hediyelerini yırtarak açtı.
+C: tear **a muscle** | kas yırtmak | He tore a muscle in his leg. | Bacağında kas yırtıldı.
+C: **be** torn **between** | iki şey arasında kalmak | I'm torn between the two jobs. | İki iş arasında kaldım.
+C: **wear and** tear | aşınma, yıpranma | The warranty doesn't cover wear and tear. | Garanti aşınma ve yıpranmayı kapsamıyor.
+C: tear **yourself away** | -den kendini zor ayırmak | I couldn't tear myself away from the book. | Kendimi kitaptan ayıramadım.
+M: V2 **tore**, V3 **torn**'dur: ~~teared~~ yanlıştır.
+M: Fiil **tear** "teır" (yırtmak), isim **tear** "tiır" (gözyaşı) okunur.
+K: **tear** "teır" (yırtmak) · **tear** "tiır" (gözyaşı) · **tier** "tiır" (kat, seviye).
+B: Be careful not to tear the paper. | Kâğıdı yırtmamaya dikkat et.
+B: I'm torn between hiring a new person and training our current staff. | Yeni birini işe almakla mevcut personelimizi eğitmek arasında kaldım.
+Q: She ______ her dress at the party. (geçmiş) | tore
+Q: My jeans are ______. (yırtık) | torn
+Q: They're going to tear ______ the old cinema. | down

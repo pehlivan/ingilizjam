@@ -1,0 +1,565 @@
+@@ 48|of-to-for|Of, to, for|Of, to, for edatları: kullanım farkları ve örnekler|Of, to ve for edatları ne zaman kullanılır? Sahiplik ve miktar için of, yön ve alıcı için to, amaç ve süre için for; to mu for mu karışıklığı, hatalar ve alıştırma.
+**of**, **to** ve **for** İngilizcenin en sık kullanılan edatlarındandır. Türkçede *-ın*, *-e*, *için* gibi eklerle karşılanırlar ama her zaman birebir örtüşmezler.
+
+> **Kısaca:** **of** bir bütünün parçası, sahiplik ve miktar (*a cup of tea, the end of the film*). **to** yön ve alıcı (*go to work, give it to me*). **for** amaç, fayda ve süre (*a gift for you, for two hours*).
+
+## of
+
+| Kullanım | Örnek |
+|---|---|
+| Parça, bütün | the end **of** the film, the top **of** the page |
+| Miktar, ölçü | a cup **of** tea, a kilo **of** apples, a lot **of** people |
+| Sahiplik (eşyalar) | the name **of** the street, the capital **of** Turkey |
+| İçerik, konu | a map **of** İstanbul, a photo **of** my family |
+| Sıfat + of | afraid **of**, proud **of**, tired **of**, full **of** |
+| Fiil + of | think **of**, dream **of**, consist **of** |
+
+## to
+
+| Kullanım | Örnek |
+|---|---|
+| Yön, hedef | go **to** work, come **to** the party, fly **to** London |
+| Alıcı | give it **to** me, send an email **to** Ali, talk **to** her |
+| Saat (kala) | It's ten **to** five. (Beşe on var.) |
+| -e kadar | from Monday **to** Friday, from 9 **to** 5 |
+| Karşılaştırma | I prefer tea **to** coffee. |
+| Sıfat + to | kind **to**, similar **to**, married **to**, close **to** |
+
+## for
+
+| Kullanım | Örnek |
+|---|---|
+| Kimin için, fayda | This is **for** you. / I work **for** a bank. |
+| Amaç (isimle) | Let's go **for** a walk. / What's this button **for**? |
+| Süre | I lived there **for** five years. / Wait **for** a minute. |
+| Neden | Thank you **for** your help. / Sorry **for** being late. |
+| Bir şeyi istemek | ask **for**, wait **for**, look **for**, pay **for** |
+| Sıfat + for | famous **for**, responsible **for**, ready **for**, good **for** |
+
+## to mu, for mu?
+
+- **Amaç fiilse** → **to**: *I came here **to learn** English.* ~~for learn~~
+- **Amaç isimse** → **for**: *I came here **for** a meeting.*
+- **give, send, show, tell** → **to**: *Give it **to** me.*
+- **buy, make, cook, get** → **for**: *I bought it **for** you.*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I went there for see my friend~~ → **to see**.
+- ~~I'm waiting you~~ → **I'm waiting for you**.
+- ~~I'm working in a bank~~ yerine şirketi vurgularken **I work for a bank** daha doğaldır.
+- ~~since three years~~ → **for three years**.
+- ~~Listen me~~ → **Listen to me**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. This is a present **for** you. (Bu senin için bir hediye.)
+2. I sent the file **to** you. (Dosyayı sana gönderdim.)
+3. I've been waiting **for** an hour. (Bir saattir bekliyorum.)
+4. Can I have a glass **of** water? (Bir bardak su alabilir miyim?)
+5. We're going **to** the airport. (Havalimanına gidiyoruz.)
+6. Thanks **for** everything. (Her şey için teşekkürler.)
+7. She's proud **of** her son. (Oğluyla gurur duyuyor.)
+8. I'm looking **for** my glasses. (Gözlüğümü arıyorum.)
+
+## İş İngilizcesinde
+
+- I work **for** an international company. (Uluslararası bir şirkette çalışıyorum.)
+- Please send the invoice **to** our finance team. (Lütfen faturayı finans ekibimize gönderin.)
+- Thank you **for** your patience. (Sabrınız için teşekkür ederiz.)
+Q: I bought these flowers ______ my mum. | for
+Q: Can you give this ______ Ahmet? | to
+Q: I'd like a cup ______ coffee. | of
+Q: She has lived here ______ ten years. | for
+Q: Listen ______ me! | to
+Q: I went to the shop ______ buy bread. | to
+L: thank-you-for | Thank you for kalıbı
+L: responsible-for | responsible for
+L: proud-of | proud of
+
+@@ 49|with-over-by|With, over, by|With, over, by edatları: anlamları ve kullanımları|With, over ve by edatları ne demek? Birliktelik ve araç için with, üstünde ve fazlası için over, yakınında, vasıta, son tarih ve passive için by; örnekler, hatalar ve alıştırma.
+**with**, **over** ve **by** birçok farklı anlamı olan edatlardır. Bu derste en sık kullanılan anlamlarını gruplar halinde öğreniyoruz.
+
+> **Kısaca:** **with** birlikte, ile (*with my friends, with a knife*). **over** üstünde, fazlası, boyunca (*over the table, over 100 people, over the weekend*). **by** yanında, vasıtasıyla, -e kadar (en geç), passive'de yapan (*by the window, by bus, by Friday, by Shakespeare*).
+
+## with
+
+| Anlam | Örnek |
+|---|---|
+| Birlikte | I live **with** my parents. (Ailemle yaşıyorum.) |
+| Araç | Cut it **with** a knife. (Bıçakla kes.) |
+| Özellik, sahip olma | a girl **with** blue eyes (mavi gözlü bir kız), a room **with** a view |
+| Duygu ve tavır | **with** pleasure (memnuniyetle), **with** care |
+| Sıfat / fiil + with | angry **with**, happy **with**, deal **with**, agree **with** |
+
+## over
+
+| Anlam | Örnek |
+|---|---|
+| Üstünde (temas etmeden) | There's a lamp **over** the table. (Masanın üstünde bir lamba var.) |
+| Üzerinden, karşıya | jump **over** the wall, a bridge **over** the river |
+| -den fazla | **over** 100 people (100'den fazla kişi), children **over** 12 |
+| Boyunca | **over** the weekend (hafta sonu boyunca), **over** the last five years |
+| Bitti | The game is **over**. (Oyun bitti.) |
+| Hakkında (konuşurken) | We talked **over** coffee. (Kahve eşliğinde konuştuk.) |
+
+## by
+
+| Anlam | Örnek |
+|---|---|
+| Yanında | She's sitting **by** the window. (Pencerenin yanında oturuyor.) |
+| Ulaşım ve iletişim aracı | **by** bus, **by** car, **by** email, **by** phone (ama **on** foot) |
+| En geç | Please reply **by** Friday. (Lütfen en geç cumaya kadar cevap verin.) |
+| Passive'de yapan | written **by** Orhan Pamuk |
+| Yöntem (-arak) | **by** working hard (çok çalışarak), pay **by** card |
+| Tek başına | **by** myself (tek başıma) |
+| Miktar farkı | Prices rose **by** 10%. (Fiyatlar %10 arttı.) |
+
+## by mı, until mi?
+
+- **by** = en geç o zamana kadar (bir kez olacak): *Finish it **by** 5.*
+- **until** = o zamana kadar devam: *I'll wait **until** 5.*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~I came with bus~~ → **I came by bus**.
+- ~~by foot~~ → **on foot**.
+- ~~I'll be here by Friday~~ (cumaya kadar burada olacağım) → **until Friday**.
+- ~~more than over~~ → sadece **over** ya da **more than**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I went **with** my sister. (Kız kardeşimle gittim.)
+2. I paid **by** card. (Kartla ödedim.)
+3. I'll send it **by** email. (E-postayla gönderirim.)
+4. I need it **by** Monday. (En geç pazartesi lazım.)
+5. It costs **over** 1,000 lira. (1.000 liradan fazla tutuyor.)
+6. Let's discuss it **over** lunch. (Öğle yemeğinde konuşalım.)
+7. The meeting is **over**. (Toplantı bitti.)
+8. The house was built **by** my grandfather. (Ev dedem tarafından yapıldı.)
+
+## İş İngilizcesinde
+
+- We need the final version **by** Thursday. (Son sürüm en geç perşembe lazım.)
+- Sales increased **by** 20% **over** the last year. (Satışlar son bir yılda %20 arttı.)
+- I'll deal **with** it right away. (Hemen ilgileneceğim.)
+Q: I go to work ______ bus. | by
+Q: Can you help me ______ this box? | with
+Q: Please send the report ______ Friday at the latest. | by
+Q: There were ______ 500 people at the concert. (fazla) | over
+Q: I usually go to school ______ foot. | on
+L: deal-with | deal with
+L: passive-voice | Passive voice ve by
+L: angry-with-about | angry with
+
+@@ 50|coordinating-conjunctions|Bağlaçlar: and, but, or, both… and|Bağlaçlar: and, but, or, so ve both… and, either… or, neither… nor|İngilizce bağlaçlar: coordinating conjunctions (FANBOYS: for, and, nor, but, or, yet, so) ve correlative conjunctions (both… and, either… or, neither… nor, not only… but also).
+**Bağlaçlar** kelimeleri, kelime gruplarını ve cümleleri birbirine bağlar. Bu derste eşit öğeleri bağlayan **coordinating conjunctions** ile ikili kullanılan **correlative conjunctions**'ı öğreniyoruz.
+
+> **Kısaca:** Yedi temel bağlaç: **for, and, nor, but, or, yet, so** (kısaltma: **FANBOYS**). İkili bağlaçlar: **both… and, either… or, neither… nor, not only… but also**.
+
+## Coordinating conjunctions (FANBOYS)
+
+| Bağlaç | Anlam | Örnek |
+|---|---|---|
+| **and** | ve | I like tea **and** coffee. |
+| **but** | ama | It's small **but** comfortable. |
+| **or** | ya da, veya | Tea **or** coffee? |
+| **so** | bu yüzden | It was late, **so** I went home. |
+| **yet** | yine de, ama | It's expensive, **yet** people buy it. |
+| **for** | çünkü (edebî, eski) | She left, **for** it was late. |
+| **nor** | ne de (olumsuz) | He doesn't smoke, **nor** does he drink. |
+
+## Virgül kuralı
+
+İki tam cümleyi bağlıyorsak bağlaçtan önce virgül konur: *I was tired**,** so I went to bed.* Kısa cümlelerde virgül atlanabilir.
+
+## Correlative conjunctions: ikili bağlaçlar
+
+| Bağlaç | Anlam | Örnek |
+|---|---|---|
+| **both… and** | hem… hem de | **Both** Ali **and** Ayşe are coming. |
+| **either… or** | ya… ya da | You can **either** call **or** email me. |
+| **neither… nor** | ne… ne de | **Neither** my brother **nor** I smoke. |
+| **not only… but also** | sadece… değil, aynı zamanda | She speaks **not only** English **but also** French. |
+| **whether… or** | …sa da …sa da | **Whether** you like it **or** not, you must go. |
+
+## Fiil uyumu
+
+- **both… and** → çoğul: *Both Ali and Can **are** here.*
+- **either… or / neither… nor** → fiil **yakın olan** özneye uyar: *Neither my parents nor my brother **is** coming.* / *Neither my brother nor my parents **are** coming.*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~Neither I don't like~~ → **I don't like it either** / **Neither do I**. neither zaten olumsuz.
+- ~~Both of them is~~ → **Both of them are**.
+- ~~Either you call or email~~ yerine paralel yapı: **You can either call or email**.
+- Cümle başında **And / But** resmî yazıda önerilmez; günlük dilde sorun değil.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I'm tired **and** hungry. (Yorgunum ve açım.)
+2. I'm tired **but** happy. (Yorgunum ama mutluyum.)
+3. I was tired, **so** I stayed home. (Yorgundum, bu yüzden evde kaldım.)
+4. Do you want tea **or** coffee? (Çay mı kahve mi istersin?)
+5. I speak **both** English **and** German. (Hem İngilizce hem Almanca konuşurum.)
+6. We can **either** walk **or** take a taxi. (Ya yürüyebiliriz ya da taksiye binebiliriz.)
+7. **Neither** the bus **nor** the train was on time. (Ne otobüs ne tren zamanındaydı.)
+8. It's **not only** cheap **but also** fast. (Sadece ucuz değil, aynı zamanda hızlı.)
+
+## İş İngilizcesinde
+
+- We offer **both** online **and** in-person training. (Hem online hem yüz yüze eğitim sunuyoruz.)
+- The project was difficult, **yet** we finished on time. (Proje zordu, yine de zamanında bitirdik.)
+- You can pay **either** by card **or** by bank transfer. (Kartla ya da havaleyle ödeyebilirsiniz.)
+Q: I like cats ______ dogs. (ve) | and
+Q: It was raining, ______ we stayed at home. (bu yüzden) | so
+Q: ______ Ali and Zeynep are doctors. (hem… hem de) | Both
+Q: You can have ______ tea or coffee. (ya… ya da) | either
+Q: ______ my sister nor I like fish. (ne… ne de) | Neither
+L: subordinating-conjunctions | Yan cümle bağlaçları
+L: conjunctive-adverbs | Bağlaç görevli zarflar
+L: thats-why | That's why: "bu yüzden" kalıbı
+
+@@ 51|subordinating-conjunctions|Yan cümle bağlaçları: because, although, while|Yan cümle bağlaçları: because, although, while, unless, so that (subordinating conjunctions)|Subordinating conjunctions nedir? Because, since, although, even though, while, when, until, unless, so that, as soon as kullanımı; despite ile farkı ve alıştırma.
+**Yan cümle bağlaçları** (subordinating conjunctions), ana cümleye bir **neden, zaman, şart, zıtlık ya da amaç** bildiren yan cümle bağlar. Türkçede çoğunlukla eklerle karşılanır: *-dığı için, -ken, -sa da, -ene kadar*.
+
+> **Kısaca:** Neden: **because, since, as**. Zıtlık: **although, even though, while**. Zaman: **when, while, before, after, until, as soon as**. Şart: **if, unless**. Amaç: **so that**.
+
+## Gruplara göre bağlaçlar
+
+| Anlam | Bağlaç | Örnek |
+|---|---|---|
+| Neden | **because** | I stayed home **because** I was ill. (Hasta olduğum için evde kaldım.) |
+| | **since / as** | **Since** you're here, let's start. (Madem buradasın, başlayalım.) |
+| Zıtlık | **although / though** | **Although** it was cold, we swam. (Soğuk olmasına rağmen yüzdük.) |
+| | **even though** | **Even though** he's rich, he's unhappy. (Zengin olsa da mutsuz.) |
+| | **while / whereas** | I like tea, **while** my wife prefers coffee. (Ben çay severim, eşim ise kahve.) |
+| Zaman | **when** | Call me **when** you arrive. (Vardığında beni ara.) |
+| | **while** | I read **while** I wait. (Beklerken okurum.) |
+| | **before / after** | Wash your hands **before** you eat. |
+| | **until** | Wait **until** I come back. (Ben dönene kadar bekle.) |
+| | **as soon as** | I'll call **as soon as** I land. (İner inmez ararım.) |
+| | **since** | I've known her **since** we were kids. |
+| Şart | **if / unless** | **Unless** you hurry, you'll be late. |
+| | **as long as** | You can stay **as long as** you're quiet. (Sessiz olduğun sürece kalabilirsin.) |
+| Amaç | **so that** | I left early **so that** I wouldn't be late. (Geç kalmayayım diye erken çıktım.) |
+
+## Virgül kuralı
+
+Yan cümle başta ise virgül konur, sonda ise genelde konmaz:
+
+- **Because** it was raining**,** we took a taxi.
+- We took a taxi **because** it was raining.
+
+## although mı, despite mı?
+
+- **although** + cümle (özne + fiil): ***Although** it rained, we went out.*
+- **despite / in spite of** + isim ya da -ing: ***Despite** the rain, we went out.* / ***Despite** feeling tired, I kept working.*
+
+## Gelecek anlamında will kullanılmaz
+
+Zaman bağlaçlarından sonra gelecek için **geniş zaman** kullanılır:
+
+- ~~When I will arrive~~ → **When I arrive**, I'll call you.
+- ~~until he will come~~ → **until he comes**
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~Although it was cold, but we swam~~ → **Although it was cold, we swam.** İkisi birden kullanılmaz.
+- ~~Because of I was ill~~ → **Because I was ill** / **Because of my illness**.
+- ~~Despite it was raining~~ → **Although it was raining** / **Despite the rain**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I'll call you **when** I get home. (Eve vardığımda seni ararım.)
+2. I'll call you **as soon as** I know. (Öğrenir öğrenmez ararım.)
+3. I'll call you **before** I leave. (Çıkmadan önce ararım.)
+4. I'll call you **after** the meeting. (Toplantıdan sonra ararım.)
+5. I'll wait **until** you call. (Sen arayana kadar beklerim.)
+6. I didn't call **because** I was busy. (Meşgul olduğum için aramadım.)
+7. **Although** I was busy, I called. (Meşgul olmama rağmen aradım.)
+8. Call me **if** you need anything. (Bir şeye ihtiyacın olursa ara.)
+
+## İş İngilizcesinde
+
+- **As soon as** we receive payment, we'll ship your order. (Ödemeyi alır almaz siparişinizi göndereceğiz.)
+- **Although** sales fell, profits increased. (Satışlar düşse de kârlar arttı.)
+- Please arrive early **so that** we can start on time. (Zamanında başlayabilmemiz için lütfen erken gelin.)
+Q: I didn't go out ______ it was raining. (çünkü) | because
+Q: ______ it was cold, we went swimming. (rağmen) | Although
+Q: I'll call you as soon as I ______ home. (get) | get
+Q: Wait here ______ I come back. (-e kadar) | until
+Q: ______ the traffic, we arrived on time. (despite / although) | Despite
+L: coordinating-conjunctions | Bağlaçlar: and, but, or
+L: conditionals-zero-first | If ve unless
+L: thats-why | That's why
+
+@@ 52|conjunctive-adverbs|Bağlaç görevli zarflar: however, therefore|Bağlaç görevli zarflar: however, therefore, moreover, otherwise (conjunctive adverbs)|Conjunctive adverbs nedir? However, therefore, moreover, furthermore, otherwise, instead, meanwhile kullanımı, noktalama kuralları, but ile farkı ve alıştırma.
+**Bağlaç görevli zarflar**, iki cümle arasında mantıksal bir ilişki kurar: zıtlık, sonuç, ekleme. Özellikle **yazılı ve iş İngilizcesinde** sık kullanılırlar ve metni daha profesyonel gösterirler.
+
+> **Kısaca:** Zıtlık: **however, nevertheless**. Sonuç: **therefore, as a result, consequently**. Ekleme: **moreover, furthermore, in addition**. Cümle başında kullanılır ve ardından **virgül** gelir.
+
+## Gruplara göre
+
+| Anlam | Kelime | Örnek |
+|---|---|---|
+| Zıtlık (ancak) | **however** | The hotel was nice. **However**, it was expensive. |
+| | **nevertheless / nonetheless** | It was risky. **Nevertheless**, we decided to try. |
+| | **on the other hand** | It's cheap. **On the other hand**, the quality is low. |
+| Sonuç (bu yüzden) | **therefore** | Costs rose. **Therefore**, we raised prices. |
+| | **as a result / consequently** | It snowed. **As a result**, the schools closed. |
+| Ekleme (ayrıca) | **moreover / furthermore** | The flat is central. **Moreover**, it has a view. |
+| | **in addition / also** | **In addition**, we offer free delivery. |
+| Alternatif | **otherwise** (yoksa) | Hurry up. **Otherwise**, we'll be late. |
+| | **instead** (onun yerine) | I didn't call. **Instead**, I sent an email. |
+| Zaman | **meanwhile** (bu arada) | I'll cook. **Meanwhile**, you can set the table. |
+| | **then / afterwards** | We had dinner. **Afterwards**, we went for a walk. |
+| Örnek ve özet | **for example / in conclusion** | **In conclusion**, the plan worked. |
+
+## Noktalama
+
+Bağlaç görevli zarflar iki ayrı cümleyi bağlar; **virgülle bağlanamaz**:
+
+- ✅ It was late. **However**, we continued.
+- ✅ It was late; **however**, we continued.
+- ❌ It was late, however we continued.
+
+Cümle içinde de kullanılabilir: *The plan, **however**, failed.*
+
+## however mı, but mı?
+
+- **but** bir bağlaçtır, cümleyi ortadan bağlar, günlük dildir: *It's good **but** expensive.*
+- **however** bir zarftır, yeni cümle başlatır, daha resmîdir: *It's good. **However**, it's expensive.*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~However it was late, we continued~~ → **Although** it was late, we continued.
+- ~~I was tired, therefore I slept~~ → I was tired. **Therefore**, I slept. (ya da *so I slept*)
+- ~~Moreover, but~~ gibi iki bağlacı yan yana kullanmak.
+- Konuşma dilinde her cümlede **moreover** kullanmak yapay durur; sohbette **also, and, plus** daha doğaldır.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. The price is high. **However**, the quality is excellent. (Fiyat yüksek. Ancak kalite mükemmel.)
+2. The client was late. **Therefore**, we started without him. (Müşteri geç kaldı. Bu yüzden onsuz başladık.)
+3. The office is close to home. **Moreover**, it's cheap. (Ofis eve yakın. Üstelik ucuz.)
+4. Save your work. **Otherwise**, you'll lose it. (Çalışmanı kaydet. Yoksa kaybedersin.)
+5. I didn't take the bus. **Instead**, I walked. (Otobüse binmedim. Onun yerine yürüdüm.)
+6. The flight was cancelled. **As a result**, we stayed another night. (Uçuş iptal oldu. Sonuç olarak bir gece daha kaldık.)
+7. I'll prepare the slides. **Meanwhile**, you can call the client. (Ben sunumu hazırlayayım. Bu arada sen müşteriyi arayabilirsin.)
+8. **In addition**, we provide 24/7 support. (Ayrıca 7/24 destek sağlıyoruz.)
+
+## İş İngilizcesinde
+
+- Demand has increased. **Therefore**, we are hiring more staff. (Talep arttı. Bu nedenle daha fazla personel alıyoruz.)
+- The proposal is strong. **However**, the budget needs revision. (Teklif güçlü. Ancak bütçenin gözden geçirilmesi gerekiyor.)
+- **Furthermore**, all products come with a two-year warranty. (Ayrıca tüm ürünler iki yıl garantilidir.)
+Q: The car is old. ______, it works perfectly. (ancak) | However
+Q: It was raining. ______, the match was cancelled. (bu yüzden) | Therefore
+Q: Take an umbrella. ______, you'll get wet. (yoksa) | Otherwise
+Q: The hotel is cheap. ______, it's near the beach. (üstelik) | Moreover
+Q: I didn't drive. ______, I took the train. (onun yerine) | Instead
+L: coordinating-conjunctions | Bağlaçlar: and, but, or
+L: subordinating-conjunctions | Yan cümle bağlaçları
+
+@@ 53|interjections|Ünlemler: wow, oops, ouch|İngilizce ünlemler (interjections): wow, oops, ouch, yay ve anlamları|İngilizce ünlemler nelerdir? Wow, oops, ouch, ugh, phew, yay, hmm, well gibi interjections'ın anlamları, kullanım yerleri, noktalama ve günlük konuşmadan örnekler.
+**Ünlemler** (interjections), duygularımızı tek bir kelimeyle ifade eder: şaşkınlık, acı, sevinç, tiksinti... Türkçedeki *vay, eyvah, ah, of, oh be* gibi kelimelerin karşılığıdır. Gramer kuralı azdır ama günlük konuşmayı çok daha doğal kılarlar.
+
+> **Kısaca:** Ünlemler cümleden bağımsızdır, genelde başta gelir ve ardından **ünlem işareti** ya da **virgül** konur: *Wow! That's amazing. / Oh, I see.*
+
+## En sık kullanılan ünlemler
+
+| Ünlem | Duygu | Türkçe karşılığı | Örnek |
+|---|---|---|---|
+| **Wow!** | şaşkınlık, hayranlık | Vay! Vay be! | **Wow!** Your house is beautiful. |
+| **Oops!** | küçük hata | Eyvah! Hoppala! | **Oops!** I dropped my phone. |
+| **Ouch! / Ow!** | acı | Ay! Ah! | **Ouch!** That hurts. |
+| **Yay!** | sevinç | Yaşasın! | **Yay!** We won! |
+| **Phew!** | rahatlama | Oh be! Ohh! | **Phew!** That was close. |
+| **Ugh!** | tiksinti, bıkkınlık | Iyy! Off! | **Ugh!** I hate Mondays. |
+| **Yuck! / Eww!** | tiksinti | Iyy! Öğk! | **Yuck!** This milk is off. |
+| **Oh!** | şaşırma, fark etme | Aa! Ha! | **Oh!** I didn't know that. |
+| **Ah!** | anlama | Haa! | **Ah**, now I understand. |
+| **Hmm...** | düşünme, şüphe | Hımm... | **Hmm**, let me think. |
+| **Well...** | düşünürken, söze başlarken | Şey... Eh... | **Well**, I'm not sure. |
+| **Uh-oh!** | kötü bir şey olacak | Eyvah! | **Uh-oh**, the boss is coming. |
+| **Hey!** | dikkat çekme | Hey! Baksana! | **Hey!** Wait for me! |
+| **Shh!** | susturma | Şşş! | **Shh!** The baby's sleeping. |
+| **Oh no!** | kötü haber | Olamaz! Eyvah! | **Oh no!** I missed the bus. |
+| **Oh dear!** | üzüntü, endişe (İng.) | Vah vah! | **Oh dear**, are you OK? |
+| **Cheers!** | kadeh kaldırma, teşekkür (İng.) | Şerefe! Sağ ol! | **Cheers** for the help! |
+| **Bless you!** | hapşırana | Çok yaşa! | *Atchoo!* – **Bless you!** |
+
+## Konuşma dolgu sözcükleri
+
+Bazı kelimeler konuşmaya zaman kazandırır ya da tepki verir: **well, so, you know, I mean, like, right, actually**. *Well, I mean, it's not bad.* Ölçülü kullanılırsa doğal; fazlası dağınık görünür.
+
+## Noktalama
+
+- Güçlü duygu: ünlem işareti → **Wow!**
+- Hafif duygu: virgül → **Oh, really?** / **Well, maybe.**
+
+## İş ortamında dikkat
+
+Resmî yazışmalarda ünlemlerden kaçının. Toplantıda **Oh, I see**, **Ah, right**, **Well**, **Hmm** gibi yumuşak tepkiler uygundur; **Ugh** ya da **Yuck** gibi ünlemler kaba durabilir.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. **Wow**, that's great news! (Vay, bu harika bir haber!)
+2. **Oops**, sorry! Wrong number. (Hoppala, pardon! Yanlış numara.)
+3. **Ouch!** I hit my head. (Ay! Başımı çarptım.)
+4. **Phew**, we made it! (Oh be, yetiştik!)
+5. **Oh no**, I forgot my keys! (Eyvah, anahtarlarımı unuttum!)
+6. **Hmm**, that's a good question. (Hımm, bu iyi bir soru.)
+7. **Well**, it depends. (Şey, duruma göre değişir.)
+8. **Yay**, it's Friday! (Yaşasın, cuma!)
+
+## İş İngilizcesinde
+
+- **Ah**, I see what you mean. (Ha, ne demek istediğini anlıyorum.)
+- **Well**, let's look at the numbers. (Peki, rakamlara bakalım.)
+- **Oh**, I wasn't aware of that. (Aa, bundan haberim yoktu.)
+Q: ______! I just spilled my coffee. (küçük hata) | Oops
+Q: ______! That hurts! (acı) | Ouch
+Q: ______! We passed the exam! (sevinç) | Yay
+Q: ______, that was close! (rahatlama) | Phew
+Q: Someone sneezes. You say: "______ you!" | Bless
+L: speak-of-the-devil | Speak of the devil: "iti an çomağı hazırla"
+L: for-crying-out-loud | For crying out loud!
+L: break-a-leg | Break a leg!
+
+@@ 54|capitalization|Büyük harf kullanımı|İngilizcede büyük harf kullanımı (capitalization) kuralları|İngilizcede büyük harf nerede kullanılır? Cümle başı, I zamiri, özel isimler, günler ve aylar, milliyetler ve diller, başlıklar; Türkçeden farklı kurallar ve alıştırma.
+İngilizcede büyük harf kuralları Türkçeye çok benzer, ama birkaç önemli fark vardır: **I** zamiri, **günler ve aylar**, **milliyetler ve diller** her zaman büyük harfle yazılır.
+
+> **Kısaca:** Cümle başı, **I**, kişi ve yer adları, **günler, aylar, bayramlar**, **diller ve milliyetler**, kurum ve marka adları, başlıklardaki ana kelimeler büyük harfle başlar. Mevsimler küçük yazılır.
+
+## Kurallar tablosu
+
+| Kural | Örnek |
+|---|---|
+| Cümle başı | **The** weather is nice. |
+| **I** zamiri (her zaman) | Can **I** help you? ~~can i~~ |
+| Kişi adları ve unvanlar | **Ali Yılmaz**, **Dr. Smith**, **Mrs. Brown** |
+| Şehir, ülke, kıta | **İzmir**, **Turkey**, **Europe** |
+| Dağ, nehir, deniz | the **Black Sea**, **Mount Ağrı**, the **Nile** |
+| Günler ve aylar | **Monday**, **January** (Türkçede küçük!) |
+| Bayramlar ve özel günler | **Christmas**, **Ramadan**, **New Year's Day** |
+| Diller | **English**, **Turkish**, **German** (Türkçede de büyük) |
+| Milliyetler ve sıfatları | a **Turkish** carpet, **Italian** food, **Japanese** people |
+| Dinler | **Islam**, **Christianity** |
+| Kurum, şirket, marka | **Google**, the **United Nations**, **Boğaziçi University** |
+| Kitap, film, şarkı adları | *The Lord of the Rings*, *Harry Potter and the Philosopher's Stone* |
+| Tarihi olaylar ve dönemler | the **Second World War**, the **Renaissance** |
+
+## Küçük harf yazılanlar
+
+- **Mevsimler:** spring, summer, autumn (fall), winter
+- **Yönler** (genel anlamda): *Go **north**.* Ama bölge adı olunca büyük: *the **North**, **South** America*
+- **Meslekler ve unvanlar** (isimle kullanılmazsa): *She's a **doctor**.* / *the **president*** (ama *President Biden*)
+- **Akraba adları** (iyelikle): *my **mum***, ama hitapta: *Thanks, **Mum**!*
+
+## Başlıklarda büyük harf
+
+Başlıklarda (title case) ana kelimeler büyük, kısa edat, bağlaç ve tanımlıklar küçük yazılır (ilk kelime hariç):
+
+- *The Man **in** the High Castle*
+- *Pride **and** Prejudice*
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~i think~~ → **I think**.
+- ~~monday, january~~ → **Monday, January**.
+- ~~turkish food~~ → **Turkish food**.
+- ~~Summer~~ (cümle ortasında) → **summer**.
+- ~~english lesson~~ → **English lesson**.
+
+## Çiçeklendirin: tek kalıp, 8 cümle
+
+1. I'll see you on **Monday**. (Pazartesi görüşürüz.)
+2. My birthday is in **April**. (Doğum günüm nisanda.)
+3. We speak **Turkish** at home. (Evde Türkçe konuşuyoruz.)
+4. She loves **Italian** food. (İtalyan yemeklerine bayılıyor.)
+5. I visited the **Black Sea** region. (Karadeniz bölgesini gezdim.)
+6. **I** work for **Turkish Airlines**. (Türk Hava Yolları'nda çalışıyorum.)
+7. We go on holiday every **summer**. (Her yaz tatile gideriz.)
+8. Have you read *The Little Prince*? (Küçük Prens'i okudun mu?)
+
+## İş İngilizcesinde
+
+- The meeting is on **Wednesday**, 15 **March**. (Toplantı 15 Mart çarşamba günü.)
+- Please send the **English** version of the contract. (Lütfen sözleşmenin İngilizce versiyonunu gönderin.)
+- **Dear Mr. Smith**, (Sayın Bay Smith,)
+Q: My favourite day is ______. (cuma) | Friday
+Q: Can ______ ask you a question? (ben) | I
+Q: She speaks ______ fluently. (İngilizce) | English
+Q: We usually travel in ______. (yaz) | summer
+Q: I love ______ coffee. (Türk) | Turkish
+L: punctuation | Noktalama: virgül, kesme işareti, tırnak
+L: possessive-nouns | İyelik ve kesme işareti
+
+@@ 55|punctuation|Noktalama: virgül, kesme işareti ve tırnak|İngilizcede noktalama işaretleri: virgül, kesme işareti, tırnak ve fazlası|İngilizce noktalama kuralları: nokta, virgül, kesme işareti (apostrophe), tırnak, iki nokta, noktalı virgül, soru ve ünlem işareti; Türkçeden farklar ve alıştırma.
+Noktalama işaretleri yazıyı okunur kılar ve bazen anlamı tamamen değiştirir. İngilizcedeki işaretlerin çoğu Türkçedekilerle aynıdır, ama **kesme işareti**, **virgül** ve **tırnak** kullanımında önemli farklar vardır.
+
+> **Kısaca:** **Kesme işareti** kısaltmalarda (*don't, it's*) ve iyelikte (*Ali's*) kullanılır; Türkçedeki gibi özel isme ek ayırmak için kullanılmaz. **Virgül** listelerde, giriş ifadelerinden sonra ve bağlaçlı iki cümle arasında kullanılır. **Tırnak** konuşmaları aktarır.
+
+## Kesme işareti (apostrophe)
+
+| Kullanım | Örnek |
+|---|---|
+| Kısaltma | **don't** (do not), **I'm**, **it's** (it is), **you're**, **can't** |
+| İyelik (tekil) | **Ali's** car, the **company's** profits |
+| İyelik (-s ile biten çoğul) | my **parents'** house |
+
+> **Dikkat:** **it's** = it is; **its** = onun (iyelik). ~~The dog wagged it's tail~~ → **its tail**. Ayrıca çoğul eki için kesme kullanılmaz: ~~apple's for sale~~ → **apples for sale**.
+
+Türkçeden farkı: Türkçede *İzmir'de*, *Ali'ye* yazarız; İngilizcede edat ayrı kelimedir: *in İzmir*, *to Ali*. Kesme sadece iyelik ve kısaltma içindir.
+
+## Virgül (comma)
+
+- **Listeler:** *I bought apples, oranges**,** and bananas.* (Son *and*'den önceki virgüle "Oxford comma" denir; Amerikan İngilizcesinde yaygın.)
+- **Giriş ifadelerinden sonra:** *However**,** ...* / *In 2020**,** we moved.* / *Yes**,** I agree.*
+- **Bağlaçlı iki tam cümle:** *It was late**,** so we left.*
+- **Hitap:** *Thanks**,** Ali.* / *Dear Sir**,***
+- **Ek bilgi:** *My brother**,** who lives in Rome**,** is a chef.*
+- **Sayılar:** İngilizcede binlik ayırıcı virgül, ondalık nokta: **1,500.75** (Türkçede 1.500,75).
+
+## Tırnak (quotation marks)
+
+- Konuşma aktarırken: *She said**, "**I'm tired**."***
+- Noktalama genelde tırnağın **içinde** kalır (Amerikan): *"Let's go," he said.*
+- İngiliz İngilizcesinde tek tırnak da kullanılır: *'Hello,' she said.*
+
+## Diğer işaretler
+
+| İşaret | Kullanım | Örnek |
+|---|---|---|
+| Nokta (.) | Cümle sonu, kısaltma | Mr. Smith, etc. |
+| Soru işareti (?) | Doğrudan soru | Where are you? |
+| Ünlem (!) | Güçlü duygu | Watch out! |
+| İki nokta (:) | Liste ve açıklama öncesi | You need three things: time, money and patience. |
+| Noktalı virgül (;) | İlişkili iki cümle | It was late; we went home. |
+| Kısa çizgi (-) | Birleşik kelime | a well-known writer, part-time |
+| Uzun çizgi (—) | Ara söz, vurgu | He was late — again. |
+
+> **Dolaylı soruda soru işareti yok:** *I wonder where he is**.*** ~~where is he?~~
+
+## Türklerin en sık yaptığı hatalar
+
+- ~~in İstanbul'da~~ / ~~to Ankara'ya~~ → **in İstanbul**, **to Ankara**.
+- ~~its raining~~ → **it's raining**.
+- ~~1.500 people~~ → **1,500 people**.
+- ~~Can you tell me where is the station?~~ → **where the station is**.
+
+## İş İngilizcesinde
+
+- **Dear Ms. Taylor,** (Sayın Bayan Taylor,)
+- Please find attached the following documents: the invoice, the contract**,** and the delivery note.
+- **Best regards,** / **Kind regards,** (Saygılarımla,)
+Q: I ______ know the answer. (do not, kısaltma) | don't
+Q: The cat is playing with ______ toy. (it's / its) | its
+Q: This is my ______ car. (sister, iyelik) | sister's
+Q: ______ raining again. (it is, kısaltma) | It's
+Q: The price is 2______500 dollars. (binlik ayırıcı) | ,
+L: capitalization | Büyük harf kullanımı
+L: possessive-nouns | İyelik: 's ve of
+L: reported-speech | Dolaylı anlatım ve tırnak

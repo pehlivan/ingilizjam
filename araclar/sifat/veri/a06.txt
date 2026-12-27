@@ -1,0 +1,226 @@
+@furnished-with|furnished|with|döşenmiş, eşyalı|ˈfɜːnɪʃt|förnişt|furnish: döşemek; furniture: mobilya; unfurnished: eşyasız
+K: be + furnished + with + isim
+D: Bir yerin mobilya ya da eşyalarla döşenmiş olmasıdır. Kiralık evlerde **furnished** "eşyalı" demektir.
+S: The flat is furnished **with** modern furniture. | Daire modern mobilyalarla döşenmiş.
+S: The room was furnished **with** a bed and a desk. | Odada bir yatak ve bir masa vardı.
+S: Is the apartment furnished? | Daire eşyalı mı?
+S: The office is furnished **with** everything you need. | Ofis ihtiyacınız olan her şeyle donatılmış.
+S: The hotel rooms are furnished **with** antiques. | Otel odaları antikalarla döşenmiş.
+S: We rented a fully furnished house. | Tamamen eşyalı bir ev kiraladık.
+S: The kitchen is furnished **with** new appliances. | Mutfak yeni beyaz eşyalarla donatılmış.
+S: The classroom was poorly furnished. | Sınıfın eşyaları yetersizdi.
+M: **furniture** sayılamaz: ~~furnitures~~ değil, **pieces of furniture**.
+M: ~~furnished by furniture~~ değil, **furnished with furniture**.
+R: - | equipped with | ile donatılmış | The lab is equipped with new machines.
+R: full-of | full of | ile dolu | The room is full of books.
+B: The office is fully furnished and ready to move into. | Ofis tamamen eşyalı ve taşınmaya hazır.
+B: All meeting rooms are furnished with screens and cameras. | Tüm toplantı odaları ekran ve kamerayla donatılmış.
+Q: The house is furnished ______ antique furniture. | with
+Q: We're looking for an ______ flat. (eşyasız) | unfurnished
+Q: I need to buy some new ______. | furniture
+
+@generous-with|generous|with / to|cömert|ˈdʒenərəs|cenırıs|generosity: cömertlik; generously: cömertçe
+K: be + generous + with + şey (para, zaman) · to + kişi
+D: Paranızı, zamanınızı ya da bir şeyi cömertçe paylaşmaktır. Verilen şey **with**, verilen kişi **to** ile gelir.
+P: with | Neyi cömertçe paylaştığınız | He's generous with his time. | Zamanını cömertçe ayırır.
+P: to | Kime karşı cömert olduğunuz | She's generous to her friends. | Arkadaşlarına karşı cömert.
+S: My grandfather was generous **with** his money. | Dedem parası konusunda cömertti.
+S: She's always generous **to** people in need. | İhtiyacı olanlara her zaman cömert davranır.
+S: Thank you for being so generous **with** your time. | Zamanınızı bu kadar cömertçe ayırdığınız için teşekkürler.
+S: They were very generous **to** us. | Bize karşı çok cömert davrandılar.
+S: Don't be too generous **with** the salt. | Tuzu fazla koyma.
+S: He's generous **with** praise. | Övgüden kaçınmaz.
+S: It was generous **of** you to pay. | Ödemen çok cömertçe bir davranıştı.
+S: Is the company generous **with** bonuses? | Şirket prim konusunda cömert mi?
+M: Davranışı övmek için **It's generous of you** (~~for you~~ değil).
+M: ~~generous for someone~~ yerine **generous to someone**.
+R: kind-to | kind to | -e nazik | She's kind to everyone.
+R: patient-with | patient with | -e sabırlı | He's patient with kids.
+B: Thank you for your generous offer. | Cömert teklifiniz için teşekkür ederiz.
+B: The company is generous with training budgets. | Şirket eğitim bütçeleri konusunda cömert.
+Q: He's very generous ______ his money. | with
+Q: It was very generous ______ you to help. | of
+Q: She's always generous ______ her family. | to
+
+@gentle-with|gentle|with|nazik, yumuşak, şefkatli|ˈdʒentl|centıl|gently: nazikçe, yavaşça; gentleness: yumuşaklık
+K: be + gentle + with + kişi / şey
+D: Birine ya da bir şeye yumuşak, dikkatli ve şefkatli davranmaktır.
+S: Be gentle **with** the baby. | Bebeğe nazik davran.
+S: She's very gentle **with** animals. | Hayvanlara karşı çok şefkatli.
+S: Please be gentle **with** that vase. | Lütfen o vazoya dikkat et.
+S: The nurse was gentle **with** the patient. | Hemşire hastaya nazik davrandı.
+S: Be gentle **with** yourself. | Kendine karşı yumuşak ol.
+S: He's gentle **with** his little brother. | Küçük kardeşine karşı yumuşak.
+S: Is the dentist gentle **with** children? | Diş hekimi çocuklara nazik davranıyor mu?
+S: Close the door gently. | Kapıyı yavaşça kapat.
+M: ~~gentle to the baby~~ yerine **gentle with the baby**.
+M: **gentle** (yumuşak) ile **gentleman** (beyefendi) farklı kelimelerdir.
+R: careful-with-about-of | careful with | -e dikkatli | Be careful with the glass.
+R: kind-to | kind to | -e nazik | Be kind to others.
+R: patient-with | patient with | -e sabırlı | She's patient with students.
+B: Please be gentle with new team members while they learn. | Yeni ekip üyeleri öğrenirken onlara karşı anlayışlı olun.
+B: Handle the packages gently; they contain glass. | Paketleri dikkatli taşıyın; içinde cam var.
+Q: Be gentle ______ the cat. | with
+Q: She closed the door ______. (zarf) | gently
+Q: He's very ______ with small children. | gentle
+
+@grateful-to|grateful|to / for|minnettar|ˈɡreɪtfl|greytfıl|gratitude: minnettarlık; ungrateful: nankör
+K: be + grateful + to + kişi + for + şey
+D: Birine bir şey için minnettar olmaktır. Kişi **to**, sebep **for** ile gelir.
+P: to | Kime minnettar olduğunuz | I'm grateful to my teachers. | Öğretmenlerime minnettarım.
+P: for | Ne için minnettar olduğunuz | I'm grateful for your help. | Yardımın için minnettarım.
+S: I'm so grateful **to** you **for** everything. | Her şey için sana çok minnettarım.
+S: We're grateful **for** your support. | Desteğiniz için minnettarız.
+S: She was grateful **to** her parents. | Ailesine minnettardı.
+S: I'd be grateful if you could reply soon. | Kısa sürede cevap verebilirseniz minnettar olurum.
+S: Be grateful **for** what you have. | Sahip olduklarına şükret.
+S: He's grateful **for** the second chance. | İkinci şans için minnettar.
+S: We're grateful **to** all our customers. | Tüm müşterilerimize minnettarız.
+S: Aren't you grateful **for** the help? | Yardım için minnettar değil misin?
+M: ~~grateful to your help~~ değil, **grateful for your help**; kişi için **grateful to**.
+M: Resmi e-postada **I would be grateful if you could …** çok kibar bir rica kalıbıdır.
+R: thankful-to-for | thankful for | -e müteşekkir | I'm thankful for my health.
+R: appreciated-for | appreciated for | -den dolayı takdir edilen | She's appreciated for her work.
+R: thank-you-for | thank you for | -için teşekkürler | Thank you for coming.
+B: I would be grateful if you could send the contract today. | Sözleşmeyi bugün gönderebilirseniz minnettar olurum.
+B: We are grateful to all our partners for their trust. | Tüm iş ortaklarımıza güvenleri için minnettarız.
+Q: I'm grateful ______ you for your help. | to
+Q: We're very grateful ______ your support. | for
+Q: I would be ______ if you could call me. | grateful
+
+@guilty-of-about|guilty|of / about|suçlu; suçluluk duyan|ˈɡɪlti|gilti|guilt: suçluluk; innocent: masum
+K: be + guilty + of + suç · feel + guilty + about + şey / -ing
+D: **guilty of** hukuken bir suçtan suçlu olmak, **feel guilty about** ise bir şey yüzünden vicdan azabı duymak demektir.
+P: of | Bir **suçtan** suçlu olmak (hukuki) | He was found guilty of theft. | Hırsızlıktan suçlu bulundu.
+P: about | Bir şey yüzünden **suçluluk duymak** | I feel guilty about lying. | Yalan söylediğim için vicdan azabı çekiyorum.
+S: She was found guilty **of** fraud. | Dolandırıcılıktan suçlu bulundu.
+S: I feel guilty **about** not calling my mum. | Annemi aramadığım için kendimi suçlu hissediyorum.
+S: He's guilty **of** many mistakes. | Pek çok hatanın sorumlusu o.
+S: Don't feel guilty **about** taking a break. | Mola verdiğin için suçluluk duyma.
+S: Was he guilty **of** the crime? | Suçu o mu işledi?
+S: I felt guilty **about** eating all the cake. | Bütün pastayı yediğim için kendimi suçlu hissettim.
+S: We're all guilty **of** wasting time sometimes. | Hepimiz bazen zaman harcıyoruz.
+S: Why do you feel so guilty **about** it? | Neden bu konuda bu kadar suçluluk duyuyorsun?
+M: ~~guilty for the crime~~ değil, **guilty of the crime**.
+M: Duygu için **feel guilty about**: ~~feel guilty of~~ pek kullanılmaz.
+R: accused-of | accused of | -le suçlanan | He was accused of theft.
+R: ashamed-of | ashamed of | -den utanan | I'm ashamed of myself.
+R: responsible-for | responsible for | -den sorumlu | Who is responsible for this?
+B: The company was found guilty of breaking safety rules. | Şirket güvenlik kurallarını ihlal etmekten suçlu bulundu.
+B: Don't feel guilty about saying no to extra work. | Ek işe hayır dediğiniz için suçluluk duymayın.
+Q: He was found guilty ______ murder. | of
+Q: I feel guilty ______ forgetting her birthday. | about
+Q: The jury decided he was ______. (masum) | innocent
+
+@happy-about|happy|about / with / for|mutlu, memnun|ˈhæpi|hepi|happiness: mutluluk; happily: mutlulukla; unhappy: mutsuz
+K: be + happy + about + durum · with + sonuç · for + kişi · to + fiil
+D: Bir şeye sevinmek, bir şeyden memnun olmaktır. Edat, neye sevindiğinize göre değişir.
+P: about | Bir **habere, duruma** sevinmek | I'm happy about the news. | Habere sevindim.
+P: with | Bir **sonuçtan, şeyden** memnun olmak | Are you happy with the result? | Sonuçtan memnun musun?
+P: for | Bir **kişi adına** sevinmek | I'm so happy for you! | Senin adına çok sevindim!
+S: She's happy **about** her new job. | Yeni işine seviniyor.
+S: We're happy **with** our new car. | Yeni arabamızdan memnunuz.
+S: I'm really happy **for** you both. | İkiniz adına gerçekten çok sevindim.
+S: He isn't happy **about** the decision. | Karardan memnun değil.
+S: Are you happy **with** your English? | İngilizcenden memnun musun?
+S: I'm happy **to** help. | Yardım etmekten memnuniyet duyarım.
+S: The kids are happy **about** the snow. | Çocuklar kara seviniyor.
+S: Everyone was happy **with** the service. | Herkes hizmetten memnundu.
+M: Biri adına sevinmek için **happy for** kullanılır: ~~I'm happy about you~~ değil, **I'm happy for you**.
+M: **happy to** + fiil "memnuniyetle yapmak" demektir: *I'm happy to help.*
+R: delighted-at | delighted at / with | -e çok sevinmiş | I'm delighted with it.
+R: pleased-with | pleased with | -den memnun | We're pleased with you.
+R: content-with | content with | ile yetinen | I'm content with my life.
+B: We're happy to answer any questions. | Her türlü sorunuzu memnuniyetle yanıtlarız.
+B: Are you happy with the proposal? | Tekliften memnun musunuz?
+Q: I'm so happy ______ you! Congratulations! | for
+Q: Are you happy ______ your new phone? | with
+Q: She's happy ______ the good news. | about
+
+@hopeful-of-about|hopeful|of / about|umutlu, umut eden|ˈhəʊpfl|houpfıl|hope: umut; hopefully: umarım; hopeless: umutsuz
+K: be + hopeful + about + isim · be + hopeful + of + -ing · be + hopeful + that + cümle
+D: Bir şeyin iyi sonuçlanacağına dair umutlu olmaktır.
+P: about | Bir **konu, gelecek** hakkında umutlu olmak | We're hopeful about the future. | Gelecekten umutluyuz.
+P: of | Bir şeyi **başarmayı** umut etmek (genelde -ing) | She's hopeful of winning. | Kazanmayı umuyor.
+S: I'm hopeful **about** the results. | Sonuçlar konusunda umutluyum.
+S: The doctors are hopeful **about** her recovery. | Doktorlar iyileşmesi konusunda umutlu.
+S: He's hopeful **of** getting the job. | İşi almayı umuyor.
+S: We're hopeful **that** the weather will improve. | Havanın düzeleceğini umuyoruz.
+S: Are you hopeful **about** the interview? | Mülakat konusunda umutlu musun?
+S: The team is hopeful **of** a win. | Takım galibiyet umuyor.
+S: I'm not very hopeful **about** it. | Bu konuda pek umutlu değilim.
+S: Hopefully, we'll finish today. | İnşallah bugün bitiririz.
+M: ~~hopeful for winning~~ değil, **hopeful of winning**.
+M: **hopefully** cümle başında "umarım" anlamında çok yaygındır.
+R: optimistic-about | optimistic about | -e iyimser | I'm optimistic about it.
+R: pessimistic-about | pessimistic about | -e karamsar | He's pessimistic about the economy.
+B: We're hopeful about reaching an agreement next week. | Gelecek hafta bir anlaşmaya varmaktan umutluyuz.
+B: Management is hopeful of a strong second half. | Yönetim yılın ikinci yarısının güçlü geçmesini umuyor.
+Q: I'm hopeful ______ the future. | about
+Q: She's hopeful ______ passing the exam. | of
+Q: ______, it won't rain tomorrow. (zarf) | Hopefully
+
+@identical-to|identical|to|tıpatıp aynı, özdeş|aɪˈdentɪkl|aydentikıl|identity: kimlik; identify: tanımlamak; identical twins: tek yumurta ikizleri
+K: be + identical + to / with + isim
+D: İki şeyin her açıdan tamamen aynı olmasıdır.
+S: Your phone is identical **to** mine. | Telefonun benimkinin aynısı.
+S: The copy is identical **to** the original. | Kopya orijinalin tıpatıp aynısı.
+S: They're identical twins. | Tek yumurta ikizleri.
+S: This bag looks identical **to** the expensive one. | Bu çanta pahalı olanın aynısı gibi görünüyor.
+S: The two reports are almost identical. | İki rapor neredeyse aynı.
+S: Is this identical **to** last year's model? | Bu geçen yılki modelin aynısı mı?
+S: Her answer was identical **to** mine. | Cevabı benimkinin aynısıydı.
+S: No two people are identical. | Hiçbir iki insan birbirinin aynısı değildir.
+M: ~~identical as~~ ya da ~~identical from~~ değil, **identical to / with**.
+M: **identical** "çok benzer" değil "tamamen aynı" demektir; benzerlik için **similar to**.
+R: similar-to | similar to | -e benzer | Your bag is similar to mine.
+R: different-from | different from | -den farklı | It's different from yours.
+B: The new contract is identical to the old one, except for the price. | Yeni sözleşme fiyat dışında eskisinin aynısı.
+B: Both offers are almost identical. | İki teklif neredeyse aynı.
+Q: His car is identical ______ mine. | to
+Q: They're ______ twins. | identical
+Q: Please show your ______ card. (kimlik) | identity
+
+@immune-to|immune|to|bağışık, etkilenmeyen|ɪˈmjuːn|imyuun|immunity: bağışıklık; immune system: bağışıklık sistemi
+K: be + immune + to + isim
+D: Bir hastalığa karşı bağışık olmak ya da mecazi olarak bir şeyden etkilenmemektir.
+S: You're immune **to** the disease after the vaccine. | Aşıdan sonra hastalığa karşı bağışık olursun.
+S: He seems immune **to** criticism. | Eleştiriden etkilenmiyor gibi.
+S: No one is immune **to** stress. | Kimse stresten muaf değil.
+S: She's immune **to** his charm. | Onun cazibesinden etkilenmiyor.
+S: Are you immune **to** chickenpox? | Su çiçeğine karşı bağışık mısın?
+S: No company is immune **to** the crisis. | Hiçbir şirket krizden muaf değil.
+S: Children aren't immune **to** the flu. | Çocuklar gripten korunaklı değil.
+S: Exercise helps your immune system. | Egzersiz bağışıklık sistemine yardımcı olur.
+M: ~~immune from the disease~~ yerine **immune to the disease** kullanın (**immune from** hukukta "muaf" anlamında kullanılır: *immune from prosecution*).
+M: Okunuşu **"imyuun"**dur.
+R: allergic-to | allergic to | -e alerjisi olan | I'm allergic to nuts.
+R: exposed-to | exposed to | -e maruz | He was exposed to the virus.
+R: indifferent-to | indifferent to | -e kayıtsız | She's indifferent to fashion.
+B: No business is immune to changes in the market. | Hiçbir işletme piyasa değişikliklerinden muaf değildir.
+B: After years in sales, he's immune to rejection. | Yıllarca satışta çalıştıktan sonra reddedilmekten etkilenmiyor.
+Q: She's immune ______ measles. | to
+Q: Vitamin C supports the ______ system. | immune
+Q: No one is ______ to failure. | immune
+
+@impressed-with|impressed|with / by|etkilenmiş|ɪmˈprest|imprest|impress: etkilemek; impressive: etkileyici; impression: izlenim
+K: be + impressed + with / by + isim
+D: Bir şeyi ya da birini çok beğenip ondan etkilenmektir. **with** ve **by** ikisi de doğrudur.
+S: I'm impressed **with** your English. | İngilizcen beni çok etkiledi.
+S: We were impressed **by** the hotel. | Otelden çok etkilendik.
+S: She was impressed **with** his cooking. | Yemek yapmasından etkilendi.
+S: Are you impressed **with** the new design? | Yeni tasarım seni etkiledi mi?
+S: The judges were impressed **by** her talent. | Jüri yeteneğinden etkilendi.
+S: I'm not easily impressed. | Kolay kolay etkilenmem.
+S: He's impressed **by** how fast you work. | Ne kadar hızlı çalıştığından etkilendi.
+S: Everyone was impressed **with** the results. | Herkes sonuçlardan etkilendi.
+M: **impressed** (etkilenmiş) ile **impressive** (etkileyici) karıştırılır: *Your work is impressive. I'm impressed.*
+M: ~~impressed from~~ değil, **impressed with / by**.
+R: amazed-at-by | amazed at / by | -e hayran kalmış | I was amazed by it.
+R: fascinated-by | fascinated by | -e büyülenmiş | She's fascinated by art.
+R: pleased-with | pleased with | -den memnun | I'm pleased with your work.
+B: The client was very impressed with our presentation. | Müşteri sunumumuzdan çok etkilendi.
+B: We were impressed by your CV and would like to invite you to an interview. | Özgeçmişinizden etkilendik ve sizi mülakata davet etmek istiyoruz.
+Q: I'm really impressed ______ your work. | with
+Q: The view was ______ (impress). | impressive
+Q: First ______ are important. (izlenimler) | impressions

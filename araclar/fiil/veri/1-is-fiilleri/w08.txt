@@ -1,0 +1,169 @@
+@process|process|işlemek, işleme koymak|ˈprəʊses|prouses|process – processed – processed|process: süreç (isim); processing: işleme
+D: Bir başvuruyu, siparişi ya da veriyi belirli adımlardan geçirerek işleme koymaktır. İsim olarak "süreç" anlamına gelir.
+C: process **an order** | siparişi işleme almak | We process orders within 24 hours. | Siparişleri 24 saat içinde işleme alıyoruz.
+C: process **an application** | başvuruyu değerlendirmek | It takes two weeks to process your application. | Başvurunuzun değerlendirilmesi iki hafta sürer.
+C: process **a payment** | ödemeyi işlemek | Your payment is being processed. | Ödemeniz işleniyor.
+C: process **data** | veri işlemek | Computers process data very quickly. | Bilgisayarlar veriyi çok hızlı işler.
+C: process **a refund** | iadeyi gerçekleştirmek | We'll process your refund today. | İadenizi bugün gerçekleştireceğiz.
+C: process **information** | bilgiyi sindirmek | I need time to process this information. | Bu bilgiyi sindirmek için zamana ihtiyacım var.
+C: **processed food** | işlenmiş gıda | Try to eat less processed food. | Daha az işlenmiş gıda yemeye çalış.
+C: **in the process of** | … sürecinde | We're in the process of moving offices. | Ofis taşıma sürecindeyiz.
+M: İngiliz İngilizcesinde "PROUses", Amerikan İngilizcesinde "PRAses" diye okunur.
+B: Your request is currently being processed. | Talebiniz şu anda işleme alınıyor.
+B: We need to simplify the approval process. | Onay sürecini basitleştirmemiz gerekiyor.
+Q: Your payment is being ______. | processed
+Q: We're in the ______ of hiring new staff. | process
+Q: Eat less ______ food. | processed
+
+@produce|produce|üretmek|prəˈdjuːs|prıdyuus|produce – produced – produced|product: ürün; production: üretim; producer: üretici, yapımcı; productive: verimli
+D: Bir ürünü imal etmek, bir sonucu ortaya çıkarmak ya da bir film veya programın yapımcılığını üstlenmektir.
+C: produce **goods** | mal üretmek | The factory produces goods for export. | Fabrika ihracat için mal üretiyor.
+C: produce **cars** | araba üretmek | They produce 1,000 cars a day. | Günde 1.000 araba üretiyorlar.
+C: produce **results** | sonuç vermek | The new strategy produced good results. | Yeni strateji iyi sonuç verdi.
+C: produce **a report** | rapor hazırlamak | The team produces a monthly report. | Ekip aylık bir rapor hazırlıyor.
+C: produce **energy** | enerji üretmek | Solar panels produce clean energy. | Güneş panelleri temiz enerji üretir.
+C: produce **a film** | film yapımcılığı yapmak | She produced her first film in 2015. | İlk filmini 2015'te yaptı.
+C: **locally produced** | yerel üretim | We sell locally produced food. | Yerel üretim gıda satıyoruz.
+C: **mass-produce** | seri üretim yapmak | These toys are mass-produced in Asia. | Bu oyuncaklar Asya'da seri üretiliyor.
+M: Fiil "prıDYUUS", isim (tarım ürünleri) "PRODyuus" diye okunur: *fresh produce* (taze ürün).
+B: We produce high-quality furniture. | Yüksek kaliteli mobilya üretiyoruz.
+B: Production costs have increased this year. | Bu yıl üretim maliyetleri arttı.
+Q: This factory ______ 500 phones a day. | produces
+Q: The campaign ______ excellent results. | produced
+Q: Production ______ are rising. | costs
+
+@promise|promise|söz vermek|ˈprɒmɪs|promis|promise – promised – promised|promise: söz (isim); promising: umut vaat eden
+D: Bir şeyi kesinlikle yapacağınızı ya da olacağını söylemektir.
+C: promise **to do something** | bir şeyi yapmaya söz vermek | I promise to call you tomorrow. | Yarın seni arayacağıma söz veriyorum.
+C: promise **someone something** | birine bir şey sözü vermek | They promised us a discount. | Bize indirim sözü verdiler.
+C: **make a promise** | söz vermek | Don't make a promise you can't keep. | Tutamayacağın bir söz verme.
+C: **keep a promise** | sözünü tutmak | He always keeps his promises. | Her zaman sözünü tutar.
+C: **break a promise** | sözünü tutmamak | She broke her promise. | Sözünü tutmadı.
+C: promise **that …** | …-acağına söz vermek | I promise that it won't happen again. | Bir daha olmayacağına söz veriyorum.
+C: **a promising start** | umut verici bir başlangıç | It was a promising start to the year. | Yıl için umut verici bir başlangıçtı.
+C: **I promise.** | Söz veriyorum. | I'll be there at eight. I promise. | Saat sekizde orada olacağım. Söz.
+M: "Söz vermek" için **make a promise**, "sözünü tutmak" için **keep a promise** denir; ~~give a promise~~ daha az doğal durur.
+B: We promise delivery within three days. | Üç gün içinde teslimat garantisi veriyoruz.
+B: The new product looks very promising. | Yeni ürün çok umut verici görünüyor.
+Q: Don't worry. I ______ to help you. | promise
+Q: He never ______ his promises. | keeps
+Q: She's a ______ young designer. | promising
+
+@promote|promote|terfi ettirmek, tanıtmak|prəˈməʊt|prımout|promote – promoted – promoted|promotion: terfi, tanıtım, kampanya; promotional: tanıtım amaçlı
+D: Birini daha üst bir pozisyona yükseltmek ya da bir ürünü, fikri tanıtıp desteklemektir.
+C: **be promoted** | terfi etmek | She was promoted to manager. | Müdürlüğe terfi etti.
+C: promote **a product** | ürünü tanıtmak | We use social media to promote our products. | Ürünlerimizi tanıtmak için sosyal medyayı kullanıyoruz.
+C: promote **a brand** | markayı tanıtmak | The festival helps promote the brand. | Festival markanın tanıtımına yardım ediyor.
+C: promote **an event** | etkinliğin tanıtımını yapmak | Can you help promote the event? | Etkinliğin tanıtımına yardım edebilir misin?
+C: promote **health** | sağlığı desteklemek | The campaign promotes healthy eating. | Kampanya sağlıklı beslenmeyi destekliyor.
+C: promote **teamwork** | takım çalışmasını desteklemek | We promote teamwork in the office. | Ofiste takım çalışmasını destekliyoruz.
+C: **get a promotion** | terfi almak | He got a promotion last year. | Geçen yıl terfi aldı.
+C: **special promotion** | özel kampanya | There's a special promotion this week. | Bu hafta özel bir kampanya var.
+M: Terfi eden kişi için edilgen yapı kullanılır: ~~She promoted to manager~~ değil, **She was promoted to manager**.
+B: We're running a promotion on all summer products. | Tüm yaz ürünlerinde kampanya yapıyoruz.
+B: Congratulations on your promotion! | Terfin kutlu olsun!
+Q: He was ______ to sales director. | promoted
+Q: Congratulations on your ______! | promotion
+Q: We need to ______ the new app on Instagram. | promote
+
+@provide|provide|sağlamak, temin etmek|prəˈvaɪd|prıvayd|provide – provided – provided|provider: sağlayıcı; provision: tedarik, hüküm
+D: Birine ihtiyaç duyduğu bir şeyi vermek, sağlamaktır.
+C: provide **a service** | hizmet sağlamak | We provide IT services to small companies. | Küçük şirketlere BT hizmeti sağlıyoruz.
+C: provide **information** | bilgi sağlamak | Please provide more information. | Lütfen daha fazla bilgi verin.
+C: provide **support** | destek sağlamak | We provide 24/7 customer support. | 7/24 müşteri desteği sağlıyoruz.
+C: provide **someone with something** | birine bir şey sağlamak | The company provides staff with laptops. | Şirket çalışanlara dizüstü bilgisayar sağlıyor.
+C: provide **training** | eğitim vermek | We provide training for new employees. | Yeni çalışanlara eğitim veriyoruz.
+C: provide **evidence** | kanıt sunmak | Can you provide evidence of payment? | Ödeme kanıtı sunabilir misiniz?
+C: provide **for a family** | aileyi geçindirmek | He works two jobs to provide for his family. | Ailesini geçindirmek için iki işte çalışıyor.
+C: **service provider** | hizmet sağlayıcı | Contact your internet service provider. | İnternet servis sağlayıcınızla iletişime geçin.
+M: Kişiyle birlikte **provide someone with something** denir: ~~provide them laptops~~ değil, **provide them with laptops** ya da **provide laptops for them**.
+B: We provide free delivery on all orders. | Tüm siparişlerde ücretsiz teslimat sağlıyoruz.
+B: Please provide your invoice number. | Lütfen fatura numaranızı belirtin.
+Q: The hotel provides guests ______ free Wi-Fi. | with
+Q: Could you ______ more details? | provide
+Q: Call your internet service ______. | provider
+
+@purchase|purchase|satın almak|ˈpɜːtʃəs|pörçıs|purchase – purchased – purchased|purchase: satın alma (isim); purchasing: satın alma (departman)
+D: Bir şeyi satın almaktır. **buy**'ın resmî karşılığıdır; iş yazışmalarında çok kullanılır.
+C: purchase **a product** | ürün satın almak | You can purchase the product online. | Ürünü internetten satın alabilirsiniz.
+C: purchase **tickets** | bilet satın almak | Tickets can be purchased at the door. | Biletler kapıda satın alınabilir.
+C: purchase **equipment** | ekipman satın almak | We need to purchase new equipment. | Yeni ekipman satın almamız gerekiyor.
+C: purchase **in bulk** | toptan satın almak | Purchasing in bulk saves money. | Toptan almak para tasarrufu sağlar.
+C: **make a purchase** | alışveriş yapmak | Thank you for your purchase. | Alışverişiniz için teşekkürler.
+C: **proof of purchase** | satın alma belgesi | Please keep your proof of purchase. | Lütfen satın alma belgenizi saklayın.
+C: **purchase order** | satın alma siparişi | Please send us a purchase order. | Lütfen bize bir satın alma siparişi gönderin.
+C: **purchasing department** | satın alma departmanı | Contact our purchasing department. | Satın alma departmanımızla iletişime geçin.
+M: **purchase** resmîdir; arkadaşınıza ~~I purchased a coffee~~ yerine **I bought a coffee** demek daha doğal olur. Okunuşu "pörçıs"tır, "pörçeys" değil.
+B: All purchases come with a one-year warranty. | Tüm alımlar bir yıl garantilidir.
+B: Please include the purchase order number on the invoice. | Lütfen faturaya satın alma sipariş numarasını ekleyin.
+Q: Thank you for your ______. | purchase
+Q: Keep the receipt as proof of ______. | purchase
+Q: In everyday English, purchase = ______. | buy
+
+@raise|raise|yükseltmek, artırmak|reɪz|reyz|raise – raised – raised|raise: maaş zammı (ABD, isim)
+D: Bir şeyi yukarı kaldırmak, bir miktarı artırmak, bir konuyu gündeme getirmek ya da para toplamaktır. Nesne alır.
+C: raise **prices** | fiyatları artırmak | The company raised its prices by 5%. | Şirket fiyatlarını %5 artırdı.
+C: raise **your hand** | elini kaldırmak | Raise your hand if you have a question. | Sorusu olan elini kaldırsın.
+C: raise **a question** | soru gündeme getirmek | The report raises an important question. | Rapor önemli bir soruyu gündeme getiriyor.
+C: raise **an issue** | bir konuyu açmak | I'd like to raise an issue. | Bir konuyu gündeme getirmek istiyorum.
+C: raise **money** | para toplamak | We raised 10,000 euros for charity. | Hayır kurumu için 10.000 euro topladık.
+C: raise **awareness** | farkındalık yaratmak | The campaign aims to raise awareness. | Kampanya farkındalık yaratmayı amaçlıyor.
+C: raise **children** | çocuk yetiştirmek | They raised three children. | Üç çocuk yetiştirdiler.
+C: **get a raise** | zam almak | I asked my boss for a raise. | Patronumdan zam istedim.
+M: **raise** nesne alır (bir şeyi yükseltirsiniz), **rise** nesne almaz (kendisi yükselir): *They raised prices.* / *Prices rose.*
+B: I'd like to raise a concern about the timeline. | Zaman çizelgesiyle ilgili bir endişemi dile getirmek istiyorum.
+B: We need to raise 2 million euros from investors. | Yatırımcılardan 2 milyon euro toplamamız gerekiyor.
+Q: Please ______ your hand if you agree. | raise
+Q: She asked her manager for a ______. | raise
+Q: The event raised ______ for the hospital. | money
+
+@reach|reach|ulaşmak|riːtʃ|riiç|reach – reached – reached|reach: erişim (isim); reachable: ulaşılabilir
+D: Bir yere varmak, bir hedefe ya da seviyeye ulaşmak, birine telefonla ulaşmaktır.
+C: reach **a goal** | hedefe ulaşmak | We reached our sales goal in October. | Satış hedefimize ekimde ulaştık.
+C: reach **an agreement** | anlaşmaya varmak | The two sides reached an agreement. | İki taraf anlaşmaya vardı.
+C: reach **a decision** | karara varmak | The board reached a decision. | Yönetim kurulu bir karara vardı.
+C: reach **someone by phone** | birine telefonla ulaşmak | I couldn't reach him by phone. | Ona telefonla ulaşamadım.
+C: reach **a target** | hedefi tutturmak | The team reached its target. | Ekip hedefini tutturdu.
+C: reach **a record high** | rekor seviyeye ulaşmak | Prices reached a record high. | Fiyatlar rekor seviyeye ulaştı.
+C: reach **customers** | müşterilere ulaşmak | Social media helps us reach new customers. | Sosyal medya yeni müşterilere ulaşmamıza yardım ediyor.
+C: **out of reach** | ulaşılamaz | Keep medicines out of reach of children. | İlaçları çocukların ulaşamayacağı yerde saklayın.
+M: **reach**'ten sonra **to** gelmez: ~~We reached to the hotel~~ değil, **We reached the hotel** ya da **We arrived at the hotel**.
+B: You can reach me on my mobile. | Bana cep telefonumdan ulaşabilirsiniz.
+B: We hope to reach an agreement by Friday. | Cumaya kadar anlaşmaya varmayı umuyoruz.
+Q: We finally ______ an agreement. | reached
+Q: How can I ______ you? | reach
+Q: Keep this out of ______ of children. | reach
+
+@receive|receive|almak, teslim almak|rɪˈsiːv|risiiv|receive – received – received|receipt: makbuz, fiş; reception: resepsiyon, karşılama; recipient: alıcı
+D: Size gönderilen ya da verilen bir şeyi almaktır. **get**'in daha resmî karşılığıdır.
+C: receive **an email** | e-posta almak | Did you receive my email? | E-postamı aldınız mı?
+C: receive **a payment** | ödeme almak | We received your payment yesterday. | Ödemenizi dün aldık.
+C: receive **an order** | sipariş almak | We received 200 orders today. | Bugün 200 sipariş aldık.
+C: receive **feedback** | geri bildirim almak | We received positive feedback from clients. | Müşterilerden olumlu geri bildirim aldık.
+C: receive **an award** | ödül almak | She received an award for her work. | Çalışmaları için ödül aldı.
+C: receive **a call** | telefon almak | I received a call from the bank. | Bankadan bir telefon aldım.
+C: **well received** | beğeniyle karşılanmış | The new product was well received. | Yeni ürün beğeniyle karşılandı.
+C: **upon receipt** | alındığında | Payment is due upon receipt of the invoice. | Ödeme fatura alındığında yapılmalıdır.
+M: Yazımı **receive**'dir: "c'den sonra e-i" kuralı (~~recieve~~ yanlış). İsim hali **receipt**'tir ve "p" okunmaz: "risiit".
+B: We look forward to receiving your reply. | Cevabınızı almayı dört gözle bekliyoruz.
+B: Please confirm that you have received the documents. | Lütfen belgeleri aldığınızı teyit edin.
+Q: Did you ______ my message? | receive
+Q: Can I have a ______, please? | receipt
+Q: The film was well ______ by critics. | received
+
+@recruit|recruit|işe almak, eleman bulmak|rɪˈkruːt|rikruut|recruit – recruited – recruited|recruitment: işe alım; recruiter: işe alım uzmanı; recruit: yeni eleman (isim)
+D: Bir şirkete ya da kuruma yeni çalışan, üye veya gönüllü bulup almaktır.
+C: recruit **staff** | personel almak | We need to recruit more staff. | Daha fazla personel almamız gerekiyor.
+C: recruit **new employees** | yeni çalışan almak | The company recruited 50 new employees. | Şirket 50 yeni çalışan aldı.
+C: recruit **graduates** | mezun almak | We recruit graduates every September. | Her eylülde yeni mezun alıyoruz.
+C: recruit **volunteers** | gönüllü bulmak | The charity is recruiting volunteers. | Hayır kurumu gönüllü arıyor.
+C: recruit **talent** | yetenek kazanmak | It's hard to recruit top talent. | En iyi yetenekleri bulmak zor.
+C: **actively recruiting** | aktif olarak eleman arıyor | We're actively recruiting engineers. | Aktif olarak mühendis arıyoruz.
+C: **recruitment agency** | işe alım ajansı | We use a recruitment agency. | Bir işe alım ajansıyla çalışıyoruz.
+C: **new recruit** | yeni eleman | The new recruits start on Monday. | Yeni elemanlar pazartesi başlıyor.
+M: **recruit** işe alma sürecini (ilan, mülakat, seçim) anlatır; **hire** ise doğrudan "işe almak" demektir ve günlük konuşmada daha yaygındır.
+B: We are recruiting for several positions. | Birkaç pozisyon için eleman alıyoruz.
+B: Our recruitment process takes about four weeks. | İşe alım sürecimiz yaklaşık dört hafta sürüyor.
+Q: The company is ______ new sales staff. | recruiting
+Q: We found him through a recruitment ______. | agency
+Q: The new ______ start next week. | recruits
