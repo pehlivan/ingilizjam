@@ -1,6 +1,7 @@
 {%- comment -%} Okuma alıştırması. Kullanım: assign t = page.testler[0], sonra include. c: seçmelide 1'den başlayan sıra, yazmalıda kabul edilen cevaplar ("a|b"). {%- endcomment -%}
 <div class="okuma" id="{{ t.id }}" markdown="0">
 {%- if t.sure %}<div class="rnd osure" hidden><p>Gerçek sınav temposu: {{ t.sure }} dakika</p><p class="clock" role="timer" data-dk="{{ t.sure }}">{{ t.sure }}:00</p><button class="btn" type="button">Süreyi başlat</button></div>{% endif %}
+{%- if t.ses %}<div class="rnd kayit"><p><b>{{ t.ses.ad }}</b></p><p class="tr">{{ t.ses.not }}</p><audio controls preload="metadata" src="{{ t.ses.dosya }}" aria-label="{{ t.ses.ad }}"></audio></div>{% endif %}
 {%- for m in t.metinler %}
 <article class="metin" lang="en"><h3>{{ m.ad }}</h3>
 {%- for p in m.p %}<p>{% if m.harf %}<b class="hf">{{ "ABCDEFGH" | slice: forloop.index0 }}</b> {% endif %}{{ p }}</p>{% endfor %}</article>
@@ -23,4 +24,5 @@
 {%- endfor %}
 <div class="tools okont" hidden><button class="btn" type="submit">Cevapları kontrol et</button><button type="reset">Baştan başla</button></div>
 <p class="puan" role="status"></p>
-</form></div>
+</form>
+{%- if t.konusma %}<details class="dokum"><summary>Konuşma metni</summary><div class="metin" lang="en">{% for k in t.konusma %}<p>{% if k.kim %}<b>{{ k.kim }}:</b> {% endif %}{{ k.m }}</p>{% endfor %}</div></details>{% endif %}</div>
