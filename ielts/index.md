@@ -7,7 +7,7 @@ kisa: IELTS
 yol: [[Sınav İngilizJam, /mutfaktakiler/sinav-ingilizjam]]
 arama: IELTS
 baslik: IELTS'e bölüm bölüm hazırlanın
-ozet: Önce sınavı tanıyın, sonra bir bölüm seçip çalışmaya başlayın. Speaking, Writing ve Reading rehberleri hazır.
+ozet: Önce sınavı tanıyın, sonra bir bölüm seçip çalışmaya başlayın. Dört bölümün de ücretsiz rehberi hazır.
 faq:
   - q: Academic mi General Training mi almalıyım?
     a: Üniversite başvurularında genelde Academic, iş ve göçmenlik başvurularında genelde General Training istenir. Kesin bilgi için başvurduğunuz kurumun şartlarına bakın.
@@ -19,7 +19,7 @@ faq:
 <a class="kcard" href="/ielts/speaking/"><b>Speaking</b><span>Part 1, 2 ve 3, konu kartları, örnek cevaplar ve kalıplar.</span><small>11-14 dakika</small></a>
 <a class="kcard" href="/ielts/writing/"><b>Writing</b><span>Task 1 ve Task 2, örnek yazılar ve bağlaç kalıpları.</span><small>60 dakika</small></a>
 <a class="kcard" href="/ielts/reading/"><b>Reading</b><span>Soru tipleri, cevap kontrollü metinler ve mini deneme.</span><small>60 dakika</small></a>
-<div class="kcard soon"><b>Listening</b><span>Dört kayıt üzerinden 40 soru.</span><small>Yaklaşık 30 dakika · Rehber hazırlanıyor</small></div>
+<a class="kcard" href="/ielts/listening/"><b>Listening</b><span>Dört bölümden sesli alıştırmalar, cevap kontrolü ve konuşma metinleri.</span><small>Yaklaşık 30 dakika</small></a>
 </div>
 
 ## Academic ve General Training farkı
@@ -42,3 +42,4 @@ Her bölümden 0-9 arası bir puan alırsınız. Genel puan, dört bölümün or
 - **Speaking formatına geçin:** [IELTS Speaking rehberi](/ielts/speaking/) ile süre tutarak çalışın.
 - **Yazmaya başlayın:** [IELTS Writing rehberinde](/ielts/writing/) örnek yazıları inceleyin.
 - **Okuma hızınızı ölçün:** [Reading mini denemesini](/ielts/reading/deneme/) 20 dakikada çözün.
+- **Kulağınızı alıştırın:** [IELTS Listening rehberinde](/ielts/listening/) kayıtları dinleyip soruları cevaplayın.

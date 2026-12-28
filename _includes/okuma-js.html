@@ -2,7 +2,7 @@
 .metin{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:0 0 14px}
 .ks .metin h3{margin:0 0 10px;font-size:1.25rem}.metin p{margin:0 0 12px;line-height:1.7;max-width:68ch}.metin p:last-child{margin:0}
 .metin .hf{color:var(--jam);margin-right:4px}
-.ks .osure{margin:20px 0 14px}
+.ks .osure,.ks .kayit{margin:20px 0 14px}.kayit audio{width:100%;margin-top:12px}.dokum{margin-top:14px}
 .yonerge{margin:24px 0 4px}.yonerge p{margin:0}
 .ks .hlist{list-style:none;padding:14px 18px;margin:12px 0 0;border:1px solid var(--line);border-radius:14px;background:var(--surface)}.hlist li{padding:3px 0}
 .oform .gir{font:500 1rem Figtree,sans-serif;width:100%;max-width:420px;min-height:46px;margin-top:8px;padding:8px 12px;border:2px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
@@ -21,11 +21,12 @@ function n(s){return s.toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/[.,
 [].forEach.call(document.querySelectorAll('.okuma'),function(k){
 var f=k.querySelector('form'),qs=[].slice.call(k.querySelectorAll('.soru')),puan=k.querySelector('.puan');
 k.querySelector('.okont').hidden=false;
+var dm=k.querySelector('.dokum');if(dm)dm.hidden=true;
 f.addEventListener('submit',function(e){e.preventDefault();var d=0;
 qs.forEach(function(q){var r=q.querySelector('input[type=radio]'),v=r?(q.querySelector('input:checked')||{value:''}).value:q.querySelector('.gir').value,ok=v.trim()!==''&&q.dataset.c.split('|').some(function(c){return n(c)===n(v)});
 if(ok)d++;q.classList.toggle('dogru',ok);q.querySelector('.sonuc').textContent=ok?'✓ Doğru':v.trim()?'✗ Yanlış. Açıklamaya bakın.':'Boş bıraktınız.'});
-puan.textContent=qs.length+' soruda '+d+' doğru.'});
-f.addEventListener('reset',function(){puan.textContent='';qs.forEach(function(q){q.classList.remove('dogru');q.querySelector('.sonuc').textContent='';q.querySelector('details').open=false})});
+puan.textContent=qs.length+' soruda '+d+' doğru.'+(dm?' Konuşma metni aşağıda açıldı.':'');if(dm)dm.hidden=false});
+f.addEventListener('reset',function(){puan.textContent='';if(dm){dm.hidden=true;dm.open=false}qs.forEach(function(q){q.classList.remove('dogru');q.querySelector('.sonuc').textContent='';q.querySelector('details').open=false})});
 var s=k.querySelector('.osure');if(!s)return;s.hidden=false;
 var c=s.querySelector('.clock'),b=s.querySelector('button'),dk=+c.dataset.dk,t=null,end;
 function show(x){c.textContent=Math.floor(x/60)+':'+('0'+x%60).slice(-2)}

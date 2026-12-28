@@ -12,7 +12,7 @@ ozet: "TOEFL, IELTS, YDS ve Proficiency hazırlığı. Sınav formatını tanıy
 sinavlar:
   - ad: IELTS
     url: /ielts/
-    metin: Speaking, Writing ve Reading rehberleri, sorular ve örnek cevaplar.
+    metin: Speaking, Writing, Reading ve Listening rehberleri, sorular ve örnek cevaplar.
     git: IELTS'e git
   - ad: YDS
     url: /yds/
@@ -48,7 +48,7 @@ Böylece sınav anında cümle kurmak için düşünmek yerine, fikrinize odakla
 Yöntemin nasıl uygulandığını ve üç adımlık tarifimizi [Flower Method](/flower-method/) sayfasında ayrıntılı olarak bulabilirsiniz.
 ## IELTS hazırlığı
 
-[IELTS bölümümüzde](/ielts/) sınavın yapısını, [IELTS Speaking rehberinde](/ielts/speaking/) ise Part 1, 2 ve 3'ü örnek cevaplarıyla ücretsiz çalışabilirsiniz. [IELTS Writing rehberinde](/ielts/writing/) Task 1 ve Task 2 için örnek yazılar, [IELTS Reading rehberinde](/ielts/reading/) cevap kontrollü okuma alıştırmaları var. IELTS konuşma bölümünde günlük konular sorulur, ardından bir konu kartı üzerine 1-2 dakika kesintisiz konuşursunuz. [Konu konu İngilizce konuşma soruları](/konusma-sorulari/) sayfalarımızda her konu için Türkçe çevirili sorular, örnek cevaplar ve IELTS formatında bir konuşma kartı var.
+[IELTS bölümümüzde](/ielts/) sınavın yapısını, [IELTS Speaking rehberinde](/ielts/speaking/) ise Part 1, 2 ve 3'ü örnek cevaplarıyla ücretsiz çalışabilirsiniz. [IELTS Writing rehberinde](/ielts/writing/) Task 1 ve Task 2 için örnek yazılar, [IELTS Reading rehberinde](/ielts/reading/) cevap kontrollü okuma alıştırmaları, [IELTS Listening rehberinde](/ielts/listening/) sesli alıştırmalar var. IELTS konuşma bölümünde günlük konular sorulur, ardından bir konu kartı üzerine 1-2 dakika kesintisiz konuşursunuz. [Konu konu İngilizce konuşma soruları](/konusma-sorulari/) sayfalarımızda her konu için Türkçe çevirili sorular, örnek cevaplar ve IELTS formatında bir konuşma kartı var.
 
 ## YDS hazırlığı
 
