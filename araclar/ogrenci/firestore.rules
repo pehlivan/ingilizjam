@@ -1,0 +1,56 @@
+rules_version = '2';
+// İngilizJam öğrenci bölümü Firestore kuralları (ingilizjam-ogrenci projesi).
+// Konsola yapıştırmadan önce OGRETMEN_MAILI yazan yere öğretmenin Google hesabının mailini yazın
+// (repo herkese açık olduğu için mail burada yazılı değil).
+//
+// Veri:
+//   ogrenciler/{mail}                      ad, unvan (Bey/Hanım), mail, aktif, dersler:[dersId], not
+//   dersler/{dersId}                       baslik, aciklama, tarih, konular, gunler, yayinda, olusturma
+//   ilerleme/{mail}/calismalar/{dersId}    a (cevaplar), puan, gun, son
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function ogretmen() {
+      return request.auth != null
+        && request.auth.token.email == 'OGRETMEN_MAILI'
+        && request.auth.token.email_verified == true;
+    }
+    function ogrenciKaydi(mail) {
+      return get(/databases/$(database)/documents/ogrenciler/$(mail)).data;
+    }
+    // Öğrenci aktif mi ve bu ders ona atanmış mı?
+    function dersinSahibi(mail, dersId) {
+      return exists(/databases/$(database)/documents/ogrenciler/$(mail))
+        && ogrenciKaydi(mail).aktif == true
+        && dersId in ogrenciKaydi(mail).dersler;
+    }
+
+    // Öğrenci listesi dışarıdan çekilemez (list yok); yalnızca tam yazılan maile ait tek kayıt okunur.
+    match /ogrenciler/{mail} {
+      allow get: if ogretmen() || resource.data.aktif == true;
+      allow list, create, update, delete: if ogretmen();
+    }
+
+    // Ders kimlikleri tahmin edilemez, uzun rastgele kimliklerdir. Gizlenen ders okunamaz.
+    match /dersler/{dersId} {
+      allow get: if ogretmen() || resource.data.yayinda == true;
+      allow list, create, update, delete: if ogretmen();
+    }
+
+    // İlerleme: yalnızca aktif ve dersi atanmış öğrencinin maili altında, yalnızca belirli alanlar.
+    match /ilerleme/{mail}/calismalar/{dersId} {
+      allow get: if ogretmen() || dersinSahibi(mail, dersId);
+      allow create, update: if dersinSahibi(mail, dersId)
+        && request.resource.data.keys().hasOnly(['a', 'puan', 'gun', 'son'])
+        && request.resource.data.a is map
+        && request.resource.data.puan is map
+        && request.resource.data.gun is string
+        && request.resource.data.son == request.time;
+    }
+
+    // Öğretmen tüm ilerlemeleri okur (Sonuçlar) ve siler.
+    match /{yol=**}/calismalar/{dersId} {
+      allow read, delete: if ogretmen();
+    }
+  }
+}
