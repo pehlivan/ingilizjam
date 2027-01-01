@@ -9,7 +9,7 @@
 <title>{{ seo_title }}{% if page.layout == "post" or page.layout == "yds" or page.layout == "konusma" or page.layout == "ielts" %} – İngilizJam{% endif %}</title>
 <meta name="description" content="{{ seo_desc | escape }}">
 <link rel="canonical" href="{{ seo_url }}">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="{% if page.noindex %}noindex,nofollow{% else %}index,follow{% endif %}">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="İngilizJam">
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
@@ -267,6 +267,9 @@ footer{padding:26px 0;color:var(--muted);font-size:.9rem;text-align:center;line-
 .tgmsg ul{margin:8px 0;padding-left:20px}.tgmsg .sp{background:var(--line);color:transparent;border-radius:4px;user-select:none}
 .tgmsg .ft{color:var(--muted);font-size:.85rem;margin-top:10px;text-align:right}
 </style>
+{%- if page.css %}
+<link rel="stylesheet" href="{{ page.css }}">
+{%- endif %}
 </head>
 <body>
 <header><div class="wrap"><nav>

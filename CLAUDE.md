@@ -37,6 +37,7 @@ Her yazıda `layout: post`, `title`, `date: YYYY-AA-GG SS:DD:ss +0300`, `descrip
 - Seviye testi "Kendini dene" (`/#dene`): soru havuzu `assets/js/quiz-data.js`, `araclar/seviye-testi/uret.py` üretir.
 - Site içi arama: `search.json` (yazılar otomatik; statik sayfalar dosyanın sonuna elle eklenir).
 - Telegram kanalı: `telegram/` klasörü ve `telegram/README.md`. Her sabah 08.00 İstanbul, GitHub Actions (`.github/workflows/telegram-gunluk.yml`). Kanal linki `_config.yml` → `telegram_url`. **Bot anahtarı (TELEGRAM_BOT_TOKEN) yalnızca GitHub Secrets'tadır; asla isteme, yazma, gösterme.**
+- **Öğrenci bölümü** (`/ogrenci/`, `/ogretmen/`): Firebase (`ingilizjam-ogrenci`) ile çalışır, ayrıntılar `araclar/ogrenci/README.md`. Öğrenciye hitap her zaman "Bey"/"Hanım" (ör. "Merhaba Erhan Bey"). Öğrenci mailleri ve öğrenciye özel ders dosyaları repoya konmaz. Değişiklikler önce önizlemede denenir, site sahibinin onayı olmadan main'e alınmaz.
 - Ders/program sayfaları: `masadakiler/`, `mutfaktakiler/` (layout `program`), `flower-method/`, `hakkimizda/`.
 
 ## Yeni içerik ekleme (asıl iş)
