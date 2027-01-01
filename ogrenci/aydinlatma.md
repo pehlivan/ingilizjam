@@ -9,16 +9,19 @@ css: /assets/css/ogrenci.css
 ---
 <div class="oj"><div class="ojwrap ojmetin" markdown="1">
 
-<p class="ojuyari"><b>TASLAK:</b> Bu metin hukukçu kontrolünden geçmeden yayına alınmayacaktır. Köşeli parantezli yerler doldurulacaktır.</p>
-
 # Öğrenci bölümü aydınlatma metni
 
 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) 10. maddesi uyarınca, İngilizJam öğrenci bölümünü (ingilizjam.com/ogrenci) kullanan öğrencilerimizi kişisel verileri hakkında bilgilendiriyoruz.
 
 ## Veri sorumlusu
 
-**Komodor Eğitim ve Bilişim A.Ş.**
-Adres: [ŞİRKET ADRESİ] · MERSİS: [MERSİS NO] · E-posta: [İLETİŞİM E-POSTASI]
+**Komodor Eğitim ve Bilişim Anonim Şirketi** (İngilizJam markasının sahibi)
+
+- Adres: Kurtköy Mah. Ankara Cad. Yelken Plaza No: 289 İç Kapı No: 21, Pendik / İstanbul
+- MERSİS No: 0576103467500001
+- İstanbul Ticaret Sicil No: 351744-5
+- Vergi dairesi / no: Pendik / 5761034675
+- E-posta: [info@ingilizjam.com](mailto:info@ingilizjam.com)
 
 ## Hangi verileri işliyoruz?
 
@@ -31,7 +34,7 @@ Telefon numarası, kimlik numarası, adres ya da ödeme bilgisi bu bölümde tut
 
 Verileriniz yalnızca size verdiğimiz İngilizce eğitim hizmetini yürütmek için işlenir: derslerinizi size göstermek, cevaplarınızı kaydetmek, ilerlemenizi takip etmek ve derslerinizi buna göre planlamak.
 
-Hukuki sebep, KVKK 5/2-c maddesi uyarınca **bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması** ve 5/2-f maddesi uyarınca **veri sorumlusunun meşru menfaati**dir. [HUKUKÇU KONTROLÜ]
+Hukuki sebep, KVKK 5/2-c maddesi uyarınca **bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması** ve 5/2-f maddesi uyarınca **veri sorumlusunun meşru menfaati**dir.
 
 Bu bölümden size duyuru, kampanya ya da reklam iletisi gönderilmez.
 
@@ -41,7 +44,7 @@ Bu bölümden size duyuru, kampanya ya da reklam iletisi gönderilmez.
 
 ## Veriler nerede saklanır, kimlere aktarılır?
 
-Verileriniz Google'ın Firebase hizmetinde, Avrupa bölgesindeki (eur3) sunucularda saklanır. Bu nedenle verileriniz yurt dışına aktarılmış olur; aktarım KVKK 9. maddesi kapsamında [STANDART SÖZLEŞME / HUKUKİ DAYANAK: HUKUKÇU KONTROLÜ] ile yapılır. Verileriniz başka hiçbir kişi ya da kurumla paylaşılmaz; yalnızca öğretmeniniz görür.
+Verileriniz Google'ın Firebase hizmetinde, Avrupa bölgesindeki (eur3) sunucularda saklanır. Bu nedenle verileriniz yurt dışına aktarılmış olur; aktarım KVKK 9. maddesinde öngörülen şartlara ve güvencelere uygun olarak yapılır. Verileriniz başka hiçbir kişi ya da kurumla paylaşılmaz; yalnızca öğretmeniniz görür.
 
 ## Ne kadar süre saklanır?
 
@@ -49,11 +52,11 @@ Eğitim süresince ve eğitim bittikten sonra en fazla 1 yıl saklanır, sonra s
 
 ## Haklarınız
 
-KVKK 11. maddesi uyarınca verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ya da silinmesini isteme, aktarıldığı kişileri öğrenme, itiraz etme ve zararın giderilmesini isteme haklarınız vardır. Başvurularınızı [İLETİŞİM E-POSTASI] adresine yazılı olarak iletebilirsiniz.
+KVKK 11. maddesi uyarınca verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ya da silinmesini isteme, aktarıldığı kişileri öğrenme, itiraz etme ve zararın giderilmesini isteme haklarınız vardır. Başvurularınızı [info@ingilizjam.com](mailto:info@ingilizjam.com) adresine e-postayla ya da yukarıdaki adrese yazılı olarak iletebilirsiniz. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır.
 
-18 yaşından küçük öğrenciler için bu metin veliye yapılmış sayılır. [HUKUKÇU KONTROLÜ]
+18 yaşından küçük öğrencilerin kaydı velisinin bilgisi ve onayıyla yapılır; bu metin veliye de yapılmış sayılır.
 
-Son güncelleme: [TARİH]
+Son güncelleme: 1 Ocak 2027
 
 [← Derslerime dön](/ogrenci/)
 
